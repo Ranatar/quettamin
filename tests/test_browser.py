@@ -351,7 +351,7 @@ class Browser(unittest.TestCase):
         page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#n-2655041701')
         page.wait_for_function("document.getElementById('card').textContent.includes('Mithrandir')")
         page.click('#ux-box > summary')
-        for kind in ('shift', 'named', 'converge', 'check'):
+        for kind in ('shift', 'named', 'converge', 'homophone', 'check'):
             page.select_option('#ux-kind', kind)
             page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 2")
         page.select_option('#ux-kind', 'shift')
