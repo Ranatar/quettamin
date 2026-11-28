@@ -1,6 +1,6 @@
 # Данные: Eldamo, CC BY 4.0
 
-Данные проекта получены из **Eldamo — An Elvish Lexicon**, версия 0.8.13,
+Данные проекта получены из **Eldamo — An Elvish Lexicon**, версия 0.8.14,
 © 2008–2026 Paul Strack, <https://eldamo.org>, исходный код и данные —
 <https://github.com/pfstrack/eldamo>.
 
@@ -10,7 +10,7 @@ Eldamo распространяется на условиях лицензии
 
 ## Что взято
 
-Только модель данных `content/data-model/eldamo-data.xml` (файл `source/eldamo-data-0.8.13.xml.xz`,
+Только модель данных `content/data-model/eldamo-data.xml` (файл `source/eldamo-data-0.8.14.xml.xz`,
 контрольные суммы — `source/SOURCE.json`). Остальной сайт Eldamo, шрифты и материалы других авторов
 (в частности, `elvish-composition-archive/` с собственной лицензией) в проект не входят.
 
