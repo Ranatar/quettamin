@@ -346,21 +346,24 @@ class Browser(unittest.TestCase):
         page.wait_for_function("!document.getElementById('ov-canvas').hidden && document.getElementById('ov-canvas').width > 0")
 
     def test_unexpected_etymologies(self):
-        # the hand-picked list of unexpected etymologies: four kinds; a row opens its node, whose card repeats
-        # the entry; the notes follow the language switch
-        page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#n-2655041701')
-        page.wait_for_function("document.getElementById('card').textContent.includes('Mithrandir')")
-        page.click('#ux-box > summary')
+        # the hand-picked list is a view of its own (#unexpected): sections, conceptions, order; a word opens the
+        # graph, and the card repeats the entry; the notes follow the language switch
+        page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#unexpected')
+        page.wait_for_function("!document.getElementById('ux-view').hidden && document.querySelectorAll('#ux-out li.ux-row').length > 100")
         for kind in ('shift', 'named', 'converge', 'homophone', 'check'):
             page.select_option('#ux-kind', kind)
             page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 2")
-        page.select_option('#ux-kind', 'shift')
-        page.wait_for_function("document.getElementById('ux-out').textContent.includes('laman')")
+        page.select_option('#ux-kind', '')
+        page.select_option('#ux-conc', '0')
+        page.select_option('#ux-order', 'conc')
+        page.wait_for_function("document.querySelectorAll('#ux-out h3').length === 1")
+        page.select_option('#ux-conc', '')
+        page.select_option('#ux-order', 'kind')
+        page.fill('#ux-q', 'laman')
         page.click('#ux-out li.ux-row button[data-node]:has-text("laman")')
-        page.wait_for_function("document.getElementById('card').textContent.includes('издающее нечленораздельные звуки')")
+        page.wait_for_function("document.getElementById('ux-view').hidden && document.getElementById('card').textContent.includes('издающее нечленораздельные звуки')")
         page.click('#lang-toggle')
-        page.wait_for_function("document.getElementById('ux-about').textContent.startsWith('A root and derivatives')")
-        self.assertIn('one that makes inarticulate sounds', page.text_content('#card'))
+        page.wait_for_function("document.getElementById('card').textContent.includes('one that makes inarticulate sounds')")
 
     def test_word_is_first_element(self):
         page = self.page(self.atlas + '#w=4273482913&tab=compose')
