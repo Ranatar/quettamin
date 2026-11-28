@@ -346,23 +346,21 @@ class Browser(unittest.TestCase):
         page.wait_for_function("!document.getElementById('ov-canvas').hidden && document.getElementById('ov-canvas').width > 0")
 
     def test_unexpected_etymologies(self):
-        # the panel of unexpected etymologies: three kinds, computed from the graph data; a row opens its node
+        # the hand-picked list of unexpected etymologies: four kinds; a row opens its node, whose card repeats
+        # the entry; the notes follow the language switch
         page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#n-2655041701')
         page.wait_for_function("document.getElementById('card').textContent.includes('Mithrandir')")
         page.click('#ux-box > summary')
-        for kind in ('unusual', 'explained', 'converge'):
+        for kind in ('shift', 'named', 'converge', 'check'):
             page.select_option('#ux-kind', kind)
-            page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 5")
-        page.select_option('#ux-kind', 'unusual')
-        page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 5")
-        page.click('#ux-out li.ux-row .ux-root button[data-node] >> nth=0')
-        page.wait_for_function("document.getElementById('card').textContent.includes('Неожиданные производные')")
-        # the panel follows the language switch; the semantic groups keep Eldamo's own names
+            page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 2")
+        page.select_option('#ux-kind', 'shift')
+        page.wait_for_function("document.getElementById('ux-out').textContent.includes('laman')")
+        page.click('#ux-out li.ux-row button[data-node]:has-text("laman")')
+        page.wait_for_function("document.getElementById('card').textContent.includes('издающее нечленораздельные звуки')")
         page.click('#lang-toggle')
-        page.wait_for_function("document.getElementById('ux-about').textContent.startsWith('Derivatives of a root')")
-        self.assertIn('Unexpected derivatives', page.text_content('#card'))
-        groups = page.eval_on_selector_all('#ux-out .ux-grp', 'els => els.map(e => e.textContent)')
-        self.assertTrue(groups and all(g[0].isupper() and g.isascii() for g in groups), groups[:5])
+        page.wait_for_function("document.getElementById('ux-about').textContent.startsWith('A root and derivatives')")
+        self.assertIn('one that makes inarticulate sounds', page.text_content('#card'))
 
     def test_word_is_first_element(self):
         page = self.page(self.atlas + '#w=4273482913&tab=compose')

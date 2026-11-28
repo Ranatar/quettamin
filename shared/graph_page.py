@@ -12,12 +12,11 @@ ISC licence), so the page works without a network, as the rest of Quettamin does
 from __future__ import annotations
 
 import json
-import re
 
 from . import root_index
 from .languages import BRANCHES, languages
 from .io import embed_json, write_text
-from .source import ROOT, meta, root
+from .source import ROOT, meta
 
 APP = ROOT / 'app'
 # 'instead': a deprecated word -> what Eldamo suggests instead (not a link of origin)
@@ -67,14 +66,7 @@ def word_warnings(e: dict) -> list:
     return out
 
 
-# notes that explain a name or a meaning (neo_roots.py: EXPLAINS), for the unexpected etymologies of the graph
-EXPLAINS = re.compile(r'\bso[ -]named\b|\bso[ -]called\W{0,3}(?:probably |perhaps |presumably )?because\b'
-                      r'|\bnamed (?:for|because)\b|\bcalled (?:so )?because\b', re.I)
-
-
 def build(branches: dict) -> dict:
-    from .lexicon import words
-    W = words()
     lexicons = {b: d['lexicon'] for b, d in branches.items()}
     roots = root_index.build(lexicons)
     nodes, edges = {}, {}
@@ -112,12 +104,6 @@ def build(branches: dict) -> dict:
             w = word_warnings(e)
             if w:
                 n['wn'] = [WARN.index(x) for x in w]
-            xw = W.by_id.get(e['id'])
-            if xw is not None:
-                if xw.get('cat'):
-                    n['c'] = xw.get('cat')[:2]     # Eldamo's semantic group (Buck's: PW, BP, EM...)
-                if EXPLAINS.search(xw.findtext('notes') or ''):
-                    n['ex'] = 1                    # its notes explain why it is so called
             nodes[e['id']] = n
     for rid, r in roots.items():
         n = {'f': r['f'], 'l': r['l'], 'k': 'root'}
@@ -254,8 +240,8 @@ def build(branches: dict) -> dict:
     return {
         'version': meta()['eldamo_version'],
         'rels': RELS, 'kinds': KINDS, 'warn': WARN,
-        # Eldamo's names of the semantic groups (<cat-group id label>), for n['c']
-        'cats': {g.get('id'): g.get('label') for g in root().iter('cat-group')},
+        # the unexpected etymologies picked by hand (quettamar data/unexpected.json, copied pristine)
+        'unexpected': json.loads((APP / 'graph_unexpected.json').read_text(encoding='utf-8')),
         'ids': ids,
         'nodes': [nodes[x] for x in ids],
         'edges': [[index[a], index[b], RELS.index(rel)] + ([e] if e else []) for (a, b, rel), e in edges.items()],

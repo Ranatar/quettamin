@@ -73,7 +73,7 @@ app/index.html  app/graph.html  app/corpus.html  exports/*   ← итог (не 
 
 Из архивов neo-roots, которые вы присылали, в проект попало два вида вещей.
 
-1. **Страница графа** — `graph_template.html` и `graph_messages.json` — лежат в `app/` **без изменений**,
+1. **Страница графа** — `graph_template.html`, `graph_messages.json` и список неожиданных этимологий `graph_unexpected.json` (в quettamar — `data/unexpected.json`) — лежат в `app/` **без изменений**,
    как в вашем архиве. При сборке `shared/graph_page.py` вносит в копию правки Quettamin (ключи
    `localStorage`, группы-ветви вместо списков нео-слов, офлайн-d3 вместо подключения из сети и т. п. —
    список `ADAPT`) и вставляет данные. Поэтому новую версию графа достаточно скопировать двумя файлами;
@@ -138,7 +138,7 @@ Quettamin в том же формате, что пишет `make_graph.py` (уз
 - `source/eldamo-data-0.8.14.xml.xz`, `source/SOURCE.json`;
 - `shared/*.py` — код сборки и Python-движок;
 - `app/template.html`, `app/corpus_template.html`, `app/styles.css`, `app/*.js`, `app/messages.json`;
-- `app/graph_template.html`, `app/graph_messages.json` (из neo-roots), `app/vendor/d3.min.js`;
+- `app/graph_template.html`, `app/graph_messages.json`, `app/graph_unexpected.json` (из quettamar), `app/vendor/d3.min.js`;
 - `tests/`, `scripts/`, `docs/`.
 
 ### Промежуточные (пишет сборка; лежат в git, CI сверяет)

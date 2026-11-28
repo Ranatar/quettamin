@@ -218,6 +218,14 @@ class GraphPage(unittest.TestCase):
         self.assertEqual({p for _, p in roots('quenya', 'q', 'Utumno')}, {0})
         self.assertIn('TUP', {f for f, _ in roots('quenya', 'q', 'Utumno')})
 
+    def test_unexpected_etymologies_on_graph(self):
+        # every page of the hand-picked list (quettamar data/unexpected.json) is a node of Quettamin's graph
+        from shared.graph_page import build
+        graph = build(branches())
+        ids = set(graph['ids'])
+        missing = [x for e in graph['unexpected']['entries'] for x in e['ids'] if x not in ids]
+        self.assertEqual(missing, [])
+
     def test_base_of_neo_word(self):
         # ᴺQ.[ᴱQ.] yaxë is made from ᴱQ. yaksi, not from ᴱQ. mui, which it replaced
         yaxe = next(x for x in branches()['quenya']['lexicon'] if x['lang'] == 'nq' and x['form'] == 'yaxë')
