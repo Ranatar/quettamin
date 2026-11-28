@@ -17,7 +17,7 @@ import re
 from . import root_index
 from .languages import BRANCHES, languages
 from .io import embed_json, write_text
-from .source import ROOT, meta
+from .source import ROOT, meta, root
 
 APP = ROOT / 'app'
 # 'instead': a deprecated word -> what Eldamo suggests instead (not a link of origin)
@@ -254,6 +254,8 @@ def build(branches: dict) -> dict:
     return {
         'version': meta()['eldamo_version'],
         'rels': RELS, 'kinds': KINDS, 'warn': WARN,
+        # Eldamo's names of the semantic groups (<cat-group id label>), for n['c']
+        'cats': {g.get('id'): g.get('label') for g in root().iter('cat-group')},
         'ids': ids,
         'nodes': [nodes[x] for x in ids],
         'edges': [[index[a], index[b], RELS.index(rel)] + ([e] if e else []) for (a, b, rel), e in edges.items()],

@@ -357,6 +357,12 @@ class Browser(unittest.TestCase):
         page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 5")
         page.click('#ux-out li.ux-row .ux-root button[data-node] >> nth=0')
         page.wait_for_function("document.getElementById('card').textContent.includes('Неожиданные производные')")
+        # the panel follows the language switch; the semantic groups keep Eldamo's own names
+        page.click('#lang-toggle')
+        page.wait_for_function("document.getElementById('ux-about').textContent.startsWith('Derivatives of a root')")
+        self.assertIn('Unexpected derivatives', page.text_content('#card'))
+        groups = page.eval_on_selector_all('#ux-out .ux-grp', 'els => els.map(e => e.textContent)')
+        self.assertTrue(groups and all(g[0].isupper() and g.isascii() for g in groups), groups[:5])
 
     def test_word_is_first_element(self):
         page = self.page(self.atlas + '#w=4273482913&tab=compose')
