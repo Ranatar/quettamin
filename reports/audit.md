@@ -150,7 +150,7 @@
 
 ## Частичные когнаты
 
-Связей `<cognate>` Eldamo между ветвями, где у обоих слов известны собственные корни, — 3273; из них 392 связывают слова, совпадающие лишь частью состава (другое число частей или часть с другим корнем; варианты и расширения корня — один корень). При реконструкции такая связь идёт после законов («⇋ частичный когнат») и не служит когнатом составляющей. Список — и в `reports/audit.json`.
+Связей `<cognate>` Eldamo между ветвями, где у обоих слов известны собственные корни, — 3273; из них 390 связывают слова, совпадающие лишь частью состава (другое число частей или часть с другим корнем; варианты и расширения корня — один корень). При реконструкции такая связь идёт после законов («⇋ частичный когнат») и не служит когнатом составляющей. Список — и в `reports/audit.json`.
 
 | Quenya / Qenya | корни | Sindarin / Noldorin | корни |
 |---|---|---|---|
@@ -221,7 +221,6 @@
 | eq. [ere(n)](https://eldamo.org/content/words/word-645838561.html) | EÐE¹ | g. [ger](https://eldamo.org/content/words/word-1160596121.html) | YERE(NE) |
 | eq. [Eriollo](https://eldamo.org/content/words/word-1307875385.html) | EÐE¹ + OLO¹ | g. [Angol](https://eldamo.org/content/words/word-32442747.html) | OLO¹ |
 | mq. [Erlaire](https://eldamo.org/content/words/word-1763934265.html) | ER + LAY | n. [Ebloer](https://eldamo.org/content/words/word-2467242993.html) | LAY |
-| nq. [etelelya-](https://eldamo.org/content/words/word-2104085107.html) | ET + LED | ns. [edledhia-](https://eldamo.org/content/words/word-1230357767.html) | ET |
 | q. [Eärenya](https://eldamo.org/content/words/word-3684301635.html) | AY(AR)/GAY(AR) | s. [Oraeron](https://eldamo.org/content/words/word-1920796469.html) | UR + AY(AR)/GAY(AR) |
 | eq. [Fairinor](https://eldamo.org/content/words/word-4079369469.html) | FAYA + NŌ | g. [Dor Faidwen](https://eldamo.org/content/words/word-784711121.html) | FAYA |
 | q. [Falmari](https://eldamo.org/content/words/word-1741739599.html) | PHAL | s. [Falathrim](https://eldamo.org/content/words/word-3766094569.html) | PHAL + RIM |
@@ -511,7 +510,6 @@
 | eq. [Urwen(di)](https://eldamo.org/content/words/word-3163552589.html) | URU + GWENE¹ | g. [Urwedhin](https://eldamo.org/content/words/word-3132377893.html) | URU |
 | eq. [Uswevanda](https://eldamo.org/content/words/word-2168895321.html) | USU + VAHA | g. [Bad Uthwen](https://eldamo.org/content/words/word-4162243047.html) | VAHA |
 | nq. [uswë](https://eldamo.org/content/words/word-2745817325.html) | UTH | ns. [uthwen](https://eldamo.org/content/words/word-3649952321.html) | UTH + MEN |
-| q. [Utumno](https://eldamo.org/content/words/word-1948434479.html) | TUB | s. [Udûn](https://eldamo.org/content/words/word-17406641.html) | TUP |
 | q. [uxarë](https://eldamo.org/content/words/word-3050296043.html) | UTHU + KAR | s. [othgar(ed)](https://eldamo.org/content/words/word-283731099.html) | UTHU |
 | mq. [vahai(y)a](https://eldamo.org/content/words/word-203974717.html) | KHAY | n. [gwahae](https://eldamo.org/content/words/word-2685516261.html) | AWA + KHAY |
 | eq. [Vala](https://eldamo.org/content/words/word-3104279967.html) | WALA | g. [Ban¹](https://eldamo.org/content/words/word-1158175361.html) | VANA |

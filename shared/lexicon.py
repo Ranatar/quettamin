@@ -223,6 +223,19 @@ def alt_word(w):
     return None
 
 
+def alt_base(w):
+    """Tolkien's word a neo word is made from, for the graph: alt_word, except when another nested word of
+    another language with references is closer in form (ᴺQ.[ᴱQ.] yaxë: ᴱQ. yaksi, not ᴱQ. mui, which yaxë
+    replaced and Eldamo's rule picks as the first nested word). A word marked ^ keeps its merged word."""
+    a = alt_word(w)
+    if a is None or w.get('speech') == 'root' or w.get('mark') == '^':
+        return a
+    import difflib
+    lang, key = w.get('l'), _ref_key(w.get('v'))
+    cands = [x for x in w.iter('word') if x is not w and x.find('ref') is not None and x.get('l') and x.get('l') != lang]
+    return max(cands, key=lambda x: (difflib.SequenceMatcher(None, _ref_key(x.get('v')), key).ratio(), x is a), default=a)
+
+
 def alt_lang(w) -> str | None:
     """The language in brackets (alt_word)."""
     x = alt_word(w)
@@ -332,12 +345,25 @@ def _ref_elements(w) -> list:
     """Elements Eldamo records only inside a <ref> (the word page has none of its own): from the
     refs with the word's own form, else from all; of those, the one with the most elements (the
     fullest analysis: G. Tol Erethrin = tol + erethrin in LT1A, tol alone in GL). A ref that names
-    the word itself among its elements is left out (_names_itself)."""
+    the word itself among its elements is left out (_names_itself), and so is an inflected form
+    (<inflect>) of another shape whose first prefix or last suffix is not at the edge of the word
+    itself: that analyses the form, not the word (ᴹQ. tára: antara [intensive] = an-).
+    Hondoringe [plural] = hondo + ringe still gives Q. hondoringa its elements."""
     refs = [r for r in w.findall('ref') if _live_in(r, w) and r.findall('element') and not _names_itself(r, w)]
     if not refs:
         return []
-    own = [r for r in refs if _ref_key(r.get('v')) == _ref_key(w.get('v'))]
-    pool = own or refs
+    key = _ref_key(w.get('v'))
+    own = [r for r in refs if _ref_key(r.get('v')) == key]
+
+    def at_edge(r):
+        els = r.findall('element')
+        first, last = els[0].get('v') or '', els[-1].get('v') or ''
+        if first.endswith('-') and not first.startswith('-') and not key.startswith(_ref_key(first)):
+            return False
+        return not (last.startswith('-') and not last.endswith('-') and not key.endswith(_ref_key(last)))
+    pool = own or [r for r in refs if not r.findall('inflect') or at_edge(r)]
+    if not pool:
+        return []
     most = max(len(r.findall('element')) for r in pool)
     return [e for e in next(r for r in pool if len(r.findall('element')) == most).findall('element') if _live_in(e, w)]
 
@@ -372,7 +398,8 @@ def build_lexicon(branch: str, derivations: list) -> list:
             entry['alt_lang'] = aw.get('l')
             if w.get('speech') != 'root':
                 # Tolkien's word a neo word is made from (ᴱQ. aiko for ᴺQ.[ᴱQ.] aico; neo-roots: alt_source)
-                entry['alt_source'] = {'form': aw.get('v'), 'id': aw.get('page-id')}
+                base = alt_base(w)
+                entry['alt_source'] = {'form': base.get('v'), 'id': base.get('page-id')}
         if parent is not None and parent.tag == 'word' and parent.get('page-id'):
             entry['under'] = parent.get('page-id')   # nested page: an earlier or later version
         cls = [c.get('form') for c in w.findall('class') if c.get('form', '').endswith(('verb', 'formative', 'causative', 'stem'))]
@@ -686,6 +713,21 @@ def _root_groups(W: Words, pid: str, memo: dict, depth: int = ROOT_DEPTH) -> lis
                 filled.append(fit or g)
             if sum(1 for g in filled if _real(g)) >= 2:
                 parts, real = filled, [g for g in filled if _real(g)]
+        if len(real) == 1 and not direct and len(inter) == 1:
+            # one element with roots, and the word's derivation through a form gives roots of another
+            # shape: that is the other part of the word (S. edraith = et + ✶rekti < √REK, edlen(n) =
+            # ed- + ✶et-lendā < √LED); roots beginning like the element's are its variants instead
+            # (Q. Utumno: tumbo √TUB, < ✶utupnū √TUP)
+            mine = _real(real[0])
+            have = {r['id'] for r in mine} | {r.get('form') for r in mine}
+            got = _real(inter[0])
+            if got and not any(r['id'] in have or r.get('form') in have for r in got):
+                if any(same_first_consonant(a.get('form') or '', b.get('form') or '') for a in mine for b in got):
+                    parts = [real[0] + got if g is real[0] else g for g in parts]
+                    real = [real[0] + got]
+                else:
+                    parts = [g for g in parts if _real(g)] + [got]
+                    real = parts
         if len(real) >= 2:
             out = parts
         elif direct:

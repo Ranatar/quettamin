@@ -139185,14 +139185,6 @@
   "mark": "",
   "url": "https://eldamo.org/content/words/word-2608977655.html",
   "under": "2859714279",
-  "elements": [
-   {
-    "lang": "eq",
-    "form": "e-²",
-    "id": "3167419919",
-    "from_ref": true
-   }
-  ],
   "links": {
    "combine": [
     {
@@ -287153,41 +287145,20 @@
    },
    {
     "lang": "mp",
-    "form": "A",
-    "id": "1486554277",
+    "form": "TĀ/TAƷ",
+    "id": "3370355189",
     "path": [
      [
       "e",
       "3958359545"
      ],
      [
-      "e",
-      "2817896927"
+      "d",
+      "3994357635"
      ],
      [
       "d",
-      "1486554277"
-     ]
-    ],
-    "part": 1,
-    "via": "element"
-   },
-   {
-    "lang": "mp",
-    "form": "N-",
-    "id": "503411365",
-    "path": [
-     [
-      "e",
-      "3958359545"
-     ],
-     [
-      "e",
-      "2817896927"
-     ],
-     [
-      "d",
-      "503411365"
+      "3370355189"
      ]
     ],
     "part": 1,
@@ -385360,40 +385331,20 @@
   "roots": [
    {
     "lang": "mp",
-    "form": "A",
-    "id": "1486554277",
+    "form": "TĀ/TAƷ",
+    "id": "3370355189",
     "path": [
      [
       "e",
       "3958359545"
      ],
      [
-      "e",
-      "2817896927"
+      "d",
+      "3994357635"
      ],
      [
       "d",
-      "1486554277"
-     ]
-    ],
-    "via": "element"
-   },
-   {
-    "lang": "mp",
-    "form": "N-",
-    "id": "503411365",
-    "path": [
-     [
-      "e",
-      "3958359545"
-     ],
-     [
-      "e",
-      "2817896927"
-     ],
-     [
-      "d",
-      "503411365"
+      "3370355189"
      ]
     ],
     "via": "element"
@@ -395616,14 +395567,6 @@
   "mark": "",
   "url": "https://eldamo.org/content/words/word-3958359545.html",
   "under": "2753253893",
-  "elements": [
-   {
-    "lang": "mq",
-    "form": "an-",
-    "id": "2817896927",
-    "from_ref": true
-   }
-  ],
   "links": {
    "combine": [
     {
@@ -395658,35 +395601,18 @@
   "roots": [
    {
     "lang": "mp",
-    "form": "A",
-    "id": "1486554277",
+    "form": "TĀ/TAƷ",
+    "id": "3370355189",
     "path": [
      [
-      "e",
-      "2817896927"
+      "d",
+      "3994357635"
      ],
      [
       "d",
-      "1486554277"
+      "3370355189"
      ]
-    ],
-    "via": "element"
-   },
-   {
-    "lang": "mp",
-    "form": "N-",
-    "id": "503411365",
-    "path": [
-     [
-      "e",
-      "2817896927"
-     ],
-     [
-      "d",
-      "503411365"
-     ]
-    ],
-    "via": "element"
+    ]
    }
   ]
  },
@@ -421401,8 +421327,8 @@
   "neo": true,
   "alt_lang": "q",
   "alt_source": {
-   "form": "emmë²",
-   "id": "3989317599"
+   "form": "amme",
+   "id": "1833919823"
   },
   "roots": [
    {
@@ -436046,8 +435972,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "úro",
-   "id": "1679863843"
+   "form": "karkapolka",
+   "id": "4262337571"
   },
   "elements": [
    {
@@ -440552,8 +440478,8 @@
   "neo": true,
   "alt_lang": "mq",
   "alt_source": {
-   "form": "kuina",
-   "id": "1147863801"
+   "form": "koina",
+   "id": "2178502781"
   },
   "parents": [
    {
@@ -461561,8 +461487,8 @@
   "neo": true,
   "alt_lang": "mq",
   "alt_source": {
-   "form": "hó",
-   "id": "1075504853"
+   "form": "holle",
+   "id": "1849459991"
   },
   "parents": [
    {
@@ -473808,8 +473734,8 @@
   "neo": true,
   "alt_lang": "mq",
   "alt_source": {
-   "form": "tsette",
-   "id": "1093184423"
+   "form": "itse",
+   "id": "1897450513"
   },
   "parents": [
    {
@@ -478098,8 +478024,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "lise",
-   "id": "576322271"
+   "form": "laru",
+   "id": "3294622031"
   },
   "parents": [
    {
@@ -478133,8 +478059,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "lisiva",
-   "id": "2759661077"
+   "form": "larúva",
+   "id": "834333439"
   },
   "elements": [
    {
@@ -493831,8 +493757,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "mingwe",
-   "id": "924045911"
+   "form": "manya¹",
+   "id": "3907449773"
   },
   "links": {
    "cognate": [
@@ -493875,8 +493801,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "manya²",
-   "id": "3601207391"
+   "form": "mane",
+   "id": "3064046597"
   },
   "parents": [
    {
@@ -532636,8 +532562,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "qalma",
-   "id": "1023843553"
+   "form": "qalmea",
+   "id": "1829107705"
   },
   "elements": [
    {
@@ -535140,8 +535066,8 @@
   "neo": true,
   "alt_lang": "mq",
   "alt_source": {
-   "form": "qilir",
-   "id": "1882677463"
+   "form": "qilde",
+   "id": "3955163133"
   },
   "parents": [
    {
@@ -535538,8 +535464,8 @@
   "neo": true,
   "alt_lang": "mq",
   "alt_source": {
-   "form": "laite",
-   "id": "3416143335"
+   "form": "qile",
+   "id": "2597330399"
   },
   "parents": [
    {
@@ -536386,8 +536312,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "qolda",
-   "id": "289751173"
+   "form": "qolima",
+   "id": "3042330723"
   },
   "parents": [
    {
@@ -542374,8 +542300,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "róta",
-   "id": "808731677"
+   "form": "rotse",
+   "id": "2434364659"
   },
   "parents": [
    {
@@ -563519,8 +563445,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "tolipin",
-   "id": "3636187641"
+   "form": "tolipinke",
+   "id": "3564446021"
   },
   "elements": [
    {
@@ -564103,8 +564029,8 @@
   "neo": true,
   "alt_lang": "q",
   "alt_source": {
-   "form": "tomba",
-   "id": "1249228389"
+   "form": "tombo",
+   "id": "668482041"
   },
   "parents": [
    {
@@ -576942,8 +576868,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "vílyava",
-   "id": "3427670593"
+   "form": "vilina",
+   "id": "160564985"
   },
   "parents": [
    {
@@ -579878,8 +579804,8 @@
   "neo": true,
   "alt_lang": "mq",
   "alt_source": {
-   "form": "yanta²",
-   "id": "196234783"
+   "form": "yalta",
+   "id": "1580588169"
   },
   "links": {
    "cognate": [
@@ -580768,8 +580694,8 @@
   "neo": true,
   "alt_lang": "eq",
   "alt_source": {
-   "form": "mui",
-   "id": "623958007"
+   "form": "yaksi",
+   "id": "1794529635"
   },
   "links": {
    "cognate": [
@@ -702582,14 +702508,6 @@
   "speech": "vb",
   "mark": "",
   "url": "https://eldamo.org/content/words/word-1406096945.html",
-  "elements": [
-   {
-    "lang": "q",
-    "form": "a-",
-    "id": "3482070047",
-    "from_ref": true
-   }
-  ],
   "links": {
    "cognate": [
     {
@@ -813132,6 +813050,21 @@
      ]
     ],
     "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "TUP",
+    "id": "78076925",
+    "path": [
+     [
+      "d",
+      "2184182857"
+     ],
+     [
+      "d",
+      "78076925"
+     ]
+    ]
    }
   ]
  },

@@ -205,3 +205,20 @@ class GraphPage(unittest.TestCase):
         self.assertNotIn('A', [r['form'] for r in parka.get('roots', [])])
         tol = next(x for x in data['sindarin']['lexicon'] if x['lang'] == 'g' and x['form'] == 'Tol Erethrin')
         self.assertGreaterEqual(len(tol.get('elements') or []), 2)
+
+    def test_inflected_ref_and_one_element(self):
+        # ᴹQ. tára: antara [intensive] = an- analyses the intensive form, so tára keeps √TĀ of its derivation.
+        # S. edraith = et + ✶rekti: √REK is the other part; Q. Utumno: √TUP of ✶utupnū is a variant of tumbo's √TUB
+        data = branches()
+        def roots(br, lang, form):
+            e = next(x for x in data[br]['lexicon'] if x['lang'] == lang and x['form'] == form)
+            return {(r['form'], r.get('part', 0)) for r in e.get('roots', [])}
+        self.assertEqual({f for f, _ in roots('quenya', 'mq', 'tára')}, {'TĀ/TAƷ'})
+        self.assertEqual({p for f, p in roots('sindarin', 's', 'edraith') if f == 'REK'}, {1})
+        self.assertEqual({p for _, p in roots('quenya', 'q', 'Utumno')}, {0})
+        self.assertIn('TUP', {f for f, _ in roots('quenya', 'q', 'Utumno')})
+
+    def test_base_of_neo_word(self):
+        # ᴺQ.[ᴱQ.] yaxë is made from ᴱQ. yaksi, not from ᴱQ. mui, which it replaced
+        yaxe = next(x for x in branches()['quenya']['lexicon'] if x['lang'] == 'nq' and x['form'] == 'yaxë')
+        self.assertEqual(yaxe['alt_source']['form'], 'yaksi')

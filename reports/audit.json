@@ -63,9 +63,9 @@
     "derivations": 2892,
     "stages": 2772,
     "parents": 2216,
-    "elements": 6640,
+    "elements": 6637,
     "stems": 1072,
-    "compounds_with_derivations": 223,
+    "compounds_with_derivations": 221,
     "neo": 3527,
     "homonym_forms": 535
    },
@@ -5060,9 +5060,9 @@
     "roots": 10568,
     "derivations": 2083,
     "stages": 1939,
-    "elements": 4649,
+    "elements": 4647,
     "parents": 2350,
-    "compounds_with_derivations": 236,
+    "compounds_with_derivations": 235,
     "stems": 23,
     "neo": 1749,
     "homonym_forms": 368
@@ -11686,20 +11686,6 @@
    },
    {
     "quenya": [
-     "nq",
-     "etelelya-",
-     "2104085107",
-     "ET + LED"
-    ],
-    "sindarin": [
-     "ns",
-     "edledhia-",
-     "1230357767",
-     "ET"
-    ]
-   },
-   {
-    "quenya": [
      "q",
      "Eärenya",
      "3684301635",
@@ -15742,20 +15728,6 @@
      "uthwen",
      "3649952321",
      "UTH + MEN"
-    ]
-   },
-   {
-    "quenya": [
-     "q",
-     "Utumno",
-     "1948434479",
-     "TUB"
-    ],
-    "sindarin": [
-     "s",
-     "Udûn",
-     "17406641",
-     "TUP"
     ]
    },
    {

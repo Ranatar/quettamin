@@ -376393,8 +376393,8 @@
   "neo": true,
   "alt_lang": "en",
   "alt_source": {
-   "form": "am(b)os",
-   "id": "3498377705"
+   "form": "ammos",
+   "id": "2356625351"
   },
   "links": {
    "cognate": [
@@ -387274,8 +387274,8 @@
   "neo": true,
   "alt_lang": "en",
   "alt_source": {
-   "form": "corn²",
-   "id": "2071810603"
+   "form": "cûr",
+   "id": "3523932767"
   },
   "links": {
    "cognate": [
@@ -390741,6 +390741,28 @@
       "1431869793"
      ]
     ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "LED",
+    "id": "1772134687",
+    "path": [
+     [
+      "e",
+      "4093980447"
+     ],
+     [
+      "d",
+      "324748713"
+     ],
+     [
+      "d",
+      "1772134687"
+     ]
+    ],
+    "part": 1,
     "via": "element"
    }
   ]
@@ -390789,6 +390811,28 @@
       "1431869793"
      ]
     ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "LED",
+    "id": "1772134687",
+    "path": [
+     [
+      "e",
+      "4093980447"
+     ],
+     [
+      "d",
+      "324748713"
+     ],
+     [
+      "d",
+      "1772134687"
+     ]
+    ],
+    "part": 1,
     "via": "element"
    }
   ]
@@ -402733,8 +402777,8 @@
   "neo": true,
   "alt_lang": "g",
   "alt_source": {
-   "form": "cwiril",
-   "id": "1662655013"
+   "form": "gwiril",
+   "id": "2652942381"
   },
   "parents": [
    {
@@ -403464,8 +403508,8 @@
   "neo": true,
   "alt_lang": "n",
   "alt_source": {
-   "form": "haf-",
-   "id": "1788977513"
+   "form": "hadh-",
+   "id": "3802006399"
   },
   "parents": [
    {
@@ -415960,8 +416004,8 @@
   "neo": true,
   "alt_lang": "n",
   "alt_source": {
-   "form": "mann",
-   "id": "121972223"
+   "form": "math",
+   "id": "529970719"
   },
   "links": {
    "cognate": [
@@ -424758,8 +424802,8 @@
   "neo": true,
   "alt_lang": "g",
   "alt_source": {
-   "form": "urf",
-   "id": "747655845"
+   "form": "orf",
+   "id": "3002447935"
   },
   "links": {
    "cognate": [
@@ -528556,20 +528600,6 @@
   "speech": "vb",
   "mark": "#",
   "url": "https://eldamo.org/content/words/word-3865426267.html",
-  "elements": [
-   {
-    "lang": "p",
-    "form": "aba-",
-    "id": "722437117",
-    "from_ref": true
-   },
-   {
-    "lang": "p",
-    "form": "ā",
-    "id": "1608974497",
-    "from_ref": true
-   }
-  ],
   "links": {
    "cognate": [
     {
@@ -556275,7 +556305,24 @@
       "1431869793"
      ]
     ],
+    "part": 0,
     "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "LED",
+    "id": "1772134687",
+    "path": [
+     [
+      "d",
+      "324748713"
+     ],
+     [
+      "d",
+      "1772134687"
+     ]
+    ],
+    "part": 1
    }
   ]
  },
@@ -556453,7 +556500,24 @@
       "1431869793"
      ]
     ],
+    "part": 0,
     "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "REK",
+    "id": "1434936715",
+    "path": [
+     [
+      "d",
+      "1347565855"
+     ],
+     [
+      "d",
+      "1434936715"
+     ]
+    ],
+    "part": 1
    }
   ]
  },
@@ -596156,14 +596220,6 @@
   "speech": "n",
   "mark": "#",
   "url": "https://eldamo.org/content/words/word-2413988785.html",
-  "elements": [
-   {
-    "lang": "p",
-    "form": "KHIL",
-    "id": "3996630621",
-    "from_ref": true
-   }
-  ],
   "links": {
    "cognate": [
     {

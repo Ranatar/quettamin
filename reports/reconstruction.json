@@ -172,12 +172,12 @@
  },
  "compounds s -> q": {
   "cases": 30,
-  "plain_first": 4,
-  "plain_any": 6,
+  "plain_first": 3,
+  "plain_any": 5,
   "elements_first": 3,
-  "elements_any": 7,
+  "elements_any": 6,
   "built": 24,
-  "pairs": 209
+  "pairs": 208
  },
  "root seeds q": {
   "cases": 30,
@@ -213,11 +213,11 @@
  },
  "joint primitive q": {
   "cases": 30,
-  "alone_first": 5,
-  "alone_any": 14,
-  "joint_first": 7,
+  "alone_first": 4,
+  "alone_any": 15,
+  "joint_first": 5,
   "joint_any": 12,
-  "words": 389
+  "words": 390
  },
  "joint primitive mq": {
   "cases": 30,
@@ -230,10 +230,10 @@
  "joint primitive s": {
   "cases": 30,
   "alone_first": 1,
-  "alone_any": 9,
-  "joint_first": 5,
-  "joint_any": 16,
-  "words": 408
+  "alone_any": 5,
+  "joint_first": 6,
+  "joint_any": 19,
+  "words": 409
  },
  "joint primitive n": {
   "cases": 30,
@@ -245,18 +245,18 @@
  },
  "root_candidates": {
   "q": {
-   "words": 746,
-   "first": 452,
-   "top3": 601,
-   "any": 630,
+   "words": 747,
+   "first": 453,
+   "top3": 602,
+   "any": 631,
    "rootless": 98,
    "guessed": 90
   },
   "mq": {
-   "words": 713,
+   "words": 714,
    "first": 498,
-   "top3": 577,
-   "any": 607,
+   "top3": 578,
+   "any": 608,
    "rootless": 37,
    "guessed": 32
   },
@@ -269,7 +269,7 @@
    "guessed": 54
   },
   "s": {
-   "words": 485,
+   "words": 487,
    "first": 274,
    "top3": 360,
    "any": 385,
