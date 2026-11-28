@@ -2229,7 +2229,7 @@
   "stage": 3,
   "name": "[au], [ae] became [o], [e] in polysyllables",
   "url": "https://eldamo.org/content/words/word-567222053.html",
-  "order": 5400,
+  "order": 5500,
   "formula": {
    "from": "ˌau|ˌae",
    "to": "o|e"
@@ -2238,9 +2238,9 @@
   "variant_of": null,
   "before": [
    {
-    "rule": "3868328117",
+    "rule": "2726394293",
     "lang": "s",
-    "name": "middle consonants frequently vanished in clusters",
+    "name": "[ndr] become [nr] before another [d]",
     "evidence": [
      "finrod"
     ]
@@ -2300,7 +2300,7 @@
   "stage": 3,
   "name": "[awa] sometimes became [au]",
   "url": "https://eldamo.org/content/words/word-671129175.html",
-  "order": 5300,
+  "order": 5400,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -2426,7 +2426,7 @@
   "stage": 3,
   "name": "[ðv] became [ðw]",
   "url": "https://eldamo.org/content/words/word-2192660503.html",
-  "order": 6600,
+  "order": 6800,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -3015,7 +3015,7 @@
   "stage": 3,
   "name": "[ī], [ū] often shortened in polysyllables",
   "url": "https://eldamo.org/content/words/word-302560565.html",
-  "order": 5200,
+  "order": 5300,
   "formula": {
    "from": "ī|ū",
    "to": "ĭ|ŭ"
@@ -3122,7 +3122,7 @@
   "stage": 3,
   "name": "[lð] became [ll]",
   "url": "https://eldamo.org/content/words/word-226282629.html",
-  "order": 5500,
+  "order": 5600,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -3309,7 +3309,7 @@
   "stage": 3,
   "name": "[mb], [nd] became [mm], [nn]",
   "url": "https://eldamo.org/content/words/word-868023175.html",
-  "order": 5700,
+  "order": 6000,
   "formula": {
    "from": "mb|nd",
    "to": "mm|nn"
@@ -3500,7 +3500,7 @@
   "stage": 3,
   "name": "[mm] shortened",
   "url": "https://eldamo.org/content/words/word-3689144303.html",
-  "order": 6700,
+  "order": 6900,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -3523,7 +3523,7 @@
   "pairs": [
    "3689144303.1"
   ],
-  "notes": "In Sindarin and Noldorin, where combinations of [m] and labials had simplified to long [mm], this long [mm] further reduced to [m]; this sound change occurred both medially and finally. This long [mm] could be derived from a variety of sources, most notably: from medial [mf] (which originated from [mp] or from [mpʰ]), or from [mb] that had become [mm] anywhere in the word. This change must have occurred after the phonetic development of [m] to [v], since any [m] from [mm] survived, and in fact this was the only way an isolated [m] could appear in a Sindarin word, except initially (where the change of [m] to [v] did not happen).\nTolkien mentioned this change in The Lord of the Rings appendices:\nIn Sindarin the combinations ng, nd, mb, which were specially favoured in the Eldarin languages at an earlier stage, suffered various changes. mb became m in all cases, but still counted as a long consonant for purposes of stress (see below), and is thus written mm in cases where otherwise the stress might be in doubt (LotR/1115).\nAs this note indicates, this medial [m] was pronounced as a single consonant, but was still treated as long for purposes of assigning stress. In transcription, it was using written as a single m unless the preceding syllable was stressed, in which case it was sometimes written mm to indicate where the stress fell. It seems sometimes Tolkien wrote mm purely for aesthetic reasons. For example:\n• S. galadhremmen “tree-meshed” (LotR/238).\n• S. Min-Rimmon “Peak of the Rimmon” (UT/747; RC/511).\n• S. Lammas “Account of Tongues” (MR/415; WJ/393) vs. lam “tongue, language” (WJ/394).\n• S. Rammas Echor “Great Wall of the Outer Circle” (LotR/750; SA/echor) vs. ram “wall” (SA/ram).\n• S. Lammoth “Great Echo” (S/106) vs. Lanthir Lamath “Waterfall of Echoing Voices” (S/235; PM/349).\nBut in most cases mm > m:\n• ✶ṃbart(ă) > ammarth > amarth “fate, doom” (PE17/124), but N. ammarth (Ety/MBARAT).\n• √LAMA > glamb > glamm > glam “din, uproar” (WJ/391, 416), but N. glamm (Ety/GLAM).\n• √REM > rem(m) > rem “mesh, net” (LotR/1115; VT42/12) vs. S. remmen “entangled, netted” (PE17/26; VT42/12).\n• ON. Boronmíro > Borommíro > Boromir (Ety/BOR).\n• ᴹ√DARÁM > dramb > dram(m) “heavy stroke, heavy blow” (Ety/DARÁM).\nBased on Tolkien’s notes on the Feanorian Alphabet from the 1930s, it seems that the reduction at the end of words of (-mb >) -mm > -m occurred earlier, and medially it happened fairly late in the languages’s phonetic development (PE22/35-36):\nFinal [mb] became [m] in earliest Gondolic, probably before Y.S. 300. Hence t and y interchange finally, y transcribed m predominating: thus Gond. lham “tongue”, Nargothrondic and Feanorian dialects lhamb until later ...\nIn later Gondolic (after Y.S. 300) medial mb > mm. The letter t thus became used = [mm] of any origin (PQ pm, bm, sm, mm, mb) and is usually transcribed mm. Thus w]F7 [bār] “home” transcribed bár, pl. `B=tl`B7 [imméı̯r later iméı̯r] transcribed i·mmeir. Before or after consonants in compounds &c., [mm] > [m], usually recognized in spelling: so archaic amb “up” + rhūn “rising” > [ambrūn > amrūn]: written ]y7.F6, transcribed amrún.\nIn post-Exilic, Toleressean, [mm] generally > [m] but this was not recognized usually in spelling.\nIt is unclear if this last statement (“not recognized usually in spelling”) applies to Sindarin. It seems that mm is slightly more common than m in Noldorin words than it is in Sindarin, but there is enough variation that it is hard to say. Word-final -mm with no -m variant occurs only very rarely, however. The only example I can find is N. glamm (Ety/GLAM), which appears in Sindarin as glam (WJ/391, 416).\nConceptual Developments: Examples like G. cam(m)a- “stoop” (GL/25) and ᴱN. am(m)arth (PE13/137) demonstrate this sound change occurred even in the earliest conceptual stages in the language, though the phonetic development in Gnomish is complicated by the fact that medial mb was preserved: G. cam(m)a- has a variant form camba-.",
+  "notes": "In Sindarin and Noldorin, where combinations of [m] and labials had simplified to long [mm], this long [mm] further reduced to [m]; this sound change occurred both medially and finally. This long [mm] could be derived from a variety of sources, most notably: from medial [mf] (which originated from [mp] or from [mpʰ]), or from [mb] that had become [mm] anywhere in the word. This change must have occurred after the phonetic development of [m] to [v], since any [m] from [mm] survived, and in fact this was the only way an isolated [m] could appear in a Sindarin word, except initially (where the change of [m] to [v] did not happen).\nTolkien mentioned this change in The Lord of the Rings appendices:\nIn Sindarin the combinations ng, nd, mb, which were specially favoured in the Eldarin languages at an earlier stage, suffered various changes. mb became m in all cases, but still counted as a long consonant for purposes of stress (see below), and is thus written mm in cases where otherwise the stress might be in doubt (LotR/1115).\nAs this note indicates, this medial [m] is pronounced as a single consonant, but is still treated as long for purposes of assigning stress. In transcription, it is usually written as a single m unless the preceding syllable was stressed, in which case it is sometimes written mm to indicate where the stress fell. It seems sometimes Tolkien wrote mm purely for aesthetic reasons. For example:\n• S. galadhremmen “tree-meshed” (LotR/238).\n• S. Min-Rimmon “Peak of the Rimmon” (UT/747; RC/511).\n• S. Lammas “Account of Tongues” (MR/415; WJ/393) vs. lam “tongue, language” (WJ/394).\n• S. Rammas Echor “Great Wall of the Outer Circle” (LotR/750; SA/echor) vs. ram “wall” (SA/ram).\n• S. Lammoth “Great Echo” (S/106) vs. Lanthir Lamath “Waterfall of Echoing Voices” (S/235; PM/349).\nBut in most cases mm > m:\n• ✶ṃbart(ă) > ammarth > amarth “fate, doom” (PE17/124), but N. ammarth (Ety/MBARAT).\n• √LAMA > glamb > glamm > glam “din, uproar” (WJ/391, 416), but N. glamm (Ety/GLAM).\n• √REM > rem(m) > rem “mesh, net” (LotR/1115; VT42/12) vs. S. remmen “entangled, netted” (PE17/26; VT42/12).\n• ON. Boronmíro > Borommíro > Boromir (Ety/BOR).\n• ᴹ√DARÁM > dramb > dram(m) “heavy stroke, heavy blow” (Ety/DARÁM).\nBased on Tolkien’s notes on the Feanorian Alphabet from the 1930s, it seems that the reduction at the end of words of (-mb >) -mm > -m occurred earlier, and medially it happened fairly late in the languages’s phonetic development (PE22/35-36):\nFinal [mb] became [m] in earliest Gondolic, probably before Y.S. 300. Hence t and y interchange finally, y transcribed m predominating: thus Gond. lham “tongue”, Nargothrondic and Feanorian dialects lhamb until later ...\nIn later Gondolic (after Y.S. 300) medial mb > mm. The letter t thus became used = [mm] of any origin (PQ pm, bm, sm, mm, mb) and is usually transcribed mm. Thus w]F7 [bār] “home” transcribed bár, pl. `B=tl`B7 [imméı̯r later iméı̯r] transcribed i·mmeir. Before or after consonants in compounds &c., [mm] > [m], usually recognized in spelling: so archaic amb “up” + rhūn “rising” > [ambrūn > amrūn]: written ]y7.F6, transcribed amrún.\nIn post-Exilic, Toleressean, [mm] generally > [m] but this was not recognized usually in spelling.\nIt is unclear if this last statement (“not recognized usually in spelling”) applies to Sindarin. It seems that mm is slightly more common than m in Noldorin words than it is in Sindarin, but there is enough variation that it is hard to say. Word-final -mm with no -m variant occurs only very rarely, however. The only example I can find is N. glamm (Ety/GLAM), which appears in Sindarin as glam (WJ/391, 416).\nConceptual Developments: Examples like G. cam(m)a- “stoop” (GL/25) and ᴱN. am(m)arth (PE13/137) demonstrate this sound change occurred even in the earliest conceptual stages in the language, though the phonetic development in Gnomish is complicated by the fact that medial mb was preserved: G. cam(m)a- has a variant form camba-.",
   "exceptions": []
  },
  {
@@ -3568,7 +3568,7 @@
   "stage": 3,
   "name": "[n] assimilated to following labial",
   "url": "https://eldamo.org/content/words/word-1126284559.html",
-  "order": 6100,
+  "order": 6300,
   "formula": {
    "from": "n+{mb}",
    "to": "m+{mb}"
@@ -3684,6 +3684,35 @@
   "exceptions": []
  },
  {
+  "id": "2726394293",
+  "lang": "s",
+  "marker": "S.",
+  "era": "late",
+  "stage": 3,
+  "name": "[ndr] become [nr] before another [d]",
+  "url": "https://eldamo.org/content/words/word-2726394293.html",
+  "order": 5800,
+  "formula": null,
+  "mark": "",
+  "variant_of": null,
+  "before": [
+   {
+    "rule": "3868328117",
+    "lang": "s",
+    "name": "middle consonants frequently vanished in clusters",
+    "evidence": []
+   }
+  ],
+  "after": [
+   "567222053"
+  ],
+  "pairs": [
+   "2726394293.1"
+  ],
+  "notes": "Tolkien mentioned this sound change in the notes from the late 1960s: “findarātō would have become find-raud > findrod > finrod with loss of the medial d before a following d” (VT41/9). A similar phenomenon might have applied to N. anrand from the The Etymologies of the 1930s.",
+  "exceptions": []
+ },
+ {
   "id": "738701133",
   "lang": "g",
   "marker": "G.",
@@ -3711,7 +3740,7 @@
   "stage": 3,
   "name": "[nl] became [ll]",
   "url": "https://eldamo.org/content/words/word-2759811879.html",
-  "order": 5600,
+  "order": 5700,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -4007,7 +4036,7 @@
   "stage": 3,
   "name": "[ou] became [au]",
   "url": "https://eldamo.org/content/words/word-2476983755.html",
-  "order": 7000,
+  "order": 7200,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -4081,7 +4110,7 @@
   "stage": 3,
   "name": "[sk], [sp] usually became [sg], [sb]",
   "url": "https://eldamo.org/content/words/word-1759587217.html",
-  "order": 7600,
+  "order": 7800,
   "formula": {
    "from": "s{pk}",
    "to": "s{bg}"
@@ -4260,7 +4289,7 @@
   "stage": 3,
   "name": "[wo] became [o]",
   "url": "https://eldamo.org/content/words/word-586391091.html",
-  "order": 6000,
+  "order": 6200,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -4634,7 +4663,7 @@
   "stage": 3,
   "name": "[œ] became [e]",
   "url": "https://eldamo.org/content/words/word-1838610927.html",
-  "order": 6200,
+  "order": 6400,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -4895,9 +4924,9 @@
   "variant_of": null,
   "before": [
    {
-    "rule": "2996915415",
+    "rule": "2468944973",
     "lang": "s",
-    "name": "medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]",
+    "name": "medial [lθ] became (voiceless) [ll]",
     "evidence": []
    }
   ],
@@ -5153,7 +5182,7 @@
   "stage": 3,
   "name": "final [l], [r] usually became syllabic",
   "url": "https://eldamo.org/content/words/word-1942165347.html",
-  "order": 7200,
+  "order": 7400,
   "formula": {
    "from": "-C{lr}",
    "to": "-Co{lr}"
@@ -5218,7 +5247,7 @@
   "stage": 3,
   "name": "final [ll], [nn], [ss] shortened in polysyllables",
   "url": "https://eldamo.org/content/words/word-1742178057.html",
-  "order": 6300,
+  "order": 6500,
   "formula": {
    "from": "-SS{ll|nn|ss}",
    "to": "-SS{l|n|s}"
@@ -5245,7 +5274,7 @@
    "1742178057.2",
    "1742178057.3"
   ],
-  "notes": "In both Sindarin and Noldorin, the long consonants [ll], [ss] and [nn] generally shortened at the end of polysyllabic words. Helge Fauskanger examined these phonetic developments in detail in a pair of articles, To SS or not to SS and The Question of nd or n(n) (on the Ardalambion website). Tolkien himself mentioned these developments in The Lord of the Rings appendices:\nNote that consonants written twice, as tt, ll, ss, nn, represent long, ‘double’ consonants. At the end of words of more than one syllable these were usually shortened: as in Rohan from Rochann (archaic Rochand) (LotR/1115).\nThe combination tt was not relevant to Sindarin, since it spirantalized to [θθ] (although later the long [θθ] did shorten to [θ]), but the other three final combinations did reduce in both Sindarin and Noldorin. There are numerous examples:\n• ✶galata-rig-elle > S. Galadriel “(Lady with) garland of sunlight” (MR/182, 470).\n• ᴹ✶Tindōmiselde > ON. Tindūmhiell > Tinnúviel > N. Tinúviel “Daughter of Twilight” (Ety/TIN), and similarly in Sindarin.\n• S. †Rochand > Rochann > S. Rohan “Horse-country” (LotR/1115).\n• ᴹ✶dōmilindē > dúlind > dúlin(n) > N. dúlin “nightingale” (SD/302; Ety/DOƷ, TIN).\n• S. †Caran-rass > S. Caradhras “Redhorn” (LotR/1113).\n• ᴹ✶tyulussē > N. tulus “poplar-tree” (Ety/TYUL).\nReduction of -ll: Of these changes, it seems that -ll > -l was comparatively early, as seen above in the development of Tinúviel; the relative earliness of this change was noted by David Salo (GS/§4.205 vs. GS/§4.213). This sound change was also applied universally: there are no examples of final -ll in Sindarin except for monosyllables and S. Bar-goll, which doesn’t seem to be a full compound.\nReduction of -ss: The change of -ss > -s was also likely somewhat early. There are no Sindarin cases of final -ss in polysyllables except for the pseudo-compound S. Taras-ness. However, as noted by Helge Fauskanger in his article To SS or not to SS, there seem to be some examples of -ss > -s even in monosyllables:\n• S. tas “index finger” vs. Q. tassa (VT48/5).\n• ✶gassā > N. gas “hole” vs. ᴹQ. assa (Ety/GAS).\n• N. glas “joy” (Ety/GALÁS) vs. N. glass (Ety/BOR) and ᴹQ. alasse (Ety/GALÁS).\n• S. nos(s) (PE17/169) and S. nos (PM/320) “kindred, family” vs. Q. nossë (PM/320, Ety/NŌ), but note N. noss (Ety/NŌ).\n• S. los “snow” (PE17/26, 161) vs. S. loss (Let/278; RGEO/62; VT42/18) and Q. lossë (PE17/26, 161; RGEO/61).\n• N. rhas “horn” vs. ᴹQ. rasse (Ety/RAS), but note S. ras(s) vs. Q. rassë (PE17/36).\n• S. las(s) (Let/282, RC/760) and S. las (PE17/62; PE22/166) “leaf” vs. Q. lassë (Let/282; PE17/62), but note N. lhass (Ety/LAS¹) and S. lass (PE17/49).\n• ᴹ✶risse- > N. rhis “ravine” beside N. rhess (Ety/RIS²).\nFauskanger’s conclusion (with which I agree) is that these were likely orthographic variations, and the normal written form in monosyllables should be -ss, which is much more common (there are dozens of monosyllables that have -ss forms but no -s form). Of interest, however, is S. lais plural of S. las “leaf” (PE17/62, 97), and S. rais plural of S. ras “horn” (SA/ras). Typically i-intrusion did not penetrate consonant clusters, so the plurals of lass and rass would be normally be **less and **ress; compare S. nern plural of S. narn “tale” (MR/373). This hints that the despite the common spelling, the actual pronunciation was [s] rather than [ss] even in monosyllables, and this reduction took place earlier than i-intrusion.\nA possible counter-example to this (hypothetical) change in pronunciation is Yssı̯ < ✶Ossai, an archaic Sindarin name of Ossë that survived in the compounds Yssion and Gaerys (WJ/400). As discussed elsewhere, in stressed monosyllables ending in a single consonant, [y] might become [ui] after i-intrusion, as seen in the plurals of monosyllables with over-long ô: N. duil plural of N. dôl (SM/225), S. thuin plural of S. thôn (PE17/188), S. thuil plural of S. thôl (PE17/188); here the phonetic development seems to be [-yCı̯] > [-uiC]. If the ss in †Yssı̯ was pronounced [s] and it followed this same development after i-intrusion, we might expect to see **Uis.\nHowever, Yssı̯ was an older form of Ossë’s Sindarin name, and Tolkien said that it survived only in compounds (WJ/400). The stress patterns that produced the diphthong [ui] in monosyllables with over-long vowels would not have occurred in the polysyllabic compounds Yssion and Gaerys. Furthermore, if the sound shift of [ss] to [s] in Sindarin monosyllables was comparatively late, any change of [s] to [h] and its eventual disappearance could not have occurred, since intervocalic [s] became [h] back in Old Sindarin, well before the reduction of [ss] to [s]. Thus the hypothetical reduction of [ss] to [s] before i-intrusion in both polysyllables and monosyllables nicely explains the plurals S. lais and rais of S. las(s) and ras(s), even if this sound change was not usually reflected in spelling.\nReduction of -nn: There is a comment from Tolkien in his notes on the Feanorian Alphabet from the 1930s which states that the reduction of [-nn] > [-n] was in fact universal for pronunciation, but nn was retained in the spelling of monosyllables. This is further (indirect) support for the idea that -ss might be pronounced [-s] in monosyllables as well:\nThis [nn] became [n] finally and before consonants, and this is recognized in spelling, except that 5 = nn is retained in stressed monosyllables as a sign of the short quality of the preceding vowel. Thus sh5 = gŏnn, Gondolic gond “rock” (PE22/35).\nUnlike ll and ss, there are a number of Sindarin and Noldorin polysyllables with final -nn without a corresponding -n form:\n• S. aerlinn “*holy song” (RGEO/62; VT44/24).\n• N. ambenn “uphill” (Ety/PEN).\n• S. cidinn “small” (PE17/157).\n• S. Lothlann “Wide and Empty” (S/123), N. Lhothlann (Ety/LAD).\n• N. tuilinn “swallow, (lit.) spring-singer” (Ety/LIN², TUY).\nHelge Fauskanger went so far as to suggest the adoption of this convention for two-syllable words in his article The Question of nd or n(n). However, the development for -nn > -n in polysyllables seems to be somewhat later than the other reductions of double consonants, and these could simply be archaic forms. There are likewise many polysyllables that retain final -nd, which is an even more archaic pronunciation. Since there are dozens of two-syllable words that show reduction of -n, I think it’s better to follow the same spelling conventions as -ss vs. -s: retained in monosyllables but reduced in polysyllables, which is also how Tolkien generally described them as well.\nThere are a few monosyllables that seem to show -nn > -n, such as glan(n) “boundary” (VT42/8), but as with -ss these seem to be rare outliers; the normal spelling seems to be -nn in monosyllables. However, the question of whether [-nn] was pronounced [-n] in monosyllables is complicated by the question of whether or not [-nd] was retained in Sindarin monosyllables: see the entry on how [mb], [nd] became [mm], [nn] for further discussion. It is pretty clear that [-nn] > [-n] in the pronunciation of polysyllables, however.\nIt is tempting to assume that, like [-ss] > [-s], the reduction of [-nn] > [-n] was before i-intrusion so that the plurals of such words would show (for example) a becoming ai. There is, in fact, an example that seems to support this: Periain plural of Perian “Halfling” (LotR/953; Let/427) versus its class plural Periannath (LotR/1116; Let/427). Unfortunately, there is a problem with this scenario. We know that (1) the reduction of [-nd] > [-nn] > [-n] occurred after [-mb] > [-m] (PE22/35) and (2) there seems to be an attested plural S. cem for S. cam “hand” (VT50/22) rather than **caim. This plural indicates that mb, mm was a cluster at the time of i-intrusion and therefore resisted the intruding i. It seems likely the same is true of nd, nn.\nIf the reduction of [-nn] > [-n] occurred after i-intrusion, how do we explain the plural Periain? There are plenty of plural forms that had only a single [n] primitively, as for example S. erain plural of S. aran “king” (PE17/40, 111) vs. Q. aran. Plurals like Periain could have appeared by analogy from such single-n forms. Note that such analogies would not have been possible for final -m(b) and -s(s), since any single-m forms would have developed a v and any single-s forms would have developed an h which ultimately would have vanished. Thus, the “plural by analogy” scenario does not invalidate the chain of reasoning discussed above whereby the plural cem indicates a cluster [mb] or [mm] at the time of i-intrusion but the plurals lais, rais indicate a single [s].\nThere are also some indications that nn could (rarely) reduce to n medially, as indicated by the following quote from the Feanorian Alphabet document:\nIn post-Exilic [nn] > [n] before a main stress and so also in initial mutation (of d); but this was not recognized usually in spelling: the mutation of 2 [d] is always written 5 [nn or nd archaically]. Thus 2]F7 dór “land”, pl. `=5®R7 i·nnýr [inȳr] “the lands” (PE22/36).\nThe best (and perhaps only?) example of this is the name Tinúviel from older form Tinnúviel (PE19/73, Ety/TIN). The note above indicates the medial reduction of nn > n before the main stress can also be seen in certain grammatical mutations, but there the evidence is more mixed. See soft mutation and nasal mutation for further discussion.\nConceptual Developments: Final -ll does not occur anywhere in Gnomish of the 1910s, not even in monosyllables, so it seems this reduction was universal at this early conceptual stage, frequently occurring medially as well and often lengthening the preceding vowel in the process of reduction, as noted by Roman Rausch in his Historical Phonology of Goldogrin (HGP/§2.3):\n• ᴱ✶Tefíldŭ [> Tifill] > G. Tifil Prince of Cats vs. ᴱQ. Tevildo (GL/70).\n• ᴱ✶nalda > nalla > G. nâla “yellow-lily” (GL/59).\n• ᴱ✶oldō [> *olla] > G. ôla “cliff, seaward precipice” (GL/62).\nNeither -ss or -nn occur finally in Gnomish polysyllables, but are common in monosyllables and medially, indicating a Sindarin-style reduction finally in polysyllables only. The same is true of ss in the Early Noldorin of the 1920s, but there are quite a few examples of final -nn in polysyllables, and it seems retention rather than reduction of -nn was the norm at this conceptual stage:\n• ᴱN. aglann “ray of light” (PE13/136, 158).\n• ᴱN. amvenn “uphill” and ᴱN. amvinn “slope” (PE13/159).\n• ᴱN. dadvenn “downhill” and ᴱN. dadvinn “downhill slope” (PE13/161).\n• ᴱN. eglann “very wide” (PE13/142).\n• ᴱN. orvlann “without deceit” (PE13/156).\n• ᴱN. urhonn “heartless” (PE13/156).\nBut:\n• ᴱN. elvain(n) “wondrous” (PE13/161).\n• ᴱN. Angban(n) “Hells of Iron” (PE15/62), in the texts usually Angband.\nFor reductions of ll in Early Noldorin, there are not enough examples in the 1920s to deduce a clear pattern.",
+  "notes": "In both Sindarin and Noldorin, the long consonants [ll], [ss] and [nn] generally shortened at the end of polysyllabic words. Helge Fauskanger examined these phonetic developments in detail in a pair of articles, To SS or not to SS and The Question of nd or n(n) (on the Ardalambion website). Tolkien himself mentioned these developments in The Lord of the Rings appendices:\nNote that consonants written twice, as tt, ll, ss, nn, represent long, ‘double’ consonants. At the end of words of more than one syllable these were usually shortened: as in Rohan from Rochann (archaic Rochand) (LotR/1115).\nThe combination tt was not relevant to Sindarin, since it spirantalized to [θθ] (although later the long [θθ] did shorten to [θ]), but the other three final combinations did reduce in both Sindarin and Noldorin. There are numerous examples:\n• ✶galata-rig-elle > S. Galadriel “(Lady with) garland of sunlight” (MR/182, 470).\n• ᴹ✶Tindōmiselde > ON. Tindūmhiell > Tinnúviel > N. Tinúviel “Daughter of Twilight” (Ety/TIN), and similarly in Sindarin.\n• S. †Rochand > Rochann > S. Rohan “Horse-country” (LotR/1115).\n• ᴹ✶dōmilindē > dúlind > dúlin(n) > N. dúlin “nightingale” (SD/302; Ety/DOƷ, TIN).\n• S. †Caran-rass > S. Caradhras “Redhorn” (LotR/1113).\n• ᴹ✶tyulussē > N. tulus “poplar-tree” (Ety/TYUL).\nReduction of -ll: Of these changes, it seems that -ll > -l was comparatively early, as seen above in the development of Tinúviel; the relative earliness of this change was noted by David Salo (GS/§4.205 vs. GS/§4.213). This sound change was also applied universally: there are no examples of final -ll in Sindarin except for monosyllables and S. Bar-goll, which doesn’t seem to be a full compound.\nReduction of -ss: The change of -ss > -s was also likely somewhat early. There are no Sindarin cases of final -ss in polysyllables except for the pseudo-compound S. Taras-ness. However, as noted by Helge Fauskanger in his article To SS or not to SS, there seem to be some examples of -ss > -s even in monosyllables:\n• S. tas “index finger” vs. Q. tassa (VT48/5).\n• ✶gassā > N. gas “hole” vs. ᴹQ. assa (Ety/GAS).\n• N. glas “joy” (Ety/GALÁS) vs. N. glass (Ety/BOR) and ᴹQ. alasse (Ety/GALÁS).\n• S. nos(s) (PE17/169) and S. nos (PM/320) “kindred, family” vs. Q. nossë (PM/320, Ety/NŌ), but note N. noss (Ety/NŌ).\n• S. los “snow” (PE17/26, 161) vs. S. loss (Let/278; RGEO/62; VT42/18) and Q. lossë (PE17/26, 161; RGEO/61).\n• N. rhas “horn” vs. ᴹQ. rasse (Ety/RAS), but note S. ras(s) vs. Q. rassë (PE17/36).\n• S. las(s) (Let/282, RC/760) and S. las (PE17/62; PE22/166) “leaf” vs. Q. lassë (Let/282; PE17/62), but note N. lhass (Ety/LAS¹) and S. lass (PE17/49).\n• ᴹ✶risse- > N. rhis “ravine” beside N. rhess (Ety/RIS²).\nFauskanger’s conclusion (with which I agree) is that these were likely orthographic variations, and the normal written form in monosyllables should be -ss, which is much more common (there are dozens of monosyllables that have -ss forms but no -s form). Of interest, however, is S. lais plural of S. las “leaf” (PE17/62, 97), and S. rais plural of S. ras “horn” (SA/ras). Typically i-intrusion did not penetrate consonant clusters, so the plurals of lass and rass would be normally be **less and **ress; compare S. nern plural of S. narn “tale” (MR/373). This hints that the despite the common spelling, the actual pronunciation was [s] rather than [ss] even in monosyllables, and this reduction took place earlier than i-intrusion.\nA possible counter-example to this (hypothetical) change in pronunciation is Yssı̯ < ✶Ossai, an archaic Sindarin name of Ossë that survived in the compounds Yssion and Gaerys (WJ/400). As discussed elsewhere, in stressed monosyllables ending in a single consonant, [y] might become [ui] after i-intrusion, as seen in the plurals of monosyllables with over-long ô: N. duil plural of N. dôl (SM/225), S. thuin plural of S. thôn (PE17/188), S. thuil plural of S. thôl (PE17/188); here the phonetic development seems to be [-yCı̯] > [-uiC]. If the ss in †Yssı̯ was pronounced [s] and it followed this same development after i-intrusion, we might expect to see **Uis.\nHowever, Yssı̯ was an older form of Ossë’s Sindarin name, and Tolkien said that it survived only in compounds (WJ/400). The stress patterns that produced the diphthong [ui] in monosyllables with over-long vowels would not have occurred in the polysyllabic compounds Yssion and Gaerys. Furthermore, if the sound shift of [ss] to [s] in Sindarin monosyllables was comparatively late, any change of [s] to [h] and its eventual disappearance could not have occurred, since intervocalic [s] became [h] back in Old Sindarin, well before the reduction of [ss] to [s]. Thus the hypothetical reduction of [ss] to [s] before i-intrusion in both polysyllables and monosyllables nicely explains the plurals S. lais and rais of S. las(s) and ras(s), even if this sound change was not usually reflected in spelling.\nReduction of -nn: There is a comment from Tolkien in his notes on the Feanorian Alphabet from the 1930s which states that the reduction of [-nn] > [-n] was in fact universal for pronunciation, but nn was retained in the spelling of monosyllables. This is further (indirect) support for the idea that -ss might be pronounced [-s] in monosyllables as well:\nThis [nn] became [n] finally and before consonants, and this is recognized in spelling, except that 5 = nn is retained in stressed monosyllables as a sign of the short quality of the preceding vowel. Thus sh5 = gŏnn, Gondolic gond “rock” (PE22/35).\nUnlike ll and ss, there are a number of Sindarin and Noldorin polysyllables with final -nn without a corresponding -n form:\n• S. aerlinn “*holy song” (RGEO/62; VT44/24).\n• N. ambenn “uphill” (Ety/PEN).\n• S. cidinn “small” (PE17/157).\n• S. Lothlann “Wide and Empty” (S/123), N. Lhothlann (Ety/LAD).\n• N. tuilinn “swallow, (lit.) spring-singer” (Ety/LIN², TUY).\nHelge Fauskanger went so far as to suggest the adoption of this convention for two-syllable words in his article The Question of nd or n(n). However, the development for -nn > -n in polysyllables seems to be somewhat later than the other reductions of double consonants, and these could simply be archaic forms. There are likewise many polysyllables that retain final -nd, which is an even more archaic pronunciation. Since there are plenty of two-syllable words that show reduction of -n, I think it’s better to follow the same spelling conventions as -ss vs. -s: retained in monosyllables but reduced in polysyllables, which is also how Tolkien generally described them as well.\nThere are a few monosyllables that seem to show -nn > -n, such as glan(n) “boundary” (VT42/8), but as with -ss these seem to be rare outliers; the normal spelling seems to be -nn in monosyllables. However, the question of whether [-nn] was pronounced [-n] in monosyllables is complicated by the question of whether or not [-nd] was retained in Sindarin monosyllables: see the entry on how [mb], [nd] became [mm], [nn] for further discussion. It is pretty clear that [-nn] > [-n] in the pronunciation of polysyllables, however.\nIt is tempting to assume that, like [-ss] > [-s], the reduction of [-nn] > [-n] was before i-intrusion so that the plurals of such words would show (for example) a becoming ai. There is, in fact, an example that seems to support this: Periain plural of Perian “Halfling” (LotR/953; Let/427) versus its class plural Periannath (LotR/1116; Let/427). Unfortunately, there is a problem with this scenario. We know that (1) the reduction of [-nd] > [-nn] > [-n] occurred after [-mb] > [-m] (PE22/35) and (2) there seems to be an attested plural S. cem for S. cam “hand” (VT50/22) rather than **caim. This plural indicates that mb, mm was a cluster at the time of i-intrusion and therefore resisted the intruding i. It seems likely the same is true of nd, nn.\nIf the reduction of [-nn] > [-n] occurred after i-intrusion, how do we explain the plural Periain? There are plenty of plural forms that had only a single [n] primitively, as for example S. erain plural of S. aran “king” (PE17/40, 111) vs. Q. aran. Plurals like Periain could have appeared by analogy from such single-n forms. Note that such analogies would not have been possible for final -m(b) and -s(s), since any single-m forms would have developed a v and any single-s forms would have developed an h which ultimately would have vanished. Thus, the “plural by analogy” scenario does not invalidate the chain of reasoning discussed above whereby the plural cem indicates a cluster [mb] or [mm] at the time of i-intrusion but the plurals lais, rais indicate a single [s].\nThere are also some indications that nn could (rarely) reduce to n medially, as indicated by the following quote from the Feanorian Alphabet document:\nIn post-Exilic [nn] > [n] before a main stress and so also in initial mutation (of d); but this was not recognized usually in spelling: the mutation of 2 [d] is always written 5 [nn or nd archaically]. Thus 2]F7 dór “land”, pl. `=5®R7 i·nnýr [inȳr] “the lands” (PE22/36).\nThe best (and perhaps only?) example of this is the name Tinúviel from older form Tinnúviel (PE19/73, Ety/TIN). The note above indicates the medial reduction of nn > n before the main stress can also be seen in certain grammatical mutations, but there the evidence is more mixed. See soft mutation and nasal mutation for further discussion.\nConceptual Developments: Final -ll does not occur anywhere in Gnomish of the 1910s, not even in monosyllables, so it seems this reduction was universal at this early conceptual stage, frequently occurring medially as well and often lengthening the preceding vowel in the process of reduction, as noted by Roman Rausch in his Historical Phonology of Goldogrin (HGP/§2.3):\n• ᴱ✶Tefíldŭ [> Tifill] > G. Tifil Prince of Cats vs. ᴱQ. Tevildo (GL/70).\n• ᴱ✶nalda > nalla > G. nâla “yellow-lily” (GL/59).\n• ᴱ✶oldō [> *olla] > G. ôla “cliff, seaward precipice” (GL/62).\nNeither -ss or -nn occur finally in Gnomish polysyllables, but are common in monosyllables and medially, indicating a Sindarin-style reduction finally in polysyllables only. The same is true of ss in the Early Noldorin of the 1920s, but there are quite a few examples of final -nn in polysyllables, and it seems retention rather than reduction of -nn was the norm at this conceptual stage:\n• ᴱN. aglann “ray of light” (PE13/136, 158).\n• ᴱN. amvenn “uphill” and ᴱN. amvinn “slope” (PE13/159).\n• ᴱN. dadvenn “downhill” and ᴱN. dadvinn “downhill slope” (PE13/161).\n• ᴱN. eglann “very wide” (PE13/142).\n• ᴱN. orvlann “without deceit” (PE13/156).\n• ᴱN. urhonn “heartless” (PE13/156).\nBut:\n• ᴱN. elvain(n) “wondrous” (PE13/161).\n• ᴱN. Angban(n) “Hells of Iron” (PE15/62), in the texts usually Angband.\nFor reductions of ll in Early Noldorin, there are not enough examples in the 1920s to deduce a clear pattern.",
   "exceptions": []
  },
  {
@@ -5501,7 +5530,7 @@
   "stage": 3,
   "name": "final [rr] became [r]",
   "url": "https://eldamo.org/content/words/word-1254294665.html",
-  "order": 7500,
+  "order": 7700,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -5568,7 +5597,7 @@
   "stage": 3,
   "name": "final [v] became [w] after [ae], [oe], and sometimes [i]",
   "url": "https://eldamo.org/content/words/word-3909760699.html",
-  "order": 6800,
+  "order": 7000,
   "formula": {
    "from": "-{ae|oe}v",
    "to": "-{ae|oe}w"
@@ -5621,7 +5650,7 @@
   "stage": 3,
   "name": "final [vn] sometimes became [von]",
   "url": "https://eldamo.org/content/words/word-2569469231.html",
-  "order": 7300,
+  "order": 7500,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -5690,7 +5719,7 @@
   "stage": 3,
   "name": "final [w], [v] vanished after [u]",
   "url": "https://eldamo.org/content/words/word-70600889.html",
-  "order": 6900,
+  "order": 7100,
   "formula": {
    "from": "-u{vw}",
    "to": "-u"
@@ -5792,7 +5821,7 @@
   "stage": 3,
   "name": "final [w] usually became [u]",
   "url": "https://eldamo.org/content/words/word-798091205.html",
-  "order": 7400,
+  "order": 7600,
   "formula": {
    "from": "-Cw|-aw",
    "to": "-Cu|-au"
@@ -5913,7 +5942,7 @@
   "stage": 3,
   "name": "final and initial [ŋg] became [ŋ]",
   "url": "https://eldamo.org/content/words/word-311523279.html",
-  "order": 6400,
+  "order": 6600,
   "formula": {
    "from": "ŋg-|-ŋg",
    "to": "ŋ-|-ŋ"
@@ -6847,7 +6876,7 @@
   "stage": 3,
   "name": "long voiceless spirants shortened",
   "url": "https://eldamo.org/content/words/word-1206014597.html",
-  "order": 7100,
+  "order": 7300,
   "formula": {
    "from": "θθ|xx",
    "to": "θ|x"
@@ -6921,7 +6950,7 @@
   "stage": 3,
   "name": "long vowels shortened before clusters",
   "url": "https://eldamo.org/content/words/word-2083930569.html",
-  "order": 5100,
+  "order": 5200,
   "formula": {
    "from": "V̄CC",
    "to": "V̆CC"
@@ -7036,32 +7065,55 @@
   "exceptions": []
  },
  {
-  "id": "2996915415",
+  "id": "2468944973",
   "lang": "s",
   "marker": "S.",
   "era": "late",
   "stage": 3,
-  "name": "medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]",
-  "url": "https://eldamo.org/content/words/word-2996915415.html",
-  "order": 4900,
+  "name": "medial [lθ] became (voiceless) [ll]",
+  "url": "https://eldamo.org/content/words/word-2468944973.html",
+  "order": 5000,
   "formula": {
-   "from": "-{mf|nθ|ŋx|lθ}-",
-   "to": "-{mm|nn|ŋg|l̥l̥}-"
+   "from": "-{lθ}-",
+   "to": "-{l̥l̥}-"
   },
   "mark": "",
   "variant_of": null,
   "before": [],
   "after": [
-   "2090293737",
+   "2090293737"
+  ],
+  "pairs": [
+   "2468944973.1"
+  ],
+  "notes": "Tolkien often discussed this sound change in the context of how nasal-spirant combinations became long (voiceless) nasals, but the development of lth [lθ] was a special case:\nMedially lþ, mph, nþ, ŋχ (though for long without change of spelling) became long voiceless l, m, n, ŋ, English transcription lh, mh, nh, ngh. In late Beleriandic Sindarin these became voiced ll, mm (m), nn, ng (= ŋg) unless followed still by a stressed syllable (phonetic notes from 1962, PE17/131).\nMedially however nth (nþ), nch (ñx), mf (mp with bilabial f) and lth (lþ) became long voiceless n, ñ, m, l though the old spelling was mostly retained (beside nh, ñh, mh, lh), and among those to whom Sindarin became a language of lore, as were the men of Gondor who were or claimed to be of the Númenórean race, the spirant was reintroduced from the spelling. In true Sindarin of the Elves or Elf-friends of the early ages the final form was often reintroduced medially. In the transcription of Elvish Sindarin in The Lord of the Rings, ll is used as in the manner of modern Welsh for medial voiceless l; as in mallorn < malhorn < malþorn < malt “gold” and orn “tree” (The Rivers and Beacon-hills of Gondor, 1967-69, VT42/27).\nThere are some notes in Tolkien’s description of the Noldorin use of the Feanorian Alphabet that indicate Tolkien was already considering this sound change in the late 1930s:\nSince in late Exilic and Toleressean medial lth j3 became voiceless ll; medial lh from l + h (s) is often written unhistorically j3 (Feanorian Alphabet, 1930s, PE22/32).\nHowever, examples in The Etymologies from the mid-1930s (mostly written before the Feanorian Alphabet document) consistently show medial lth was preserved: N. toltho “fetch” (Ety/TUL); N. nelthil “triangle” (Ety/NEL, TIL); N. pelthaes “pivot” (Ety/PEL, TAK); N. malthen “of gold” (Ety/SMAL). The last of these may be contrasted with S. mallen “golden” in Cormallen “Golden Circle” (LotR/948; RC/625). The “canonical” example of lth > lh > ll is mallorn “golden tree”, and Tolkien described the sound changes of this word in several places:\n• OS. malþorn > malhorn > S. mallorn (VT42/27), from the quote above.\n• malt + orn > malh-orn > S. mallorn (PE17/50).\n• ✶maltornē > malthorn > malhorn (PE23/140).\nThe word mallorn did not appear in The Etymologies, but it did appear in Lord of the Rings drafts from the 1940s (TI/226, 233), so likely Tolkien introduced this sound change between writing The Etymologies and starting work on The Lord of the Rings.\nIt is unclear whether or not ll should be voiceless or not in mallorn. The quote above from 1962 says that ll was later revoiced, but the quote from the late 1960s says that “In the transcription of Elvish Sindarin in The Lord of the Rings, ll is used as in the manner of modern Welsh for medial voiceless l” (VT42/27). This statement is quite sweeping, and implies that all double-l in Sindarin are voiceless. However, as Carl Hostetter pointed out (VT42/31, note #70) this is contradicted by Tolkien’s pronunciation notes in The Lord of the Rings appendices: “consonants written twice, as tt, ll, ss, nn, represent long, ‘double’ consonants” (LotR/1115), with no mention of voicelessness. At a bare minimum ll of other origins, such as in S. mellon “friend”, were almost certainly not voiceless, and it is possible that ll in mallorn was also regularized back to a voiced combination.\nFurthermore, despite clearly describing this change in several places, Tolkien does not seem to have fully adopted the lth > ll phonetic development, even in the Sindarin period. There are quite a few examples of medial lth from names appearing in the 1950s and 1960s: S. Belthil, S. Belthronding, S. Brilthor, S. Gilthoniel, S. Melthinorn. These names can be explained as archaic forms (they all date to the First Age), but another interesting example, S. tolthui, appears as an alternate form of tollui “eighth” in The Rivers and Beacon-hills of Gondor notes quoted above:\nThe forms canthui, enchui, tolthui are those of the southern Sindarin dialect adopted by the Noldor (VT42/27).\nThe form tolthui is contrasted with its “normal” form tollui (VT42/25), but that normal form itself was first written as (deleted) tolthui (VT42/31, note #63). Tolkien’s vacillation is understandable in the context of two other statements from the same document: “the spirant was reintroduced from the spelling” and “the final form was often reintroduced medially” (VT42/27, from the quote above). It seems that in some circumstances the sound lth was restored, either drawing from tengwar spelling (j3), or by analogy from similar words ending in final -lt. Differing pronunciations may have persisted as dialectical variations, as with tollui vs. tolthui.\nAs a final item on ll, in notes on the Common Eldarin Article (CEA) from 1969 Tolkien said that the voiceless lh was pronounced as a single consonant rather than a double:\nThis simplification of long (“double”) consonants was not actually confined to final position. In the spoken language they were reduced initially and medially after an unstressed vowel followed by the main word-stress. The long consonants in Sindarin were mm, nn, ññ; ss; ll, rr; and voiceless llh (< ls, lþ). The simplification was, however, only normally recognized in spelling: initially (where it was always a product of mutation); and in the case of mm and llh. These had apparently become simplified to m, lh in all positions, and the double spelling was only retained to mark the position of the word-stress, where this still fell on the preceding vowel because the syllable had been closed by the double consonant: as remen “netted, entwined”, < *rembinā, beside galað-remmin (pl.) “tree-entangled”; malhorn, earlier malþorn (malt-ornē) “gold-tree”, beside uimallhen “ever-golden” (< oio-maltinā). The latter case was rare, because unnecessary: lh whether long or short in pronunciation was always derived from two consonants (PE23/140).\nThus voiceless ll behaved like mm, written llh (tengwar: mm) in cases where stress would matter, but always pronounced as a single consonant [l̥] or [ɬ], written lh (tengwa: m).\nConceptual Developments: As noted above, lth was preserved in The Etymologies from around 1937, and there are plenty of examples of lth in Gnomish and Early Noldorin of the 1910s and 1920s, so likely this sound change was introduced only towards the end of the 1930s. In Noldorin of the 1920s, voiceless lh could appear medially in compounds, but only when the second element already began with lh.\nNeo-Sindarin: A number of Neo-Sindarin writers propose that Noldorin forms showing lth should be updated to ll to reflect the Sindarin phonetic rules described here. I personally think the lth and ll pronunciations can coexist in Neo-Sindarin as dialectical variations. In the entries in this lexicon, I consistently use the lth unless recording late Sindarin forms as written by Tolkien; this may even reflect the Sindarin tengwar spelling (see above). It is relatively straightforward to change lth to ll for those who prefer that pronunciation. The reverse transformation would be much trickier, since you would need to know which ll should not be changed back, such as in S. mellon “friend”.\nIf you do use the ll pronunciation from lth, I recommend sticking to voiceless [ɬɬ] or [ɬ] (as in Welsh) to keep it distinct from voiced [ll] of other origins.",
+  "exceptions": []
+ },
+ {
+  "id": "2996915415",
+  "lang": "s",
+  "marker": "S.",
+  "era": "late",
+  "stage": 3,
+  "name": "medial [mf], [nθ], [ŋx] became [mm], [nn], [ŋg]",
+  "url": "https://eldamo.org/content/words/word-2996915415.html",
+  "order": 4900,
+  "formula": {
+   "from": "-{mf|nθ|ŋx}-",
+   "to": "-{mm|nn|ŋg}-"
+  },
+  "mark": "",
+  "variant_of": null,
+  "before": [],
+  "after": [
    "1593810649"
   ],
   "pairs": [
    "2996915415.1",
    "2996915415.2",
-   "2996915415.3",
-   "2996915415.4"
+   "2996915415.3"
   ],
-  "notes": "In both Sindarin and Noldorin, combinations of homorganic nasals and voiceless spirants became long nasals: mph, nth, ŋch > mm, nn, ng (the long nasal ŋŋ became ŋg). It seems that in Sindarin (but not Noldorin), lth underwent a similar change to long ll. In all these cases, the long consonants were initially voiceless, but were later voiced (with the possible exception of ll, see below). Tolkien explicitly described this sound change in a couple places:\nMedially lþ, mph, nþ, ŋχ (though for long without change of spelling) became long voiceless l, m, n, ŋ, English transcription lh, mh, nh, ngh. In late Beleriandic Sindarin these became voiced ll, mm (m), nn, ng (= ŋg) unless followed still by a stressed syllable (phonetic notes from 1962, PE17/131).\nMedially however nth (nþ), nch (ñx), mf (mp with bilabial f) and lth (lþ) became long voiceless n, ñ, m, l though the old spelling was mostly retained (beside nh, ñh, mh, lh), and among those to whom Sindarin became a language of lore, as were the men of Gondor who were or claimed to be of the Númenórean race, the spirant was reintroduced from the spelling. In true Sindarin of the Elves or Elf-friends of the early ages the final form was often reintroduced medially. In the transcription of Elvish Sindarin in The Lord of the Rings, ll is used as in the manner of modern Welsh for medial voiceless l; as in mallorn < malhorn < malþorn < malt “gold” and orn “tree” (The Rivers and Beacon-hills of Gondor, 1967-69, VT42/27).\nFor nasal combinations there are plenty of examples of this sound change in both Noldorin and Sindarin. Some representative examples:\n• ✶mantinā > manthen > S. mannen, passive participle of S. mad- “to eat” (PE17/131).\n• ✶dankĭnā > daŋχen > S. danghen > S. dangen “slain” (PE17/133).\n• ON. gampasse > N. gammas “s-sign” (EtyAC/GAP).\n• ON. thintha > N. thinna “fade” (Ety/THIN).\nThe developments (phonetic and conceptual) for lth > ll are more complex. There are some notes in Tolkien’s description of the Noldorin use of the Feanorian Alphabet that indicate Tolkien was already considering this sound change in the late 1930s:\nSince in late Exilic and Toleressean medial lth j3 became voiceless ll; medial lh from l + h (s) is often written unhistorically j3 (Feanorian Alphabet, 1930s, PE22/32).\nHowever, examples in The Etymologies from the mid-1930s (mostly written before the Feanorian Alphabet document) consistently show medial lth was preserved: N. toltho “fetch” (Ety/TUL); N. nelthil “triangle” (Ety/NEL, TIL); N. pelthaes “pivot” (Ety/PEL, TAK); N. malthen “of gold” (Ety/SMAL). The last of these may be contrasted with S. mallen “golden” in Cormallen “Golden Circle” (LotR/948; RC/625). The “canonical” example of lth > lh > ll is mallorn “golden tree”, and Tolkien described the sound changes of this word in several places:\n• OS. malþorn > malhorn > S. mallorn (VT42/27), from the quote above.\n• malt + orn > malh-orn > S. mallorn (PE17/50).\n• ✶maltornē > malthorn > malhorn (PE23/140).\nThe word mallorn did not appear in The Etymologies, but it did appear in Lord of the Rings drafts from the 1940s (TI/226, 233), so perhaps Tolkien introduced this sound change between writing The Etymologies and starting work on The Lord of the Rings.\nIt is unclear whether or not ll should be voiceless or not in mallorn. The quote above from 1962 says that ll was later revoiced, but the quote from the late 1960s says that “In the transcription of Elvish Sindarin in The Lord of the Rings, ll is used as in the manner of modern Welsh for medial voiceless l” (VT42/27). This statement is quite sweeping, and implies that all double-l in Sindarin are voiceless. However, as Carl Hostetter pointed out (VT42/31, note #70) this is contradicted by Tolkien’s pronunciation notes in The Lord of the Rings appendices: “consonants written twice, as tt, ll, ss, nn, represent long, ‘double’ consonants” (LotR/1115), with no mention of voicelessness. At a bare minimum ll of other origins, such as in S. mellon “friend”, were almost certainly not voiceless, and it is possible that ll in mallorn was also regularized back to a voiced combination.\nFurthermore, despite clearly describing this change in several places, Tolkien does not seem to have fully adopted the lth > ll phonetic development, even in the Sindarin period. There are quite a few examples of medial lth from names appearing in the 1950s and 1960s: S. Belthil, S. Belthronding, S. Brilthor, S. Gilthoniel, S. Melthinorn. These names can be explained as archaic forms (they all date to the First Age), but another interesting example, S. tolthui, appears as an alternate form of tollui “eighth” in The Rivers and Beacon-hills of Gondor notes quoted above:\nThe forms canthui, enchui, tolthui are those of the southern Sindarin dialect adopted by the Noldor (VT42/27).\nThe form tolthui is contrasted with its “normal” form tollui (VT42/25), but that normal form itself was first written as (deleted) tolthui (VT42/31, note #63). Tolkien’s vacillation is understandable in the context of two other statements from the same document: “the spirant was reintroduced from the spelling” and “the final form was often reintroduced medially” (VT42/27, from the quote above). It seems that in some circumstances the sound lth was restored, either drawing from tengwar spelling (j3), or by analogy from similar words ending in final -lt. Differing pronunciations may have persisted as dialectical variations, as with tollui vs. tolthui.\nAs a final item on ll, in notes on the Common Eldarin Article (CEA) from 1969 Tolkien said that the voiceless lh was pronounced as a single consonant rather than a double:\nThis simplification of long (“double”) consonants was not actually confined to final position. In the spoken language they were reduced initially and medially after an unstressed vowel followed by the main word-stress. The long consonants in Sindarin were mm, nn, ññ; ss; ll, rr; and voiceless llh (< ls, lþ). The simplification was, however, only normally recognized in spelling: initially (where it was always a product of mutation); and in the case of mm and llh. These had apparently become simplified to m, lh in all positions, and the double spelling was only retained to mark the position of the word-stress, where this still fell on the preceding vowel because the syllable had been closed by the double consonant: as remen “netted, entwined”, < *rembinā, beside galað-remmin (pl.) “tree-entangled”; malhorn, earlier malþorn (malt-ornē) “gold-tree”, beside uimallhen “ever-golden” (< oio-maltinā). The latter case was rare, because unnecessary: lh whether long or short in pronunciation was always derived from two consonants (PE23/140).\nThus voiceless ll behaved like mm, written llh (tengwar: mm) in cases where stress would matter, but always pronounced as a single consonant [l̥] or [ɬ], written lh (tengwa: m).\nConceptual Developments: The medial combinations mf, nth, nch were fairly common in the Gnomish of the 1910s, so it seems this sound change was not part of Tolkien’s earliest ideas for the language. As noted by Roman Rausch in his Historical Phonologies of Ilkorin, Telerin and Noldorin around 1923 (HPITN/§4.1.5), there are examples of medial combinations nc, nt, mp changing to (long) nasals (probably via mph, nth, ŋch) starting with the Early Noldorin of the 1920s:\n• ᴱN. engin plural of ᴱN. anc “spear” (PE13/137, 159).\n• ᴱN. ennir plural of ᴱN. ant “face” (PE13/137, 160).\n• ✶rankind- > ranχin > reı̯ngi(n), a verb form of ᴱN. rhang- “to slay” (PE13/152).\nBut there are several examples of medial nth in this period as well: ᴱN. cranthir “perfect” (PE13/161), ᴱN. huntha- “to burnish, polish” (PE13/148), ᴱN. panthig “coin” (PE13/124). It seems that Tolkien had not yet firmly decided on this sound change, or perhaps there were some less-than-obvious special conditions that inhibited this phonetic development. There are examples of lth in both Gnomish and Early Noldorin as well, which is consistent with the theory that the sound change lth > ll was not introduced until the late 1930s or early 1940s.\nAbandonment of the Voiceless Nasal Stage: There is some evidence that Tolkien abandoned the sound changes resulting in long (voiceless) nasals from nasals + voiceless spirants at various points later in his life. In Quenya Notes (QN) from 1957 Tolkien wrote:\n√STEN-. Since nt &c. no longer are held to yield nn &c., the word for “short” should be ✶stenna, √STEN- “cut short, limit, confine, cramp”. Q thenna/senna. S thenn, esten (PE17/185).\nThis note hints that nt > nth > nh > nn is no longer a feature of Sindarin, requiring a change to the form of the Sindarin word for “short”: thent >> thenn [< ✶stenna]. This 1957 idea was apparently transient, since nt > nth > nh > nn appeared in notes from 1962 (PE17/131) and the late 1960s (VT42/27) as described above. However there are a few examples of preserved nth and nch in past-tenses from Tolkien’s writings in 1969 (echanthel VT47/38 and tancher/adancher PE23/138 note #12), indicating he may have once again abandoned this sound change. The relevant analysis is quite complex, since it is tied to past-tense forms and how nasal mutation applies to voiceless stops. I discuss this topic at length within my own analysis of the sound changes in Tolkien’s 1969 notes on the Common Eldarin Article (CEA): see my essay Sindarin Articles and Mutations from Parma Eldalamberon #23, section 4.0.\nNeo-Sindarin: A number of Neo-Sindarin writers propose that Noldorin forms showing lth should be updated to ll to reflect the Sindarin phonetic rules described here. I personally think the lth and ll pronunciations can coexist in Neo-Sindarin as dialectical variations. In the entries in this lexicon, I consistently use the lth unless recording late Sindarin forms as written by Tolkien; this may even reflect the Sindarin tengwar spelling (see above). It is relatively straightforward to change lth to ll for those who prefer that pronunciation. The reverse transformation would be much trickier, since you would need to know which ll should not be changed back, such as in S. mellon “friend”.\nIf you do use the ll pronunciation from lth, I recommend sticking to voiceless [ɬɬ] or [ɬ] (as in Welsh) to keep it distinct form voiced [ll] of other origins.",
+  "notes": "In both Sindarin and Noldorin, combinations of homorganic nasals and voiceless spirants became long nasals: mph, nth, ŋch > mm, nn, ng (the long nasal ŋŋ became ŋg). The long nasals were initially voiceless, but were later voiced. Tolkien described this sound change in several places, often lumped together with similar changes for lth:\nMedially however nth (nþ), nch (ñx), mf (mp with bilabial f) and lth (lþ) became long voiceless n, ñ, m, l though the old spelling was mostly retained (beside nh, ñh, mh, lh), and among those to whom Sindarin became a language of lore, as were the men of Gondor who were or claimed to be of the Númenórean race, the spirant was reintroduced from the spelling. In true Sindarin of the Elves or Elf-friends of the early ages the final form was often reintroduced medially (The Rivers and Beacon-hills of Gondor, 1967-69, VT42/27).\nMedially lþ, mph, nþ, ŋχ (though for long without change of spelling) became long voiceless l, m, n, ŋ, English transcription lh, mh, nh, ngh. In late Beleriandic Sindarin these became voiced ll, mm (m), nn, ng (= ŋg) unless followed still by a stressed syllable (phonetic notes from 1962, PE17/131).\nIn addition for voiceless n 6J ({nhui >>} anhau) was used, and [for voiceless] m yJ ({mhui >>} amhui) [was used] (The Feanorian Alphabet late 1930s, PE22/30 note #98).\nFor nasal combinations there are plenty of examples of this sound change in both Noldorin and Sindarin. Some representative examples:\n• ✶mantinā > manthen > S. mannen, passive participle of S. mad- “to eat” (PE17/131).\n• ✶dankĭnā > daŋχen > S. danghen > S. dangen “slain” (PE17/133).\n• ON. gampasse > N. gammas “s-sign” (EtyAC/GAP).\n• ON. thintha > N. thinna “fade” (Ety/THIN).\nConceptual Developments: The medial combinations mf, nth, nch were fairly common in the Gnomish of the 1910s, so it seems this sound change was not part of Tolkien’s earliest ideas for the language. As noted by Roman Rausch in his Historical Phonologies of Ilkorin, Telerin and Noldorin around 1923 (HPITN/§4.1.5), there are examples of medial combinations nc, nt, mp changing to (long) nasals (probably via mph, nth, ŋch) starting with the Early Noldorin of the 1920s:\n• ᴱN. engin plural of ᴱN. anc “spear” (PE13/137, 159).\n• ᴱN. ennir plural of ᴱN. ant “face” (PE13/137, 160).\n• ✶rankind- > ranχin > reı̯ngi(n), a verb form of ᴱN. rhang- “to slay” (PE13/152).\nBut there are several examples of medial nth in this period as well: ᴱN. cranthir “perfect” (PE13/161), ᴱN. huntha- “to burnish, polish” (PE13/148), ᴱN. panthig “coin” (PE13/124). It seems that Tolkien had not yet firmly decided on this sound change, or perhaps there were some less-than-obvious special conditions that inhibited this phonetic development.\nAbandonment of the Voiceless Nasal Stage: There is some evidence that Tolkien abandoned the sound changes that produced long (voiceless) nasals from nasals + voiceless spirants at various points later in his life. In Quenya Notes (QN) from 1957 Tolkien wrote:\n√STEN-. Since nt &c. no longer are held to yield nn &c., the word for “short” should be ✶stenna, √STEN- “cut short, limit, confine, cramp”. Q thenna/senna. S thenn, esten (PE17/185).\nThis note hints that nt > nth > nh > nn is no longer a feature of Sindarin, requiring a change to the form of the Sindarin word for “short”: thent >> thenn [< ✶stenna]. This 1957 idea was apparently transient, since nt > nth > nh > nn appeared in notes from 1962 (PE17/131) and the late 1960s (VT42/27) as described above.\nHowever there are a few examples of preserved nth and nch in past-tenses from Tolkien’s writings in 1969 (echanthel VT47/38 and tancher/adancher PE23/138 note #12), indicating he may have once again abandoned this sound change. The relevant analysis is quite complex, since it is tied to past-tense forms and how nasal mutation applies to voiceless stops. I discuss this topic at length within my own analysis of the sound changes in Tolkien’s 1969 notes on the Common Eldarin Article (CEA): see my essay Sindarin Articles and Mutations from Parma Eldalamberon #23, section 4.0.",
   "exceptions": []
  },
  {
@@ -7097,7 +7149,7 @@
   "stage": 3,
   "name": "medial [s] became [θ] before [l], [r]",
   "url": "https://eldamo.org/content/words/word-3736793827.html",
-  "order": 5900,
+  "order": 6100,
   "formula": {
    "from": "Vs{lr}",
    "to": "Vθ{lr}"
@@ -7193,7 +7245,7 @@
   "stage": 3,
   "name": "medial [x] became [h] in Gondorian pronunciation",
   "url": "https://eldamo.org/content/words/word-4188321265.html",
-  "order": 7700,
+  "order": 7900,
   "formula": {
    "from": "-x-",
    "to": "-h-"
@@ -7216,7 +7268,7 @@
   "stage": 3,
   "name": "middle consonants frequently vanished in clusters",
   "url": "https://eldamo.org/content/words/word-3868328117.html",
-  "order": 5800,
+  "order": 5900,
   "formula": null,
   "mark": "",
   "variant_of": null,
@@ -7232,8 +7284,8 @@
    }
   ],
   "after": [
-   "567222053",
    "3841960279",
+   "2726394293",
    "1105959911",
    "1856165973",
    "1590520649"
@@ -7447,7 +7499,7 @@
   "stage": 3,
   "name": "non-initial [m] usually became [v]",
   "url": "https://eldamo.org/content/words/word-1951379117.html",
-  "order": 6500,
+  "order": 6700,
   "formula": {
    "from": "Vm|{lr}m|m{mbp}",
    "to": "Vv|{lr}v|m{mbp}"
@@ -7630,7 +7682,7 @@
   "pairs": [
    "2422841513.1"
   ],
-  "notes": "In notes on the Common Eldarin Article (CEA) from 1969, Tolkien described vocalizations of ꜧ [xʲ] < sy and ƕ [xʷ] < sw. For the origins of these sounds, see the entry on how medial [sj], [sw] became [xʲ], [xʷ].\nTolkien described the later developments of sy > ꜧ as follows:\nInitially & medially χ (< hy < sy) became a back spirant with no trace of the lost y; but at the period of the {vocalic infections [sic], when the final vowel i (of various origins) had not yet disappeared, it was still a front spirant which affected preceding vowels in the same ways: sc. a > ei; e > i; o > œi > ei; u > y in ways similar to the... >>} vocalic affections (when final vowels derived from CE long vowels and diphthongs had not yet disappeared) it was still a front spirant and a glide ı̯ developed before it that formed diphthongs similar to those developed before CE kt > S ı̯þ; these were also subject to affections if -i had followed the ꜧ. Note that the {older >>} later affection by which i, u > e, o when a vanishing -a (from CE ā) stood in the old final syllable affected i/u > e/o. Thus CE asy- > aech; osy- and usy(a) > oech; esy- and isy(a) > eich; isy- > {īch >>} ich; usy- > uich. The affections were aech > eich; oech > uich; eich > {ī̆ch >>} ich; uich > ȳch (PE23/139).\nIn this document Tolkien seems to (briefly?) switch the order of a-affection and i-affection (revising older >> later), but I think this was probably a transient idea since there is plentiful evidence elsewhere that a-affection was first (e.g. Feir, gail, gwein, main). None of Tolkien’s examples in CEA depend on this new ordering, so I’m ignoring it in my analysis. Furthermore, the vocalization of ꜧ to ı̯χ must have occurred after i-affection, otherwise the resulting i-diphthongs would have blocked the i-affection changes. As such, the order of the sounds changes seems to be:\n• Original sy > ꜧ.\n• a-affection or i-affection.\n• Vocalization of ꜧ to ı̯χ.\n• Further diphthong changes like oi > oe.\nTolkien’s statement that the change of ꜧ to ı̯χ occurred “when final vowels derived from CE long vowels and diphthongs had not yet disappeared” implies that this change would occur medially, was well as finally, though this is not absolutely certain since some of the changes described (such as i-affection of e to i) only occur in final syllables. Incorporating the sounds changes described elsewhere in this lexicon, the possible developments are:\n• No affections: (1) isyǝ, esyǝ, asyǝ, osyǝ, usyǝ > (2) iꜧ(ǝ), eꜧ(ǝ), aꜧ(ǝ), oꜧ(ǝ), uꜧ(ǝ) > (3) iχ, eı̯χ, aı̯χ, oı̯χ, uı̯χ > (4) ich, aich, aech, oech, uich\n• a-affections: (1) isya, esya, asya, osya, usya > (2) eꜧ(a), eꜧ(a), aꜧ(a), oꜧ(a), oꜧ(a) > (3) eı̯χ, eı̯χ, aı̯χ, oı̯χ, oı̯χ > (4) aich, aich, aech, oech, oech\n• i-affections: (1) isyi, esyi, asyi, osyi, usyi > (2) iꜧ(i), iꜧ(i), eꜧ(i), yꜧ(i), yꜧ(i) > (3) iχ, iχ, eı̯χ, yı̯χ, yı̯χ > (4) ich, ich, aich, uich, uich\nThe expected plural patterns are therefore ich, aich → ich; aech → aich; oech, uich → uich. These results differ from Tolkien’s description on two points.\nFirst, he represents the results of esy-, isya, asyi as eich rather than aich. Elsewhere normally ei > ai in final syllables, but there are some exceptions in monosyllables (e.g. Feir, gwein versus gail, main) which could represent some conceptual vacillations on Tolkien’s part.\nA second (and more difficult to explain) variation is ȳch as the i-affected (plural) form of uich < usy- versus uich as the i-affected (plural) form of oech < osy-. In both cases the i-affected forms should have developed to yꜧ(i) > yı̯χ > uich, and it is hard to explain the difference in plurals with uich → ȳch. My best guess is the ȳch-plurals of uich are some kind of analogical leveling, but with what isn’t clear. See the discussion of the diphthongs yı̯, yu̯ became ui for further details.\nAs for sw > ƕ, Tolkien said that it vocalized to u̯χ:\nIn the case of final chw, since the χ was not only a back spirant but also highly rounded, chw becoming final > u̯χ (wch), producing with the preceding vowels the diphthongs awch, owch (> awch), ewch, iwch (> ȳch), {uwch >>} uch (> {ūch >>} ŭch), with affections ewch, ewch, iwch (> ȳch), {ȳch >>} uich (PE23/139 and note #17).\nFollowing the normal phonetic rules of this lexicon, the possible developments in final syllables are:\n• No affections: (1) iswǝ, eswǝ, aswǝ, oswǝ, uswǝ > (2) iƕ(ǝ), eƕ(ǝ), aƕ(ǝ), oƕ(ǝ), uƕ(ǝ) > (3) iu̯χ, eu̯χ, au̯χ, ou̯χ, uu̯χ > (4) ȳch, euch, auch, auch, uch\n• a-affections: (1) iswa, eswa, aswa, oswa, uswa > (2) eƕ(a), eƕ(a), aƕ(a), oƕ(a), oƕ(a) > (3) eu̯χ, eu̯χ, au̯χ, ou̯χ, ou̯χ > (4) euch, euch, auch, auch, auch\n• i-affections: (1) iswi, eswi, aswi, oswi, uswi > (2) iƕ(i), iƕ(i), eƕ(i), yƕ(i), yƕ(i) > (3) iu̯χ, iu̯χ, eu̯χ, yu̯χ, yu̯χ > (4) ȳch, ȳch, euch, uich, uich\nSince these changes happen only finally, the process of ƕ > u̯χ aligns with u-intrusion and was therefore probably later than ꜧ to ı̯χ. Here the expected plural patterns align more closely with the ones given by Tolkien: ȳch, euch → ȳch; auch → euch; uch → uich. The simplest explanation of the last plural pattern is that both yı̯ and yu̯ > ui; it seems Tolkien also considered but rejected yu̯ > ȳ.\nConceptual Development: In Definitive Linguistic Notes (DLN) from 1959, Tolkien described a slightly different development:\nN.B. final -w (left after loss of vowels) in Sindarin was dropped after labials (-mw > mm anyway): after other consonants [it] became ŭ or was intruded like y but without alt[ering] of the preceding vowel. So matwā [>] madw̯ > maud or madu. teswā “[?chip]” > teχwā > teχw̯ > tewch. lisyā “sweet” > liχı̯ā > leχı̯ > leich > laich, pl. lîch (PE17/148).\nHere Tolkien seems to indicate sy, sw became χ followed by a full semi-vowel: [xj], [xw] rather than [xʲ], [xʷ]. These still produced diphthongs, but via the more ordinary process of i-intrusion and the more obscure process of u-intrusion, and were thus limited to final positions in both cases. Prior to 2025, this lexicon assumed this was the normal process both finally and medially. This seems to have been Tolkien’s thinking in 1959 where the change was explicitly compared to i-intrusion (PE17/148). This further supported by draft descriptions of the diphthongal developments of ꜧ in CEA, which was likewise (almost) identical to i-intrusion:\n... vocalic infections [sic], when the final vowel i (of various origins) had not yet disappeared, it [ꜧ] was still a front spirant which affected preceding vowels in the same ways: sc. a > ei; e > i; o > œi > ei; u > y in ways similar to the... (PE23/139 note #14).\nIt seems the new paradigm for the vocalization of ꜧ to ı̯χ instead resembling kt > ı̯þ was introduced in CEA itself, apparently in the middle of writing this paragraph.\nNeo-Sindarin: For purposes of Neo-Sindarin, I would stick with the system described in CEA, largely because that gives us a good description of the plural patterns for words originating from vocalized spirants.",
+  "notes": "In notes on the Common Eldarin Article (CEA) from 1969, Tolkien described vocalizations of ꜧ [xʲ] < sy and ƕ [xʷ] < sw. For the origins of these sounds, see the entry on how medial [sj], [sw] became [xʲ], [xʷ].\nTolkien described the later developments of sy > ꜧ as follows:\nInitially & medially χ (< hy < sy) became a back spirant with no trace of the lost y; but at the period of the {vocalic infections [sic], when the final vowel i (of various origins) had not yet disappeared, it was still a front spirant which affected preceding vowels in the same ways: sc. a > ei; e > i; o > œi > ei; u > y in ways similar to the... >>} vocalic affections (when final vowels derived from CE long vowels and diphthongs had not yet disappeared) it was still a front spirant and a glide ı̯ developed before it that formed diphthongs similar to those developed before CE kt > S ı̯þ; these were also subject to affections if -i had followed the ꜧ. Note that the {older >>} later affection by which i, u > e, o when a vanishing -a (from CE ā) stood in the old final syllable affected i/u > e/o. Thus CE asy- > aech; osy- and usy(a) > oech; esy- and isy(a) > eich; isy- > {īch >>} ich; usy- > uich. The affections were aech > eich; oech > uich; eich > {ī̆ch >>} ich; uich > ȳch (PE23/139).\nIn this document Tolkien seems to (briefly?) switch the order of a-affection and i-affection (revising older >> later), but I think this was probably a transient idea since there is plentiful evidence elsewhere that a-affection was first (e.g. Feir, gail, gwein, main). None of Tolkien’s examples in CEA depend on this new ordering, so I’m ignoring it in my analysis. Furthermore, the vocalization of ꜧ to ı̯χ must have occurred after i-affection, otherwise the resulting i-diphthongs would have blocked the i-affection changes. As such, the order of the sounds changes seems to be:\n• Original sy > ꜧ.\n• a-affection or i-affection.\n• Vocalization of ꜧ to ı̯χ.\n• Further diphthong changes like oi > oe.\nTolkien’s statement that the change of ꜧ to ı̯χ was “similar to those developed before CE kt > S ı̯þ” implies that this change would occur medially as well as finally, though this is not absolutely certain since some of the changes described (such as i-affection of e to i) only occur in final syllables. Incorporating the sounds changes described elsewhere in this lexicon, the possible developments are:\n• No affections: (1) isyǝ, esyǝ, asyǝ, osyǝ, usyǝ > (2) iꜧ(ǝ), eꜧ(ǝ), aꜧ(ǝ), oꜧ(ǝ), uꜧ(ǝ) > (3) iχ, eı̯χ, aı̯χ, oı̯χ, uı̯χ > (4) ich, aich, aech, oech, uich\n• a-affections: (1) isya, esya, asya, osya, usya > (2) eꜧ(a), eꜧ(a), aꜧ(a), oꜧ(a), oꜧ(a) > (3) eı̯χ, eı̯χ, aı̯χ, oı̯χ, oı̯χ > (4) aich, aich, aech, oech, oech\n• i-affections: (1) isyi, esyi, asyi, osyi, usyi > (2) iꜧ(i), iꜧ(i), eꜧ(i), yꜧ(i), yꜧ(i) > (3) iχ, iχ, eı̯χ, yı̯χ, yı̯χ > (4) ich, ich, aich, uich, uich\nThe expected plural patterns are therefore ich, aich → ich; aech → aich; oech, uich → uich. These results differ from Tolkien’s description on two points.\nFirst, he represents the results of esy-, isya, asyi as eich rather than aich. Elsewhere normally ei > ai in final syllables, but there are some exceptions in monosyllables (e.g. Feir, gwein versus gail, main) which could represent some conceptual vacillations on Tolkien’s part.\nA second (and more difficult to explain) variation is ȳch as the i-affected (plural) form of uich < usy- versus uich as the i-affected (plural) form of oech < osy-. In both cases the i-affected forms should have developed to yꜧ(i) > yı̯χ > uich, and it is hard to explain the difference in plurals with uich → ȳch. My best guess is the ȳch-plurals of uich are some kind of analogical leveling, but with what isn’t clear. See the discussion of the diphthongs yı̯, yu̯ became ui for further details.\nAs for sw > ƕ, Tolkien said that it vocalized to u̯χ:\nIn the case of final chw, since the χ was not only a back spirant but also highly rounded, chw becoming final > u̯χ (wch), producing with the preceding vowels the diphthongs awch, owch (> awch), ewch, iwch (> ȳch), {uwch >>} uch (> {ūch >>} ŭch), with affections ewch, ewch, iwch (> ȳch), {ȳch >>} uich (PE23/139 and note #17).\nFollowing the normal phonetic rules of this lexicon, the possible developments in final syllables are:\n• No affections: (1) iswǝ, eswǝ, aswǝ, oswǝ, uswǝ > (2) iƕ(ǝ), eƕ(ǝ), aƕ(ǝ), oƕ(ǝ), uƕ(ǝ) > (3) iu̯χ, eu̯χ, au̯χ, ou̯χ, uu̯χ > (4) ȳch, euch, auch, auch, uch\n• a-affections: (1) iswa, eswa, aswa, oswa, uswa > (2) eƕ(a), eƕ(a), aƕ(a), oƕ(a), oƕ(a) > (3) eu̯χ, eu̯χ, au̯χ, ou̯χ, ou̯χ > (4) euch, euch, auch, auch, auch\n• i-affections: (1) iswi, eswi, aswi, oswi, uswi > (2) iƕ(i), iƕ(i), eƕ(i), yƕ(i), yƕ(i) > (3) iu̯χ, iu̯χ, eu̯χ, yu̯χ, yu̯χ > (4) ȳch, ȳch, euch, uich, uich\nSince these changes happen only finally, the process of ƕ > u̯χ aligns with u-intrusion and was therefore probably later than ꜧ to ı̯χ. Here the expected plural patterns align more closely with the ones given by Tolkien: ȳch, euch → ȳch; auch → euch; uch → uich. The simplest explanation of the last plural pattern is that both yı̯ and yu̯ > ui; it seems Tolkien also considered but rejected yu̯ > ȳ.\nConceptual Development: In Definitive Linguistic Notes (DLN) from 1959, Tolkien described a slightly different development:\nN.B. final -w (left after loss of vowels) in Sindarin was dropped after labials (-mw > mm anyway): after other consonants [it] became ŭ or was intruded like y but without alt[ering] of the preceding vowel. So matwā [>] madw̯ > maud or madu. teswā “[?chip]” > teχwā > teχw̯ > tewch. lisyā “sweet” > liχı̯ā > leχı̯ > leich > laich, pl. lîch (PE17/148).\nHere Tolkien seems to indicate sy, sw became χ followed by a full semi-vowel: [xj], [xw] rather than [xʲ], [xʷ]. These still produced diphthongs, but via the more ordinary process of i-intrusion and the more obscure process of u-intrusion, and were thus limited to final positions in both cases. This is further supported by draft descriptions of the diphthongal developments of ꜧ in CEA, which was likewise (almost) identical to i-intrusion:\n... vocalic infections [sic], when the final vowel i (of various origins) had not yet disappeared, it [ꜧ] was still a front spirant which affected preceding vowels in the same ways: sc. a > ei; e > i; o > œi > ei; u > y in ways similar to the... (PE23/139 note #14).\nFurthermore, a [deleted] marginal note in CEA had “sy > ꜧ > χ, sw > ƕ > χw. Medially χ, χw remained, but initially > h, hw (wh)” (PE23/135 note #6). This seems to be (mostly) consistent with the Noldorin system Tolkien described in Comparative Tables of Elvish phonology from the 1930s or 1940s where Tolkien had sj, sw > ꜧ, ƕ > initially h, f but in mutated (= medial) developments > ch, chw (PE19/21).\nIt seems the new paradigm for the vocalization of ꜧ to ı̯χ medially as well as finally was introduced in CEA itself, apparently in the middle of writing a paragraph.\nNeo-Sindarin: For purposes of Neo-Sindarin, I would stick with the system described in CEA, largely because that gives us a good description of the plural patterns for words originating from vocalized spirants. The most ambiguous feature of the system in CEA was whether or not ꜧ > ı̯χ medially as well as finally, since Tolkien seems to be vacillating on that point and contradicting himself. For purposes of Neo-Sindarin, I would assume either medial development [ꜧ > χ or ı̯χ] is valid like Tolkien’s occasional use i-intrusion in the interior of words as well as finally.",
   "exceptions": []
  },
  {
@@ -7883,7 +7935,7 @@
    {
     "rule": "2996915415",
     "lang": "s",
-    "name": "medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]",
+    "name": "medial [mf], [nθ], [ŋx] became [mm], [nn], [ŋg]",
     "evidence": [
      "mannen",
      "dangen"
@@ -8831,7 +8883,7 @@
   "before": [],
   "after": [],
   "pairs": [],
-  "notes": "@@@ TBD §4.125, §4.138-9",
+  "notes": "XXX @@@ TBD §4.125, §4.138-9\nFinally, Salo’s theory of mixed mutation hinges on the restopping of voiced spirants like ð after nasals at morpheme boundaries, to explain e·dant rather than e·ðant. If this was a feature of Tolkien’s Sindarin, there may also be evidence of it in compounds, the same way that ifant and Arathorn provide further evidence of nasal-loss before voiceless spirants (see above). One possible example is Baranduin “Brown River” = baran + duin (LotR/1138; VT48/23). If this underwent the normal medial developments, we would expect to see Barannuin. However, this is not a perfect analog of Salo’s mixed mutation, because we would expect nasal loss to produce **Baraduin under such a system.\n-->",
   "exceptions": []
  },
  {
@@ -8863,7 +8915,7 @@
   "stage": 3,
   "name": "voiced spirants unvoiced before voiceless spirants",
   "url": "https://eldamo.org/content/words/word-132402625.html",
-  "order": 7800,
+  "order": 8000,
   "formula": {
    "from": "{vð}{hx}",
    "to": "{fθ}"
@@ -9187,7 +9239,7 @@
   "stage": 3,
   "name": "voiceless nasals were voiced",
   "url": "https://eldamo.org/content/words/word-725943271.html",
-  "order": 5000,
+  "order": 5100,
   "formula": {
    "from": "m̥|n̥",
    "to": "m|n"

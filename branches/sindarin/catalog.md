@@ -1,8 +1,8 @@
 # Фонетические правила: Sindarin / Noldorin
 
-Источник: Eldamo 0.8.13 © Paul Strack, CC BY 4.0. Файл создан `scripts/build.py`; не править вручную.
+Источник: Eldamo 0.8.14 © Paul Strack, CC BY 4.0. Файл создан `scripts/build.py`; не править вручную.
 
-Правил: 384 (с порядком Eldamo: 338); подформул: 1098; засвидетельствованных дериваций: 3175; формулы воспроизводят 94.4% шагов с известной формулой.
+Правил: 386 (с порядком Eldamo: 340); подформул: 1099; засвидетельствованных дериваций: 3175; формулы воспроизводят 94.4% шагов с известной формулой.
 
 Столбец «примеры» — число засвидетельствованных шагов дериваций с этой подформулой / сколько из них формула воспроизводит.
 
@@ -592,7 +592,7 @@
 | подформула | вид | примеры |
 |---|---|---|
 | `-Sī > -Sĭ` | contextual | 35 / 34 |
-| `-Sē > -Sĕ` | contextual | 86 / 80 |
+| `-Sē > -Sĕ` | contextual | 87 / 81 |
 | `-Sā > -Să` | contextual | 190 / 186 |
 | `-Sō > -Sŏ` | contextual | 37 / 36 |
 | `-Sū > -Sŭ` | contextual | 4 / 4 |
@@ -605,7 +605,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `Vzd > V̄d` | contextual | 5 / 5 |
+| `Vzd > V̄d` | contextual | 6 / 6 |
 
 ### [syllabic initial [s] became [es]](https://eldamo.org/content/words/word-2107885715.html)
 
@@ -915,7 +915,7 @@
 
 - порядок 00800
 - общая формула `-{ĭŭ}{C|CC}a > -{eo}{C|CC}a`
-- раньше, чем: short [u] often became [o]; voiced stops became spirants after vowels; [x], [ɸ] vocalized between a vowel and [θ]; medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]; short final vowels vanished; [h] vanished after vowels; [lð] became [ll]; [mb], [nd] became [mm], [nn]; [œ] became [e]; final [i] intruded into preceding syllable
+- раньше, чем: short [u] often became [o]; voiced stops became spirants after vowels; [x], [ɸ] vocalized between a vowel and [θ]; medial [mf], [nθ], [ŋx] became [mm], [nn], [ŋg]; short final vowels vanished; [h] vanished after vowels; [lð] became [ll]; [mb], [nd] became [mm], [nn]; [œ] became [e]; final [i] intruded into preceding syllable
 
 | подформула | вид | примеры |
 |---|---|---|
@@ -934,7 +934,7 @@
 | подформула | вид | примеры |
 |---|---|---|
 | `Vb > Vv` | contextual | 23 / 22 |
-| `Vd > Vð` | contextual | 60 / 57 |
+| `Vd > Vð` | contextual | 61 / 58 |
 | `Vg > Vɣ` | contextual | 30 / 30 |
 
 ### [[ɸ], [β] became [f], [v]](https://eldamo.org/content/words/word-890563133.html)
@@ -999,7 +999,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `ē > ī` | literal | 17 / 17 |
+| `ē > ī` | literal | 18 / 18 |
 | `ō > ū` | literal | 18 / 15 |
 
 ### [[ɣ] vocalized before [l], [r], [m], [n]](https://eldamo.org/content/words/word-539122737.html)
@@ -1122,7 +1122,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `-Sĕ > -Sø` | contextual | 213 / 204 |
+| `-Sĕ > -Sø` | contextual | 214 / 205 |
 | `-Să > -Sø` | contextual | 327 / 317 |
 | `-Sŏ > -Sø` | contextual | 82 / 82 |
 
@@ -1335,7 +1335,7 @@
 
 - порядок 04300
 - общая формула `{θð}Sθ > {θð}Ss`
-- раньше, чем: medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]
+- раньше, чем: medial [lθ] became (voiceless) [ll]
 
 | подформула | вид | примеры |
 |---|---|---|
@@ -1398,22 +1398,31 @@
 - порядок 04800
 - общая формула `-{mnŋ}{vðɣ}- > -{mnŋ}{bdg}-`
 
-### [medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]](https://eldamo.org/content/words/word-2996915415.html)
+### [medial [mf], [nθ], [ŋx] became [mm], [nn], [ŋg]](https://eldamo.org/content/words/word-2996915415.html)
 
 - порядок 04900
-- общая формула `-{mf|nθ|ŋx|lθ}- > -{mm|nn|ŋg|l̥l̥}-`
-- позже, чем: dissimilation of dental spirants; short [i], [u] became [e], [o] preceding final [a]
+- общая формула `-{mf|nθ|ŋx}- > -{mm|nn|ŋg}-`
+- позже, чем: short [i], [u] became [e], [o] preceding final [a]
 
 | подформула | вид | примеры |
 |---|---|---|
 | `-mf- > -mm-` | literal | — |
 | `-nθ- > -nn-` | literal | 6 / 6 |
 | `-ŋx- > -ŋg-` | literal | 2 / 2 |
+
+### [medial [lθ] became (voiceless) [ll]](https://eldamo.org/content/words/word-2468944973.html)
+
+- порядок 05000
+- общая формула `-{lθ}- > -{l̥l̥}-`
+- позже, чем: dissimilation of dental spirants
+
+| подформула | вид | примеры |
+|---|---|---|
 | `-lθ- > -ll-` | literal | 3 / 3 |
 
 ### [voiceless nasals were voiced](https://eldamo.org/content/words/word-725943271.html)
 
-- порядок 05000
+- порядок 05100
 - общая формула `m̥|n̥ > m|n`
 
 | подформула | вид | примеры |
@@ -1423,7 +1432,7 @@
 
 ### [long vowels shortened before clusters](https://eldamo.org/content/words/word-2083930569.html)
 
-- порядок 05100
+- порядок 05200
 - общая формула `V̄CC > V̆CC`
 - раньше, чем: final [w], [v] vanished after [u]
 - позже, чем: short vowels vanished before morpheme boundaries
@@ -1436,7 +1445,7 @@
 
 ### [[ī], [ū] often shortened in polysyllables](https://eldamo.org/content/words/word-302560565.html)
 
-- порядок 05200
+- порядок 05300
 - общая формула `ī|ū > ĭ|ŭ`
 
 | подформула | вид | примеры |
@@ -1446,7 +1455,7 @@
 
 ### [[awa] sometimes became [au]](https://eldamo.org/content/words/word-671129175.html)
 
-- порядок 05300
+- порядок 05400
 - раньше, чем: [au], [ae] became [o], [e] in polysyllables
 
 | подформула | вид | примеры |
@@ -1455,9 +1464,9 @@
 
 ### [[au], [ae] became [o], [e] in polysyllables](https://eldamo.org/content/words/word-567222053.html)
 
-- порядок 05400
+- порядок 05500
 - общая формула `ˌau|ˌae > o|e`
-- раньше, чем: middle consonants frequently vanished in clusters; [mb], [nd] became [mm], [nn]
+- раньше, чем: [ndr] become [nr] before another [d]; [mb], [nd] became [mm], [nn]
 - позже, чем: [awa] sometimes became [au]; [iu] and [ju] became [ȳ]; [ǭ] became [au]; nasals vanished before spirantal clusters; voiceless stops voiced after vowels
 
 | подформула | вид | примеры |
@@ -1467,7 +1476,7 @@
 
 ### [[lð] became [ll]](https://eldamo.org/content/words/word-226282629.html)
 
-- порядок 05500
+- порядок 05600
 - раньше, чем: [mb], [nd] became [mm], [nn]
 - позже, чем: short [i], [u] became [e], [o] preceding final [a]; short final vowels vanished; voiced stops became spirants after liquids
 
@@ -1477,15 +1486,35 @@
 
 ### [[nl] became [ll]](https://eldamo.org/content/words/word-2759811879.html)
 
-- порядок 05600
+- порядок 05700
 
 | подформула | вид | примеры |
 |---|---|---|
 | `nl > ll` | literal | — |
 
+### [[ndr] become [nr] before another [d]](https://eldamo.org/content/words/word-2726394293.html)
+
+- порядок 05800
+- раньше, чем: middle consonants frequently vanished in clusters
+- позже, чем: [au], [ae] became [o], [e] in polysyllables
+
+| подформула | вид | примеры |
+|---|---|---|
+| `ndrSd > nrSd` | contextual | 1 / 1 |
+
+### [middle consonants frequently vanished in clusters](https://eldamo.org/content/words/word-3868328117.html)
+
+- порядок 05900
+- раньше, чем: medial [s] became [θ] before [l], [r]
+- позже, чем: [ð] vanished before nasals at morpheme boundaries; [ndr] become [nr] before another [d]; [nr] became [ðr]; nasals vanished before spirantal clusters; voiced stops became spirants after liquids
+
+| подформула | вид | примеры |
+|---|---|---|
+| `CCC > CC` | contextual | 18 / 16 |
+
 ### [[mb], [nd] became [mm], [nn]](https://eldamo.org/content/words/word-868023175.html)
 
-- порядок 05700
+- порядок 06000
 - общая формула `mb|nd > mm|nn`
 - раньше, чем: [n] assimilated to following labial; [mm] shortened; [œ] became [e]; final [ll], [nn], [ss] shortened in polysyllables
 - позже, чем: [au], [ae] became [o], [e] in polysyllables; [lð] became [ll]; [ǭ] became [au]; [ɸ], [β] became [f], [v]; initial [s] vanished before spirants; initial [w] became [gw]; initial [x-] became [h-]; initial nasals vanished before stops; short [a], [o], [u] became [e], [œ], [y] preceding [i]; short [i], [u] became [e], [o] preceding final [a]; short final vowels vanished; voiced stops became spirants after vowels
@@ -1495,19 +1524,9 @@
 | `mb > mm` | literal | 28 / 28 |
 | `nd > nn` | literal | 63 / 63 |
 
-### [middle consonants frequently vanished in clusters](https://eldamo.org/content/words/word-3868328117.html)
-
-- порядок 05800
-- раньше, чем: medial [s] became [θ] before [l], [r]
-- позже, чем: [au], [ae] became [o], [e] in polysyllables; [ð] vanished before nasals at morpheme boundaries; [nr] became [ðr]; nasals vanished before spirantal clusters; voiced stops became spirants after liquids
-
-| подформула | вид | примеры |
-|---|---|---|
-| `CCC > CC` | contextual | 19 / 17 |
-
 ### [medial [s] became [θ] before [l], [r]](https://eldamo.org/content/words/word-3736793827.html)
 
-- порядок 05900
+- порядок 06100
 - общая формула `Vs{lr} > Vθ{lr}`
 - позже, чем: middle consonants frequently vanished in clusters; nasals vanished before spirantal clusters
 
@@ -1518,7 +1537,7 @@
 
 ### [[wo] became [o]](https://eldamo.org/content/words/word-586391091.html)
 
-- порядок 06000
+- порядок 06200
 - позже, чем: initial [w] became [gw]
 
 | подформула | вид | примеры |
@@ -1527,7 +1546,7 @@
 
 ### [[n] assimilated to following labial](https://eldamo.org/content/words/word-1126284559.html)
 
-- порядок 06100
+- порядок 06300
 - общая формула `n+{mb} > m+{mb}`
 - раньше, чем: non-initial [m] usually became [v]; [mm] shortened
 - позже, чем: [mb], [nd] became [mm], [nn]; short final vowels vanished
@@ -1539,7 +1558,7 @@
 
 ### [[œ] became [e]](https://eldamo.org/content/words/word-1838610927.html)
 
-- порядок 06200
+- порядок 06400
 - раньше, чем: final [ll], [nn], [ss] shortened in polysyllables
 - позже, чем: [mb], [nd] became [mm], [nn]; [ɸ], [β] became [f], [v]; final [i] intruded into preceding syllable; initial nasals vanished before stops; short [a], [o], [u] became [e], [œ], [y] preceding [i]; short [i], [u] became [e], [o] preceding final [a]; short final vowels vanished
 
@@ -1549,7 +1568,7 @@
 
 ### [final [ll], [nn], [ss] shortened in polysyllables](https://eldamo.org/content/words/word-1742178057.html)
 
-- порядок 06300
+- порядок 06500
 - общая формула `-SS{ll|nn|ss} > -SS{l|n|s}`
 - раньше, чем: [mm] shortened
 - позже, чем: [mb], [nd] became [mm], [nn]; [œ] became [e]; short final vowels vanished
@@ -1562,7 +1581,7 @@
 
 ### [final and initial [ŋg] became [ŋ]](https://eldamo.org/content/words/word-311523279.html)
 
-- порядок 06400
+- порядок 06600
 - общая формула `ŋg-|-ŋg > ŋ-|-ŋ`
 
 | подформула | вид | примеры |
@@ -1572,7 +1591,7 @@
 
 ### [non-initial [m] usually became [v]](https://eldamo.org/content/words/word-1951379117.html)
 
-- порядок 06500
+- порядок 06700
 - общая формула `Vm|{lr}m|m{mbp} > Vv|{lr}v|m{mbp}`
 - раньше, чем: [ðv] became [ðw]; final [l], [r] usually became syllabic; final [vn] sometimes became [von]; final [v] became [w] after [ae], [oe], and sometimes [i]; [ou] became [au]; final [w], [v] vanished after [u]; [mm] shortened
 - позже, чем: [n] assimilated to following labial; [ǭ] became [au]; final [ɣ] became [a] after a consonant; initial [x-] became [h-]
@@ -1589,7 +1608,7 @@
 
 ### [[ðv] became [ðw]](https://eldamo.org/content/words/word-2192660503.html)
 
-- порядок 06600
+- порядок 06800
 - позже, чем: initial [x-] became [h-]; non-initial [m] usually became [v]
 
 | подформула | вид | примеры |
@@ -1598,7 +1617,7 @@
 
 ### [[mm] shortened](https://eldamo.org/content/words/word-3689144303.html)
 
-- порядок 06700
+- порядок 06900
 - раньше, чем: final [l], [r] usually became syllabic
 - позже, чем: [mb], [nd] became [mm], [nn]; [n] assimilated to following labial; final [ll], [nn], [ss] shortened in polysyllables; non-initial [m] usually became [v]
 
@@ -1608,7 +1627,7 @@
 
 ### [final [v] became [w] after [ae], [oe], and sometimes [i]](https://eldamo.org/content/words/word-3909760699.html)
 
-- порядок 06800
+- порядок 07000
 - общая формула `-{ae|oe}v > -{ae|oe}w`
 - позже, чем: [ai], [oi] became [ae], [oe]; non-initial [m] usually became [v]
 
@@ -1619,7 +1638,7 @@
 
 ### [final [w], [v] vanished after [u]](https://eldamo.org/content/words/word-70600889.html)
 
-- порядок 06900
+- порядок 07100
 - общая формула `-u{vw} > -u`
 - раньше, чем: [ou] became [au]
 - позже, чем: [ǭ] became [au]; long vowels shortened before clusters; non-initial [m] usually became [v]; short final vowels vanished
@@ -1632,7 +1651,7 @@
 
 ### [[ou] became [au]](https://eldamo.org/content/words/word-2476983755.html)
 
-- порядок 07000
+- порядок 07200
 - позже, чем: final [w], [v] vanished after [u]; non-initial [m] usually became [v]
 
 | подформула | вид | примеры |
@@ -1641,7 +1660,7 @@
 
 ### [long voiceless spirants shortened](https://eldamo.org/content/words/word-1206014597.html)
 
-- порядок 07100
+- порядок 07300
 - общая формула `θθ|xx > θ|x`
 
 | подформула | вид | примеры |
@@ -1651,7 +1670,7 @@
 
 ### [final [l], [r] usually became syllabic](https://eldamo.org/content/words/word-1942165347.html)
 
-- порядок 07200
+- порядок 07400
 - общая формула `-C{lr} > -Co{lr}`
 - позже, чем: [mm] shortened; initial nasals vanished before stops; nasals vanished before spirantal clusters; non-initial [m] usually became [v]; short final vowels vanished; voiced stops became spirants after vowels; voiceless stops voiced after vowels
 
@@ -1662,7 +1681,7 @@
 
 ### [final [vn] sometimes became [von]](https://eldamo.org/content/words/word-2569469231.html)
 
-- порядок 07300
+- порядок 07500
 - позже, чем: non-initial [m] usually became [v]; short final vowels vanished
 
 | подформула | вид | примеры |
@@ -1671,7 +1690,7 @@
 
 ### [final [w] usually became [u]](https://eldamo.org/content/words/word-798091205.html)
 
-- порядок 07400
+- порядок 07600
 - общая формула `-Cw|-aw > -Cu|-au`
 - позже, чем: short final vowels vanished; voiceless stops voiced after vowels
 
@@ -1682,7 +1701,7 @@
 
 ### [final [rr] became [r]](https://eldamo.org/content/words/word-1254294665.html)
 
-- порядок 07500
+- порядок 07700
 
 | подформула | вид | примеры |
 |---|---|---|
@@ -1690,7 +1709,7 @@
 
 ### [[sk], [sp] usually became [sg], [sb]](https://eldamo.org/content/words/word-1759587217.html)
 
-- порядок 07600
+- порядок 07800
 - общая формула `s{pk} > s{bg}`
 
 | подформула | вид | примеры |
@@ -1700,7 +1719,7 @@
 
 ### [medial [x] became [h] in Gondorian pronunciation](https://eldamo.org/content/words/word-4188321265.html)
 
-- порядок 07700
+- порядок 07900
 - общая формула `-x- > -h-`
 
 | подформула | вид | примеры |
@@ -1709,7 +1728,7 @@
 
 ### [voiced spirants unvoiced before voiceless spirants](https://eldamo.org/content/words/word-132402625.html)
 
-- порядок 07800
+- порядок 08000
 - общая формула `{vð}{hx} > {fθ}`
 
 | подформула | вид | примеры |
@@ -2298,7 +2317,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `ṃ- > am-` | literal | — |
+| `ṃ- > am-` | literal | 1 / 1 |
 | `ṇ- > an-` | literal | 1 / 1 |
 | `ŋ̣- > aŋ-` | literal | 3 / 3 |
 
@@ -2388,7 +2407,7 @@
 | подформула | вид | примеры |
 |---|---|---|
 | `-Sī > -Sĭ` | contextual | 16 / 16 |
-| `-Sē > -Sĕ` | contextual | 76 / 76 |
+| `-Sē > -Sĕ` | contextual | 75 / 75 |
 | `-Sā > -Să` | contextual | 129 / 124 |
 | `-Sō > -Sŏ` | contextual | 29 / 28 |
 | `-Sū > -Sŭ` | contextual | 7 / 6 |
@@ -2404,7 +2423,7 @@
 | подформула | вид | примеры |
 |---|---|---|
 | `zb > ub` | literal | — |
-| `zd > id` | literal | 4 / 4 |
+| `zd > id` | literal | 3 / 3 |
 | `zg > ig` | literal | 1 / 1 |
 
 ### [final [e] became [a] after single [s] and [st]](https://eldamo.org/content/words/word-3342233157.html)
@@ -2499,7 +2518,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `ei > ī` | literal | 9 / 9 |
+| `ei > ī` | literal | 8 / 8 |
 | `ou > ou` | identity | 3 / 0 |
 
 ### [[oi], [ǭi] became [ui]](https://eldamo.org/content/words/word-2826795683.html)
@@ -2549,7 +2568,7 @@
 | подформула | вид | примеры |
 |---|---|---|
 | `pʰ > ɸ` | literal | 50 / 49 |
-| `tʰ > θ` | literal | 106 / 104 |
+| `tʰ > θ` | literal | 107 / 105 |
 | `kʰ > x` | literal | 92 / 91 |
 | `ppʰ > ɸɸ` | literal | 2 / 2 |
 | `ttʰ > θθ` | literal | 31 / 31 |
@@ -2781,7 +2800,7 @@
 | подформула | вид | примеры |
 |---|---|---|
 | `Vb > Vv` | contextual | 22 / 20 |
-| `Vd > Vð` | contextual | 43 / 43 |
+| `Vd > Vð` | contextual | 42 / 42 |
 | `Vg > Vɣ` | contextual | 30 / 27 |
 
 ### [[ɣ], [ŋ] vocalized before [l], [r], [m], [n]](https://eldamo.org/content/words/word-363878661.html)
@@ -2962,8 +2981,8 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `-Sĕ > -Sø` | contextual | 270 / 264 |
-| `-Să > -Sø` | contextual | 402 / 388 |
+| `-Sĕ > -Sø` | contextual | 269 / 263 |
+| `-Să > -Sø` | contextual | 401 / 387 |
 | `-Sŏ > -Sø` | contextual | 108 / 105 |
 
 ### [final [i] intruded into preceding syllable](https://eldamo.org/content/words/word-3166734935.html)
@@ -3224,7 +3243,7 @@
 
 - порядок 04200
 - общая формула `-{mf|nθ|ŋx}- > -{mm|nn|ŋg}-`
-- вариант правила [medial [mf], [nθ], [ŋx], [lθ] became [mm], [nn], [ŋg], [ll]](https://eldamo.org/content/words/word-2996915415.html)
+- вариант правила [medial [mf], [nθ], [ŋx] became [mm], [nn], [ŋg]](https://eldamo.org/content/words/word-2996915415.html)
 
 | подформула | вид | примеры |
 |---|---|---|
@@ -3360,7 +3379,7 @@
 | `lm > lv` | literal | 13 / 13 |
 | `rm > rv` | literal | 8 / 8 |
 | `mm > mm` | identity | 5 / 0 |
-| `mb > mb` | identity | 36 / 0 |
+| `mb > mb` | identity | 37 / 0 |
 | `mp > mp` | identity | 5 / 0 |
 
 ### [final [v] became [w] after [ae], [oe], and sometimes [i]](https://eldamo.org/content/words/word-1696736419.html)
@@ -3401,7 +3420,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `mb > mm` | literal | 37 / 37 |
+| `mb > mm` | literal | 38 / 38 |
 | `nd > nn` | literal | 79 / 79 |
 
 ### [[œ] became [e]](https://eldamo.org/content/words/word-1006118073.html)
@@ -3449,7 +3468,7 @@
 
 | подформула | вид | примеры |
 |---|---|---|
-| `mm > m` | literal | 33 / 33 |
+| `mm > m` | literal | 34 / 34 |
 
 ### [long voiceless spirants shortened](https://eldamo.org/content/words/word-2631001607.html)
 
@@ -4580,7 +4599,7 @@
 - средн. `ā → ǭ → ou` (ON., N.) — 37 дерив.
 - средн. `ā → ǭ → ou → au` (ON., N., N.) — 37 дерив.
 - средн. `pʰ → ɸ → f` (ON., N.) — 33 дерив.
-- средн. `mb → mm → m` (N., N.) — 30 дерив.
+- средн. `mb → mm → m` (N., N.) — 31 дерив.
 - средн. `tt → ttʰ → θθ` (ON., ON.) — 26 дерив.
 - средн. `ttʰ → θθ → θ` (ON., N.) — 26 дерив.
 - средн. `kt → ktʰ → xθ` (ON., ON.) — 23 дерив.

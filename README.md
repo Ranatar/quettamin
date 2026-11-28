@@ -34,7 +34,7 @@ Eldamo (lindë → ✶lindē, glindē; ᴹQ. → Q. по связям Eldamo и�
 ## Источник
 
 Единственный вход — модель данных Eldamo `eldamo-data.xml`, сжатая в
-`source/eldamo-data-0.8.13.xml.xz` (4 МБ). Контрольные суммы XML и исходного релизного архива — в
+`source/eldamo-data-0.8.14.xml.xz` (4 МБ). Контрольные суммы XML и откуда он взят (тег v0.8.14 репозитория pfstrack/eldamo) — в
 `source/SOURCE.json`; сборка сверяет их и читает XML строго как UTF-8. Остальной сайт Eldamo не нужен и
 не распространяется.
 

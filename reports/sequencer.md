@@ -1,6 +1,6 @@
 # Проверка секвенсора
 
-Источник: Eldamo 0.8.13. Файл создаётся `scripts/build.py`; не править вручную.
+Источник: Eldamo 0.8.14. Файл создаётся `scripts/build.py`; не править вручную.
 
 Секвенсор (`shared/sequencer.py`) прогоняет начальную форму деривации через все правила ветви в хронологическом порядке — так, как будет порождаться форма нового слова, — и сравнивает результат с конечной формой деривации Eldamo. В отличие от `audit.md`, где каждый шаг проверяется отдельно, здесь правила не подсказываются: секвенсор сам решает, какие из них применимы. Прогон останавливается на правиле последнего засвидетельствованного шага (деривация может кончаться промежуточной формой).
 
@@ -11,9 +11,9 @@
 | эпоха | дериваций | основное | любое |
 |---|---|---|---|
 | поздняя | 1212 | 920 (75.9%) | 1006 (83.0%) |
-| средняя | 907 | 725 (79.9%) | 781 (86.1%) |
+| средняя | 908 | 726 (80.0%) | 782 (86.1%) |
 | ранняя | 1594 | 1063 (66.7%) | 1074 (67.4%) |
-| всего | 3713 | 2708 (72.9%) | 2861 (77.1%) |
+| всего | 3714 | 2709 (72.9%) | 2862 (77.1%) |
 
 ### Где основное чтение впервые расходится с деривацией
 
@@ -102,10 +102,10 @@
 
 | эпоха | дериваций | основное | любое |
 |---|---|---|---|
-| поздняя | 1027 | 734 (71.5%) | 814 (79.3%) |
-| средняя | 1356 | 923 (68.1%) | 1006 (74.2%) |
+| поздняя | 1028 | 736 (71.6%) | 816 (79.4%) |
+| средняя | 1355 | 922 (68.0%) | 1005 (74.2%) |
 | ранняя | 377 | 227 (60.2%) | 233 (61.8%) |
-| всего | 2760 | 1884 (68.3%) | 2053 (74.4%) |
+| всего | 2760 | 1885 (68.3%) | 2054 (74.4%) |
 
 ### Где основное чтение впервые расходится с деривацией
 
@@ -113,7 +113,7 @@
 
 | правило | язык | дериваций |
 |---|---|---|
-| [long final vowels were shortened](https://eldamo.org/content/words/word-1410098833.html) | on | 69 |
+| [long final vowels were shortened](https://eldamo.org/content/words/word-1410098833.html) | on | 68 |
 | [[ai] became [oe] or [ae]](https://eldamo.org/content/words/word-3173115217.html) | n | 41 |
 | [short final [e], [a], [o] vanished](https://eldamo.org/content/words/word-2794740763.html) | p | 31 |
 | [short final vowels vanished](https://eldamo.org/content/words/word-1490765151.html) | n | 27 |
@@ -148,8 +148,8 @@
 |---|---|
 | случаев (сложение × деривация) | 67 |
 | соединение праформ совпало с начальной формой деривации | 10 (15%) |
-| основное чтение = засвидетельствованная форма | 14 (21%) |
-| форма среди вариантов | 22 (33%) |
+| основное чтение = засвидетельствованная форма | 15 (22%) |
+| форма среди вариантов | 23 (34%) |
 
 ### Сложения на последней стадии
 
@@ -157,7 +157,7 @@
 
 | показатель | случаев |
 |---|---|
-| сложений | 415 |
+| сложений | 416 |
 | первый вариант = засвидетельствованная форма | 146 (35%) |
 | форма среди первых 8 вариантов | 236 (57%) |
 
@@ -182,7 +182,7 @@
 | первая из них = праформа Eldamo | 4 (6%) |
 | праформа Eldamo среди найденных (до 8) | 12 (19%) |
 
-Расходящиеся деривации (876) — `reports/sequencer.json`.
+Расходящиеся деривации (875) — `reports/sequencer.json`.
 
 ## Шаги без правила в деривациях Eldamo
 
@@ -191,19 +191,19 @@
 | язык | шагов | правило | законы | нет |
 |---|---|---|---|---|
 | AQ. Ancient Quenya | 14 | 0 | 0 | 14 |
-| AT. Ancient Telerin | 3 | 0 | 0 | 3 |
-| ᴱ✶ Early Primitive Elvish | 2 | 0 | 0 | 2 |
+| AT. Ancient Telerin | 4 | 0 | 0 | 4 |
+| ᴱ✶ Early Primitive Elvish | 1 | 0 | 0 | 1 |
 | ᴱQ. Early Quenya | 27 | 2 | 0 | 25 |
 | G. Gnomish | 11 | 2 | 0 | 9 |
 | ᴹAQ. Middle Ancient Quenya | 5 | 0 | 0 | 5 |
-| ᴹ✶ Middle Primitive Elvish | 7 | 0 | 0 | 7 |
-| ᴹQ. Middle Quenya | 15 | 0 | 0 | 15 |
+| ᴹ✶ Middle Primitive Elvish | 8 | 0 | 0 | 8 |
+| ᴹQ. Middle Quenya | 14 | 0 | 0 | 14 |
 | N. Noldorin | 36 | 4 | 0 | 32 |
-| ON. Old Noldorin | 10 | 0 | 0 | 10 |
+| ON. Old Noldorin | 9 | 0 | 0 | 9 |
 | OS. Old Sindarin | 5 | 0 | 0 | 5 |
 | ✶ Primitive Elvish | 22 | 0 | 2 | 20 |
 | Q. Quenya | 38 | 3 | 1 | 34 |
-| S. Sindarin | 27 | 4 | 0 | 23 |
+| S. Sindarin | 28 | 4 | 0 | 24 |
 | всего | 222 | 15 | 3 | 204 |
 
 | слово | язык | шаг Eldamo | по законам |
@@ -254,7 +254,6 @@
 | [Morikotto](https://eldamo.org/content/words/word-1476108801.html) | Q. Quenya | morŋoθo > morŋoθ | morgoso |
 | [narte](https://eldamo.org/content/words/word-2949784161.html) | ᴱQ. Early Quenya | narti > narte | nartsi |
 | [nauro](https://eldamo.org/content/words/word-1339115679.html) | AQ. Ancient Quenya | ŋwaurō > ŋaurō | wauro |
-| [nése](https://eldamo.org/content/words/word-2971183729.html) | ᴹQ. Middle Quenya | nettʰe > nesse | nettʰe |
 | [Nessa](https://eldamo.org/content/words/word-7408399.html) | ᴹQ. Middle Quenya | nettʰa > nessa | nettʰa |
 | [nier](https://eldamo.org/content/words/word-1563607161.html) | ᴱQ. Early Quenya | neōn > nion | neon |
 | [nier](https://eldamo.org/content/words/word-1563607161.html) | ᴱQ. Early Quenya | negexer > nier | nēxer |
@@ -321,10 +320,11 @@
 | [Máhanaxar](https://eldamo.org/content/words/word-3134454299.html) | ✶ Primitive Elvish | māxananaskad > māxanaskad | māxananaskad |
 | [Oromë](https://eldamo.org/content/words/word-1616152177.html) | ✶ Primitive Elvish | arǭmēz > arǭmē | arǭmēz |
 | [Oromë](https://eldamo.org/content/words/word-1616152177.html) | ✶ Primitive Elvish | arǭmēz > arǭmē | arǭmēz |
-| [qapta-²](https://eldamo.org/content/words/word-62970959.html) | ᴱ✶ Early Primitive Elvish | kʷapja- > kʷapta- | kʷapja- |
 | [telluma](https://eldamo.org/content/words/word-984079151.html) | ✶ Primitive Elvish | delgūmā > telgūmā | delgūmā |
+| [téma](https://eldamo.org/content/words/word-3450097969.html) | ᴹ✶ Middle Primitive Elvish | teŋma > teɣma | teŋma |
 | [Tulkas](https://eldamo.org/content/words/word-2183349377.html) | ✶ Primitive Elvish | tulukʰastāz > tulukʰasta | tulukʰastāz |
 | [-a](https://eldamo.org/content/words/word-1377240439.html) | S. Sindarin | -ō > -a | -ū |
+| [-a](https://eldamo.org/content/words/word-1377240439.html) | S. Sindarin | -iōm > -ion | -iŭ |
 | [a¹](https://eldamo.org/content/words/word-2814200763.html) | S. Sindarin | að > a | āð |
 | [al-](https://eldamo.org/content/words/word-2152060361.html) | N. Noldorin | la- > al- | l̥a- |
 | [anna-](https://eldamo.org/content/words/word-1272131327.html) | S. Sindarin | ǭne > ōne | aun |
@@ -407,8 +407,8 @@
 | [Araume](https://eldamo.org/content/words/word-294533031.html) | N. Noldorin | oraume > araume | orov |
 | [Araume](https://eldamo.org/content/words/word-294533031.html) | N. Noldorin | oraume > araume | orov |
 | [Barathi(l)](https://eldamo.org/content/words/word-2863783273.html) | N. Noldorin | barathi > barathil | baredh |
-| [inpanta](https://eldamo.org/content/words/word-1943416903.html) | ON. Old Noldorin | jenpanta > jinpanta | jenɸanθa |
 | [lepni(a)](https://eldamo.org/content/words/word-995828525.html) | S. Sindarin | lepein > lepnia | lebai |
 | [nī](https://eldamo.org/content/words/word-2457262775.html) | ON. Old Noldorin | nī > dī | nī |
 | [-wega](https://eldamo.org/content/words/word-793654921.html) | ON. Old Noldorin | wego > wega | wego |
 | [phile](https://eldamo.org/content/words/word-3969678323.html) | AT. Ancient Telerin | pʰili > pʰile | pʰili |
+| [uso](https://eldamo.org/content/words/word-1377235015.html) | AT. Ancient Telerin | usu > uso | usu |

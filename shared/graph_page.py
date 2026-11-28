@@ -12,6 +12,7 @@ ISC licence), so the page works without a network, as the rest of Quettamin does
 from __future__ import annotations
 
 import json
+import re
 
 from . import root_index
 from .languages import BRANCHES, languages
@@ -66,7 +67,14 @@ def word_warnings(e: dict) -> list:
     return out
 
 
+# notes that explain a name or a meaning (neo_roots.py: EXPLAINS), for the unexpected etymologies of the graph
+EXPLAINS = re.compile(r'\bso[ -]named\b|\bso[ -]called\W{0,3}(?:probably |perhaps |presumably )?because\b'
+                      r'|\bnamed (?:for|because)\b|\bcalled (?:so )?because\b', re.I)
+
+
 def build(branches: dict) -> dict:
+    from .lexicon import words
+    W = words()
     lexicons = {b: d['lexicon'] for b, d in branches.items()}
     roots = root_index.build(lexicons)
     nodes, edges = {}, {}
@@ -104,6 +112,12 @@ def build(branches: dict) -> dict:
             w = word_warnings(e)
             if w:
                 n['wn'] = [WARN.index(x) for x in w]
+            xw = W.by_id.get(e['id'])
+            if xw is not None:
+                if xw.get('cat'):
+                    n['c'] = xw.get('cat')[:2]     # Eldamo's semantic group (Buck's: PW, BP, EM...)
+                if EXPLAINS.search(xw.findtext('notes') or ''):
+                    n['ex'] = 1                    # its notes explain why it is so called
             nodes[e['id']] = n
     for rid, r in roots.items():
         n = {'f': r['f'], 'l': r['l'], 'k': 'root'}

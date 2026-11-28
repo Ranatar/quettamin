@@ -1,6 +1,6 @@
 # Аудит сборки
 
-Источник: Eldamo 0.8.13 (`eldamo-data.xml`, sha256 `4e561d4dfc15919d…`). Файл создаётся `scripts/build.py`; не править вручную.
+Источник: Eldamo 0.8.14 (`eldamo-data.xml`, sha256 `5f35fdd3a51a7a0f…`). Файл создаётся `scripts/build.py`; не править вручную.
 
 Каждый засвидетельствованный шаг деривации Eldamo (`<rule-example>`) проигрывается интерпретатором `shared/interpreter.py`: формула шага применяется к предыдущей форме и результат сравнивается со следующей. Расхождение не обязательно ошибка интерпретатора: в данных Eldamo встречаются шаги, где в одной записи совмещено несколько изменений, повторы формы без изменения и позиционные правила внутри сложных слов.
 
@@ -13,8 +13,8 @@
 | исключено как удалённые Толкином | 2 |
 | подформул `<rule>` | 1186 (contextual: 241, identity: 12, literal: 925, loss: 8) |
 | подформул с засвидетельствованными примерами | 723 |
-| дериваций (из них отвергнутых Толкином) | 4183 (226) |
-| шагов дериваций в языках ветви | 7532 |
+| дериваций (из них отвергнутых Толкином) | 4183 (225) |
+| шагов дериваций в языках ветви | 7537 |
 | доля воспроизведённых среди шагов с известной формулой | 94.0% |
 | рёбер графа (условных; с примерами) | 931 (226; 550) |
 | контекстных подформул вне графа | 253 |
@@ -29,9 +29,9 @@
 | исключение правила: звук сохраняется (`identity`) | 28 |
 | формула применима, но даёт другую форму (`mismatch`) | 110 |
 | формула не находит, к чему примениться (`no_match`) | 284 |
-| формула воспроизводит шаг (`reproduced`) | 6903 |
+| формула воспроизводит шаг (`reproduced`) | 6909 |
 | воспроизводит при применении в одной позиции (`reproduced_partial`) | 24 |
-| правило в Eldamo не указано («?») (`unknown_rule`) | 115 |
+| правило в Eldamo не указано («?») (`unknown_rule`) | 114 |
 | формулы шага нет среди правил (`unmatched_formula`) | 8 |
 | нотация вне документированной (`unsupported`) | 49 |
 
@@ -79,16 +79,16 @@
 
 | показатель | значение |
 |---|---|
-| правил (страниц `phonetic-rule`) | 384 |
-| из них с порядком Eldamo (`order`) | 338 |
+| правил (страниц `phonetic-rule`) | 386 |
+| из них с порядком Eldamo (`order`) | 340 |
 | исключено как удалённые Толкином | 4 |
-| подформул `<rule>` | 1098 (contextual: 321, identity: 20, literal: 747, loss: 10) |
-| подформул с засвидетельствованными примерами | 853 |
-| дериваций (из них отвергнутых Толкином) | 3382 (207) |
-| шагов дериваций в языках ветви | 9407 |
+| подформул `<rule>` | 1099 (contextual: 322, identity: 20, literal: 747, loss: 10) |
+| подформул с засвидетельствованными примерами | 855 |
+| дериваций (из них отвергнутых Толкином) | 3381 (206) |
+| шагов дериваций в языках ветви | 9411 |
 | доля воспроизведённых среди шагов с известной формулой | 94.4% |
-| рёбер графа (условных; с примерами) | 749 (148; 559) |
-| контекстных подформул вне графа | 349 |
+| рёбер графа (условных; с примерами) | 749 (148; 560) |
+| контекстных подформул вне графа | 350 |
 | цепочек | 368 (A: 132, B: 98, C: 1, D: 137) |
 | путей, отброшенных как противоречащие хронологии Eldamo | 127 |
 
@@ -97,10 +97,10 @@
 | результат | шагов |
 |---|---|
 | правило удалено Толкином (`deleted_rule`) | 11 |
-| исключение правила: звук сохраняется (`identity`) | 121 |
+| исключение правила: звук сохраняется (`identity`) | 122 |
 | формула применима, но даёт другую форму (`mismatch`) | 151 |
 | формула не находит, к чему примениться (`no_match`) | 262 |
-| формула воспроизводит шаг (`reproduced`) | 8597 |
+| формула воспроизводит шаг (`reproduced`) | 8600 |
 | воспроизводит при применении в одной позиции (`reproduced_partial`) | 24 |
 | правило в Eldamo не указано («?») (`unknown_rule`) | 110 |
 | формулы шага нет среди правил (`unmatched_formula`) | 32 |
@@ -150,7 +150,7 @@
 
 ## Частичные когнаты
 
-Связей `<cognate>` Eldamo между ветвями, где у обоих слов известны собственные корни, — 3273; из них 390 связывают слова, совпадающие лишь частью состава (другое число частей или часть с другим корнем; варианты и расширения корня — один корень). При реконструкции такая связь идёт после законов («⇋ частичный когнат») и не служит когнатом составляющей. Список — и в `reports/audit.json`.
+Связей `<cognate>` Eldamo между ветвями, где у обоих слов известны собственные корни, — 3284; из них 394 связывают слова, совпадающие лишь частью состава (другое число частей или часть с другим корнем; варианты и расширения корня — один корень). При реконструкции такая связь идёт после законов («⇋ частичный когнат») и не служит когнатом составляющей. Список — и в `reports/audit.json`.
 
 | Quenya / Qenya | корни | Sindarin / Noldorin | корни |
 |---|---|---|---|
@@ -181,6 +181,7 @@
 | q. [ando](https://eldamo.org/content/words/word-3071385603.html) | NA/ANA | ns. [and](https://eldamo.org/content/words/word-1779573821.html) | AD |
 | eq. [Angamandi](https://eldamo.org/content/words/word-2518754235.html) | M(B)ṆÐṆ | n. [Angband](https://eldamo.org/content/words/word-251244905.html) | ANGA + (M)BAD |
 | nq. [angwenda](https://eldamo.org/content/words/word-745700083.html) | WED | n. [angwedh](https://eldamo.org/content/words/word-204930385.html) | ANGA + WED |
+| nq. [anyára](https://eldamo.org/content/words/word-138504495.html) | AMA/NA/ANA/ANAD + YA | s. [einior](https://eldamo.org/content/words/word-4213449137.html) | YA |
 | q. [aquet-](https://eldamo.org/content/words/word-418923719.html) | AT | s. [aphed-](https://eldamo.org/content/words/word-1429737613.html) | AT + KWET |
 | mq. [Ar Ulmon](https://eldamo.org/content/words/word-3098226659.html) | AR¹ + ULU | n. [Ar Uiar](https://eldamo.org/content/words/word-200969175.html) | AR¹ + WAY |
 | q. [Aracorno](https://eldamo.org/content/words/word-1841825405.html) | RĀ/ARA | s. [Aragorn](https://eldamo.org/content/words/word-1838387211.html) | RĀ/ARA/ARAN + ÑGOR |
@@ -326,6 +327,7 @@
 | mq. [Lunoronti](https://eldamo.org/content/words/word-732386425.html) | LUG² + OROT | n. [Eredluin](https://eldamo.org/content/words/word-112116643.html) | OROT + LUG² |
 | q. [Lóminórë](https://eldamo.org/content/words/word-4246080601.html) | LAM + NDOR/NŌ/ONO/DOR | norths. [Dor-lómin](https://eldamo.org/content/words/word-2639772321.html) | NDOR/DOR + LAM |
 | eq. [Lóter Kuluinai](https://eldamo.org/content/words/word-521563091.html) | LOHO + KULU | g. [Thlim Losglóriol](https://eldamo.org/content/words/word-640862931.html) | LASA + LOURI |
+| q. [löa](https://eldamo.org/content/words/word-49544953.html) | LAW | ns. [lóran](https://eldamo.org/content/words/word-324103635.html) | LAW + RAD |
 | mq. [lúmeqentale](https://eldamo.org/content/words/word-1279360761.html) | LU + KWET | n. [gobennas](https://eldamo.org/content/words/word-2527132803.html) | WO + KWET |
 | q. [lúna](https://eldamo.org/content/words/word-3513692377.html) | DU | s. [dûr](https://eldamo.org/content/words/word-3265511325.html) | NDU |
 | q. [Lúnaturco](https://eldamo.org/content/words/word-381444979.html) | DU + TURUK | s. [Barad-dûr](https://eldamo.org/content/words/word-3236058797.html) | M(B)ARAT/BARAT + NDU |
@@ -385,6 +387,7 @@
 | eq. [Nosse Tuilinda](https://eldamo.org/content/words/word-3588644341.html) | NŌ + TUẎU + LIÐI | g. [Nos Duilin](https://eldamo.org/content/words/word-123443075.html) | NŌ + DUYU + INI |
 | nq. [nostarë](https://eldamo.org/content/words/word-2884003461.html) | NŌ/ONO + ER | ns. [oronnad](https://eldamo.org/content/words/word-1550919009.html) | UR + NŌ/ONO |
 | q. [Návarot](https://eldamo.org/content/words/word-521037545.html) | ROT | s. [Nogrod](https://eldamo.org/content/words/word-3455220253.html) | NUK + ROT |
+| mq. [Nólaire](https://eldamo.org/content/words/word-235486043.html) | LAY | n. [Cadloer](https://eldamo.org/content/words/word-3198583883.html) | KĀ + LAY |
 | q. [númen](https://eldamo.org/content/words/word-1285367433.html) | NDU + MEN | s. [annûn](https://eldamo.org/content/words/word-1864027637.html) | NDU |
 | mq. [númen](https://eldamo.org/content/words/word-4179017607.html) | NDŪ + MEN | n. [annûn](https://eldamo.org/content/words/word-121731071.html) | NDŪ |
 | mq. [númen](https://eldamo.org/content/words/word-4179017607.html) | NDŪ + MEN | n. [dúven](https://eldamo.org/content/words/word-2427322527.html) | NDŪ |
@@ -494,6 +497,7 @@
 | q. [Turmen Hyallondiéva](https://eldamo.org/content/words/word-3519902329.html) | TUR + MEN + KHYAR + LON¹ | s. [Arthor na Challonnas](https://eldamo.org/content/words/word-266328151.html) | RĀ/ARA + TUR + NA/ANA + KHYAR + LON¹ |
 | eq. [Turondo](https://eldamo.org/content/words/word-2053047467.html) | TURU + ƷONO | g. [Turgon](https://eldamo.org/content/words/word-3050580123.html) | TURU |
 | eq. [Turuhalme](https://eldamo.org/content/words/word-1680102945.html) | TUÐU + HALA | g. [Halmadhurwion](https://eldamo.org/content/words/word-1423575671.html) | HALA + TUÐU |
+| mq. [Tárinar](https://eldamo.org/content/words/word-2161198165.html) | TĀ/TAƷ | n. [Ardórin](https://eldamo.org/content/words/word-2729251893.html) | AR¹ + TĀ/TAƷ |
 | nq. [tëangolmë](https://eldamo.org/content/words/word-3365021359.html) | TEÑ + ÑGOL¹ | ns. [lamengolu](https://eldamo.org/content/words/word-3671822361.html) | LAB + ÑGOL¹ |
 | q. [Túrosto](https://eldamo.org/content/words/word-2103291357.html) | TUR + SOT | s. [Belegost](https://eldamo.org/content/words/word-1938932211.html) | MBELEK + SOT |
 | eq. [Uin](https://eldamo.org/content/words/word-1369149549.html) | IWI | g. [Uin](https://eldamo.org/content/words/word-2755788105.html) | GWIŊI |

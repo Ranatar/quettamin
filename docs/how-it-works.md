@@ -7,7 +7,7 @@
 ## 1. Схема в одном абзаце
 
 Единственный лингвистический источник — XML-модель данных Eldamo (Paul Strack), уложенная в
-репозиторий архивом `source/eldamo-data-0.8.13.xml.xz`. Сборка на Python (`scripts/build.py`, только
+репозиторий архивом `source/eldamo-data-0.8.14.xml.xz`. Сборка на Python (`scripts/build.py`, только
 стандартная библиотека) читает его, строит по каждой ветви — квенийской и синдаринской — модель
 звуковых законов, словарь, корни и таблицы, записывает их в `branches/<ветвь>/data/*.json` и собирает из
 них три самодостаточные HTML-страницы: атлас `app/index.html`, граф происхождения `app/graph.html` и
@@ -17,7 +17,7 @@
 одинаково.
 
 ```
-source/eldamo-data-0.8.13.xml.xz          ← исходник (Eldamo, CC BY 4.0)
+source/eldamo-data-0.8.14.xml.xz          ← исходник (Eldamo, CC BY 4.0)
         │  scripts/build.py (Python)
         ▼
 branches/{quenya,sindarin}/data/*.json    ← промежуточные данные (в git)
@@ -34,7 +34,7 @@ app/index.html  app/graph.html  app/corpus.html  exports/*   ← итог (не 
 
 ### 2.1. XML Eldamo
 
-`source/eldamo-data-0.8.13.xml.xz` — файл `eldamo-data.xml` из релиза Eldamo 0.8.13 (около 30 МБ, сжат до
+`source/eldamo-data-0.8.14.xml.xz` — файл `eldamo-data.xml` Eldamo 0.8.14 (`src/data/eldamo-data.xml` репозитория pfstrack/eldamo, тег v0.8.14) (около 30 МБ, сжат до
 4 МБ). `source/SOURCE.json` хранит контрольные суммы архива и распакованного XML; `shared/source.py`
 распаковывает его в памяти (`lzma`) и сверяет суммы при каждой сборке — подменённый или повреждённый
 файл сборку остановит. Новую версию Eldamo подкладывает `scripts/import_eldamo_release.py` (берёт
@@ -135,7 +135,7 @@ Quettamin в том же формате, что пишет `make_graph.py` (уз
 
 ### Исходные (правятся руками или приходят извне)
 
-- `source/eldamo-data-0.8.13.xml.xz`, `source/SOURCE.json`;
+- `source/eldamo-data-0.8.14.xml.xz`, `source/SOURCE.json`;
 - `shared/*.py` — код сборки и Python-движок;
 - `app/template.html`, `app/corpus_template.html`, `app/styles.css`, `app/*.js`, `app/messages.json`;
 - `app/graph_template.html`, `app/graph_messages.json` (из neo-roots), `app/vendor/d3.min.js`;

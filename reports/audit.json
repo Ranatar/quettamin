@@ -2,7 +2,7 @@
  "quenya": {
   "summary": {
    "branch": "quenya",
-   "eldamo_version": "0.8.13",
+   "eldamo_version": "0.8.14",
    "phonemes": 80,
    "rules": 387,
    "rules_with_order": 261,
@@ -29,16 +29,16 @@
    },
    "pairs_with_examples": 723,
    "derivations": 4183,
-   "deleted_derivations": 226,
-   "branch_steps": 7532,
+   "deleted_derivations": 225,
+   "branch_steps": 7537,
    "step_status": {
     "deleted_rule": 11,
     "identity": 28,
     "mismatch": 110,
     "no_match": 284,
-    "reproduced": 6903,
+    "reproduced": 6909,
     "reproduced_partial": 24,
-    "unknown_rule": 115,
+    "unknown_rule": 114,
     "unmatched_formula": 8,
     "unsupported": 49
    },
@@ -58,15 +58,15 @@
     }
    },
    "lexicon": {
-    "entries": 18421,
-    "roots": 13843,
-    "derivations": 2892,
-    "stages": 2772,
-    "parents": 2216,
-    "elements": 6637,
+    "entries": 18444,
+    "roots": 13872,
+    "derivations": 2893,
+    "stages": 2773,
+    "parents": 2227,
+    "elements": 6657,
     "stems": 1072,
-    "compounds_with_derivations": 221,
-    "neo": 3527,
+    "compounds_with_derivations": 222,
+    "neo": 3543,
     "homonym_forms": 535
    },
    "junction_cases": 459,
@@ -133,7 +133,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D109",
+    "derivation": "D108",
     "word": "al(a)-",
     "source": "PE19/056",
     "rule": "720793221",
@@ -144,7 +144,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D175",
+    "derivation": "D174",
     "word": "Altáriel",
     "source": "MR/182",
     "rule": "1833409085",
@@ -153,6 +153,39 @@
     "before": "ɣaltarīɣelle",
     "after": "altarielle",
     "status": "mismatch"
+   },
+   {
+    "derivation": "D176",
+    "word": "Altáriel",
+    "source": "PE17/050",
+    "rule": "1833409085",
+    "rule_name": "[ɣ] from [g] vanished",
+    "formula": "ɣ > ø",
+    "before": "ɣaltārīɣelle",
+    "after": "altārielle",
+    "status": "mismatch"
+   },
+   {
+    "derivation": "D177",
+    "word": "Altáriel",
+    "source": "PE17/050",
+    "rule": "3116715705",
+    "rule_name": "second short vowel of same quality lost",
+    "formula": "aCaCV > aCCV",
+    "before": "galatārīgelle",
+    "after": "ɣaltārīɣelle",
+    "status": "mismatch"
+   },
+   {
+    "derivation": "D177",
+    "word": "Altáriel",
+    "source": "PE17/050",
+    "rule": "1141570065",
+    "rule_name": "voiced stops became spirants except after nasals",
+    "formula": "g > ɣ",
+    "before": "ɣaltārīɣelle",
+    "after": "ɣaltārīɣelle",
+    "status": "no_match"
    },
    {
     "derivation": "D177",
@@ -166,40 +199,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D178",
-    "word": "Altáriel",
-    "source": "PE17/050",
-    "rule": "3116715705",
-    "rule_name": "second short vowel of same quality lost",
-    "formula": "aCaCV > aCCV",
-    "before": "galatārīgelle",
-    "after": "ɣaltārīɣelle",
-    "status": "mismatch"
-   },
-   {
-    "derivation": "D178",
-    "word": "Altáriel",
-    "source": "PE17/050",
-    "rule": "1141570065",
-    "rule_name": "voiced stops became spirants except after nasals",
-    "formula": "g > ɣ",
-    "before": "ɣaltārīɣelle",
-    "after": "ɣaltārīɣelle",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D178",
-    "word": "Altáriel",
-    "source": "PE17/050",
-    "rule": "1833409085",
-    "rule_name": "[ɣ] from [g] vanished",
-    "formula": "ɣ > ø",
-    "before": "ɣaltārīɣelle",
-    "after": "altārielle",
-    "status": "mismatch"
-   },
-   {
-    "derivation": "D181",
+    "derivation": "D180",
     "word": "Naltariel",
     "source": "PE17/060",
     "rule": "1833409085",
@@ -210,7 +210,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D189",
+    "derivation": "D188",
     "word": "(a)malda",
     "source": "QL/062",
     "rule": "504909023",
@@ -221,7 +221,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D211",
+    "derivation": "D210",
     "word": "an(a)",
     "source": "Ety/NĀ¹",
     "rule": "1072764601",
@@ -232,7 +232,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D214",
+    "derivation": "D213",
     "word": "ananta",
     "source": "Ety/NDAN",
     "rule": "2830500177",
@@ -243,7 +243,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D227",
+    "derivation": "D226",
     "word": "ande(a)",
     "source": "QL/031",
     "rule": "4062489737",
@@ -254,7 +254,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D228",
+    "derivation": "D227",
     "word": "andamunda",
     "source": "Ety/MBUD",
     "rule": "2830500177",
@@ -265,7 +265,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D253",
+    "derivation": "D252",
     "word": "anta",
     "source": "PE18/085",
     "rule": "2821506177",
@@ -276,7 +276,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D254",
+    "derivation": "D253",
     "word": "anta",
     "source": "GL/19",
     "rule": "2698200055",
@@ -287,7 +287,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D254",
+    "derivation": "D253",
     "word": "anta",
     "source": "GL/19",
     "rule": "504909023",
@@ -298,7 +298,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D255",
+    "derivation": "D254",
     "word": "anta",
     "source": "PE12/026",
     "rule": "504909023",
@@ -307,6 +307,17 @@
     "before": "ṇtā",
     "after": "ṇta",
     "status": "no_match"
+   },
+   {
+    "derivation": "D255",
+    "word": "anta-",
+    "source": "PE17/091",
+    "rule": "2821506177",
+    "rule_name": "long final vowels were shortened",
+    "formula": "-Sā > -Să",
+    "before": "antā",
+    "after": "antā",
+    "status": "mismatch"
    },
    {
     "derivation": "D256",
@@ -322,17 +333,6 @@
    {
     "derivation": "D257",
     "word": "anta-",
-    "source": "PE17/091",
-    "rule": "2821506177",
-    "rule_name": "long final vowels were shortened",
-    "formula": "-Sā > -Să",
-    "before": "antā",
-    "after": "antā",
-    "status": "mismatch"
-   },
-   {
-    "derivation": "D258",
-    "word": "anta-",
     "source": "PE22/163",
     "rule": "2821506177",
     "rule_name": "long final vowels were shortened",
@@ -342,7 +342,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D260",
+    "derivation": "D259",
     "word": "anto",
     "source": "QL/031",
     "rule": "4062489737",
@@ -353,7 +353,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D289",
+    "derivation": "D288",
     "word": "ar-",
     "source": "PE17/071",
     "rule": "2793529037",
@@ -364,7 +364,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D310",
+    "derivation": "D309",
     "word": "arda",
     "source": "QL/032",
     "rule": "1497556499",
@@ -375,7 +375,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D322",
+    "derivation": "D321",
     "word": "arka",
     "source": "Ety/AK",
     "rule": "1072764601",
@@ -386,7 +386,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D326",
+    "derivation": "D325",
     "word": "arma",
     "source": "QL/032",
     "rule": "504909023",
@@ -397,7 +397,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D330",
+    "derivation": "D329",
     "word": "armaro",
     "source": "VT48/20",
     "rule": "2821506177",
@@ -408,7 +408,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D330",
+    "derivation": "D329",
     "word": "armaro",
     "source": "VT48/20",
     "rule": "3534004155",
@@ -441,7 +441,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D422",
+    "derivation": "D419",
     "word": "kalumet",
     "source": "PE13/162",
     "rule": "2954387961",
@@ -452,7 +452,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D424",
+    "derivation": "D421",
     "word": "kanwa¹",
     "source": "QL/047",
     "rule": "504909023",
@@ -463,7 +463,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D424",
+    "derivation": "D421",
     "word": "kanwa¹",
     "source": "QL/047",
     "rule": "2670096403",
@@ -474,7 +474,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D441",
+    "derivation": "D438",
     "word": "karka",
     "source": "QL/048",
     "rule": "504909023",
@@ -485,7 +485,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D447",
+    "derivation": "D444",
     "word": "carma¹",
     "source": "PE17/114",
     "rule": "3904029624",
@@ -496,7 +496,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D451",
+    "derivation": "D448",
     "word": "karne",
     "source": "Ety/KARÁN",
     "rule": "3998109579",
@@ -507,7 +507,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D453",
+    "derivation": "D450",
     "word": "karne",
     "source": "QL/048",
     "rule": "4062489737",
@@ -518,7 +518,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D459",
+    "derivation": "D456",
     "word": "Casar",
     "source": "PE17/045",
     "rule": "455699965",
@@ -529,7 +529,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D460",
+    "derivation": "D457",
     "word": "Casar",
     "source": "PE17/045",
     "rule": "455699965",
@@ -540,7 +540,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D461",
+    "derivation": "D458",
     "word": "Casar",
     "source": "WJ/388",
     "rule": "455699965",
@@ -551,7 +551,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D486",
+    "derivation": "D483",
     "word": "cesta-¹",
     "source": "PE17/156",
     "rule": "2479050823",
@@ -562,7 +562,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D489",
+    "derivation": "D486",
     "word": "loista-",
     "source": "QL/052",
     "rule": "4062489737",
@@ -573,7 +573,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D494",
+    "derivation": "D493",
     "word": "kalka",
     "source": "QL/047",
     "rule": "504909023",
@@ -584,7 +584,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D499",
+    "derivation": "D498",
     "word": "kirya",
     "source": "PE19/060",
     "rule": "3034061375",
@@ -595,7 +595,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D500",
+    "derivation": "D499",
     "word": "kirya",
     "source": "PE19/060",
     "rule": "3034061375",
@@ -606,7 +606,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D508",
+    "derivation": "D507",
     "word": "cöa",
     "source": "PE17/108",
     "rule": "3978101829",
@@ -617,7 +617,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D516",
+    "derivation": "D515",
     "word": "koiva",
     "source": "GL/29",
     "rule": "1245311459",
@@ -628,7 +628,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D517",
+    "derivation": "D516",
     "word": "koiva",
     "source": "QL/048",
     "rule": "1245311459",
@@ -639,7 +639,18 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D557",
+    "derivation": "D546",
+    "word": "yendiéra",
+    "source": "QL/105",
+    "rule": "3875992065",
+    "rule_name": "[ei] became [e] before [a], [o] or [u], but [i] before [e]",
+    "formula": "eie > ie",
+    "before": "dʲendʲeiēra",
+    "after": "dʲendʲiēra",
+    "status": "no_match"
+   },
+   {
+    "derivation": "D559",
     "word": "-ëa¹",
     "source": "PE17/077",
     "rule": "3978101829",
@@ -650,7 +661,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D558",
+    "derivation": "D560",
     "word": "-ëa¹",
     "source": "PE17/186",
     "rule": "3978101829",
@@ -661,7 +672,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D559",
+    "derivation": "D561",
     "word": "-ëa²",
     "source": "VT42/25",
     "rule": "3978101829",
@@ -672,7 +683,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D563",
+    "derivation": "D565",
     "word": "ëar",
     "source": "WJ/400",
     "rule": "3978101829",
@@ -683,7 +694,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D583",
+    "derivation": "D585",
     "word": "ekke",
     "source": "QL/035",
     "rule": "504909023",
@@ -694,7 +705,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D597",
+    "derivation": "D599",
     "word": "Eldacar",
     "source": "PE17/114",
     "rule": "3904029624",
@@ -705,7 +716,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D608",
+    "derivation": "D610",
     "word": "engwa²",
     "source": "PE19/047",
     "rule": "2886094609",
@@ -716,7 +727,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D609",
+    "derivation": "D611",
     "word": "-vilte",
     "source": "QL/102",
     "rule": "4062489737",
@@ -727,7 +738,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D616",
+    "derivation": "D618",
     "word": "endl",
     "source": "QL/036",
     "rule": "3633742017",
@@ -738,7 +749,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D623",
+    "derivation": "D625",
     "word": "enquë",
     "source": "VT48/07",
     "rule": "3116715705",
@@ -749,7 +760,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D624",
+    "derivation": "D626",
     "word": "enquë",
     "source": "VT48/08",
     "rule": "3116715705",
@@ -760,7 +771,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D625",
+    "derivation": "D627",
     "word": "enquë",
     "source": "VT48/09",
     "rule": "3116715705",
@@ -771,7 +782,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D626",
+    "derivation": "D628",
     "word": "enquë",
     "source": "VT48/10",
     "rule": "3116715705",
@@ -782,7 +793,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D627",
+    "derivation": "D629",
     "word": "enqe",
     "source": "Ety/ÉNEK",
     "rule": "511172017",
@@ -793,7 +804,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D634",
+    "derivation": "D636",
     "word": "entya",
     "source": "VT41/16",
     "rule": "3116715705",
@@ -804,7 +815,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D649",
+    "derivation": "D652",
     "word": "eru¹",
     "source": "QL/036",
     "rule": "1053361623",
@@ -815,7 +826,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D656",
+    "derivation": "D659",
     "word": "tirt",
     "source": "QL/094",
     "rule": "2915077261",
@@ -826,7 +837,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D663",
+    "derivation": "D666",
     "word": "ere-¹",
     "source": "QL/036",
     "rule": "1053361623",
@@ -837,7 +848,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D689",
+    "derivation": "D692",
     "word": "falqa",
     "source": "QL/038",
     "rule": "504909023",
@@ -848,7 +859,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D699",
+    "derivation": "D702",
     "word": "fando",
     "source": "QL/038",
     "rule": "4062489737",
@@ -859,7 +870,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D705",
+    "derivation": "D708",
     "word": "fantl",
     "source": "QL/037",
     "rule": "1398002213",
@@ -870,7 +881,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D719",
+    "derivation": "D722",
     "word": "fara-",
     "source": "PE22/111",
     "rule": "1324632797",
@@ -881,7 +892,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D742",
+    "derivation": "D745",
     "word": "fëa",
     "source": "NM/237",
     "rule": "3978101829",
@@ -892,7 +903,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D743",
+    "derivation": "D746",
     "word": "fëa",
     "source": "PE17/124",
     "rule": "3978101829",
@@ -903,7 +914,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D744",
+    "derivation": "D747",
     "word": "fëa",
     "source": "PE19/104",
     "rule": "3978101829",
@@ -914,7 +925,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D746",
+    "derivation": "D749",
     "word": "fëa",
     "source": "VT41/14",
     "rule": "3978101829",
@@ -925,7 +936,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D752",
+    "derivation": "D755",
     "word": "felehta-",
     "source": "PE17/118",
     "rule": "2821506177",
@@ -936,7 +947,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D755",
+    "derivation": "D758",
     "word": "felya",
     "source": "PE17/118",
     "rule": "2619518313",
@@ -947,7 +958,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D756",
+    "derivation": "D759",
     "word": "felya",
     "source": "Ety/PHÉLEG",
     "rule": "2224634237",
@@ -958,7 +969,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D779",
+    "derivation": "D782",
     "word": "findë",
     "source": "PM/340",
     "rule": "3262991621",
@@ -969,7 +980,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D782",
+    "derivation": "D785",
     "word": "findl",
     "source": "QL/038",
     "rule": "1398002213",
@@ -980,7 +991,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D787",
+    "derivation": "D790",
     "word": "finë",
     "source": "PM/340",
     "rule": "3262991621",
@@ -991,7 +1002,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D981",
+    "derivation": "D983",
     "word": "hísië",
     "source": "PE17/073",
     "rule": "3262991621",
@@ -1002,7 +1013,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D982",
+    "derivation": "D984",
     "word": "Hísilómë",
     "source": "PE17/133",
     "rule": "3262991621",
@@ -1013,7 +1024,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D990",
+    "derivation": "D992",
     "word": "unqu-²",
     "source": "QL/098",
     "rule": "2670096403",
@@ -1024,7 +1035,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D992",
+    "derivation": "D994",
     "word": "tunqa",
     "source": "QL/093",
     "rule": "504909023",
@@ -1035,7 +1046,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D992",
+    "derivation": "D994",
     "word": "tunqa",
     "source": "QL/093",
     "rule": "2670096403",
@@ -1046,7 +1057,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D997",
+    "derivation": "D999",
     "word": "ankar",
     "source": "QL/098",
     "rule": "504909023",
@@ -1057,7 +1068,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D997",
+    "derivation": "D999",
     "word": "ankar",
     "source": "QL/098",
     "rule": "2670096403",
@@ -1068,7 +1079,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D998",
+    "derivation": "D1000",
     "word": "ankar",
     "source": "QL/098",
     "rule": "2670096403",
@@ -1079,7 +1090,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D998",
+    "derivation": "D1000",
     "word": "ankar",
     "source": "QL/098",
     "rule": "2705037297",
@@ -1090,7 +1101,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1000",
+    "derivation": "D1002",
     "word": "unk(o)",
     "source": "QL/098",
     "rule": "2670096403",
@@ -1101,7 +1112,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1007",
+    "derivation": "D1009",
     "word": "leume",
     "source": "QL/053",
     "rule": "504909023",
@@ -1112,7 +1123,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1031",
+    "derivation": "D1033",
     "word": "holme",
     "source": "EtyAC/ÑOL",
     "rule": "923465271",
@@ -1123,7 +1134,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1053",
+    "derivation": "D1055",
     "word": "hosta",
     "source": "Ety/KHOTH",
     "rule": "2630259491",
@@ -1134,7 +1145,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1054",
+    "derivation": "D1056",
     "word": "hosta-",
     "source": "PE17/039",
     "rule": "2479050823",
@@ -1145,7 +1156,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1055",
+    "derivation": "D1057",
     "word": "hosta-",
     "source": "Ety/KHOTH",
     "rule": "2630259491",
@@ -1156,7 +1167,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1077",
+    "derivation": "D1079",
     "word": "sarko¹",
     "source": "QL/086",
     "rule": "4062489737",
@@ -1167,7 +1178,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1082",
+    "derivation": "D1086",
     "word": "hröa",
     "source": "MR/350",
     "rule": "3978101829",
@@ -1178,7 +1189,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1083",
+    "derivation": "D1087",
     "word": "hröa",
     "source": "VT41/14",
     "rule": "3978101829",
@@ -1189,7 +1200,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1084",
+    "derivation": "D1088",
     "word": "hröa",
     "source": "VT47/35",
     "rule": "1556924193",
@@ -1200,7 +1211,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1084",
+    "derivation": "D1088",
     "word": "hröa",
     "source": "VT47/35",
     "rule": "3978101829",
@@ -1211,7 +1222,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1089",
+    "derivation": "D1093",
     "word": "hrú(y)a",
     "source": "PE17/170",
     "rule": "1556924193",
@@ -1222,7 +1233,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1089",
+    "derivation": "D1093",
     "word": "hrú(y)a",
     "source": "PE17/170",
     "rule": "1141570065",
@@ -1233,7 +1244,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1089",
+    "derivation": "D1093",
     "word": "hrú(y)a",
     "source": "PE17/170",
     "rule": "1833409085",
@@ -1244,7 +1255,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1104",
+    "derivation": "D1108",
     "word": "suni",
     "source": "PE12/026",
     "rule": "1398002213",
@@ -1252,65 +1263,65 @@
     "formula": "-ǝ > -ø",
     "before": "swǝnī",
     "after": "swnī",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D1104",
-    "word": "suni",
-    "source": "PE12/026",
-    "rule": "504909023",
-    "rule_name": "long final vowels were shortened",
-    "formula": "-Sī > -Sĭ",
-    "before": "swnī",
-    "after": "swni",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D1104",
-    "word": "suni",
-    "source": "PE12/026",
-    "rule": "451471319",
-    "rule_name": "later [j], [w] became [i], [u] finally or between a vowel and a consonant",
-    "formula": "VwC > VuC",
-    "before": "swni",
-    "after": "suni",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D1105",
-    "word": "suni",
-    "source": "QL/082",
-    "rule": "1398002213",
-    "rule_name": "final [ǝ] vanished",
-    "formula": "-ǝ > -ø",
-    "before": "swǝnī",
-    "after": "swnī",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D1105",
-    "word": "suni",
-    "source": "QL/082",
-    "rule": "504909023",
-    "rule_name": "long final vowels were shortened",
-    "formula": "-Sī > -Sĭ",
-    "before": "swnī",
-    "after": "swni",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D1105",
-    "word": "suni",
-    "source": "QL/082",
-    "rule": "451471319",
-    "rule_name": "later [j], [w] became [i], [u] finally or between a vowel and a consonant",
-    "formula": "VwC > VuC",
-    "before": "swni",
-    "after": "suni",
     "status": "no_match"
    },
    {
     "derivation": "D1108",
+    "word": "suni",
+    "source": "PE12/026",
+    "rule": "504909023",
+    "rule_name": "long final vowels were shortened",
+    "formula": "-Sī > -Sĭ",
+    "before": "swnī",
+    "after": "swni",
+    "status": "no_match"
+   },
+   {
+    "derivation": "D1108",
+    "word": "suni",
+    "source": "PE12/026",
+    "rule": "451471319",
+    "rule_name": "later [j], [w] became [i], [u] finally or between a vowel and a consonant",
+    "formula": "VwC > VuC",
+    "before": "swni",
+    "after": "suni",
+    "status": "no_match"
+   },
+   {
+    "derivation": "D1109",
+    "word": "suni",
+    "source": "QL/082",
+    "rule": "1398002213",
+    "rule_name": "final [ǝ] vanished",
+    "formula": "-ǝ > -ø",
+    "before": "swǝnī",
+    "after": "swnī",
+    "status": "no_match"
+   },
+   {
+    "derivation": "D1109",
+    "word": "suni",
+    "source": "QL/082",
+    "rule": "504909023",
+    "rule_name": "long final vowels were shortened",
+    "formula": "-Sī > -Sĭ",
+    "before": "swnī",
+    "after": "swni",
+    "status": "no_match"
+   },
+   {
+    "derivation": "D1109",
+    "word": "suni",
+    "source": "QL/082",
+    "rule": "451471319",
+    "rule_name": "later [j], [w] became [i], [u] finally or between a vowel and a consonant",
+    "formula": "VwC > VuC",
+    "before": "swni",
+    "after": "suni",
+    "status": "no_match"
+   },
+   {
+    "derivation": "D1112",
     "word": "Huore",
     "source": "Ety/KHŌ-N",
     "rule": "2632900125",
@@ -1321,7 +1332,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1127",
+    "derivation": "D1131",
     "word": "hyanda¹",
     "source": "QL/041",
     "rule": "504909023",
@@ -1332,7 +1343,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1134",
+    "derivation": "D1138",
     "word": "hyar-",
     "source": "Ety/SYAD",
     "rule": "2772726195",
@@ -1343,7 +1354,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1134",
+    "derivation": "D1138",
     "word": "hyar-",
     "source": "Ety/SYAD",
     "rule": "3914129125",
@@ -1354,7 +1365,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1135",
+    "derivation": "D1139",
     "word": "hyar-",
     "source": "PE19/045",
     "rule": "2772726195",
@@ -1365,7 +1376,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1135",
+    "derivation": "D1139",
     "word": "hyar-",
     "source": "PE19/045",
     "rule": "3914129125",
@@ -1376,7 +1387,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1151",
+    "derivation": "D1155",
     "word": "-i¹",
     "source": "PE17/062",
     "rule": "2821506177",
@@ -1387,7 +1398,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1152",
+    "derivation": "D1156",
     "word": "-ië¹",
     "source": "PE17/058",
     "rule": "1619715205",
@@ -1398,7 +1409,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1158",
+    "derivation": "D1162",
     "word": "-ien¹",
     "source": "EtyAC/YŌ",
     "rule": "1328395873",
@@ -1409,7 +1420,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1171",
+    "derivation": "D1175",
     "word": "ilke",
     "source": "QL/042",
     "rule": "504909023",
@@ -1420,7 +1431,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1192",
+    "derivation": "D1196",
     "word": "inqa",
     "source": "QL/042",
     "rule": "2698200055",
@@ -1431,7 +1442,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1226",
+    "derivation": "D1229",
     "word": "irty-",
     "source": "QL/043",
     "rule": "2915077261",
@@ -1442,7 +1453,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1227",
+    "derivation": "D1230",
     "word": "irt",
     "source": "QL/043",
     "rule": "2915077261",
@@ -1453,7 +1464,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1254",
+    "derivation": "D1256",
     "word": "kalpa",
     "source": "QL/047",
     "rule": "504909023",
@@ -1464,7 +1475,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1260",
+    "derivation": "D1262",
     "word": "kanda",
     "source": "PE19/060",
     "rule": "3034061375",
@@ -1475,7 +1486,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1261",
+    "derivation": "D1263",
     "word": "kanda",
     "source": "PE19/060",
     "rule": "3034061375",
@@ -1486,7 +1497,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1265",
+    "derivation": "D1267",
     "word": "kandóra",
     "source": "PME/047",
     "rule": "504909023",
@@ -1497,7 +1508,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1265",
+    "derivation": "D1267",
     "word": "kandóra",
     "source": "PME/047",
     "rule": "2670096403",
@@ -1508,7 +1519,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1266",
+    "derivation": "D1268",
     "word": "kandóra",
     "source": "QL/047",
     "rule": "504909023",
@@ -1519,7 +1530,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1266",
+    "derivation": "D1268",
     "word": "kandóra",
     "source": "QL/047",
     "rule": "2670096403",
@@ -1530,7 +1541,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1273",
+    "derivation": "D1275",
     "word": "karko",
     "source": "PE13/144",
     "rule": "4062489737",
@@ -1541,7 +1552,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1300",
+    "derivation": "D1302",
     "word": "kosta-",
     "source": "Ety/KOT",
     "rule": "2630259491",
@@ -1552,7 +1563,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1302",
+    "derivation": "D1304",
     "word": "kú",
     "source": "Ety/KUƷ",
     "rule": "2639734255",
@@ -1563,7 +1574,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1304",
+    "derivation": "D1306",
     "word": "kukua",
     "source": "Ety/KŪ",
     "rule": "1324632797",
@@ -1574,7 +1585,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1312",
+    "derivation": "D1314",
     "word": "kuo",
     "source": "QL/047",
     "rule": "110060203",
@@ -1585,7 +1596,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1312",
+    "derivation": "D1314",
     "word": "kuo",
     "source": "QL/047",
     "rule": "71510193",
@@ -1596,7 +1607,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1313",
+    "derivation": "D1315",
     "word": "kurdu",
     "source": "GL/28",
     "rule": "504909023",
@@ -1607,7 +1618,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1315",
+    "derivation": "D1317",
     "word": "lá-",
     "source": "PE22/153",
     "rule": "3458631869",
@@ -1618,7 +1629,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1316",
+    "derivation": "D1318",
     "word": "lá-",
     "source": "VT49/13",
     "rule": "3458631869",
@@ -1629,7 +1640,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1321",
+    "derivation": "D1323",
     "word": "lah-",
     "source": "PE22/102",
     "rule": "3537093625",
@@ -1640,7 +1651,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1321",
+    "derivation": "D1323",
     "word": "lah-",
     "source": "PE22/102",
     "rule": "2800366809",
@@ -1651,7 +1662,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1368",
+    "derivation": "D1373",
     "word": "lambe",
     "source": "PE21/09",
     "rule": "2698078435",
@@ -1662,7 +1673,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1381",
+    "derivation": "D1386",
     "word": "lanqa",
     "source": "QL/055",
     "rule": "504909023",
@@ -1673,7 +1684,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1384",
+    "derivation": "D1389",
     "word": "lanta",
     "source": "QL/051",
     "rule": "504909023",
@@ -1684,7 +1695,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1402",
+    "derivation": "D1407",
     "word": "sarqa",
     "source": "QL/086",
     "rule": "504909023",
@@ -1695,7 +1706,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1405",
+    "derivation": "D1410",
     "word": "las",
     "source": "QL/051",
     "rule": "2705037297",
@@ -1706,7 +1717,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1419",
+    "derivation": "D1424",
     "word": "latta²",
     "source": "Ety/LATH",
     "rule": "2769500867",
@@ -1717,7 +1728,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1433",
+    "derivation": "D1438",
     "word": "Laurenandë",
     "source": "NM/351",
     "rule": "3116715705",
@@ -1728,7 +1739,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1446",
+    "derivation": "D1451",
     "word": "-lë",
     "source": "PE17/074",
     "rule": "2690267141",
@@ -1739,7 +1750,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1449",
+    "derivation": "D1454",
     "word": "le",
     "source": "VT49/51",
     "rule": "2821506177",
@@ -1750,7 +1761,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1451",
+    "derivation": "D1456",
     "word": "lé¹",
     "source": "PE17/074",
     "rule": "2690267141",
@@ -1761,7 +1772,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1454",
+    "derivation": "D1459",
     "word": "lekte-",
     "source": "QL/053",
     "rule": "2705037297",
@@ -1772,7 +1783,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1463",
+    "derivation": "D1468",
     "word": "lemba",
     "source": "Ety/LEB",
     "rule": "1390975943",
@@ -1783,7 +1794,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1481",
+    "derivation": "D1486",
     "word": "leo",
     "source": "Ety/DAY",
     "rule": "1324632797",
@@ -1794,7 +1805,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1492",
+    "derivation": "D1497",
     "word": "lepta-",
     "source": "VT44/16",
     "rule": "2265073101",
@@ -1805,7 +1816,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1493",
+    "derivation": "D1498",
     "word": "lepta-",
     "source": "VT47/10",
     "rule": "2265073101",
@@ -1816,7 +1827,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1494",
+    "derivation": "D1499",
     "word": "lepta-",
     "source": "VT47/24",
     "rule": "2265073101",
@@ -1827,7 +1838,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1512",
+    "derivation": "D1517",
     "word": "lihlikka-",
     "source": "PE22/113",
     "rule": "2951986869",
@@ -1838,7 +1849,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1537",
+    "derivation": "D1542",
     "word": "lingwe",
     "source": "Ety/LIW",
     "rule": "2698078435",
@@ -1849,7 +1860,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1561",
+    "derivation": "D1566",
     "word": "ló²",
     "source": "Ety/DOƷ",
     "rule": "2639734255",
@@ -1860,7 +1871,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1562",
+    "derivation": "D1567",
     "word": "löa",
     "source": "PE17/159",
     "rule": "3978101829",
@@ -1871,7 +1882,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1600",
+    "derivation": "D1604",
     "word": "losta-",
     "source": "VT42/18",
     "rule": "2479050823",
@@ -1882,7 +1893,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1637",
+    "derivation": "D1640",
     "word": "luppo",
     "source": "PE19/045",
     "rule": "2698078435",
@@ -1893,7 +1904,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1638",
+    "derivation": "D1641",
     "word": "lúre",
     "source": "QL/057",
     "rule": "2080125305",
@@ -1904,7 +1915,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1641",
+    "derivation": "D1644",
     "word": "lúta-",
     "source": "QL/056",
     "rule": "3362555183",
@@ -1915,7 +1926,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1651",
+    "derivation": "D1654",
     "word": "má",
     "source": "PE19/102",
     "rule": "2690267141",
@@ -1926,7 +1937,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1652",
+    "derivation": "D1655",
     "word": "má",
     "source": "PE19/106",
     "rule": "2690267141",
@@ -1937,7 +1948,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1654",
+    "derivation": "D1657",
     "word": "má",
     "source": "VT47/18",
     "rule": "2690267141",
@@ -1948,7 +1959,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1655",
+    "derivation": "D1658",
     "word": "má",
     "source": "VT47/18",
     "rule": "1833409085",
@@ -1959,7 +1970,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1657",
+    "derivation": "D1660",
     "word": "má¹",
     "source": "Ety/MAƷ",
     "rule": "2639734255",
@@ -1970,7 +1981,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1662",
+    "derivation": "D1665",
     "word": "makil",
     "source": "Ety/MAK",
     "rule": "720793221",
@@ -1981,7 +1992,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1663",
+    "derivation": "D1666",
     "word": "makil",
     "source": "PE19/039",
     "rule": "720793221",
@@ -1992,7 +2003,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1693",
+    "derivation": "D1696",
     "word": "valke",
     "source": "QL/101",
     "rule": "4062489737",
@@ -2003,7 +2014,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1720",
+    "derivation": "D1724",
     "word": "malina",
     "source": "Ety/SMAL",
     "rule": "476591497",
@@ -2014,7 +2025,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1720",
+    "derivation": "D1724",
     "word": "malina",
     "source": "Ety/SMAL",
     "rule": "1072764601",
@@ -2025,7 +2036,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1722",
+    "derivation": "D1726",
     "word": "malke",
     "source": "QL/062",
     "rule": "4062489737",
@@ -2036,7 +2047,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1723",
+    "derivation": "D1727",
     "word": "malko",
     "source": "QL/062",
     "rule": "4062489737",
@@ -2047,7 +2058,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1748",
+    "derivation": "D1752",
     "word": "mandu",
     "source": "QL/058",
     "rule": "504909023",
@@ -2058,7 +2069,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1754",
+    "derivation": "D1758",
     "word": "mange¹",
     "source": "QL/062",
     "rule": "4062489737",
@@ -2069,7 +2080,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1756",
+    "derivation": "D1760",
     "word": "mantl",
     "source": "QL/057",
     "rule": "1398002213",
@@ -2080,7 +2091,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1758",
+    "derivation": "D1762",
     "word": "Manwë",
     "source": "WJ/399",
     "rule": "3116715705",
@@ -2091,7 +2102,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1760",
+    "derivation": "D1764",
     "word": "manya¹",
     "source": "QL/062",
     "rule": "504909023",
@@ -2102,7 +2113,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1800",
+    "derivation": "D1803",
     "word": "marma",
     "source": "QL/063",
     "rule": "504909023",
@@ -2113,7 +2124,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1812",
+    "derivation": "D1815",
     "word": "marto",
     "source": "QL/063",
     "rule": "504909023",
@@ -2124,7 +2135,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1820",
+    "derivation": "D1823",
     "word": "maxë",
     "source": "PE21/70",
     "rule": "2177009433",
@@ -2135,7 +2146,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1837",
+    "derivation": "D1840",
     "word": "mata-",
     "source": "PE14/070",
     "rule": "504909023",
@@ -2146,7 +2157,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1839",
+    "derivation": "D1842",
     "word": "mastima",
     "source": "PE22/137",
     "rule": "2479050823",
@@ -2157,7 +2168,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1848",
+    "derivation": "D1851",
     "word": "maksa-",
     "source": "QL/059",
     "rule": "4287379737",
@@ -2168,7 +2179,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1891",
+    "derivation": "D1894",
     "word": "mindl",
     "source": "QL/061",
     "rule": "3633742017",
@@ -2179,7 +2190,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1896",
+    "derivation": "D1899",
     "word": "minti",
     "source": "QL/062",
     "rule": "504909023",
@@ -2190,7 +2201,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1896",
+    "derivation": "D1899",
     "word": "minti",
     "source": "QL/062",
     "rule": "2670096403",
@@ -2201,7 +2212,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1897",
+    "derivation": "D1900",
     "word": "mintya",
     "source": "QL/062",
     "rule": "504909023",
@@ -2212,7 +2223,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1897",
+    "derivation": "D1900",
     "word": "mintya",
     "source": "QL/062",
     "rule": "2670096403",
@@ -2223,7 +2234,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1898",
+    "derivation": "D1901",
     "word": "minty-",
     "source": "QL/062",
     "rule": "2670096403",
@@ -2234,7 +2245,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1899",
+    "derivation": "D1902",
     "word": "minty-",
     "source": "QL/062",
     "rule": "406180735",
@@ -2245,7 +2256,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1919",
+    "derivation": "D1922",
     "word": "mirde",
     "source": "PE12/014",
     "rule": "504909023",
@@ -2256,7 +2267,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1927",
+    "derivation": "D1930",
     "word": "virt",
     "source": "QL/102",
     "rule": "2915077261",
@@ -2267,7 +2278,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1928",
+    "derivation": "D1931",
     "word": "virt",
     "source": "QL/102",
     "rule": "504909023",
@@ -2278,7 +2289,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1941",
+    "derivation": "D1944",
     "word": "morko",
     "source": "Ety/MORÓK",
     "rule": "511172017",
@@ -2289,7 +2300,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1960",
+    "derivation": "D1963",
     "word": "náha",
     "source": "PE17/166",
     "rule": "3262991621",
@@ -2300,7 +2311,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1973",
+    "derivation": "D1976",
     "word": "nahte",
     "source": "PE19/091",
     "rule": "2265073101",
@@ -2311,7 +2322,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1983",
+    "derivation": "D1986",
     "word": "nal",
     "source": "QL/066",
     "rule": "504909023",
@@ -2322,7 +2333,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1983",
+    "derivation": "D1986",
     "word": "nal",
     "source": "QL/066",
     "rule": "2705037297",
@@ -2333,7 +2344,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1986",
+    "derivation": "D1989",
     "word": "nalda",
     "source": "QL/066",
     "rule": "504909023",
@@ -2344,7 +2355,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2004",
+    "derivation": "D2007",
     "word": "nan(do)",
     "source": "NM/351",
     "rule": "3904029624",
@@ -2355,7 +2366,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2011",
+    "derivation": "D2014",
     "word": "Nanisáro",
     "source": "LR/188",
     "rule": "3537093625",
@@ -2366,7 +2377,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2011",
+    "derivation": "D2014",
     "word": "Nanisáro",
     "source": "LR/188",
     "rule": "2830500177",
@@ -2377,7 +2388,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2028",
+    "derivation": "D2031",
     "word": "Nardi",
     "source": "QL/068",
     "rule": "504909023",
@@ -2388,7 +2399,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2032",
+    "derivation": "D2035",
     "word": "narqa",
     "source": "QL/068",
     "rule": "504909023",
@@ -2399,7 +2410,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2037",
+    "derivation": "D2040",
     "word": "narwe¹",
     "source": "QL/068",
     "rule": "504909023",
@@ -2410,7 +2421,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2038",
+    "derivation": "D2041",
     "word": "narwe²",
     "source": "PE13/150",
     "rule": "504909023",
@@ -2421,7 +2432,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2048",
+    "derivation": "D2051",
     "word": "naue",
     "source": "PE19/094",
     "rule": "1619715205",
@@ -2432,7 +2443,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2097",
+    "derivation": "D2100",
     "word": "nendo",
     "source": "QL/066",
     "rule": "4175300709",
@@ -2443,7 +2454,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2166",
+    "derivation": "D2169",
     "word": "nirwa",
     "source": "Ety/NID",
     "rule": "1415948757",
@@ -2454,7 +2465,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2174",
+    "derivation": "D2177",
     "word": "qin¹",
     "source": "QL/077",
     "rule": "884464849",
@@ -2465,7 +2476,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2179",
+    "derivation": "D2182",
     "word": "nisto",
     "source": "VT47/33",
     "rule": "3279729471",
@@ -2476,7 +2487,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2223",
+    "derivation": "D2226",
     "word": "nonda",
     "source": "VT47/23",
     "rule": "2885687903",
@@ -2487,7 +2498,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2264",
+    "derivation": "D2267",
     "word": "ontaro",
     "source": "Ety/ONO",
     "rule": "3034061375",
@@ -2498,7 +2509,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2265",
+    "derivation": "D2268",
     "word": "ontare",
     "source": "Ety/ONO",
     "rule": "3034061375",
@@ -2509,7 +2520,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2277",
+    "derivation": "D2280",
     "word": "nulla",
     "source": "Ety/DUL",
     "rule": "1937075927",
@@ -2520,7 +2531,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2277",
+    "derivation": "D2280",
     "word": "nulla",
     "source": "Ety/DUL",
     "rule": "2830500177",
@@ -2531,7 +2542,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2287",
+    "derivation": "D2290",
     "word": "nungo",
     "source": "QL/066",
     "rule": "4062489737",
@@ -2542,7 +2553,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2287",
+    "derivation": "D2290",
     "word": "nungo",
     "source": "QL/066",
     "rule": "2670096403",
@@ -2553,7 +2564,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D2294",
+    "derivation": "D2297",
     "word": "urdu",
     "source": "GL/43",
     "rule": "504909023",
@@ -2564,7 +2575,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2295",
+    "derivation": "D2298",
     "word": "urdu",
     "source": "QL/104",
     "rule": "504909023",
@@ -2575,7 +2586,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2315",
+    "derivation": "D2318",
     "word": "nyarro",
     "source": "Ety/NYAD",
     "rule": "1072764601",
@@ -2586,7 +2597,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2322",
+    "derivation": "D2325",
     "word": "-o",
     "source": "GG/10",
     "rule": "1124989585",
@@ -2597,7 +2608,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2323",
+    "derivation": "D2326",
     "word": "-o",
     "source": "GG/10",
     "rule": "504909023",
@@ -2608,7 +2619,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2329",
+    "derivation": "D2332",
     "word": "o-",
     "source": "PE19/106",
     "rule": "1082322649",
@@ -2619,7 +2630,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2333",
+    "derivation": "D2336",
     "word": "o-",
     "source": "PE19/053",
     "rule": "2218848947",
@@ -2630,7 +2641,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2336",
+    "derivation": "D2339",
     "word": "öa",
     "source": "WJ/366",
     "rule": "3978101829",
@@ -2641,7 +2652,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2342",
+    "derivation": "D2345",
     "word": "öar",
     "source": "WJ/364",
     "rule": "3978101829",
@@ -2652,7 +2663,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2343",
+    "derivation": "D2346",
     "word": "öar",
     "source": "WJ/366",
     "rule": "3978101829",
@@ -2663,7 +2674,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2344",
+    "derivation": "D2347",
     "word": "Oärel",
     "source": "WJ/363",
     "rule": "3978101829",
@@ -2674,7 +2685,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2359",
+    "derivation": "D2364",
     "word": "oi(o)",
     "source": "PE17/069",
     "rule": "113345945",
@@ -2685,7 +2696,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2371",
+    "derivation": "D2374",
     "word": "olass(i)ë",
     "source": "Let/282",
     "rule": "1082322649",
@@ -2696,7 +2707,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2373",
+    "derivation": "D2376",
     "word": "olba",
     "source": "PM/341",
     "rule": "1141570065",
@@ -2707,7 +2718,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2373",
+    "derivation": "D2376",
     "word": "olba",
     "source": "PM/341",
     "rule": "2821506177",
@@ -2718,7 +2729,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2406",
+    "derivation": "D2409",
     "word": "onóro",
     "source": "Ety/TOR",
     "rule": "1415948757",
@@ -2729,7 +2740,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2408",
+    "derivation": "D2411",
     "word": "opele",
     "source": "Ety/PEL(ES)",
     "rule": "1415948757",
@@ -2740,7 +2751,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2416",
+    "derivation": "D2419",
     "word": "orhal-",
     "source": "PE22/103",
     "rule": "2800366809",
@@ -2751,7 +2762,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2445",
+    "derivation": "D2448",
     "word": "orta-¹",
     "source": "PE22/159",
     "rule": "3978101829",
@@ -2762,7 +2773,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2462",
+    "derivation": "D2465",
     "word": "otsëa",
     "source": "VT42/25",
     "rule": "3978101829",
@@ -2773,7 +2784,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2475",
+    "derivation": "D2478",
     "word": "paiyan",
     "source": "PE12/008",
     "rule": "1652146593",
@@ -2784,7 +2795,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2484",
+    "derivation": "D2487",
     "word": "paltya",
     "source": "QL/074",
     "rule": "504909023",
@@ -2795,7 +2806,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2488",
+    "derivation": "D2491",
     "word": "panta¹",
     "source": "QL/072",
     "rule": "504909023",
@@ -2806,7 +2817,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2506",
+    "derivation": "D2509",
     "word": "pasta-",
     "source": "PE17/171",
     "rule": "2479050823",
@@ -2817,7 +2828,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2511",
+    "derivation": "D2514",
     "word": "pé",
     "source": "PE19/102",
     "rule": "2690267141",
@@ -2828,7 +2839,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2513",
+    "derivation": "D2516",
     "word": "pé",
     "source": "VT39/11",
     "rule": "2690267141",
@@ -2839,7 +2850,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2542",
+    "derivation": "D2545",
     "word": "pilty-",
     "source": "QL/074",
     "rule": "1720939405",
@@ -2850,7 +2861,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2554",
+    "derivation": "D2557",
     "word": "marqa",
     "source": "QL/063",
     "rule": "504909023",
@@ -2861,7 +2872,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2558",
+    "derivation": "D2561",
     "word": "pulqe",
     "source": "QL/074",
     "rule": "504909023",
@@ -2872,7 +2883,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2608",
+    "derivation": "D2611",
     "word": "qára",
     "source": "QL/076",
     "rule": "630957615",
@@ -2883,7 +2894,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2608",
+    "derivation": "D2611",
     "word": "qára",
     "source": "QL/076",
     "rule": "504909023",
@@ -2894,7 +2905,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2609",
+    "derivation": "D2612",
     "word": "qarda",
     "source": "QL/078",
     "rule": "504909023",
@@ -2905,7 +2916,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2610",
+    "derivation": "D2613",
     "word": "qarka",
     "source": "QL/078",
     "rule": "504909023",
@@ -2916,7 +2927,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2611",
+    "derivation": "D2614",
     "word": "qasilla",
     "source": "QL/076",
     "rule": "504909023",
@@ -2927,7 +2938,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2627",
+    "derivation": "D2630",
     "word": "qanta",
     "source": "PE12/011",
     "rule": "504909023",
@@ -2938,7 +2949,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2628",
+    "derivation": "D2631",
     "word": "qanta",
     "source": "QL/078",
     "rule": "504909023",
@@ -2949,7 +2960,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2629",
+    "derivation": "D2632",
     "word": "kunta",
     "source": "PE12/011",
     "rule": "504909023",
@@ -2960,7 +2971,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2645",
+    "derivation": "D2648",
     "word": "Qen",
     "source": "PE21/25",
     "rule": "511172017",
@@ -2971,7 +2982,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2669",
+    "derivation": "D2672",
     "word": "qilde",
     "source": "QL/078",
     "rule": "504909023",
@@ -2982,7 +2993,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2671",
+    "derivation": "D2674",
     "word": "qilta",
     "source": "QL/078",
     "rule": "504909023",
@@ -2993,7 +3004,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2674",
+    "derivation": "D2677",
     "word": "qalta",
     "source": "QL/078",
     "rule": "504909023",
@@ -3004,7 +3015,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2680",
+    "derivation": "D2683",
     "word": "qindl",
     "source": "QL/077",
     "rule": "1398002213",
@@ -3015,7 +3026,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2708",
+    "derivation": "D2711",
     "word": "ral-",
     "source": "PE19/099",
     "rule": "455699965",
@@ -3026,7 +3037,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2720",
+    "derivation": "D2723",
     "word": "rangwe",
     "source": "Ety/RAK",
     "rule": "1072764601",
@@ -3037,7 +3048,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2749",
+    "derivation": "D2752",
     "word": "réna",
     "source": "Ety/REG",
     "rule": "423068915",
@@ -3048,7 +3059,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2754",
+    "derivation": "D2757",
     "word": "rendo",
     "source": "QL/079",
     "rule": "4062489737",
@@ -3059,7 +3070,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2757",
+    "derivation": "D2760",
     "word": "resta",
     "source": "PE19/091",
     "rule": "2479050823",
@@ -3070,7 +3081,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2758",
+    "derivation": "D2761",
     "word": "resta",
     "source": "PE19/092",
     "rule": "2479050823",
@@ -3081,7 +3092,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2759",
+    "derivation": "D2762",
     "word": "resta",
     "source": "EtyAC/RED",
     "rule": "2630259491",
@@ -3092,7 +3103,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2788",
+    "derivation": "D2790",
     "word": "rína",
     "source": "Ety/RIG",
     "rule": "1312520143",
@@ -3103,7 +3114,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2788",
+    "derivation": "D2790",
     "word": "rína",
     "source": "Ety/RIG",
     "rule": "423068915",
@@ -3114,7 +3125,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2849",
+    "derivation": "D2851",
     "word": "saike",
     "source": "QL/082",
     "rule": "579131439",
@@ -3125,7 +3136,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2855",
+    "derivation": "D2857",
     "word": "saitya-",
     "source": "QL/082",
     "rule": "2901784817",
@@ -3136,7 +3147,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2861",
+    "derivation": "D2863",
     "word": "salka",
     "source": "QL/084",
     "rule": "504909023",
@@ -3147,7 +3158,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2869",
+    "derivation": "D2871",
     "word": "salki",
     "source": "QL/084",
     "rule": "4062489737",
@@ -3158,7 +3169,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2881",
+    "derivation": "D2883",
     "word": "turma",
     "source": "Ety/TURÚM",
     "rule": "511172017",
@@ -3169,7 +3180,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2882",
+    "derivation": "D2884",
     "word": "sanda",
     "source": "Ety/STAN",
     "rule": "3333849997",
@@ -3180,7 +3191,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2883",
+    "derivation": "D2885",
     "word": "sanga",
     "source": "Ety/STAG",
     "rule": "3333849997",
@@ -3191,7 +3202,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2884",
+    "derivation": "D2886",
     "word": "sanga",
     "source": "PE21/32",
     "rule": "3006504693",
@@ -3202,7 +3213,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2885",
+    "derivation": "D2887",
     "word": "sanga",
     "source": "PE22/107",
     "rule": "3333849997",
@@ -3213,7 +3224,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2889",
+    "derivation": "D2891",
     "word": "Sangahyando",
     "source": "Ety/SYAD",
     "rule": "3333849997",
@@ -3224,7 +3235,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2889",
+    "derivation": "D2891",
     "word": "Sangahyando",
     "source": "Ety/SYAD",
     "rule": "1072764601",
@@ -3235,7 +3246,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2891",
+    "derivation": "D2893",
     "word": "sanka",
     "source": "Ety/STAK",
     "rule": "3333849997",
@@ -3246,7 +3257,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2892",
+    "derivation": "D2894",
     "word": "sanka¹",
     "source": "QL/085",
     "rule": "504909023",
@@ -3257,7 +3268,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2893",
+    "derivation": "D2895",
     "word": "sanka²",
     "source": "QL/085",
     "rule": "504909023",
@@ -3268,7 +3279,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2894",
+    "derivation": "D2896",
     "word": "santa",
     "source": "QL/085",
     "rule": "504909023",
@@ -3279,7 +3290,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2897",
+    "derivation": "D2899",
     "word": "sanya",
     "source": "Ety/STAN",
     "rule": "3333849997",
@@ -3290,7 +3301,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2898",
+    "derivation": "D2900",
     "word": "sanye",
     "source": "Ety/STAN",
     "rule": "3333849997",
@@ -3301,7 +3312,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2903",
+    "derivation": "D2905",
     "word": "sara",
     "source": "Ety/STAR",
     "rule": "3333849997",
@@ -3312,7 +3323,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2914",
+    "derivation": "D2916",
     "word": "sastya",
     "source": "QL/086",
     "rule": "504909023",
@@ -3323,7 +3334,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2917",
+    "derivation": "D2919",
     "word": "sauke",
     "source": "QL/082",
     "rule": "2868696637",
@@ -3334,7 +3345,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2955",
+    "derivation": "D2957",
     "word": "sild(r)a",
     "source": "QL/084",
     "rule": "504909023",
@@ -3345,7 +3356,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2958",
+    "derivation": "D2960",
     "word": "silk(in)a",
     "source": "QL/086",
     "rule": "504909023",
@@ -3356,7 +3367,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2966",
+    "derivation": "D2968",
     "word": "silqe",
     "source": "QL/086",
     "rule": "504909023",
@@ -3367,7 +3378,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2967",
+    "derivation": "D2969",
     "word": "silta",
     "source": "QL/084",
     "rule": "504909023",
@@ -3378,7 +3389,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2979",
+    "derivation": "D2981",
     "word": "Sinda",
     "source": "PE17/141",
     "rule": "3116715705",
@@ -3389,7 +3400,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2983",
+    "derivation": "D2985",
     "word": "sindë",
     "source": "PE17/141",
     "rule": "3064357955",
@@ -3400,7 +3411,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2983",
+    "derivation": "D2985",
     "word": "sindë",
     "source": "PE17/141",
     "rule": "3262991621",
@@ -3411,7 +3422,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2984",
+    "derivation": "D2986",
     "word": "sindë",
     "source": "PE17/141",
     "rule": "3064357955",
@@ -3422,7 +3433,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2984",
+    "derivation": "D2986",
     "word": "sindë",
     "source": "PE17/141",
     "rule": "3262991621",
@@ -3433,7 +3444,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2986",
+    "derivation": "D2988",
     "word": "sinde",
     "source": "Ety/THIN",
     "rule": "2698078435",
@@ -3444,7 +3455,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2986",
+    "derivation": "D2988",
     "word": "sinde",
     "source": "Ety/THIN",
     "rule": "3537093625",
@@ -3455,7 +3466,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2990",
+    "derivation": "D2992",
     "word": "sint",
     "source": "QL/085",
     "rule": "2670096403",
@@ -3466,7 +3477,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D2995",
+    "derivation": "D2997",
     "word": "sinte",
     "source": "QL/085",
     "rule": "2954387961",
@@ -3477,7 +3488,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2995",
+    "derivation": "D2997",
     "word": "sinte",
     "source": "QL/085",
     "rule": "4062489737",
@@ -3488,7 +3499,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2995",
+    "derivation": "D2997",
     "word": "sinte",
     "source": "QL/085",
     "rule": "2670096403",
@@ -3499,7 +3510,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D2996",
+    "derivation": "D2998",
     "word": "sintl",
     "source": "QL/085",
     "rule": "2670096403",
@@ -3510,7 +3521,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D2997",
+    "derivation": "D2999",
     "word": "sinty-",
     "source": "QL/085",
     "rule": "2670096403",
@@ -3521,7 +3532,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3007",
+    "derivation": "D3012",
     "word": "sist(e)",
     "source": "PE12/014",
     "rule": "504909023",
@@ -3532,7 +3543,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3012",
+    "derivation": "D3017",
     "word": "söa",
     "source": "PE17/183",
     "rule": "3978101829",
@@ -3543,7 +3554,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3038",
+    "derivation": "D3043",
     "word": "þorya-",
     "source": "PE17/087",
     "rule": "3491983963",
@@ -3554,7 +3565,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3038",
+    "derivation": "D3043",
     "word": "þorya-",
     "source": "PE17/087",
     "rule": "3534004155",
@@ -3565,7 +3576,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3040",
+    "derivation": "D3045",
     "word": "varqa",
     "source": "QL/102",
     "rule": "504909023",
@@ -3576,7 +3587,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3048",
+    "derivation": "D3053",
     "word": "-stë¹",
     "source": "VT49/33",
     "rule": "2479050823",
@@ -3587,7 +3598,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3049",
+    "derivation": "D3054",
     "word": "-stë¹",
     "source": "VT49/33",
     "rule": "2479050823",
@@ -3598,7 +3609,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3050",
+    "derivation": "D3055",
     "word": "-stë¹",
     "source": "VT49/46",
     "rule": "2479050823",
@@ -3609,7 +3620,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3051",
+    "derivation": "D3056",
     "word": "-stë¹",
     "source": "VT49/51",
     "rule": "2479050823",
@@ -3620,7 +3631,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3057",
+    "derivation": "D3062",
     "word": "suiva",
     "source": "QL/086",
     "rule": "1124989585",
@@ -3631,7 +3642,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3063",
+    "derivation": "D3068",
     "word": "tarka",
     "source": "GL/69",
     "rule": "504909023",
@@ -3642,7 +3653,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3064",
+    "derivation": "D3069",
     "word": "tarka",
     "source": "QL/094",
     "rule": "504909023",
@@ -3653,7 +3664,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3066",
+    "derivation": "D3071",
     "word": "sulpa",
     "source": "QL/084",
     "rule": "504909023",
@@ -3664,7 +3675,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3083",
+    "derivation": "D3088",
     "word": "surya",
     "source": "Ety/SUS",
     "rule": "2951986869",
@@ -3675,7 +3686,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3084",
+    "derivation": "D3089",
     "word": "surya-",
     "source": "NM/239",
     "rule": "3534004155",
@@ -3686,7 +3697,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3099",
+    "derivation": "D3104",
     "word": "tá²",
     "source": "PE13/142",
     "rule": "3179825887",
@@ -3697,7 +3708,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3120",
+    "derivation": "D3125",
     "word": "talta",
     "source": "QL/093",
     "rule": "504909023",
@@ -3708,7 +3719,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3123",
+    "derivation": "D3128",
     "word": "talta-",
     "source": "PE17/186",
     "rule": "3116715705",
@@ -3719,7 +3730,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3124",
+    "derivation": "D3129",
     "word": "talta-",
     "source": "PE17/186",
     "rule": "3978101829",
@@ -3730,7 +3741,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3133",
+    "derivation": "D3138",
     "word": "tampo",
     "source": "QL/093",
     "rule": "504909023",
@@ -3741,7 +3752,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3141",
+    "derivation": "D3146",
     "word": "tankil",
     "source": "PE19/040",
     "rule": "720793221",
@@ -3752,7 +3763,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3143",
+    "derivation": "D3148",
     "word": "tancata-",
     "source": "PE22/157",
     "rule": "1293037291",
@@ -3763,7 +3774,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3190",
+    "derivation": "D3195",
     "word": "tarya",
     "source": "Ety/TÁRAG",
     "rule": "2224634237",
@@ -3774,7 +3785,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3201",
+    "derivation": "D3206",
     "word": "tavaril",
     "source": "Ety/TÁWAR",
     "rule": "2772726195",
@@ -3785,7 +3796,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3203",
+    "derivation": "D3208",
     "word": "tavaron",
     "source": "Ety/TÁWAR",
     "rule": "2772726195",
@@ -3796,7 +3807,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3205",
+    "derivation": "D3210",
     "word": "tea",
     "source": "Ety/TEÑ",
     "rule": "3915121695",
@@ -3807,7 +3818,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3206",
+    "derivation": "D3211",
     "word": "tekil",
     "source": "Ety/TEK",
     "rule": "720793221",
@@ -3818,7 +3829,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3229",
+    "derivation": "D3234",
     "word": "telluma",
     "source": "WJ/399",
     "rule": "1293037291",
@@ -3829,7 +3840,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3262",
+    "derivation": "D3267",
     "word": "tendl",
     "source": "PE12/025",
     "rule": "3633742017",
@@ -3840,7 +3851,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3267",
+    "derivation": "D3272",
     "word": "tengwa",
     "source": "PE17/044",
     "rule": "2886094609",
@@ -3851,7 +3862,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3269",
+    "derivation": "D3274",
     "word": "tengwa",
     "source": "PE18/104",
     "rule": "1072764601",
@@ -3862,7 +3873,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3291",
+    "derivation": "D3296",
     "word": "terra",
     "source": "EtyAC/TER",
     "rule": "2756914109",
@@ -3873,7 +3884,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3299",
+    "derivation": "D3304",
     "word": "sanke",
     "source": "QL/085",
     "rule": "504909023",
@@ -3884,7 +3895,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3303",
+    "derivation": "D3308",
     "word": "tië",
     "source": "PE19/071",
     "rule": "3978101829",
@@ -3895,7 +3906,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3304",
+    "derivation": "D3309",
     "word": "tie",
     "source": "Ety/TEƷ",
     "rule": "2632900125",
@@ -3906,7 +3917,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3304",
+    "derivation": "D3309",
     "word": "tie",
     "source": "Ety/TEƷ",
     "rule": "1324632797",
@@ -3917,7 +3928,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3310",
+    "derivation": "D3315",
     "word": "tilta",
     "source": "PE13/165",
     "rule": "504909023",
@@ -3928,7 +3939,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3332",
+    "derivation": "D3337",
     "word": "tirty-",
     "source": "QL/094",
     "rule": "2915077261",
@@ -3939,7 +3950,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3338",
+    "derivation": "D3343",
     "word": "tiuta-",
     "source": "QL/093",
     "rule": "1625996953",
@@ -3950,7 +3961,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3347",
+    "derivation": "D3352",
     "word": "tavar",
     "source": "Ety/TÁWAR",
     "rule": "2772726195",
@@ -3961,7 +3972,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3358",
+    "derivation": "D3363",
     "word": "salpa",
     "source": "QL/084",
     "rule": "504909023",
@@ -3972,7 +3983,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3362",
+    "derivation": "D3367",
     "word": "tontl",
     "source": "QL/094",
     "rule": "1398002213",
@@ -3983,7 +3994,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3366",
+    "derivation": "D3371",
     "word": "torme",
     "source": "QL/087",
     "rule": "794699965",
@@ -3994,7 +4005,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3372",
+    "derivation": "D3377",
     "word": "-ttë¹",
     "source": "VT49/33",
     "rule": "2479050823",
@@ -4005,7 +4016,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3373",
+    "derivation": "D3378",
     "word": "-ttë¹",
     "source": "VT49/51",
     "rule": "2479050823",
@@ -4016,7 +4027,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3390",
+    "derivation": "D3395",
     "word": "tulka",
     "source": "Ety/TULUK",
     "rule": "511172017",
@@ -4027,7 +4038,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3395",
+    "derivation": "D3400",
     "word": "tulpo",
     "source": "QL/093",
     "rule": "504909023",
@@ -4038,7 +4049,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3396",
+    "derivation": "D3401",
     "word": "talpa",
     "source": "QL/093",
     "rule": "504909023",
@@ -4049,7 +4060,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3409",
+    "derivation": "D3414",
     "word": "tump-¹",
     "source": "PE14/058",
     "rule": "406180735",
@@ -4060,7 +4071,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3410",
+    "derivation": "D3415",
     "word": "tump-¹",
     "source": "PE14/058",
     "rule": "406180735",
@@ -4071,7 +4082,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3411",
+    "derivation": "D3416",
     "word": "tump-¹",
     "source": "QL/093",
     "rule": "406180735",
@@ -4082,7 +4093,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3415",
+    "derivation": "D3420",
     "word": "tumpo",
     "source": "QL/093",
     "rule": "504909023",
@@ -4093,7 +4104,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3426",
+    "derivation": "D3431",
     "word": "tunq-",
     "source": "PE14/058",
     "rule": "2670096403",
@@ -4104,7 +4115,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3427",
+    "derivation": "D3432",
     "word": "tunq-",
     "source": "QL/093",
     "rule": "2670096403",
@@ -4115,7 +4126,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3431",
+    "derivation": "D3436",
     "word": "tuo",
     "source": "Ety/TUG",
     "rule": "3266317297",
@@ -4126,7 +4137,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3432",
+    "derivation": "D3437",
     "word": "talda",
     "source": "QL/093",
     "rule": "504909023",
@@ -4137,7 +4148,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3440",
+    "derivation": "D3445",
     "word": "Turukondo",
     "source": "PE17/113",
     "rule": "2821506177",
@@ -4148,7 +4159,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3459",
+    "derivation": "D3464",
     "word": "tyav-",
     "source": "PE22/152",
     "rule": "3978101829",
@@ -4159,7 +4170,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3485",
+    "derivation": "D3490",
     "word": "-u",
     "source": "Let/427",
     "rule": "2821506177",
@@ -4170,7 +4181,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3490",
+    "derivation": "D3495",
     "word": "ú-",
     "source": "QL/098",
     "rule": "2080125305",
@@ -4181,7 +4192,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3493",
+    "derivation": "D3498",
     "word": "ua",
     "source": "GL/61",
     "rule": "2475648287",
@@ -4192,7 +4203,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3508",
+    "derivation": "D3513",
     "word": "ulma",
     "source": "QL/097",
     "rule": "504909023",
@@ -4203,7 +4214,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3519",
+    "derivation": "D3524",
     "word": "ulundo",
     "source": "Ety/ÚLUG",
     "rule": "3909823069",
@@ -4214,7 +4225,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3537",
+    "derivation": "D3542",
     "word": "unqilla(r)",
     "source": "QL/098",
     "rule": "2670096403",
@@ -4225,7 +4236,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3538",
+    "derivation": "D3543",
     "word": "unqu-¹",
     "source": "QL/098",
     "rule": "2670096403",
@@ -4236,7 +4247,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3545",
+    "derivation": "D3550",
     "word": "uo",
     "source": "PE17/191",
     "rule": "3978101829",
@@ -4247,7 +4258,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3550",
+    "derivation": "D3555",
     "word": "-uran(do)",
     "source": "QL/102",
     "rule": "451471319",
@@ -4258,7 +4269,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3569",
+    "derivation": "D3574",
     "word": "usqe",
     "source": "QL/098",
     "rule": "504909023",
@@ -4269,7 +4280,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3569",
+    "derivation": "D3574",
     "word": "usqe",
     "source": "QL/098",
     "rule": "967048541",
@@ -4280,7 +4291,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3580",
+    "derivation": "D3585",
     "word": "-va",
     "source": "PE17/059",
     "rule": "3625908403",
@@ -4291,7 +4302,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3581",
+    "derivation": "D3586",
     "word": "-va",
     "source": "WJ/407",
     "rule": "3625908403",
@@ -4302,7 +4313,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3582",
+    "derivation": "D3587",
     "word": "va",
     "source": "VT49/24",
     "rule": "3625908403",
@@ -4313,7 +4324,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3584",
+    "derivation": "D3589",
     "word": "vá",
     "source": "PE17/143",
     "rule": "2821506177",
@@ -4324,7 +4335,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3585",
+    "derivation": "D3590",
     "word": "vá",
     "source": "PE17/145",
     "rule": "2821506177",
@@ -4335,7 +4346,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3585",
+    "derivation": "D3590",
     "word": "vá",
     "source": "PE17/145",
     "rule": "14484545",
@@ -4346,7 +4357,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3586",
+    "derivation": "D3591",
     "word": "vá",
     "source": "PE22/162",
     "rule": "2821506177",
@@ -4357,7 +4368,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3587",
+    "derivation": "D3592",
     "word": "vá",
     "source": "WJ/371",
     "rule": "2821506177",
@@ -4368,7 +4379,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3589",
+    "derivation": "D3594",
     "word": "vahta-",
     "source": "Ety/WAƷ",
     "rule": "1330821765",
@@ -4379,7 +4390,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3596",
+    "derivation": "D3601",
     "word": "váva",
     "source": "PE17/033",
     "rule": "1141570065",
@@ -4390,7 +4401,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3597",
+    "derivation": "D3602",
     "word": "váva",
     "source": "PE17/034",
     "rule": "1141570065",
@@ -4401,7 +4412,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3612",
+    "derivation": "D3617",
     "word": "vai(y)a",
     "source": "Ety/WAY",
     "rule": "3477758271",
@@ -4412,7 +4423,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3613",
+    "derivation": "D3618",
     "word": "vai(y)a",
     "source": "Ety/WAY",
     "rule": "3477758271",
@@ -4423,7 +4434,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3624",
+    "derivation": "D3629",
     "word": "valda",
     "source": "QL/102",
     "rule": "504909023",
@@ -4434,7 +4445,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3631",
+    "derivation": "D3636",
     "word": "Valinor",
     "source": "Ety/BAL",
     "rule": "3998109579",
@@ -4445,7 +4456,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3631",
+    "derivation": "D3636",
     "word": "Valinor",
     "source": "Ety/BAL",
     "rule": "2772726195",
@@ -4456,7 +4467,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3632",
+    "derivation": "D3637",
     "word": "Valinor",
     "source": "PE18/056",
     "rule": "3998109579",
@@ -4467,7 +4478,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3632",
+    "derivation": "D3637",
     "word": "Valinor",
     "source": "PE18/056",
     "rule": "2772726195",
@@ -4478,7 +4489,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3633",
+    "derivation": "D3638",
     "word": "Valinor",
     "source": "PE19/059",
     "rule": "3998109579",
@@ -4489,7 +4500,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3633",
+    "derivation": "D3638",
     "word": "Valinor",
     "source": "PE19/059",
     "rule": "2772726195",
@@ -4500,7 +4511,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3634",
+    "derivation": "D3639",
     "word": "valka¹",
     "source": "QL/101",
     "rule": "504909023",
@@ -4511,7 +4522,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3650",
+    "derivation": "D3655",
     "word": "vandl",
     "source": "LT1A/Qalvanda",
     "rule": "1398002213",
@@ -4522,7 +4533,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3650",
+    "derivation": "D3655",
     "word": "vandl",
     "source": "LT1A/Qalvanda",
     "rule": "3633742017",
@@ -4533,7 +4544,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3686",
+    "derivation": "D3691",
     "word": "var-",
     "source": "PE22/102",
     "rule": "3914129125",
@@ -4544,7 +4555,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3694",
+    "derivation": "D3699",
     "word": "Varda",
     "source": "QL/102",
     "rule": "504909023",
@@ -4555,7 +4566,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3695",
+    "derivation": "D3700",
     "word": "varka",
     "source": "QL/102",
     "rule": "504909023",
@@ -4566,7 +4577,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3703",
+    "derivation": "D3708",
     "word": "varni",
     "source": "QL/102",
     "rule": "504909023",
@@ -4577,7 +4588,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3705",
+    "derivation": "D3710",
     "word": "varta",
     "source": "QL/102",
     "rule": "504909023",
@@ -4588,7 +4599,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3718",
+    "derivation": "D3723",
     "word": "vea²",
     "source": "PE21/17",
     "rule": "1324632797",
@@ -4599,7 +4610,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3723",
+    "derivation": "D3728",
     "word": "ve",
     "source": "QL/101",
     "rule": "4062489737",
@@ -4610,7 +4621,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3754",
+    "derivation": "D3759",
     "word": "vëo",
     "source": "PE17/189",
     "rule": "3625908403",
@@ -4621,7 +4632,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3755",
+    "derivation": "D3760",
     "word": "veo",
     "source": "Ety/WEG",
     "rule": "3266317297",
@@ -4632,7 +4643,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3782",
+    "derivation": "D3787",
     "word": "virti-",
     "source": "QL/102",
     "rule": "2915077261",
@@ -4643,7 +4654,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D3785",
+    "derivation": "D3790",
     "word": "vie",
     "source": "Ety/WEG",
     "rule": "2632900125",
@@ -4654,7 +4665,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3785",
+    "derivation": "D3790",
     "word": "vie",
     "source": "Ety/WEG",
     "rule": "1324632797",
@@ -4665,7 +4676,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3823",
+    "derivation": "D3825",
     "word": "vísi",
     "source": "QL/101",
     "rule": "1142199593",
@@ -4676,7 +4687,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3840",
+    "derivation": "D3842",
     "word": "warda",
     "source": "GL/44",
     "rule": "504909023",
@@ -4687,7 +4698,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3841",
+    "derivation": "D3843",
     "word": "warda",
     "source": "QL/104",
     "rule": "504909023",
@@ -4698,7 +4709,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3844",
+    "derivation": "D3846",
     "word": "wasto",
     "source": "QL/102",
     "rule": "504909023",
@@ -4709,7 +4720,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3844",
+    "derivation": "D3846",
     "word": "wasto",
     "source": "QL/102",
     "rule": "3589750713",
@@ -4720,7 +4731,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3857",
+    "derivation": "D3859",
     "word": "werelin",
     "source": "QL/103",
     "rule": "2661447495",
@@ -4731,7 +4742,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3870",
+    "derivation": "D3872",
     "word": "xiétë",
     "source": "PE22/155",
     "rule": "1657301905",
@@ -4742,7 +4753,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3870",
+    "derivation": "D3872",
     "word": "xiétë",
     "source": "PE22/155",
     "rule": "3978101829",
@@ -4753,7 +4764,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3877",
+    "derivation": "D3879",
     "word": "yalta",
     "source": "QL/106",
     "rule": "504909023",
@@ -4764,7 +4775,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3881",
+    "derivation": "D3883",
     "word": "yanta¹",
     "source": "QL/106",
     "rule": "504909023",
@@ -4772,17 +4783,6 @@
     "formula": "-Sā > -Să",
     "before": "dʲṇ̄tā",
     "after": "dʲṇ̄ta",
-    "status": "no_match"
-   },
-   {
-    "derivation": "D3909",
-    "word": "yendiéra",
-    "source": "QL/105",
-    "rule": "3875992065",
-    "rule_name": "[ei] became [e] before [a], [o] or [u], but [i] before [e]",
-    "formula": "eie > ie",
-    "before": "dʲendʲeiēra",
-    "after": "dʲendʲiēra",
     "status": "no_match"
    },
    {
@@ -4988,10 +4988,10 @@
  "sindarin": {
   "summary": {
    "branch": "sindarin",
-   "eldamo_version": "0.8.13",
+   "eldamo_version": "0.8.14",
    "phonemes": 87,
-   "rules": 384,
-   "rules_with_order": 338,
+   "rules": 386,
+   "rules_with_order": 340,
    "excluded_rules": [
     {
      "rule": "794129503",
@@ -5018,33 +5018,33 @@
      "reason": "deleted by Tolkien (mark \"-\")"
     }
    ],
-   "pairs": 1098,
+   "pairs": 1099,
    "pair_kinds": {
-    "contextual": 321,
+    "contextual": 322,
     "identity": 20,
     "literal": 747,
     "loss": 10
    },
-   "pairs_with_examples": 853,
-   "derivations": 3382,
-   "deleted_derivations": 207,
-   "branch_steps": 9407,
+   "pairs_with_examples": 855,
+   "derivations": 3381,
+   "deleted_derivations": 206,
+   "branch_steps": 9411,
    "step_status": {
     "deleted_rule": 11,
-    "identity": 121,
+    "identity": 122,
     "mismatch": 151,
     "no_match": 262,
-    "reproduced": 8597,
+    "reproduced": 8600,
     "reproduced_partial": 24,
     "unknown_rule": 110,
     "unmatched_formula": 32,
     "unsupported": 99
    },
-   "reproduction_rate": 0.9439,
+   "reproduction_rate": 0.944,
    "edges": 749,
    "conditional_edges": 148,
-   "edges_with_examples": 559,
-   "contextual_pairs": 349,
+   "edges_with_examples": 560,
+   "contextual_pairs": 350,
    "chains": {
     "chains": 368,
     "rejected_by_chronology": 127,
@@ -5056,18 +5056,18 @@
     }
    },
    "lexicon": {
-    "entries": 14706,
-    "roots": 10568,
+    "entries": 14719,
+    "roots": 10576,
     "derivations": 2083,
-    "stages": 1939,
-    "elements": 4647,
-    "parents": 2350,
+    "stages": 1940,
+    "elements": 4650,
+    "parents": 2357,
     "compounds_with_derivations": 235,
     "stems": 23,
-    "neo": 1749,
+    "neo": 1755,
     "homonym_forms": 368
    },
-   "junction_cases": 415,
+   "junction_cases": 416,
    "affix_cases": 221,
    "grade_legend": {
     "A": "засвидетельствована в одной деривации",
@@ -5297,7 +5297,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D168",
+    "derivation": "D169",
     "word": "-vilte",
     "source": "QL/102",
     "rule": "4062489737",
@@ -5308,7 +5308,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D186",
+    "derivation": "D187",
     "word": "fando",
     "source": "QL/038",
     "rule": "4062489737",
@@ -5319,7 +5319,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D189",
+    "derivation": "D190",
     "word": "fantl",
     "source": "QL/037",
     "rule": "1398002213",
@@ -5330,7 +5330,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D196",
+    "derivation": "D197",
     "word": "findl",
     "source": "QL/038",
     "rule": "1398002213",
@@ -5341,7 +5341,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D225",
+    "derivation": "D226",
     "word": "hosta",
     "source": "Ety/KHOTH",
     "rule": "2630259491",
@@ -5352,7 +5352,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D226",
+    "derivation": "D227",
     "word": "hosta-",
     "source": "PE17/039",
     "rule": "2479050823",
@@ -5363,7 +5363,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D227",
+    "derivation": "D228",
     "word": "hosta-",
     "source": "Ety/KHOTH",
     "rule": "2630259491",
@@ -5374,7 +5374,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D228",
+    "derivation": "D229",
     "word": "sarko¹",
     "source": "QL/086",
     "rule": "4062489737",
@@ -5385,7 +5385,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D231",
+    "derivation": "D232",
     "word": "suni",
     "source": "PE12/026",
     "rule": "1398002213",
@@ -5396,7 +5396,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D232",
+    "derivation": "D233",
     "word": "suni",
     "source": "QL/082",
     "rule": "1398002213",
@@ -5407,7 +5407,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D244",
+    "derivation": "D245",
     "word": "inqa",
     "source": "QL/042",
     "rule": "2698200055",
@@ -5418,7 +5418,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D256",
+    "derivation": "D257",
     "word": "karko",
     "source": "PE13/144",
     "rule": "4062489737",
@@ -5429,7 +5429,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D259",
+    "derivation": "D260",
     "word": "kosta-",
     "source": "Ety/KOT",
     "rule": "2630259491",
@@ -5440,7 +5440,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D260",
+    "derivation": "D261",
     "word": "kú",
     "source": "Ety/KUƷ",
     "rule": "2639734255",
@@ -5451,7 +5451,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D274",
+    "derivation": "D275",
     "word": "lambe",
     "source": "PE21/09",
     "rule": "2698078435",
@@ -5462,7 +5462,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D283",
+    "derivation": "D284",
     "word": "-lë",
     "source": "PE17/074",
     "rule": "2690267141",
@@ -5473,7 +5473,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D284",
+    "derivation": "D285",
     "word": "lé¹",
     "source": "PE17/074",
     "rule": "2690267141",
@@ -5484,7 +5484,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D286",
+    "derivation": "D287",
     "word": "lemba",
     "source": "Ety/LEB",
     "rule": "1390975943",
@@ -5495,7 +5495,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D306",
+    "derivation": "D307",
     "word": "lingwe",
     "source": "Ety/LIW",
     "rule": "2698078435",
@@ -5506,7 +5506,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D314",
+    "derivation": "D315",
     "word": "ló²",
     "source": "Ety/DOƷ",
     "rule": "2639734255",
@@ -6045,7 +6045,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D687",
+    "derivation": "D686",
     "word": "Adan",
     "source": "WJ/387",
     "rule": "3958031275",
@@ -6056,7 +6056,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D702",
+    "derivation": "D701",
     "word": "Aegnor",
     "source": "PM/347",
     "rule": "2749565259",
@@ -6067,7 +6067,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D719",
+    "derivation": "D718",
     "word": "aith²",
     "source": "GL/18",
     "rule": "473550387",
@@ -6078,7 +6078,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D732",
+    "derivation": "D731",
     "word": "alph",
     "source": "UT/265",
     "rule": "2399289739",
@@ -6089,7 +6089,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D750",
+    "derivation": "D749",
     "word": "amartha-",
     "source": "PE17/104",
     "rule": "1683955225",
@@ -6100,7 +6100,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D750",
+    "derivation": "D749",
     "word": "amartha-",
     "source": "PE17/104",
     "rule": "883570327",
@@ -6111,7 +6111,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D752",
+    "derivation": "D751",
     "word": "amphala",
     "source": "PE18/092",
     "rule": "171120983",
@@ -6122,7 +6122,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D757",
+    "derivation": "D756",
     "word": "amon",
     "source": "Ety/AM²",
     "rule": "1963461937",
@@ -6133,7 +6133,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D767",
+    "derivation": "D766",
     "word": "andeith",
     "source": "Ety/TEK",
     "rule": "3230272819",
@@ -6144,7 +6144,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D771",
+    "derivation": "D770",
     "word": "Angolodh",
     "source": "PM/360",
     "rule": "1024355367",
@@ -6155,7 +6155,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D771",
+    "derivation": "D770",
     "word": "Angolodh",
     "source": "PM/360",
     "rule": "2753394075",
@@ -6166,7 +6166,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D771",
+    "derivation": "D770",
     "word": "Angolodh",
     "source": "PM/360",
     "rule": "1726791627",
@@ -6177,7 +6177,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D783",
+    "derivation": "D782",
     "word": "annon",
     "source": "PE17/040",
     "rule": "3958031275",
@@ -6188,7 +6188,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D786",
+    "derivation": "D785",
     "word": "annon",
     "source": "Ety/AD",
     "rule": "1963461937",
@@ -6199,7 +6199,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D800",
+    "derivation": "D799",
     "word": "Aragorn",
     "source": "PE17/113",
     "rule": "3057844573",
@@ -6210,7 +6210,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D825",
+    "derivation": "D824",
     "word": "athra-¹",
     "source": "PE17/014",
     "rule": "2749565259",
@@ -6221,7 +6221,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D837",
+    "derivation": "D836",
     "word": "avgaro",
     "source": "WJ/371",
     "rule": "1726791627",
@@ -6232,7 +6232,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D837",
+    "derivation": "D836",
     "word": "avgaro",
     "source": "WJ/371",
     "rule": "2240258959",
@@ -6243,7 +6243,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D837",
+    "derivation": "D836",
     "word": "avgaro",
     "source": "WJ/371",
     "rule": "2749565259",
@@ -6254,7 +6254,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D866",
+    "derivation": "D865",
     "word": "Balrog",
     "source": "Ety/RUK",
     "rule": "3230272819",
@@ -6265,7 +6265,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D868",
+    "derivation": "D867",
     "word": "bad-",
     "source": "Ety/BAT",
     "rule": "8115507",
@@ -6276,7 +6276,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D874",
+    "derivation": "D873",
     "word": "Banwen",
     "source": "Ety/BAN",
     "rule": "3230272819",
@@ -6287,7 +6287,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D892",
+    "derivation": "D891",
     "word": "gwadhril",
     "source": "GL/47",
     "rule": "2869972293",
@@ -6298,7 +6298,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D893",
+    "derivation": "D892",
     "word": "gwadhron",
     "source": "GL/47",
     "rule": "2869972293",
@@ -6309,7 +6309,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D894",
+    "derivation": "D893",
     "word": "gwadhra",
     "source": "GL/47",
     "rule": "2869972293",
@@ -6320,7 +6320,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D942",
+    "derivation": "D941",
     "word": "blab-",
     "source": "Ety/PALAP",
     "rule": "1963461937",
@@ -6331,7 +6331,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D942",
+    "derivation": "D941",
     "word": "blab-",
     "source": "Ety/PALAP",
     "rule": "2951504533",
@@ -6342,7 +6342,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D951",
+    "derivation": "D950",
     "word": "Boromir",
     "source": "Ety/BOR",
     "rule": "3231141875",
@@ -6353,7 +6353,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D953",
+    "derivation": "D952",
     "word": "both",
     "source": "Ety/MBOTH",
     "rule": "2631001607",
@@ -6364,7 +6364,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D963",
+    "derivation": "D962",
     "word": "bregol",
     "source": "Ety/BERÉK",
     "rule": "2951504533",
@@ -6375,7 +6375,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D971",
+    "derivation": "D970",
     "word": "brethil",
     "source": "Ety/NEL",
     "rule": "341640763",
@@ -6386,7 +6386,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D971",
+    "derivation": "D970",
     "word": "brethil",
     "source": "Ety/NEL",
     "rule": "1770347191",
@@ -6397,7 +6397,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D975",
+    "derivation": "D974",
     "word": "bron(n)",
     "source": "LT1A/Bronweg",
     "rule": "2845062117",
@@ -6408,7 +6408,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D977",
+    "derivation": "D976",
     "word": "Bronwe",
     "source": "PE23/087",
     "rule": "8115507",
@@ -6419,7 +6419,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D981",
+    "derivation": "D980",
     "word": "beor",
     "source": "Ety/BEW",
     "rule": "1158299479",
@@ -6430,7 +6430,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D991",
+    "derivation": "D990",
     "word": "caew",
     "source": "Ety/KAY",
     "rule": "1490765151",
@@ -6441,7 +6441,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D993",
+    "derivation": "D992",
     "word": "cai",
     "source": "PE17/101",
     "rule": "1679623085",
@@ -6452,7 +6452,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D994",
+    "derivation": "D993",
     "word": "cai",
     "source": "UT/282",
     "rule": "1660291111",
@@ -6463,7 +6463,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D998",
+    "derivation": "D997",
     "word": "caithl",
     "source": "GL/25",
     "rule": "473550387",
@@ -6474,7 +6474,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1031",
+    "derivation": "D1030",
     "word": "carch",
     "source": "SA/carak",
     "rule": "813787869",
@@ -6485,7 +6485,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1036",
+    "derivation": "D1035",
     "word": "carfa-",
     "source": "PE17/126",
     "rule": "1683955225",
@@ -6496,7 +6496,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1045",
+    "derivation": "D1044",
     "word": "caum",
     "source": "GL/25",
     "rule": "3096214821",
@@ -6507,7 +6507,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1057",
+    "derivation": "D1056",
     "word": "caw-",
     "source": "PE22/152",
     "rule": "345959193",
@@ -6518,7 +6518,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1081",
+    "derivation": "D1080",
     "word": "certh",
     "source": "WJ/396",
     "rule": "1593810649",
@@ -6529,7 +6529,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1081",
+    "derivation": "D1080",
     "word": "certh",
     "source": "WJ/396",
     "rule": "813787869",
@@ -6540,7 +6540,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1109",
+    "derivation": "D1108",
     "word": "cost",
     "source": "Ety/KOT",
     "rule": "2630259491",
@@ -6551,7 +6551,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1116",
+    "derivation": "D1115",
     "word": "crann",
     "source": "Ety/KARÁN",
     "rule": "341640763",
@@ -6562,7 +6562,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1116",
+    "derivation": "D1115",
     "word": "crann",
     "source": "Ety/KARÁN",
     "rule": "1410098833",
@@ -6573,7 +6573,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1130",
+    "derivation": "D1129",
     "word": "crom",
     "source": "Ety/KURÚM",
     "rule": "341640763",
@@ -6584,7 +6584,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1130",
+    "derivation": "D1129",
     "word": "crom",
     "source": "Ety/KURÚM",
     "rule": "1410098833",
@@ -6595,7 +6595,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1132",
+    "derivation": "D1131",
     "word": "cû",
     "source": "PE17/122",
     "rule": "70600889",
@@ -6606,7 +6606,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1147",
+    "derivation": "D1146",
     "word": "curdhu",
     "source": "GL/28",
     "rule": "1924948145",
@@ -6617,7 +6617,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1161",
+    "derivation": "D1160",
     "word": "dâ",
     "source": "PE13/112",
     "rule": "4134163671",
@@ -6628,7 +6628,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1181",
+    "derivation": "D1180",
     "word": "Dainthor",
     "source": "LR/188",
     "rule": "3166734935",
@@ -6639,7 +6639,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1181",
+    "derivation": "D1180",
     "word": "Dainthor",
     "source": "LR/188",
     "rule": "3230272819",
@@ -6650,7 +6650,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1185",
+    "derivation": "D1184",
     "word": "dadwen-",
     "source": "PE17/166",
     "rule": "1126284559",
@@ -6661,7 +6661,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1193",
+    "derivation": "D1192",
     "word": "dangen",
     "source": "Ety/NDAK",
     "rule": "1963461937",
@@ -6672,7 +6672,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1194",
+    "derivation": "D1193",
     "word": "dangweth",
     "source": "PM/395",
     "rule": "2002760597",
@@ -6683,7 +6683,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1241",
+    "derivation": "D1240",
     "word": "dôr",
     "source": "PE17/164",
     "rule": "3868328117",
@@ -6694,7 +6694,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1256",
+    "derivation": "D1255",
     "word": "draug",
     "source": "Ety/DARÁK",
     "rule": "341640763",
@@ -6705,7 +6705,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1265",
+    "derivation": "D1264",
     "word": "Drû",
     "source": "PE17/099",
     "rule": "70600889",
@@ -6716,7 +6716,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1266",
+    "derivation": "D1265",
     "word": "dû",
     "source": "PE17/152",
     "rule": "2753394075",
@@ -6727,7 +6727,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1266",
+    "derivation": "D1265",
     "word": "dû",
     "source": "PE17/152",
     "rule": "3889365613",
@@ -6738,7 +6738,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1266",
+    "derivation": "D1265",
     "word": "dû",
     "source": "PE17/152",
     "rule": "70600889",
@@ -6749,7 +6749,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1267",
+    "derivation": "D1266",
     "word": "dû",
     "source": "SA/dú",
     "rule": "2753394075",
@@ -6760,7 +6760,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1267",
+    "derivation": "D1266",
     "word": "dû",
     "source": "SA/dú",
     "rule": "3889365613",
@@ -6771,7 +6771,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1267",
+    "derivation": "D1266",
     "word": "dû",
     "source": "SA/dú",
     "rule": "70600889",
@@ -6782,7 +6782,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1269",
+    "derivation": "D1268",
     "word": "dû",
     "source": "SD/302",
     "rule": "297230625",
@@ -6793,7 +6793,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1275",
+    "derivation": "D1274",
     "word": "dúlin(n)",
     "source": "Ety/TIN",
     "rule": "297230625",
@@ -6804,7 +6804,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1276",
+    "derivation": "D1275",
     "word": "dúlin(n)",
     "source": "SD/302",
     "rule": "297230625",
@@ -6815,7 +6815,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1305",
+    "derivation": "D1304",
     "word": "Eledh",
     "source": "Let/281",
     "rule": "813787869",
@@ -6826,7 +6826,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1316",
+    "derivation": "D1315",
     "word": "Edhofon",
     "source": "GL/31",
     "rule": "1152095659",
@@ -6837,7 +6837,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1317",
+    "derivation": "D1316",
     "word": "edinar",
     "source": "Ety/YEN",
     "rule": "4029245039",
@@ -6848,7 +6848,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1317",
+    "derivation": "D1316",
     "word": "edinar",
     "source": "Ety/YEN",
     "rule": "1963461937",
@@ -6859,7 +6859,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1327",
+    "derivation": "D1326",
     "word": "edraith",
     "source": "PE17/038",
     "rule": "1683955225",
@@ -6868,6 +6868,17 @@
     "before": "etrektʰe",
     "after": "etrektʰe",
     "status": "no_match"
+   },
+   {
+    "derivation": "D1329",
+    "word": "Eglador",
+    "source": "VT42/04",
+    "rule": "2165755085",
+    "rule_name": "[tl], [dl] became [kl], [gl]",
+    "formula": "dl > gl",
+    "before": "edlannor",
+    "after": "eglador",
+    "status": "mismatch"
    },
    {
     "derivation": "D1330",
@@ -6881,18 +6892,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1331",
-    "word": "Eglador",
-    "source": "VT42/04",
-    "rule": "2165755085",
-    "rule_name": "[tl], [dl] became [kl], [gl]",
-    "formula": "dl > gl",
-    "before": "edlannor",
-    "after": "eglador",
-    "status": "mismatch"
-   },
-   {
-    "derivation": "D1334",
+    "derivation": "D1333",
     "word": "Eglon",
     "source": "PE17/141",
     "rule": "71909447",
@@ -6903,7 +6903,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1334",
+    "derivation": "D1333",
     "word": "Eglon",
     "source": "PE17/141",
     "rule": "2646655607",
@@ -6914,7 +6914,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1334",
+    "derivation": "D1333",
     "word": "Eglon",
     "source": "PE17/141",
     "rule": "2240258959",
@@ -6925,7 +6925,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1339",
+    "derivation": "D1338",
     "word": "ein-",
     "source": "PE17/163",
     "rule": "2399289739",
@@ -6936,7 +6936,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1339",
+    "derivation": "D1338",
     "word": "ein-",
     "source": "PE17/163",
     "rule": "2749565259",
@@ -6947,7 +6947,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1344",
+    "derivation": "D1343",
     "word": "aithl",
     "source": "GL/18",
     "rule": "473550387",
@@ -6958,7 +6958,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1345",
+    "derivation": "D1344",
     "word": "ecthel(uin)",
     "source": "LT2A/Ecthelion",
     "rule": "473550387",
@@ -6969,7 +6969,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1347",
+    "derivation": "D1346",
     "word": "êl",
     "source": "Let/281",
     "rule": "1053424933",
@@ -6980,7 +6980,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1348",
+    "derivation": "D1347",
     "word": "êl",
     "source": "PE17/067",
     "rule": "1053424933",
@@ -6991,7 +6991,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1349",
+    "derivation": "D1348",
     "word": "êl",
     "source": "PE17/139",
     "rule": "1053424933",
@@ -7002,7 +7002,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1350",
+    "derivation": "D1349",
     "word": "êl",
     "source": "PE22/150",
     "rule": "813787869",
@@ -7013,7 +7013,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1351",
+    "derivation": "D1350",
     "word": "êl",
     "source": "RGEO/65",
     "rule": "1053424933",
@@ -7024,7 +7024,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1352",
+    "derivation": "D1351",
     "word": "êl",
     "source": "SA/êl",
     "rule": "1053424933",
@@ -7035,7 +7035,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1353",
+    "derivation": "D1352",
     "word": "êl",
     "source": "WJ/363",
     "rule": "1053424933",
@@ -7046,7 +7046,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1355",
+    "derivation": "D1354",
     "word": "Elbereth",
     "source": "MR/387",
     "rule": "3958031275",
@@ -7057,7 +7057,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1355",
+    "derivation": "D1354",
     "word": "Elbereth",
     "source": "MR/387",
     "rule": "2749565259",
@@ -7068,7 +7068,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1356",
+    "derivation": "D1355",
     "word": "Elbereth",
     "source": "PE17/022",
     "rule": "3958031275",
@@ -7079,7 +7079,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1356",
+    "derivation": "D1355",
     "word": "Elbereth",
     "source": "PE17/022",
     "rule": "2749565259",
@@ -7090,7 +7090,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1357",
+    "derivation": "D1356",
     "word": "Elennor",
     "source": "Ety/ELED",
     "rule": "3230272819",
@@ -7101,7 +7101,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1367",
+    "derivation": "D1366",
     "word": "emlin",
     "source": "Ety/SMAL",
     "rule": "1963461937",
@@ -7112,7 +7112,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1367",
+    "derivation": "D1366",
     "word": "emlin",
     "source": "Ety/SMAL",
     "rule": "3230272819",
@@ -7123,7 +7123,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1377",
+    "derivation": "D1376",
     "word": "ennin",
     "source": "Ety/YEN",
     "rule": "4029245039",
@@ -7134,7 +7134,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1377",
+    "derivation": "D1376",
     "word": "ennin",
     "source": "Ety/YEN",
     "rule": "1963461937",
@@ -7145,7 +7145,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1378",
+    "derivation": "D1377",
     "word": "Emerin",
     "source": "Ety/MBAR",
     "rule": "1963461937",
@@ -7156,7 +7156,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1380",
+    "derivation": "D1379",
     "word": "ephed-",
     "source": "PE17/167",
     "rule": "3282356701",
@@ -7167,7 +7167,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1397",
+    "derivation": "D1396",
     "word": "esc",
     "source": "GL/31",
     "rule": "3579735133",
@@ -7178,7 +7178,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1403",
+    "derivation": "D1402",
     "word": "eitha-²",
     "source": "PE17/148",
     "rule": "2399289739",
@@ -7189,7 +7189,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1409",
+    "derivation": "D1408",
     "word": "faig",
     "source": "GL/33",
     "rule": "634661439",
@@ -7200,7 +7200,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1411",
+    "derivation": "D1410",
     "word": "fain",
     "source": "NM/237",
     "rule": "890563133",
@@ -7211,7 +7211,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1411",
+    "derivation": "D1410",
     "word": "fain",
     "source": "NM/237",
     "rule": "1679623085",
@@ -7222,7 +7222,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1412",
+    "derivation": "D1411",
     "word": "fain",
     "source": "PE17/026",
     "rule": "890563133",
@@ -7233,7 +7233,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1412",
+    "derivation": "D1411",
     "word": "fain",
     "source": "PE17/026",
     "rule": "1679623085",
@@ -7244,7 +7244,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1413",
+    "derivation": "D1412",
     "word": "fain",
     "source": "PE17/036",
     "rule": "890563133",
@@ -7255,7 +7255,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1413",
+    "derivation": "D1412",
     "word": "fain",
     "source": "PE17/036",
     "rule": "1679623085",
@@ -7266,7 +7266,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1414",
+    "derivation": "D1413",
     "word": "fain",
     "source": "PE17/174",
     "rule": "890563133",
@@ -7277,7 +7277,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1414",
+    "derivation": "D1413",
     "word": "fain",
     "source": "PE17/174",
     "rule": "1679623085",
@@ -7288,7 +7288,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1415",
+    "derivation": "D1414",
     "word": "fain",
     "source": "PE17/179",
     "rule": "890563133",
@@ -7299,7 +7299,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1415",
+    "derivation": "D1414",
     "word": "fain",
     "source": "PE17/179",
     "rule": "1679623085",
@@ -7310,7 +7310,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1424",
+    "derivation": "D1423",
     "word": "falas",
     "source": "Ety/PHAL",
     "rule": "1963461937",
@@ -7321,7 +7321,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1425",
+    "derivation": "D1424",
     "word": "falc",
     "source": "LT2A/Glorfalc",
     "rule": "3441987869",
@@ -7332,7 +7332,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1458",
+    "derivation": "D1457",
     "word": "Feir",
     "source": "WJ/387",
     "rule": "1679623085",
@@ -7343,7 +7343,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1460",
+    "derivation": "D1459",
     "word": "feir¹",
     "source": "Ety/PHIR",
     "rule": "3166734935",
@@ -7354,7 +7354,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1460",
+    "derivation": "D1459",
     "word": "feir¹",
     "source": "Ety/PHIR",
     "rule": "3166734935",
@@ -7365,7 +7365,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1474",
+    "derivation": "D1473",
     "word": "feredir",
     "source": "Ety/SPAR",
     "rule": "1963461937",
@@ -7376,7 +7376,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1478",
+    "derivation": "D1477",
     "word": "ferui",
     "source": "PE17/181",
     "rule": "161840619",
@@ -7387,7 +7387,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1478",
+    "derivation": "D1477",
     "word": "ferui",
     "source": "PE17/181",
     "rule": "1942848653",
@@ -7398,7 +7398,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1478",
+    "derivation": "D1477",
     "word": "ferui",
     "source": "PE17/181",
     "rule": "2399289739",
@@ -7409,7 +7409,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1479",
+    "derivation": "D1478",
     "word": "fervein",
     "source": "EtyAC/PHOR",
     "rule": "1963461937",
@@ -7420,7 +7420,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1489",
+    "derivation": "D1488",
     "word": "Fingon",
     "source": "Ety/PHIN",
     "rule": "3230272819",
@@ -7431,7 +7431,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1495",
+    "derivation": "D1494",
     "word": "Finrod",
     "source": "VT41/09",
     "rule": "2749565259",
@@ -7442,7 +7442,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1496",
+    "derivation": "D1495",
     "word": "Finrod",
     "source": "Ety/PHIN",
     "rule": "2790556075",
@@ -7453,7 +7453,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1496",
+    "derivation": "D1495",
     "word": "Finrod",
     "source": "Ety/PHIN",
     "rule": "1770347191",
@@ -7464,7 +7464,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1496",
+    "derivation": "D1495",
     "word": "Finrod",
     "source": "Ety/PHIN",
     "rule": "3230272819",
@@ -7475,7 +7475,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1502",
+    "derivation": "D1501",
     "word": "flinc",
     "source": "PE21/56",
     "rule": "341640763",
@@ -7486,7 +7486,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1537",
+    "derivation": "D1536",
     "word": "gail",
     "source": "Ety/KAL",
     "rule": "1963461937",
@@ -7497,7 +7497,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1541",
+    "derivation": "D1540",
     "word": "gala-",
     "source": "PE17/131",
     "rule": "4164672875",
@@ -7508,7 +7508,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1555",
+    "derivation": "D1554",
     "word": "galadhremmen",
     "source": "PE17/127",
     "rule": "2749565259",
@@ -7519,7 +7519,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1556",
+    "derivation": "D1555",
     "word": "Galadriel",
     "source": "MR/182",
     "rule": "2749565259",
@@ -7530,7 +7530,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1556",
+    "derivation": "D1555",
     "word": "Galadriel",
     "source": "MR/182",
     "rule": "1742178057",
@@ -7541,7 +7541,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1557",
+    "derivation": "D1556",
     "word": "Galadriel",
     "source": "MR/470",
     "rule": "2749565259",
@@ -7552,9 +7552,20 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1558",
+    "derivation": "D1557",
     "word": "Galadriel",
     "source": "NM/352",
+    "rule": "2749565259",
+    "rule_name": "short vowels vanished before morpheme boundaries",
+    "formula": "Că+C > Cø+C",
+    "before": "galadariell",
+    "after": "galadriell",
+    "status": "unsupported:morpheme boundary not marked in the form"
+   },
+   {
+    "derivation": "D1558",
+    "word": "Galadriel",
+    "source": "PE17/050",
     "rule": "2749565259",
     "rule_name": "short vowels vanished before morpheme boundaries",
     "formula": "Că+C > Cø+C",
@@ -7569,23 +7580,12 @@
     "rule": "2749565259",
     "rule_name": "short vowels vanished before morpheme boundaries",
     "formula": "Că+C > Cø+C",
-    "before": "galadariell",
-    "after": "galadriell",
-    "status": "unsupported:morpheme boundary not marked in the form"
-   },
-   {
-    "derivation": "D1560",
-    "word": "Galadriel",
-    "source": "PE17/050",
-    "rule": "2749565259",
-    "rule_name": "short vowels vanished before morpheme boundaries",
-    "formula": "Că+C > Cø+C",
     "before": "caladariell",
     "after": "caladriell",
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1561",
+    "derivation": "D1560",
     "word": "Galadriel",
     "source": "PE17/060",
     "rule": "2749565259",
@@ -7596,7 +7596,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1575",
+    "derivation": "D1574",
     "word": "gôtha-",
     "source": "GL/42",
     "rule": "712894237",
@@ -7607,7 +7607,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1575",
+    "derivation": "D1574",
     "word": "gôtha-",
     "source": "GL/42",
     "rule": "3801855289",
@@ -7618,7 +7618,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1590",
+    "derivation": "D1589",
     "word": "Ôla",
     "source": "GL/62",
     "rule": "1053983129",
@@ -7629,7 +7629,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1596",
+    "derivation": "D1595",
     "word": "gaw-",
     "source": "Ety/ÑGAW",
     "rule": "956128961",
@@ -7640,7 +7640,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1597",
+    "derivation": "D1596",
     "word": "Gelennil",
     "source": "PE21/83",
     "rule": "1726791627",
@@ -7651,7 +7651,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1597",
+    "derivation": "D1596",
     "word": "Gelennil",
     "source": "PE21/83",
     "rule": "3958031275",
@@ -7662,7 +7662,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1597",
+    "derivation": "D1596",
     "word": "Gelennil",
     "source": "PE21/83",
     "rule": "2749565259",
@@ -7673,7 +7673,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1607",
+    "derivation": "D1606",
     "word": "gil",
     "source": "PE17/152",
     "rule": "2399289739",
@@ -7684,7 +7684,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1608",
+    "derivation": "D1607",
     "word": "geil",
     "source": "Ety/GIL",
     "rule": "3166734935",
@@ -7695,7 +7695,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1611",
+    "derivation": "D1610",
     "word": "Gildír",
     "source": "PE23/143",
     "rule": "2749565259",
@@ -7706,7 +7706,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1627",
+    "derivation": "D1625",
     "word": "glân²",
     "source": "VT42/08",
     "rule": "1053424933",
@@ -7717,7 +7717,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1641",
+    "derivation": "D1639",
     "word": "gleina-",
     "source": "VT42/08",
     "rule": "2399289739",
@@ -7728,7 +7728,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1642",
+    "derivation": "D1640",
     "word": "Glewellin",
     "source": "PE17/061",
     "rule": "3958031275",
@@ -7739,7 +7739,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1653",
+    "derivation": "D1651",
     "word": "glosui",
     "source": "PE17/161",
     "rule": "161840619",
@@ -7750,7 +7750,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1662",
+    "derivation": "D1660",
     "word": "go-¹",
     "source": "GL/40",
     "rule": "2869972293",
@@ -7761,7 +7761,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1662",
+    "derivation": "D1660",
     "word": "go-¹",
     "source": "GL/40",
     "rule": "2099337057",
@@ -7772,7 +7772,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1665",
+    "derivation": "D1663",
     "word": "godra",
     "source": "GL/36",
     "rule": "712894237",
@@ -7783,7 +7783,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1665",
+    "derivation": "D1663",
     "word": "godra",
     "source": "GL/36",
     "rule": "3801855289",
@@ -7794,7 +7794,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1687",
+    "derivation": "D1685",
     "word": "goloth",
     "source": "GL/41",
     "rule": "3460441403",
@@ -7805,7 +7805,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1689",
+    "derivation": "D1687",
     "word": "Golovir",
     "source": "Ety/ÑGOLOD",
     "rule": "3230272819",
@@ -7816,7 +7816,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1691",
+    "derivation": "D1689",
     "word": "golwen",
     "source": "Ety/ÑGOL",
     "rule": "1490765151",
@@ -7827,7 +7827,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1692",
+    "derivation": "D1690",
     "word": "-gon",
     "source": "PM/352",
     "rule": "2240258959",
@@ -7838,7 +7838,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1697",
+    "derivation": "D1695",
     "word": "Gondor",
     "source": "PE17/028",
     "rule": "2749565259",
@@ -7849,7 +7849,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1698",
+    "derivation": "D1696",
     "word": "Gon(g)lin",
     "source": "PE17/133",
     "rule": "2749565259",
@@ -7860,7 +7860,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1700",
+    "derivation": "D1698",
     "word": "gôr",
     "source": "GL/41",
     "rule": "3460441403",
@@ -7871,7 +7871,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1713",
+    "derivation": "D1711",
     "word": "Gorthaur",
     "source": "PE17/183",
     "rule": "2749565259",
@@ -7882,7 +7882,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1715",
+    "derivation": "D1713",
     "word": "Gothmog",
     "source": "Ety/MBAW",
     "rule": "3230272819",
@@ -7893,7 +7893,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1716",
+    "derivation": "D1714",
     "word": "Gothrog",
     "source": "EtyAC/MBAW",
     "rule": "3230272819",
@@ -7904,7 +7904,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1718",
+    "derivation": "D1716",
     "word": "gomod",
     "source": "GL/44",
     "rule": "2869972293",
@@ -7915,7 +7915,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1718",
+    "derivation": "D1716",
     "word": "gomod",
     "source": "GL/44",
     "rule": "2099337057",
@@ -7926,7 +7926,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1741",
+    "derivation": "D1739",
     "word": "gûr",
     "source": "VT41/11",
     "rule": "2753394075",
@@ -7937,7 +7937,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1742",
+    "derivation": "D1740",
     "word": "gurgof",
     "source": "PE22/155",
     "rule": "2749565259",
@@ -7948,7 +7948,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1743",
+    "derivation": "D1741",
     "word": "gûri",
     "source": "QL/104",
     "rule": "3460441403",
@@ -7959,7 +7959,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1745",
+    "derivation": "D1743",
     "word": "gurth(u)",
     "source": "GL/43",
     "rule": "1924948145",
@@ -7970,7 +7970,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1746",
+    "derivation": "D1744",
     "word": "gurth(u)",
     "source": "GL/43",
     "rule": "1924948145",
@@ -7981,7 +7981,7 @@
     "status": "unsupported:diacritic on non-vowel class"
    },
    {
-    "derivation": "D1769",
+    "derivation": "D1767",
     "word": "gwaelod",
     "source": "PE23/142",
     "rule": "2749565259",
@@ -7992,7 +7992,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1773",
+    "derivation": "D1771",
     "word": "gwaid",
     "source": "GL/43",
     "rule": "2869972293",
@@ -8003,7 +8003,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1780",
+    "derivation": "D1778",
     "word": "gwân",
     "source": "PE17/165",
     "rule": "1053424933",
@@ -8014,7 +8014,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1781",
+    "derivation": "D1779",
     "word": "gwais",
     "source": "GL/43",
     "rule": "2869972293",
@@ -8025,7 +8025,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1781",
+    "derivation": "D1779",
     "word": "gwais",
     "source": "GL/43",
     "rule": "1209928251",
@@ -8036,7 +8036,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1781",
+    "derivation": "D1779",
     "word": "gwais",
     "source": "GL/43",
     "rule": "1463657717",
@@ -8047,7 +8047,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1799",
+    "derivation": "D1797",
     "word": "gwarin(n)",
     "source": "GL/44",
     "rule": "2869972293",
@@ -8058,7 +8058,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1799",
+    "derivation": "D1797",
     "word": "gwarin(n)",
     "source": "GL/44",
     "rule": "2881686067",
@@ -8069,7 +8069,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1802",
+    "derivation": "D1800",
     "word": "gwast",
     "source": "GL/47",
     "rule": "2869972293",
@@ -8080,7 +8080,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1802",
+    "derivation": "D1800",
     "word": "gwast",
     "source": "GL/47",
     "rule": "976451235",
@@ -8091,7 +8091,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1814",
+    "derivation": "D1812",
     "word": "gwathren",
     "source": "VT42/09",
     "rule": "2399289739",
@@ -8102,7 +8102,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1827",
+    "derivation": "D1825",
     "word": "gwend",
     "source": "PE23/139",
     "rule": "71909447",
@@ -8113,7 +8113,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1827",
+    "derivation": "D1825",
     "word": "gwend",
     "source": "PE23/139",
     "rule": "2646655607",
@@ -8124,7 +8124,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1840",
+    "derivation": "D1838",
     "word": "gwest",
     "source": "Ety/WED",
     "rule": "2630259491",
@@ -8135,7 +8135,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1841",
+    "derivation": "D1839",
     "word": "gwesta-",
     "source": "Ety/WED",
     "rule": "2630259491",
@@ -8146,7 +8146,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1903",
+    "derivation": "D1898",
     "word": "hammad",
     "source": "Ety/KHAP",
     "rule": "2995333959",
@@ -8157,7 +8157,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1903",
+    "derivation": "D1898",
     "word": "hammad",
     "source": "Ety/KHAP",
     "rule": "1490765151",
@@ -8168,7 +8168,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1906",
+    "derivation": "D1901",
     "word": "hamp",
     "source": "Ety/KHAP",
     "rule": "2995333959",
@@ -8179,7 +8179,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1906",
+    "derivation": "D1901",
     "word": "hamp",
     "source": "Ety/KHAP",
     "rule": "1490765151",
@@ -8190,7 +8190,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1912",
+    "derivation": "D1907",
     "word": "harfen",
     "source": "EtyAC/KHYAR",
     "rule": "1195324115",
@@ -8201,7 +8201,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1919",
+    "derivation": "D1914",
     "word": "hast",
     "source": "Ety/SYAD",
     "rule": "2630259491",
@@ -8212,7 +8212,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1927",
+    "derivation": "D1922",
     "word": "haudh",
     "source": "Ety/KHAG",
     "rule": "2790556075",
@@ -8223,7 +8223,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1928",
+    "derivation": "D1923",
     "word": "haug",
     "source": "GL/48",
     "rule": "1463657717",
@@ -8234,7 +8234,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1932",
+    "derivation": "D1927",
     "word": "hau-",
     "source": "GL/48",
     "rule": "1053983129",
@@ -8245,7 +8245,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1932",
+    "derivation": "D1927",
     "word": "hau-",
     "source": "GL/48",
     "rule": "501264925",
@@ -8256,7 +8256,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1940",
+    "derivation": "D1935",
     "word": "heledir(n)",
     "source": "Ety/TIR",
     "rule": "1410098833",
@@ -8267,7 +8267,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1953",
+    "derivation": "D1948",
     "word": "hên",
     "source": "WJ/403",
     "rule": "1053424933",
@@ -8278,7 +8278,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1958",
+    "derivation": "D1953",
     "word": "hên",
     "source": "Ety/KHEN-D-E",
     "rule": "3587226727",
@@ -8289,7 +8289,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1966",
+    "derivation": "D1961",
     "word": "herw",
     "source": "PE23/139",
     "rule": "71909447",
@@ -8300,7 +8300,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1974",
+    "derivation": "D1969",
     "word": "hí",
     "source": "VT49/34",
     "rule": "1053424933",
@@ -8311,7 +8311,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1976",
+    "derivation": "D1971",
     "word": "hiltha",
     "source": "GL/49",
     "rule": "3801855289",
@@ -8322,7 +8322,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1983",
+    "derivation": "D1978",
     "word": "Hithlû",
     "source": "PE17/133",
     "rule": "2749565259",
@@ -8333,7 +8333,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1983",
+    "derivation": "D1978",
     "word": "Hithlû",
     "source": "PE17/133",
     "rule": "70600889",
@@ -8344,7 +8344,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1984",
+    "derivation": "D1979",
     "word": "Cílu",
     "source": "PE21/32",
     "rule": "4036446677",
@@ -8355,7 +8355,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1984",
+    "derivation": "D1979",
     "word": "Cílu",
     "source": "PE21/32",
     "rule": "2979061283",
@@ -8366,7 +8366,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D1984",
+    "derivation": "D1979",
     "word": "Cílu",
     "source": "PE21/32",
     "rule": "297230625",
@@ -8377,7 +8377,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1986",
+    "derivation": "D1981",
     "word": "hiw",
     "source": "Ety/KHIM",
     "rule": "1696736419",
@@ -8388,7 +8388,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D1993",
+    "derivation": "D1988",
     "word": "host",
     "source": "Ety/KHOTH",
     "rule": "2630259491",
@@ -8399,7 +8399,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D1998",
+    "derivation": "D1993",
     "word": "huan",
     "source": "Ety/KHUGAN",
     "rule": "1058893297",
@@ -8410,7 +8410,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2011",
+    "derivation": "D2006",
     "word": "-ian(d)",
     "source": "PE17/042",
     "rule": "1679623085",
@@ -8421,7 +8421,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2012",
+    "derivation": "D2007",
     "word": "-ian(d)",
     "source": "PE17/042",
     "rule": "1679623085",
@@ -8432,7 +8432,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2012",
+    "derivation": "D2007",
     "word": "-ian(d)",
     "source": "PE17/042",
     "rule": "813787869",
@@ -8443,7 +8443,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2036",
+    "derivation": "D2031",
     "word": "idhrin",
     "source": "Ety/RIN",
     "rule": "4029245039",
@@ -8454,7 +8454,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2037",
+    "derivation": "D2032",
     "word": "idhrin",
     "source": "Ety/YEN",
     "rule": "4029245039",
@@ -8465,7 +8465,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2039",
+    "derivation": "D2034",
     "word": "-ien",
     "source": "PE17/170",
     "rule": "3958031275",
@@ -8476,7 +8476,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2048",
+    "derivation": "D2043",
     "word": "imlad",
     "source": "PE17/087",
     "rule": "2749565259",
@@ -8487,7 +8487,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2049",
+    "derivation": "D2044",
     "word": "în",
     "source": "Ety/YEN",
     "rule": "4029245039",
@@ -8498,7 +8498,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2053",
+    "derivation": "D2048",
     "word": "Inglor",
     "source": "Ety/ID",
     "rule": "2790556075",
@@ -8509,7 +8509,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2053",
+    "derivation": "D2048",
     "word": "Inglor",
     "source": "Ety/ID",
     "rule": "4073827619",
@@ -8520,7 +8520,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2053",
+    "derivation": "D2048",
     "word": "Inglor",
     "source": "Ety/ID",
     "rule": "2902864717",
@@ -8531,7 +8531,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2053",
+    "derivation": "D2048",
     "word": "Inglor",
     "source": "Ety/ID",
     "rule": "3230272819",
@@ -8542,7 +8542,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2053",
+    "derivation": "D2048",
     "word": "Inglor",
     "source": "Ety/ID",
     "rule": "2165755085",
@@ -8553,7 +8553,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2056",
+    "derivation": "D2051",
     "word": "iofog",
     "source": "TMME/053",
     "rule": "4036446677",
@@ -8564,7 +8564,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2056",
+    "derivation": "D2051",
     "word": "iofog",
     "source": "TMME/053",
     "rule": "4073827619",
@@ -8575,7 +8575,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2056",
+    "derivation": "D2051",
     "word": "iofog",
     "source": "TMME/053",
     "rule": "3230272819",
@@ -8586,7 +8586,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2059",
+    "derivation": "D2054",
     "word": "-ion²",
     "source": "PE17/042",
     "rule": "1679623085",
@@ -8597,7 +8597,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2062",
+    "derivation": "D2057",
     "word": "îr",
     "source": "EtyAC/YER",
     "rule": "4029245039",
@@ -8608,7 +8608,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2063",
+    "derivation": "D2058",
     "word": "îr",
     "source": "VT50/18",
     "rule": "2753394075",
@@ -8619,7 +8619,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2092",
+    "derivation": "D2087",
     "word": "laich",
     "source": "PE17/148",
     "rule": "1593810649",
@@ -8630,7 +8630,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2099",
+    "derivation": "D2094",
     "word": "lalven",
     "source": "Ety/ÁLAM",
     "rule": "1963461937",
@@ -8641,7 +8641,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2101",
+    "derivation": "D2096",
     "word": "lalven",
     "source": "Ety/LÁLAM",
     "rule": "1963461937",
@@ -8652,7 +8652,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2116",
+    "derivation": "D2111",
     "word": "acha",
     "source": "GL/17",
     "rule": "1497090471",
@@ -8663,7 +8663,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2117",
+    "derivation": "D2112",
     "word": "gwingli",
     "source": "GL/46",
     "rule": "3113057765",
@@ -8674,7 +8674,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2118",
+    "derivation": "D2113",
     "word": "lhasbelin",
     "source": "EtyAC/KWEL",
     "rule": "3230272819",
@@ -8685,7 +8685,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2144",
+    "derivation": "D2139",
     "word": "leber",
     "source": "VT48/05",
     "rule": "2753394075",
@@ -8696,7 +8696,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2146",
+    "derivation": "D2141",
     "word": "lebethron",
     "source": "PE17/089",
     "rule": "2749565259",
@@ -8707,7 +8707,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2148",
+    "derivation": "D2143",
     "word": "lembas",
     "source": "LotRI/Lembas",
     "rule": "1126284559",
@@ -8718,7 +8718,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2149",
+    "derivation": "D2144",
     "word": "lembas",
     "source": "PE17/051",
     "rule": "2749565259",
@@ -8729,7 +8729,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2149",
+    "derivation": "D2144",
     "word": "lembas",
     "source": "PE17/051",
     "rule": "1126284559",
@@ -8740,7 +8740,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2150",
+    "derivation": "D2145",
     "word": "lembas",
     "source": "PE17/051",
     "rule": "2749565259",
@@ -8751,7 +8751,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2150",
+    "derivation": "D2145",
     "word": "lembas",
     "source": "PE17/051",
     "rule": "1126284559",
@@ -8762,7 +8762,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2151",
+    "derivation": "D2146",
     "word": "lembas",
     "source": "PE17/052",
     "rule": "813787869",
@@ -8773,7 +8773,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2151",
+    "derivation": "D2146",
     "word": "lembas",
     "source": "PE17/052",
     "rule": "3868328117",
@@ -8784,7 +8784,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2151",
+    "derivation": "D2146",
     "word": "lembas",
     "source": "PE17/052",
     "rule": "1126284559",
@@ -8795,7 +8795,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2152",
+    "derivation": "D2147",
     "word": "lembas",
     "source": "PE17/060",
     "rule": "1126284559",
@@ -8806,7 +8806,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2153",
+    "derivation": "D2148",
     "word": "lembas",
     "source": "PM/404",
     "rule": "1126284559",
@@ -8817,7 +8817,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2154",
+    "derivation": "D2149",
     "word": "lembas",
     "source": "SI/lembas",
     "rule": "1126284559",
@@ -8828,7 +8828,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2155",
+    "derivation": "D2150",
     "word": "lembas",
     "source": "EtyAC/LEN",
     "rule": "3231141875",
@@ -8839,7 +8839,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2162",
+    "derivation": "D2157",
     "word": "thlein",
     "source": "Ety/SLIN",
     "rule": "1126685261",
@@ -8850,7 +8850,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2169",
+    "derivation": "D2164",
     "word": "lhim",
     "source": "NM/284",
     "rule": "3923357111",
@@ -8861,7 +8861,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2169",
+    "derivation": "D2164",
     "word": "lhim",
     "source": "NM/284",
     "rule": "813787869",
@@ -8872,7 +8872,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2175",
+    "derivation": "D2170",
     "word": "l(h)ô",
     "source": "PE17/137",
     "rule": "813787869",
@@ -8883,7 +8883,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2175",
+    "derivation": "D2170",
     "word": "l(h)ô",
     "source": "PE17/137",
     "rule": "2476983755",
@@ -8894,7 +8894,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2176",
+    "derivation": "D2171",
     "word": "l(h)ô",
     "source": "PE17/137",
     "rule": "813787869",
@@ -8905,7 +8905,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2176",
+    "derivation": "D2171",
     "word": "l(h)ô",
     "source": "PE17/137",
     "rule": "2476983755",
@@ -8916,7 +8916,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2179",
+    "derivation": "D2174",
     "word": "lhoer",
     "source": "PE17/185",
     "rule": "113345945",
@@ -8927,7 +8927,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2180",
+    "derivation": "D2175",
     "word": "lhoew",
     "source": "PE17/185",
     "rule": "113345945",
@@ -8938,7 +8938,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2185",
+    "derivation": "D2180",
     "word": "thross",
     "source": "Ety/SLUS",
     "rule": "1490765151",
@@ -8949,7 +8949,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2186",
+    "derivation": "D2181",
     "word": "lhoss",
     "source": "EtyAC/LUS",
     "rule": "1490765151",
@@ -8960,7 +8960,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2192",
+    "derivation": "D2187",
     "word": "lhimmid(a)-",
     "source": "Ety/LINKWI",
     "rule": "2951504533",
@@ -8971,7 +8971,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2195",
+    "derivation": "D2190",
     "word": "lhîn",
     "source": "Ety/LIN¹",
     "rule": "1490765151",
@@ -8982,7 +8982,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2202",
+    "derivation": "D2197",
     "word": "lobor",
     "source": "EtyAC/LOP",
     "rule": "1490765151",
@@ -8993,7 +8993,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2210",
+    "derivation": "D2205",
     "word": "lhorn¹",
     "source": "EtyAC/LUR",
     "rule": "1490765151",
@@ -9004,7 +9004,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2211",
+    "derivation": "D2206",
     "word": "Lhuien",
     "source": "Ety/LOS",
     "rule": "2979061283",
@@ -9015,7 +9015,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2224",
+    "derivation": "D2219",
     "word": "lothren",
     "source": "EtyAC/LUS",
     "rule": "3230272819",
@@ -9026,7 +9026,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2225",
+    "derivation": "D2220",
     "word": "loven",
     "source": "PE17/133",
     "rule": "2753394075",
@@ -9037,7 +9037,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2229",
+    "derivation": "D2224",
     "word": "lhûn",
     "source": "Ety/LUG²",
     "rule": "1490765151",
@@ -9048,7 +9048,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2264",
+    "derivation": "D2259",
     "word": "hmael",
     "source": "Ety/SMAG",
     "rule": "3693878703",
@@ -9059,7 +9059,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2264",
+    "derivation": "D2259",
     "word": "hmael",
     "source": "Ety/SMAG",
     "rule": "8115507",
@@ -9070,7 +9070,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2288",
+    "derivation": "D2283",
     "word": "hmâl",
     "source": "Ety/SMAL",
     "rule": "1963461937",
@@ -9081,7 +9081,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2295",
+    "derivation": "D2290",
     "word": "mallen",
     "source": "Ety/SMAL",
     "rule": "1963461937",
@@ -9092,7 +9092,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2295",
+    "derivation": "D2290",
     "word": "mallen",
     "source": "Ety/SMAL",
     "rule": "4024445463",
@@ -9103,7 +9103,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2303",
+    "derivation": "D2298",
     "word": "manadh",
     "source": "Ety/MANAD",
     "rule": "1490765151",
@@ -9114,7 +9114,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2316",
+    "derivation": "D2311",
     "word": "megli",
     "source": "Ety/LIS",
     "rule": "1963461937",
@@ -9125,7 +9125,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2343",
+    "derivation": "D2338",
     "word": "milbar",
     "source": "PE17/109",
     "rule": "2749565259",
@@ -9136,7 +9136,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2344",
+    "derivation": "D2339",
     "word": "milbar",
     "source": "PE17/164",
     "rule": "2749565259",
@@ -9147,7 +9147,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2345",
+    "derivation": "D2340",
     "word": "mîn",
     "source": "VT47/11",
     "rule": "2399289739",
@@ -9158,7 +9158,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2347",
+    "derivation": "D2342",
     "word": "minei",
     "source": "Ety/MINI",
     "rule": "1126685261",
@@ -9169,7 +9169,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2350",
+    "derivation": "D2345",
     "word": "mindon",
     "source": "Ety/TUN",
     "rule": "3230272819",
@@ -9180,7 +9180,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2367",
+    "derivation": "D2362",
     "word": "Morgoth",
     "source": "MR/194",
     "rule": "2749565259",
@@ -9191,7 +9191,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2368",
+    "derivation": "D2363",
     "word": "Morgoth",
     "source": "MR/294",
     "rule": "2749565259",
@@ -9202,7 +9202,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2396",
+    "derivation": "D2391",
     "word": "naith",
     "source": "Ety/SNAS",
     "rule": "3166734935",
@@ -9213,7 +9213,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2403",
+    "derivation": "D2398",
     "word": "naneth",
     "source": "Ety/NAN",
     "rule": "1490765151",
@@ -9224,7 +9224,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2416",
+    "derivation": "D2411",
     "word": "nathal",
     "source": "PE17/141",
     "rule": "813787869",
@@ -9235,7 +9235,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2417",
+    "derivation": "D2412",
     "word": "lebed",
     "source": "VT47/27",
     "rule": "2240258959",
@@ -9246,7 +9246,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2417",
+    "derivation": "D2412",
     "word": "lebed",
     "source": "VT47/27",
     "rule": "2240258959",
@@ -9257,7 +9257,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2437",
+    "derivation": "D2432",
     "word": "saidhon",
     "source": "GL/66",
     "rule": "634661439",
@@ -9268,7 +9268,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2437",
+    "derivation": "D2432",
     "word": "saidhon",
     "source": "GL/66",
     "rule": "1152095659",
@@ -9279,7 +9279,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2466",
+    "derivation": "D2461",
     "word": "nidh-",
     "source": "PE22/165",
     "rule": "3064357955",
@@ -9290,7 +9290,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2466",
+    "derivation": "D2461",
     "word": "nidh-",
     "source": "PE22/165",
     "rule": "1726791627",
@@ -9301,7 +9301,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2473",
+    "derivation": "D2468",
     "word": "ant",
     "source": "GL/19",
     "rule": "2698200055",
@@ -9312,7 +9312,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2482",
+    "derivation": "D2477",
     "word": "Nindalf",
     "source": "PE17/167",
     "rule": "2749565259",
@@ -9323,7 +9323,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2484",
+    "derivation": "D2479",
     "word": "eilian(w)",
     "source": "Ety/ƷEL",
     "rule": "3166734935",
@@ -9334,7 +9334,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2485",
+    "derivation": "D2480",
     "word": "niphred",
     "source": "PE17/055",
     "rule": "2749565259",
@@ -9345,7 +9345,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2486",
+    "derivation": "D2481",
     "word": "nifred",
     "source": "Ety/NIK-W",
     "rule": "3230272819",
@@ -9356,7 +9356,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2513",
+    "derivation": "D2509",
     "word": "Novrod",
     "source": "WJ/414",
     "rule": "2749565259",
@@ -9367,7 +9367,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2516",
+    "derivation": "D2512",
     "word": "nuitha-",
     "source": "WJ/413",
     "rule": "2753394075",
@@ -9378,7 +9378,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2524",
+    "derivation": "D2520",
     "word": "ocha",
     "source": "GL/62",
     "rule": "3801855289",
@@ -9389,7 +9389,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2526",
+    "derivation": "D2522",
     "word": "odhron",
     "source": "Ety/ONO",
     "rule": "1490765151",
@@ -9400,7 +9400,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2536",
+    "derivation": "D2532",
     "word": "Ogol",
     "source": "PE17/142",
     "rule": "1942165347",
@@ -9411,7 +9411,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2537",
+    "derivation": "D2533",
     "word": "Ogol",
     "source": "PE17/142",
     "rule": "2240258959",
@@ -9422,7 +9422,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2540",
+    "derivation": "D2536",
     "word": "ogol",
     "source": "PE17/149",
     "rule": "1593810649",
@@ -9433,7 +9433,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2540",
+    "derivation": "D2536",
     "word": "ogol",
     "source": "PE17/149",
     "rule": "813787869",
@@ -9444,7 +9444,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2542",
+    "derivation": "D2538",
     "word": "ogol",
     "source": "PE18/088",
     "rule": "1593810649",
@@ -9455,7 +9455,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2542",
+    "derivation": "D2538",
     "word": "ogol",
     "source": "PE18/088",
     "rule": "813787869",
@@ -9466,7 +9466,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2556",
+    "derivation": "D2552",
     "word": "onna-",
     "source": "WJ/387",
     "rule": "3958031275",
@@ -9477,7 +9477,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2564",
+    "derivation": "D2560",
     "word": "orch",
     "source": "EtyAC/ÓROK",
     "rule": "1113919391",
@@ -9488,7 +9488,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2564",
+    "derivation": "D2560",
     "word": "orch",
     "source": "EtyAC/ÓROK",
     "rule": "1963461937",
@@ -9499,7 +9499,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2585",
+    "derivation": "D2581",
     "word": "osp",
     "source": "Ety/USUK",
     "rule": "1490765151",
@@ -9510,7 +9510,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2593",
+    "derivation": "D2589",
     "word": "othui",
     "source": "VT42/25",
     "rule": "1679623085",
@@ -9521,7 +9521,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2593",
+    "derivation": "D2589",
     "word": "othui",
     "source": "VT42/25",
     "rule": "3889365613",
@@ -9532,7 +9532,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2600",
+    "derivation": "D2596",
     "word": "peich",
     "source": "Ety/PIS",
     "rule": "688973797",
@@ -9543,7 +9543,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2603",
+    "derivation": "D2599",
     "word": "pân",
     "source": "Ety/PAN",
     "rule": "1490765151",
@@ -9554,7 +9554,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2615",
+    "derivation": "D2611",
     "word": "parch",
     "source": "PE17/086",
     "rule": "813787869",
@@ -9565,7 +9565,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2633",
+    "derivation": "D2629",
     "word": "Pelennor",
     "source": "PE17/065",
     "rule": "875184187",
@@ -9576,7 +9576,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2652",
+    "derivation": "D2648",
     "word": "penninar",
     "source": "Ety/YEN",
     "rule": "4029245039",
@@ -9587,7 +9587,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2652",
+    "derivation": "D2648",
     "word": "penninar",
     "source": "Ety/YEN",
     "rule": "1963461937",
@@ -9598,7 +9598,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2657",
+    "derivation": "D2653",
     "word": "cwess",
     "source": "LT2A/Tôn a Gwedrin",
     "rule": "1209928251",
@@ -9609,7 +9609,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2699",
+    "derivation": "D2695",
     "word": "rhanc",
     "source": "Ety/RAK",
     "rule": "1963461937",
@@ -9620,7 +9620,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2707",
+    "derivation": "D2702",
     "word": "rath",
     "source": "UT/255",
     "rule": "2753394075",
@@ -9631,7 +9631,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2707",
+    "derivation": "D2702",
     "word": "rath",
     "source": "UT/255",
     "rule": "883570327",
@@ -9642,7 +9642,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2714",
+    "derivation": "D2709",
     "word": "raug",
     "source": "PE17/048",
     "rule": "813787869",
@@ -9653,7 +9653,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2715",
+    "derivation": "D2710",
     "word": "raug",
     "source": "WJ/415",
     "rule": "813787869",
@@ -9664,7 +9664,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2717",
+    "derivation": "D2712",
     "word": "graug",
     "source": "QL/032",
     "rule": "634661439",
@@ -9675,7 +9675,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2738",
+    "derivation": "D2733",
     "word": "rhaed",
     "source": "PE17/185",
     "rule": "2240258959",
@@ -9686,7 +9686,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2738",
+    "derivation": "D2733",
     "word": "rhaed",
     "source": "PE17/185",
     "rule": "941153689",
@@ -9697,7 +9697,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2743",
+    "derivation": "D2738",
     "word": "rhass",
     "source": "Ety/KHARÁS",
     "rule": "341640763",
@@ -9708,7 +9708,7 @@
     "status": "unsupported:different position constraints"
    },
    {
-    "derivation": "D2753",
+    "derivation": "D2749",
     "word": "rhovan",
     "source": "PE23/136",
     "rule": "2753394075",
@@ -9719,7 +9719,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2765",
+    "derivation": "D2761",
     "word": "rîdh",
     "source": "PE19/091",
     "rule": "2479050823",
@@ -9730,7 +9730,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2766",
+    "derivation": "D2762",
     "word": "rîdh",
     "source": "EtyAC/RED",
     "rule": "2630259491",
@@ -9741,7 +9741,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2777",
+    "derivation": "D2773",
     "word": "rhîs",
     "source": "Ety/RIG",
     "rule": "2559778861",
@@ -9752,7 +9752,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2783",
+    "derivation": "D2779",
     "word": "ritha-",
     "source": "PE17/167",
     "rule": "1660291111",
@@ -9763,7 +9763,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2801",
+    "derivation": "D2797",
     "word": "rhoss²",
     "source": "Ety/RUS",
     "rule": "1490765151",
@@ -9774,7 +9774,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2804",
+    "derivation": "D2800",
     "word": "ross²",
     "source": "PM/366",
     "rule": "1593810649",
@@ -9785,7 +9785,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2807",
+    "derivation": "D2803",
     "word": "rhû",
     "source": "Ety/ROM",
     "rule": "297230625",
@@ -9796,7 +9796,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2816",
+    "derivation": "D2812",
     "word": "rûth",
     "source": "PE17/183",
     "rule": "2753394075",
@@ -9807,7 +9807,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2816",
+    "derivation": "D2812",
     "word": "rûth",
     "source": "PE17/183",
     "rule": "883570327",
@@ -9818,7 +9818,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2817",
+    "derivation": "D2813",
     "word": "rûth",
     "source": "PE17/188",
     "rule": "2753394075",
@@ -9829,7 +9829,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2817",
+    "derivation": "D2813",
     "word": "rûth",
     "source": "PE17/188",
     "rule": "883570327",
@@ -9840,7 +9840,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2819",
+    "derivation": "D2815",
     "word": "rhŷn",
     "source": "Ety/ROY¹",
     "rule": "1490765151",
@@ -9851,7 +9851,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2831",
+    "derivation": "D2827",
     "word": "sein",
     "source": "Ety/SI",
     "rule": "1126685261",
@@ -9862,7 +9862,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2847",
+    "derivation": "D2843",
     "word": "sav-",
     "source": "PE17/173",
     "rule": "875184187",
@@ -9873,7 +9873,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2851",
+    "derivation": "D2847",
     "word": "seidia-",
     "source": "VT42/20",
     "rule": "2399289739",
@@ -9884,7 +9884,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2857",
+    "derivation": "D2853",
     "word": "serni",
     "source": "VT42/11",
     "rule": "3958031275",
@@ -9895,7 +9895,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2866",
+    "derivation": "D2862",
     "word": "silivren",
     "source": "PE23/138",
     "rule": "2749565259",
@@ -9906,7 +9906,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2879",
+    "derivation": "D2875",
     "word": "sûl",
     "source": "NM/237",
     "rule": "3064357955",
@@ -9917,7 +9917,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2906",
+    "derivation": "D2902",
     "word": "talagand",
     "source": "Ety/ÑGAN",
     "rule": "956128961",
@@ -9928,7 +9928,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2907",
+    "derivation": "D2903",
     "word": "Talagand",
     "source": "Ety/TYAL",
     "rule": "956128961",
@@ -9939,7 +9939,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2928",
+    "derivation": "D2924",
     "word": "tarias",
     "source": "Ety/TÁRAG",
     "rule": "1490765151",
@@ -9950,7 +9950,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2952",
+    "derivation": "D2948",
     "word": "tê",
     "source": "Ety/TEƷ",
     "rule": "3657372981",
@@ -9961,7 +9961,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2959",
+    "derivation": "D2955",
     "word": "tele",
     "source": "Ety/TELES",
     "rule": "1490765151",
@@ -9972,7 +9972,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2964",
+    "derivation": "D2960",
     "word": "tellen",
     "source": "Ety/RUN",
     "rule": "1963461937",
@@ -9983,7 +9983,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2965",
+    "derivation": "D2961",
     "word": "tellen",
     "source": "Ety/TAL",
     "rule": "1963461937",
@@ -9994,7 +9994,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2968",
+    "derivation": "D2964",
     "word": "Tengyl",
     "source": "MR/385",
     "rule": "2749565259",
@@ -10005,7 +10005,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2969",
+    "derivation": "D2965",
     "word": "Tengyl",
     "source": "MR/385",
     "rule": "3958031275",
@@ -10016,7 +10016,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2969",
+    "derivation": "D2965",
     "word": "Tengyl",
     "source": "MR/385",
     "rule": "2749565259",
@@ -10027,7 +10027,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2973",
+    "derivation": "D2969",
     "word": "têw",
     "source": "PE17/043",
     "rule": "71909447",
@@ -10038,7 +10038,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2973",
+    "derivation": "D2969",
     "word": "têw",
     "source": "PE17/043",
     "rule": "2399289739",
@@ -10049,7 +10049,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2977",
+    "derivation": "D2973",
     "word": "têw",
     "source": "PE17/044",
     "rule": "2399289739",
@@ -10060,7 +10060,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2980",
+    "derivation": "D2976",
     "word": "tew",
     "source": "Ety/TEK",
     "rule": "1696736419",
@@ -10071,7 +10071,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2981",
+    "derivation": "D2977",
     "word": "tew",
     "source": "PE22/031",
     "rule": "3414024931",
@@ -10082,7 +10082,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2982",
+    "derivation": "D2978",
     "word": "tewch",
     "source": "PE17/148",
     "rule": "4211011237",
@@ -10093,7 +10093,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2985",
+    "derivation": "D2981",
     "word": "thalion",
     "source": "Ety/STÁLAG",
     "rule": "1963461937",
@@ -10104,7 +10104,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2990",
+    "derivation": "D2986",
     "word": "thang",
     "source": "Ety/STAG",
     "rule": "1410098833",
@@ -10115,7 +10115,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2990",
+    "derivation": "D2986",
     "word": "thang",
     "source": "Ety/STAG",
     "rule": "948882833",
@@ -10126,7 +10126,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D2995",
+    "derivation": "D2991",
     "word": "Tharbad",
     "source": "SA/thar",
     "rule": "2749565259",
@@ -10137,7 +10137,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D2999",
+    "derivation": "D2995",
     "word": "thavron",
     "source": "Ety/STAB",
     "rule": "8115507",
@@ -10148,7 +10148,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D2999",
+    "derivation": "D2995",
     "word": "thavron",
     "source": "Ety/STAB",
     "rule": "1490765151",
@@ -10159,7 +10159,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3003",
+    "derivation": "D2999",
     "word": "Thend",
     "source": "PE17/141",
     "rule": "1593810649",
@@ -10170,7 +10170,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3003",
+    "derivation": "D2999",
     "word": "Thend",
     "source": "PE17/141",
     "rule": "813787869",
@@ -10181,7 +10181,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3004",
+    "derivation": "D3000",
     "word": "Thend",
     "source": "PE17/141",
     "rule": "813787869",
@@ -10192,7 +10192,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3010",
+    "derivation": "D3006",
     "word": "gwethra-",
     "source": "GL/46",
     "rule": "2869972293",
@@ -10203,7 +10203,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3014",
+    "derivation": "D3013",
     "word": "thind",
     "source": "PE17/072",
     "rule": "813787869",
@@ -10214,7 +10214,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3024",
+    "derivation": "D3023",
     "word": "thôl",
     "source": "PE17/188",
     "rule": "2399289739",
@@ -10225,7 +10225,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3028",
+    "derivation": "D3027",
     "word": "thôn",
     "source": "PE17/081",
     "rule": "2399289739",
@@ -10236,7 +10236,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3050",
+    "derivation": "D3049",
     "word": "Thû",
     "source": "PE17/099",
     "rule": "883570327",
@@ -10247,7 +10247,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3055",
+    "derivation": "D3054",
     "word": "thuia-",
     "source": "Ety/THŪ",
     "rule": "2164754435",
@@ -10258,7 +10258,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3065",
+    "derivation": "D3064",
     "word": "tinc",
     "source": "Ety/TINKŌ",
     "rule": "1410098833",
@@ -10269,7 +10269,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3087",
+    "derivation": "D3086",
     "word": "tôn",
     "source": "PE23/138",
     "rule": "2399289739",
@@ -10280,7 +10280,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3097",
+    "derivation": "D3096",
     "word": "trîw",
     "source": "Ety/TER",
     "rule": "341640763",
@@ -10291,7 +10291,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3108",
+    "derivation": "D3107",
     "word": "tulus",
     "source": "Ety/TYUL",
     "rule": "1963461937",
@@ -10302,7 +10302,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3116",
+    "derivation": "D3115",
     "word": "Turgon",
     "source": "PE17/113",
     "rule": "2749565259",
@@ -10313,7 +10313,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3117",
+    "derivation": "D3116",
     "word": "Turgon",
     "source": "PE17/113",
     "rule": "2749565259",
@@ -10324,7 +10324,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3120",
+    "derivation": "D3119",
     "word": "-u",
     "source": "PE17/190",
     "rule": "798091205",
@@ -10335,7 +10335,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3122",
+    "derivation": "D3121",
     "word": "úan",
     "source": "Ety/BAN",
     "rule": "297230625",
@@ -10346,7 +10346,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3124",
+    "derivation": "D3123",
     "word": "Udûn",
     "source": "Ety/TUB",
     "rule": "297230625",
@@ -10357,7 +10357,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3125",
+    "derivation": "D3124",
     "word": "-ui",
     "source": "VT42/25",
     "rule": "161840619",
@@ -10368,7 +10368,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3126",
+    "derivation": "D3125",
     "word": "-ui",
     "source": "VT42/25",
     "rule": "161840619",
@@ -10379,7 +10379,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3131",
+    "derivation": "D3130",
     "word": "ui-",
     "source": "Ety/YŪ",
     "rule": "2164754435",
@@ -10390,7 +10390,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3132",
+    "derivation": "D3131",
     "word": "uial",
     "source": "PE17/169",
     "rule": "161840619",
@@ -10401,7 +10401,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3140",
+    "derivation": "D3139",
     "word": "Uilos",
     "source": "Ety/OY",
     "rule": "3230272819",
@@ -10412,7 +10412,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3142",
+    "derivation": "D3141",
     "word": "uimallen",
     "source": "PE23/140",
     "rule": "2749565259",
@@ -10423,7 +10423,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3157",
+    "derivation": "D3156",
     "word": "úthaes",
     "source": "VT44/30",
     "rule": "4002924749",
@@ -10434,7 +10434,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3157",
+    "derivation": "D3156",
     "word": "úthaes",
     "source": "VT44/30",
     "rule": "813787869",
@@ -10445,7 +10445,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3168",
+    "derivation": "D3167",
     "word": "whaewar",
     "source": "PE17/034",
     "rule": "1053424933",
@@ -10456,7 +10456,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3177",
+    "derivation": "D3176",
     "word": "ýneg",
     "source": "VT47/41",
     "rule": "659168127",
@@ -10467,7 +10467,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3185",
+    "derivation": "D3184",
     "word": "ango",
     "source": "Ety/ÑGYŌ",
     "rule": "4025342543",
@@ -10478,7 +10478,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3210",
+    "derivation": "D3209",
     "word": "brūna",
     "source": "Ety/BORÓN",
     "rule": "341640763",
@@ -10489,7 +10489,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3211",
+    "derivation": "D3210",
     "word": "buia-",
     "source": "Ety/BEW",
     "rule": "2164754435",
@@ -10500,7 +10500,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3212",
+    "derivation": "D3211",
     "word": "Certhan",
     "source": "Ety/TAN",
     "rule": "1867193695",
@@ -10511,7 +10511,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3220",
+    "derivation": "D3219",
     "word": "gala-",
     "source": "PE22/026",
     "rule": "3998109579",
@@ -10522,7 +10522,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3220",
+    "derivation": "D3219",
     "word": "gala-",
     "source": "PE22/026",
     "rule": "2790556075",
@@ -10533,7 +10533,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3220",
+    "derivation": "D3219",
     "word": "gala-",
     "source": "PE22/026",
     "rule": "278926673",
@@ -10544,7 +10544,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3222",
+    "derivation": "D3221",
     "word": "gondo",
     "source": "PE21/58",
     "rule": "2717423421",
@@ -10555,7 +10555,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3231",
+    "derivation": "D3230",
     "word": "kheleha",
     "source": "Ety/KHYEL(ES)",
     "rule": "1770347191",
@@ -10566,7 +10566,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3231",
+    "derivation": "D3230",
     "word": "kheleha",
     "source": "Ety/KHYEL(ES)",
     "rule": "4036446677",
@@ -10577,7 +10577,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3232",
+    "derivation": "D3231",
     "word": "khēro",
     "source": "Ety/KHER",
     "rule": "1410098833",
@@ -10588,7 +10588,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3235",
+    "derivation": "D3234",
     "word": "k’lā́t-",
     "source": "PE18/087",
     "rule": "3648128347",
@@ -10599,7 +10599,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3236",
+    "derivation": "D3235",
     "word": "kukua",
     "source": "Ety/KŪ",
     "rule": "169887913",
@@ -10610,7 +10610,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3263",
+    "derivation": "D3262",
     "word": "nidwa¹",
     "source": "Ety/NID",
     "rule": "1415948757",
@@ -10621,7 +10621,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3295",
+    "derivation": "D3294",
     "word": "phuia-",
     "source": "Ety/PHEW",
     "rule": "2164754435",
@@ -10632,7 +10632,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3298",
+    "derivation": "D3297",
     "word": "puia-",
     "source": "Ety/PIW",
     "rule": "2164754435",
@@ -10643,7 +10643,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3313",
+    "derivation": "D3312",
     "word": "rosta-",
     "source": "Ety/ROD",
     "rule": "2630259491",
@@ -10654,7 +10654,7 @@
     "status": "unsupported:morpheme boundary not marked in the form"
    },
    {
-    "derivation": "D3341",
+    "derivation": "D3340",
     "word": "taltha-",
     "source": "PE22/134",
     "rule": "1683955225",
@@ -10665,7 +10665,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3341",
+    "derivation": "D3340",
     "word": "taltha-",
     "source": "PE22/134",
     "rule": "883570327",
@@ -10676,7 +10676,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3344",
+    "derivation": "D3343",
     "word": "thele",
     "source": "Ety/THEL",
     "rule": "2708853431",
@@ -10687,7 +10687,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3344",
+    "derivation": "D3343",
     "word": "thele",
     "source": "Ety/THEL",
     "rule": "1770347191",
@@ -10698,7 +10698,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3352",
+    "derivation": "D3351",
     "word": "ton",
     "source": "PE23/138",
     "rule": "71909447",
@@ -10709,7 +10709,7 @@
     "status": "no_match"
    },
    {
-    "derivation": "D3355",
+    "derivation": "D3354",
     "word": "tuio-",
     "source": "Ety/TIW",
     "rule": "2164754435",
@@ -10720,7 +10720,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3364",
+    "derivation": "D3363",
     "word": "wasse",
     "source": "Ety/WAƷ",
     "rule": "178282823",
@@ -10731,7 +10731,7 @@
     "status": "mismatch"
    },
    {
-    "derivation": "D3374",
+    "derivation": "D3373",
     "word": "yōbasūka",
     "source": "TMME/053",
     "rule": "1410098833",
@@ -10744,7 +10744,7 @@
   ]
  },
  "partial_cognates": {
-  "rooted_pairs": 3273,
+  "rooted_pairs": 3284,
   "pairs": [
    {
     "quenya": [
@@ -11122,6 +11122,20 @@
      "angwedh",
      "204930385",
      "ANGA + WED"
+    ]
+   },
+   {
+    "quenya": [
+     "nq",
+     "anyára",
+     "138504495",
+     "AMA/NA/ANA/ANAD + YA"
+    ],
+    "sindarin": [
+     "s",
+     "einior",
+     "4213449137",
+     "YA"
     ]
    },
    {
@@ -13156,6 +13170,20 @@
    },
    {
     "quenya": [
+     "q",
+     "löa",
+     "49544953",
+     "LAW"
+    ],
+    "sindarin": [
+     "ns",
+     "lóran",
+     "324103635",
+     "LAW + RAD"
+    ]
+   },
+   {
+    "quenya": [
      "mq",
      "lúmeqentale",
      "1279360761",
@@ -13978,6 +14006,20 @@
      "Nogrod",
      "3455220253",
      "NUK + ROT"
+    ]
+   },
+   {
+    "quenya": [
+     "mq",
+     "Nólaire",
+     "235486043",
+     "LAY"
+    ],
+    "sindarin": [
+     "n",
+     "Cadloer",
+     "3198583883",
+     "KĀ + LAY"
     ]
    },
    {
@@ -15504,6 +15546,20 @@
      "Halmadhurwion",
      "1423575671",
      "HALA + TUÐU"
+    ]
+   },
+   {
+    "quenya": [
+     "mq",
+     "Tárinar",
+     "2161198165",
+     "TĀ/TAƷ"
+    ],
+    "sindarin": [
+     "n",
+     "Ardórin",
+     "2729251893",
+     "AR¹ + TĀ/TAƷ"
     ]
    },
    {

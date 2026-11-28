@@ -345,6 +345,19 @@ class Browser(unittest.TestCase):
         # the map of origins, drawn on a canvas
         page.wait_for_function("!document.getElementById('ov-canvas').hidden && document.getElementById('ov-canvas').width > 0")
 
+    def test_unexpected_etymologies(self):
+        # the panel of unexpected etymologies: three kinds, computed from the graph data; a row opens its node
+        page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#n-2655041701')
+        page.wait_for_function("document.getElementById('card').textContent.includes('Mithrandir')")
+        page.click('#ux-box > summary')
+        for kind in ('unusual', 'explained', 'converge'):
+            page.select_option('#ux-kind', kind)
+            page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 5")
+        page.select_option('#ux-kind', 'unusual')
+        page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 5")
+        page.click('#ux-out li.ux-row .ux-root button[data-node] >> nth=0')
+        page.wait_for_function("document.getElementById('card').textContent.includes('Неожиданные производные')")
+
     def test_word_is_first_element(self):
         page = self.page(self.atlas + '#w=4273482913&tab=compose')
         self.assertIn('Ambar', page.inner_text('#wf-chosen1'))

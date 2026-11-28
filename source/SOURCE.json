@@ -1,19 +1,20 @@
 {
-  "eldamo_version": "0.8.13",
-  "file": "eldamo-data-0.8.13.xml.xz",
-  "xz_sha256": "5041e1281906575857df404e1ac701287f9dd7db6fb52248c22ec379790d95d4",
-  "xml_bytes": 30325949,
-  "xml_sha256": "4e561d4dfc15919d300adcb3ef8cb93298cb0b6fe0291f8fd1bef93abeea7979",
-  "release_archive": {
-    "file": "eldamo-0.8.13.zip",
-    "bytes": 81446139,
-    "sha256": "51a6efccaac68aa623d54b6c61c6fbd295193f4c049fcc03102acbbdbb8882a8",
-    "member": "eldamo-0.8.13/content/data-model/eldamo-data.xml"
-  },
+  "eldamo_version": "0.8.14",
+  "file": "eldamo-data-0.8.14.xml.xz",
+  "xz_sha256": "0c5a5077341f5e86b345b5b398562d58251f6e84392ea3935d8c590f6a82630a",
+  "xml_bytes": 30724303,
+  "xml_sha256": "5f35fdd3a51a7a0f2f055cf7ae740413885e668c92f7370f320795dafec3fa85",
+  "release_archive": null,
   "upstream": {
     "site": "https://eldamo.org",
     "repository": "https://github.com/pfstrack/eldamo",
     "author": "Paul Strack",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "repository_file": {
+    "repository": "https://github.com/pfstrack/eldamo",
+    "tag": "v0.8.14",
+    "path": "src/data/eldamo-data.xml",
+    "note": "for 0.8.13 this file was byte-identical to content/data-model/eldamo-data.xml of the release archive"
   }
 }

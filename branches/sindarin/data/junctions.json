@@ -4957,6 +4957,34 @@
    "skey": null
   },
   {
+   "word": "2031465685",
+   "form": "fergar",
+   "first": "fair",
+   "second": "car-",
+   "a": "fair",
+   "b": "kar",
+   "c": "fergar",
+   "junction": [
+    0,
+    1,
+    "g"
+   ],
+   "ending": [
+    0,
+    ""
+   ],
+   "short": false,
+   "jkey": [
+    "r",
+    "k"
+   ],
+   "ekey": [
+    "a",
+    "r"
+   ],
+   "skey": null
+  },
+  {
    "word": "2020724061",
    "form": "Fimbrethil",
    "first": "fim",
@@ -13198,6 +13226,38 @@
   {
    "key": [
     "r",
+    "k"
+   ],
+   "total": 3,
+   "outcomes": [
+    {
+     "op": [
+      0,
+      1,
+      "g"
+     ],
+     "count": 2,
+     "examples": [
+      "Bar-goll",
+      "fergar"
+     ]
+    },
+    {
+     "op": [
+      0,
+      3,
+      "go"
+     ],
+     "count": 1,
+     "examples": [
+      "naergon"
+     ]
+    }
+   ]
+  },
+  {
+   "key": [
+    "r",
     "d"
    ],
    "total": 3,
@@ -13575,37 +13635,6 @@
      "examples": [
       "athelas",
       "gwaelod"
-     ]
-    }
-   ]
-  },
-  {
-   "key": [
-    "r",
-    "k"
-   ],
-   "total": 2,
-   "outcomes": [
-    {
-     "op": [
-      0,
-      1,
-      "g"
-     ],
-     "count": 1,
-     "examples": [
-      "Bar-goll"
-     ]
-    },
-    {
-     "op": [
-      0,
-      3,
-      "go"
-     ],
-     "count": 1,
-     "examples": [
-      "naergon"
      ]
     }
    ]
@@ -16468,6 +16497,29 @@
   },
   {
    "key": [
+    "a",
+    "r"
+   ],
+   "total": 8,
+   "outcomes": [
+    {
+     "op": [
+      0,
+      ""
+     ],
+     "count": 8,
+     "examples": [
+      "Anghabar",
+      "Belegaer",
+      "dangar-",
+      "Edenedair",
+      "Eladar"
+     ]
+    }
+   ]
+  },
+  {
+   "key": [
     "n",
     "t"
    ],
@@ -16485,29 +16537,6 @@
       "Celebrant",
       "Esgaliant",
       "Gondrant"
-     ]
-    }
-   ]
-  },
-  {
-   "key": [
-    "a",
-    "r"
-   ],
-   "total": 7,
-   "outcomes": [
-    {
-     "op": [
-      0,
-      ""
-     ],
-     "count": 7,
-     "examples": [
-      "Anghabar",
-      "Belegaer",
-      "dangar-",
-      "Edenedair",
-      "Eladar"
      ]
     }
    ]

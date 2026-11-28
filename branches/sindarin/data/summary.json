@@ -1,9 +1,9 @@
 {
  "branch": "sindarin",
- "eldamo_version": "0.8.13",
+ "eldamo_version": "0.8.14",
  "phonemes": 87,
- "rules": 384,
- "rules_with_order": 338,
+ "rules": 386,
+ "rules_with_order": 340,
  "excluded_rules": [
   {
    "rule": "794129503",
@@ -30,33 +30,33 @@
    "reason": "deleted by Tolkien (mark \"-\")"
   }
  ],
- "pairs": 1098,
+ "pairs": 1099,
  "pair_kinds": {
-  "contextual": 321,
+  "contextual": 322,
   "identity": 20,
   "literal": 747,
   "loss": 10
  },
- "pairs_with_examples": 853,
- "derivations": 3382,
- "deleted_derivations": 207,
- "branch_steps": 9407,
+ "pairs_with_examples": 855,
+ "derivations": 3381,
+ "deleted_derivations": 206,
+ "branch_steps": 9411,
  "step_status": {
   "deleted_rule": 11,
-  "identity": 121,
+  "identity": 122,
   "mismatch": 151,
   "no_match": 262,
-  "reproduced": 8597,
+  "reproduced": 8600,
   "reproduced_partial": 24,
   "unknown_rule": 110,
   "unmatched_formula": 32,
   "unsupported": 99
  },
- "reproduction_rate": 0.9439,
+ "reproduction_rate": 0.944,
  "edges": 749,
  "conditional_edges": 148,
- "edges_with_examples": 559,
- "contextual_pairs": 349,
+ "edges_with_examples": 560,
+ "contextual_pairs": 350,
  "chains": {
   "chains": 368,
   "rejected_by_chronology": 127,
@@ -68,18 +68,18 @@
   }
  },
  "lexicon": {
-  "entries": 14706,
-  "roots": 10568,
+  "entries": 14719,
+  "roots": 10576,
   "derivations": 2083,
-  "stages": 1939,
-  "elements": 4647,
-  "parents": 2350,
+  "stages": 1940,
+  "elements": 4650,
+  "parents": 2357,
   "compounds_with_derivations": 235,
   "stems": 23,
-  "neo": 1749,
+  "neo": 1755,
   "homonym_forms": 368
  },
- "junction_cases": 415,
+ "junction_cases": 416,
  "affix_cases": 221,
  "grade_legend": {
   "A": "засвидетельствована в одной деривации",
