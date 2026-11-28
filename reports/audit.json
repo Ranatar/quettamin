@@ -59,7 +59,7 @@
    },
    "lexicon": {
     "entries": 18444,
-    "roots": 13872,
+    "roots": 13873,
     "derivations": 2893,
     "stages": 2773,
     "parents": 2227,
@@ -10744,7 +10744,7 @@
   ]
  },
  "partial_cognates": {
-  "rooted_pairs": 3284,
+  "rooted_pairs": 3307,
   "pairs": [
    {
     "quenya": [
@@ -11098,6 +11098,20 @@
    },
    {
     "quenya": [
+     "mq",
+     "Angamanda",
+     "699141089",
+     "ANGA + (M)BAD"
+    ],
+    "sindarin": [
+     "n",
+     "Bannos",
+     "2655265217",
+     "(M)BAD + GOS"
+    ]
+   },
+   {
+    "quenya": [
      "eq",
      "Angamandi",
      "2518754235",
@@ -11206,6 +11220,20 @@
      "Gar Thurion",
      "3089350247",
      "ƷARA + FURU"
+    ]
+   },
+   {
+    "quenya": [
+     "eq",
+     "Areandor",
+     "2236137789",
+     "ARA¹ + NŌ"
+    ],
+    "sindarin": [
+     "g",
+     "Garioth",
+     "932016717",
+     "ƷARA + YAÐA"
     ]
    },
    {
@@ -12400,6 +12428,20 @@
    },
    {
     "quenya": [
+     "eq",
+     "Inwe",
+     "2665752009",
+     "INI"
+    ],
+    "sindarin": [
+     "g",
+     "Inwithiel",
+     "4070885791",
+     "IÞI"
+    ]
+   },
+   {
+    "quenya": [
      "mq",
      "Iolosse",
      "2658845979",
@@ -13338,6 +13380,20 @@
    },
    {
     "quenya": [
+     "eq",
+     "Manwe",
+     "156139875",
+     "MANA"
+    ],
+    "sindarin": [
+     "g",
+     "Gwanweg",
+     "1949008215",
+     "GWĀ"
+    ]
+   },
+   {
+    "quenya": [
      "q",
      "Manwë",
      "4066965383",
@@ -13856,6 +13912,20 @@
    },
    {
     "quenya": [
+     "q",
+     "nettë",
+     "2587896133",
+     "NETH/NET"
+    ],
+    "sindarin": [
+     "s",
+     "nethig",
+     "734403087",
+     "NETH/NET + NIK"
+    ]
+   },
+   {
+    "quenya": [
      "mq",
      "nieninqe",
      "1346536449",
@@ -14314,6 +14384,20 @@
      "gobel",
      "1626246043",
      "WO + PEL(ES)"
+    ]
+   },
+   {
+    "quenya": [
+     "eq",
+     "Orome",
+     "1260629177",
+     "OÐO"
+    ],
+    "sindarin": [
+     "g",
+     "Ormaldor",
+     "1394515071",
+     "OÐO + ALA²"
     ]
    },
    {

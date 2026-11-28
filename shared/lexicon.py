@@ -34,6 +34,10 @@ from .source import root, word_url
 SKIP_SPEECH = {'phonetic-rule', 'phoneme', 'grammar', 'phonetic-group', 'phonetics', 'text', 'phrase'}
 NEO = {'nq', 'ns', 'np'}
 EXTRA = {'quenya': ('nq', 'np', 'van'), 'sindarin': ('ns', 'np', 'norths')}
+# words outside the research, kept for the graph only (neo-roots' "other words with ⚠️"): words Tolkien
+# rejected (mark '-') in the branch's languages, and Early Noldorin (ᴱN., the 1920s, between Gnomish and
+# the Noldorin of the Etymologies; Eldamo's early conception), which no branch has as a stage
+OUTSIDE_LANGS = {'sindarin': ('en',)}
 SUPERSCRIPT = re.compile(r'[¹²³⁴⁵⁶⁷⁸⁹⁰]+$')
 # Eldamo's links between word pages: an earlier conception merged into a later
 # word (combine) or replaced by it (deprecated), a cognate in another language,
@@ -91,46 +95,59 @@ class Words:
         return hits[0] if len(hits) == 1 else None
 
     def cognates(self, pid: str) -> list:
-        """Eldamo's Cognates section (CustomFunctions.allReferenceCognates, allWordCognates):
-        everything joined by <cognate> links, transitively, through the references of
-        the word (<cognate source>) and through the word itself (<cognate l v>)."""
-        if getattr(self, '_cognates', None) is None:
-            self._cognates = self._cognate_sets()
-        return self._cognates.get(pid, [])
-
-    def _cognate_sets(self) -> dict:
-        up = {}
-
-        def find(x):
-            while up.setdefault(x, x) != x:
-                up[x] = up[up[x]]
-                x = up[x]
-            return x
-
-        def union(a, b):
-            up[find(a)] = find(b)
-
-        self.ref(None)                                   # builds the source index
-        for pid, w in self.by_id.items():
-            for r in w.findall('ref'):
-                if self.ref(r.get('source')) is None:
-                    continue                             # only "valid" references (unique source)
-                for c in r.findall('cognate'):
-                    if self.ref(c.get('source')) is not None:
-                        union(('ref', r.get('source')), ('ref', c.get('source')))
-            for c in w.findall('cognate'):
-                for i in self.by_key.get((c.get('l'), c.get('v')), []):
-                    union(('word', pid), ('word', i))
-        groups = defaultdict(set)
-        for node in list(up):
-            groups[find(node)].add(node)
-        out = defaultdict(list)
-        for members in groups.values():
-            words = {(n[1] if n[0] == 'word' else self.ref(n[1])[0]) for n in members}
-            for a in words:
-                lang = self.by_id[a].get('l')
-                out[a] = sorted(b for b in words if b != a and self.by_id[b].get('l') != lang)
-        return out
+        """Eldamo's Cognates section, as CustomFunctions computes it (neo-roots: Data.cognates):
+        allReferenceCognates -- from the word's valid references along <cognate source> links, both
+        ways, transitively -- and allWordCognates -- from the word along <cognate l v> links, both
+        ways, transitively; words of the word's own language left out."""
+        if getattr(self, '_cog', None) is None:
+            self._cog = {}
+            self.ref(None)                                   # builds the source index
+            self._cog_ref = defaultdict(list)                # source -> (pid, ref) having <cognate source>
+            self._cog_word = defaultdict(list)               # (l, v) -> pids having <cognate l v>
+            self._by_lv = defaultdict(list)
+            for i, w in self.by_id.items():
+                self._by_lv[(w.get('l'), w.get('v'))].append(i)
+                for r in w.findall('ref'):
+                    for c in r.findall('cognate'):
+                        if c.get('source'):
+                            self._cog_ref[c.get('source')].append((i, r))
+                for c in w.findall('cognate'):
+                    self._cog_word[(c.get('l'), c.get('v'))].append(i)
+        if pid in self._cog:
+            return self._cog[pid]
+        w = self.by_id.get(pid)
+        if w is None:
+            return []
+        out = []
+        todo = [(pid, r) for r in w.findall('ref') if self.ref(r.get('source')) and self.ref(r.get('source'))[1] is r]
+        seen = {id(r) for _, r in todo}
+        while todo:
+            i, r = todo.pop()
+            nxt = list(self._cog_ref.get(r.get('source'), []))
+            for c in r.findall('cognate'):
+                nxt += self._sources.get(c.get('source'), [])
+            for x in nxt:
+                if id(x[1]) not in seen:
+                    seen.add(id(x[1]))
+                    todo.append(x)
+                    out.append(x[0])
+        todo, seenw = [pid], {pid}
+        while todo:
+            x = todo.pop()
+            xw = self.by_id[x]
+            nxt = list(self._cog_word.get((xw.get('l'), xw.get('v')), []))
+            for c in xw.findall('cognate'):
+                nxt += self._by_lv.get((c.get('l'), c.get('v')), [])
+            for y in nxt:
+                if y not in seenw:
+                    seenw.add(y)
+                    todo.append(y)
+                    out.append(y)
+        lang = w.get('l')
+        # in page-id order, as before (the first cognate leads a reconstruction through cognates)
+        res = sorted(set(x for x in out if x != pid and self.by_id[x].get('l') != lang))
+        self._cog[pid] = res
+        return res
 
     def merged_into(self, pid: str) -> list:
         """Pages whose <combine> names this one: the same word of another conception, merged
@@ -368,10 +385,14 @@ def _ref_elements(w) -> list:
     return [e for e in next(r for r in pool if len(r.findall('element')) == most).findall('element') if _live_in(e, w)]
 
 
-def build_lexicon(branch: str, derivations: list) -> list:
+def build_lexicon(branch: str, derivations: list, outside: list | None = None) -> list:
+    """The entries of the branch's languages. With `outside` (a list), the words outside the research
+    (OUTSIDE_LANGS, words Tolkien rejected) are built the same way, marked `outside` ('early' or
+    'rejected'), and put there instead: the graph shows them, nothing else uses them."""
     ix, W = index(), words()
     langs = languages(branch)
     keep = set(langs) | set(EXTRA.get(branch, ()))
+    extra = set(OUTSIDE_LANGS.get(branch, ())) if outside is not None else set()
     by_word = defaultdict(list)
     for d in derivations:
         if d['word'] and not d['deleted']:
@@ -379,7 +400,8 @@ def build_lexicon(branch: str, derivations: list) -> list:
     entries = []
     for pid, w in W.by_id.items():
         lang = w.get('l')
-        if lang not in keep or not _live(w):
+        out = 'early' if lang in extra else None if _live(w) else 'rejected'
+        if lang not in keep | extra or out and outside is None:
             continue
         parent = ix.parent.get(w)
         entry = {
@@ -391,6 +413,8 @@ def build_lexicon(branch: str, derivations: list) -> list:
             'mark': w.get('mark') or '',
             'url': word_url(pid),
         }
+        if out:
+            entry['outside'] = out
         if lang in NEO or '!' in entry['mark']:
             entry['neo'] = True
         aw = alt_word(w)
@@ -487,6 +511,9 @@ def build_lexicon(branch: str, derivations: list) -> list:
     _resolve_roots(entries, W)
     _proto_forms(entries, W)
     entries.sort(key=lambda e: (e['lang'], bare(e['form']).lower(), e['id']))
+    if outside is not None:
+        outside.extend(e for e in entries if e.get('outside'))
+        entries = [e for e in entries if not e.get('outside')]
     return entries
 
 

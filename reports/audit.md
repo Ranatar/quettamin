@@ -150,7 +150,7 @@
 
 ## Частичные когнаты
 
-Связей `<cognate>` Eldamo между ветвями, где у обоих слов известны собственные корни, — 3284; из них 394 связывают слова, совпадающие лишь частью состава (другое число частей или часть с другим корнем; варианты и расширения корня — один корень). При реконструкции такая связь идёт после законов («⇋ частичный когнат») и не служит когнатом составляющей. Список — и в `reports/audit.json`.
+Связей `<cognate>` Eldamo между ветвями, где у обоих слов известны собственные корни, — 3307; из них 400 связывают слова, совпадающие лишь частью состава (другое число частей или часть с другим корнем; варианты и расширения корня — один корень). При реконструкции такая связь идёт после законов («⇋ частичный когнат») и не служит когнатом составляющей. Список — и в `reports/audit.json`.
 
 | Quenya / Qenya | корни | Sindarin / Noldorin | корни |
 |---|---|---|---|
@@ -179,6 +179,7 @@
 | q. [andamacil](https://eldamo.org/content/words/word-3003776961.html) | ANAD + MAK | s. [megil](https://eldamo.org/content/words/word-3519182345.html) | MAK |
 | mq. [andatehta](https://eldamo.org/content/words/word-1162045267.html) | ANAD + TEK | on. [andatektha](https://eldamo.org/content/words/word-1414572133.html) | TEK |
 | q. [ando](https://eldamo.org/content/words/word-3071385603.html) | NA/ANA | ns. [and](https://eldamo.org/content/words/word-1779573821.html) | AD |
+| mq. [Angamanda](https://eldamo.org/content/words/word-699141089.html) | ANGA + (M)BAD | n. [Bannos](https://eldamo.org/content/words/word-2655265217.html) | (M)BAD + GOS |
 | eq. [Angamandi](https://eldamo.org/content/words/word-2518754235.html) | M(B)ṆÐṆ | n. [Angband](https://eldamo.org/content/words/word-251244905.html) | ANGA + (M)BAD |
 | nq. [angwenda](https://eldamo.org/content/words/word-745700083.html) | WED | n. [angwedh](https://eldamo.org/content/words/word-204930385.html) | ANGA + WED |
 | nq. [anyára](https://eldamo.org/content/words/word-138504495.html) | AMA/NA/ANA/ANAD + YA | s. [einior](https://eldamo.org/content/words/word-4213449137.html) | YA |
@@ -187,6 +188,7 @@
 | q. [Aracorno](https://eldamo.org/content/words/word-1841825405.html) | RĀ/ARA | s. [Aragorn](https://eldamo.org/content/words/word-1838387211.html) | RĀ/ARA/ARAN + ÑGOR |
 | q. [Arafinwë](https://eldamo.org/content/words/word-581344607.html) | RĀ/ARA + PHIN¹ + WĒ/EWE/WEG | s. [Finarfin](https://eldamo.org/content/words/word-765105705.html) | RĀ/ARA/ARAN |
 | eq. [Ardalomba](https://eldamo.org/content/words/word-171490717.html) | ƷARA + LOMO | g. [Gar Thurion](https://eldamo.org/content/words/word-3089350247.html) | ƷARA + FURU |
+| eq. [Areandor](https://eldamo.org/content/words/word-2236137789.html) | ARA¹ + NŌ | g. [Garioth](https://eldamo.org/content/words/word-932016717.html) | ƷARA + YAÐA |
 | q. [Arfanyarassë](https://eldamo.org/content/words/word-4285013399.html) | RĀ/ARA + PHAN + RAS | s. [Ras-Arphain](https://eldamo.org/content/words/word-239358129.html) | RAS + RĀ/ARA/ARAN + PHAN |
 | mq. [Arkimbele](https://eldamo.org/content/words/word-350888851.html) | AK + IMBE | n. [Imladris(t)](https://eldamo.org/content/words/word-1743585985.html) | IMBE + LAT + RIS |
 | q. [armaro](https://eldamo.org/content/words/word-3491333723.html) | ÑAR/AD(A) + MBAR | s. [sammar](https://eldamo.org/content/words/word-15708095.html) | MBAR |
@@ -272,6 +274,7 @@
 | eq. [Indorion](https://eldamo.org/content/words/word-1742284209.html) | IÐI + YO(NO) | g. [Gon Indor](https://eldamo.org/content/words/word-1649916365.html) | YO(NO) + IÐI |
 | eq. [Indorion](https://eldamo.org/content/words/word-1742284209.html) | IÐI + YO(NO) | g. [Indorild](https://eldamo.org/content/words/word-4193360425.html) | IÐI |
 | eq. [Inwe](https://eldamo.org/content/words/word-2665752009.html) | INI | g. [Githil](https://eldamo.org/content/words/word-1584244623.html) | IÞI |
+| eq. [Inwe](https://eldamo.org/content/words/word-2665752009.html) | INI | g. [Inwithiel](https://eldamo.org/content/words/word-4070885791.html) | IÞI |
 | mq. [Iolosse](https://eldamo.org/content/words/word-2658845979.html) | GEY + GOLOS | n. [Uilos](https://eldamo.org/content/words/word-3242611079.html) | OY¹ + GOLOS |
 | q. [Irildë](https://eldamo.org/content/words/word-1014879975.html) | ID + RIL | s. [Idril](https://eldamo.org/content/words/word-1971690885.html) | IT² + RIL |
 | eq. [Irmaldi](https://eldamo.org/content/words/word-4147248425.html) | IÐI + MBARA | g. [Isbaroth](https://eldamo.org/content/words/word-370278861.html) | IÐI |
@@ -339,6 +342,7 @@
 | nq. [manan](https://eldamo.org/content/words/word-461879787.html) | MA | ns. [amman](https://eldamo.org/content/words/word-1290286793.html) | NA/ANA + MA |
 | q. [manen](https://eldamo.org/content/words/word-1385064761.html) | MA | ns. [naman](https://eldamo.org/content/words/word-2533857839.html) | NA/ANA + MA |
 | mq. [manna](https://eldamo.org/content/words/word-2128066727.html) | MA | ns. [navan](https://eldamo.org/content/words/word-3696525989.html) | NA/ANA + MA |
+| eq. [Manwe](https://eldamo.org/content/words/word-156139875.html) | MANA | g. [Gwanweg](https://eldamo.org/content/words/word-1949008215.html) | GWĀ |
 | q. [Manwë](https://eldamo.org/content/words/word-4066965383.html) | MAN + WĒ/EWE/WEG | s. [Manwe](https://eldamo.org/content/words/word-431387957.html) | WĒ/EWE/WEG |
 | eq. [mapa-](https://eldamo.org/content/words/word-2750052825.html) | MAPA | g. [nab-](https://eldamo.org/content/words/word-1775993711.html) | NAPA |
 | eq. [mapalin](https://eldamo.org/content/words/word-3598304457.html) | MAHA + PALA | g. [mavlantos](https://eldamo.org/content/words/word-1727798533.html) | PALA |
@@ -376,6 +380,7 @@
 | mq. [Nessa](https://eldamo.org/content/words/word-7408399.html) | NETH | n. [Dineth](https://eldamo.org/content/words/word-4114815571.html) | NDIS/NĪ¹/INI/NIS + NETH |
 | mq. [Nessaron](https://eldamo.org/content/words/word-1687549543.html) | NETH | n. [Ar Nethwelein](https://eldamo.org/content/words/word-1666041177.html) | AR¹ + NETH + BAL |
 | q. [neterquë](https://eldamo.org/content/words/word-2293017047.html) | NETER | ns. [paeneder](https://eldamo.org/content/words/word-3654391257.html) | KWAY + NETER |
+| q. [nettë](https://eldamo.org/content/words/word-2587896133.html) | NETH/NET | s. [nethig](https://eldamo.org/content/words/word-734403087.html) | NETH/NET + NIK |
 | mq. [nieninqe](https://eldamo.org/content/words/word-1346536449.html) | NEY + NIK(W) | n. [nifredil](https://eldamo.org/content/words/word-3242429459.html) | NIK(W) + TIL |
 | eq. [nieninqe](https://eldamo.org/content/words/word-3386767121.html) | NYEHE + NIQI | g. [ninconin](https://eldamo.org/content/words/word-2692066799.html) | NIQI |
 | eq. [nierwes](https://eldamo.org/content/words/word-2018535101.html) | NEHE | g. [niost](https://eldamo.org/content/words/word-602232561.html) | NEHE + OSO² |
@@ -409,6 +414,7 @@
 | mq. [onóne](https://eldamo.org/content/words/word-399307841.html) | WO + NŌ/ONO | n. [gwanur](https://eldamo.org/content/words/word-3801320453.html) | WO |
 | mq. [onóro](https://eldamo.org/content/words/word-2670948515.html) | WO + NŌ/ONO | n. [gwanur](https://eldamo.org/content/words/word-3801320453.html) | WO |
 | mq. [opele](https://eldamo.org/content/words/word-2025617429.html) | PEL(ES) | n. [gobel](https://eldamo.org/content/words/word-1626246043.html) | WO + PEL(ES) |
+| eq. [Orome](https://eldamo.org/content/words/word-1260629177.html) | OÐO | g. [Ormaldor](https://eldamo.org/content/words/word-1394515071.html) | OÐO + ALA² |
 | mq. [Osse](https://eldamo.org/content/words/word-4214190195.html) | GOS | n. [Oeros](https://eldamo.org/content/words/word-2119516329.html) | AY(AR) + GOS |
 | q. [Ossë](https://eldamo.org/content/words/word-76076699.html) | OS | s. [Gaerys](https://eldamo.org/content/words/word-3414372253.html) | GAY(AR) + OS |
 | q. [otoquë](https://eldamo.org/content/words/word-3840579707.html) | OTOS/OTOK | ns. [paenodog](https://eldamo.org/content/words/word-3048562099.html) | KWAY + OTOS/OTOK |

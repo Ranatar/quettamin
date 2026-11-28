@@ -67,12 +67,16 @@ def word_warnings(e: dict) -> list:
 
 
 def build(branches: dict) -> dict:
+    from .lexicon import words
+    W = words()
     lexicons = {b: d['lexicon'] for b, d in branches.items()}
     roots = root_index.build(lexicons)
     nodes, edges = {}, {}
     entries = {}
+    # the words outside the research (rejected by Tolkien, Early Noldorin) after the branch's own:
+    # neo-roots' "other words with ⚠️", shown with their switch
     for b, lex in lexicons.items():
-        for e in lex:
+        for e in lex + (branches[b].get('outside') or []):
             if e.get('speech') == 'root' or e['id'] in entries:
                 continue
             entries[e['id']] = e
@@ -101,6 +105,8 @@ def build(branches: dict) -> dict:
                 n['x'] = 'm'
             elif (e.get('speech') or '').endswith('name'):
                 n['x'] = 'n'      # a name (Q. Tareldar), shown with its switch, as in neo-roots
+            elif e.get('outside'):
+                n['x'] = 'o'      # rejected by Tolkien or Early Noldorin: outside the vocabulary pages (⚠️)
             w = word_warnings(e)
             if w:
                 n['wn'] = [WARN.index(x) for x in w]
@@ -178,18 +184,23 @@ def build(branches: dict) -> dict:
         if ins and wid in nodes:
             nodes[wid]['ins'] = ins
     for i in in_tree:
-        if i in nodes and nodes[i].get('x') == 'n':
+        if i in nodes and nodes[i].get('x') in ('n', 'o'):
             nodes[i]['iv'] = 1      # a name on another's way to a root: shown without its switch
     # cognates (the Cognates section of Eldamo's page): one link per pair, from the smaller page id,
     # not where a cognate already gives a root; a word of a language of neither branch (T. pet-) is
     # drawn too, known only as someone's cognate (cg)
+    # (all of Eldamo's section, as neo-roots: rejected cognates too, which are outside nodes now)
     for wid, e in entries.items():
-        for x in (e.get('links') or {}).get('cognate', ()):
-            xi = x.get('id')
-            if not xi or xi == wid:
+        for xi in W.cognates(wid):
+            if xi == wid:
                 continue
             if xi not in nodes:
-                nodes[xi] = {'f': x.get('form') or '?', 'l': x.get('lang') or '', 'k': 'word', 'cg': 1}
+                x = W.by_id[xi]
+                if x.get('l') == e['lang']:
+                    continue
+                nodes[xi] = {'f': x.get('v') or '?', 'l': x.get('l') or '', 'k': 'word', 'cg': 1}
+                if x.get('gloss'):
+                    nodes[xi]['g'] = x.get('gloss')
             if (xi, wid, 'cognate') in edges or (wid, xi, 'cognate') in edges:
                 continue
             a, b = sorted((wid, xi), key=lambda v: (len(v), v))

@@ -84,63 +84,63 @@
  "cognate links q -> s": {
   "cases": 30,
   "word_first": 15,
-  "word_any": 18,
-  "form_first": 9,
-  "form_any": 14,
-  "pairs": 753
+  "word_any": 22,
+  "form_first": 5,
+  "form_any": 10,
+  "pairs": 824
  },
  "cognate links s -> q": {
   "cases": 30,
   "word_first": 15,
-  "word_any": 21,
-  "form_first": 3,
-  "form_any": 9,
-  "pairs": 740
+  "word_any": 17,
+  "form_first": 1,
+  "form_any": 5,
+  "pairs": 824
  },
  "conceptions mq -> q": {
   "cases": 30,
-  "identity": 16,
-  "first": 17,
-  "any": 17,
+  "identity": 15,
+  "first": 16,
+  "any": 16,
   "pairs": 946
  },
  "conceptions n -> s": {
   "cases": 30,
-  "identity": 15,
-  "first": 15,
-  "any": 20,
+  "identity": 17,
+  "first": 17,
+  "any": 23,
   "pairs": 576
  },
  "conceptions eq -> q": {
   "cases": 30,
-  "identity": 11,
-  "first": 11,
-  "any": 11,
+  "identity": 9,
+  "first": 9,
+  "any": 9,
   "pairs": 1460
  },
  "conceptions g -> s": {
   "cases": 30,
-  "identity": 5,
-  "first": 5,
-  "any": 5,
+  "identity": 7,
+  "first": 7,
+  "any": 7,
   "pairs": 865
  },
  "stems q": {
   "cases": 30,
   "gold_stem": 16,
-  "plain_first": 11,
-  "plain_any": 16,
-  "stem_first": 10,
-  "stem_any": 16,
+  "plain_first": 9,
+  "plain_any": 15,
+  "stem_first": 9,
+  "stem_any": 15,
   "words": 83
  },
  "stems mq": {
   "cases": 30,
-  "gold_stem": 21,
-  "plain_first": 6,
-  "plain_any": 14,
+  "gold_stem": 20,
+  "plain_first": 7,
+  "plain_any": 13,
   "stem_first": 8,
-  "stem_any": 14,
+  "stem_any": 13,
   "words": 77
  },
  "stems s": {
@@ -163,36 +163,36 @@
  },
  "compounds q -> s": {
   "cases": 30,
-  "plain_first": 8,
-  "plain_any": 10,
-  "elements_first": 8,
-  "elements_any": 12,
-  "built": 27,
-  "pairs": 239
+  "plain_first": 5,
+  "plain_any": 7,
+  "elements_first": 6,
+  "elements_any": 8,
+  "built": 24,
+  "pairs": 260
  },
  "compounds s -> q": {
   "cases": 30,
-  "plain_first": 3,
-  "plain_any": 5,
-  "elements_first": 3,
-  "elements_any": 6,
-  "built": 23,
-  "pairs": 208
+  "plain_first": 5,
+  "plain_any": 7,
+  "elements_first": 8,
+  "elements_any": 8,
+  "built": 25,
+  "pairs": 235
  },
  "root seeds q": {
   "cases": 30,
-  "plain_first": 5,
+  "plain_first": 8,
   "plain_any": 15,
-  "seed_first": 8,
+  "seed_first": 10,
   "seed_any": 16,
   "words": 871
  },
  "root seeds mq": {
   "cases": 30,
   "plain_first": 6,
-  "plain_any": 14,
-  "seed_first": 11,
-  "seed_any": 20,
+  "plain_any": 17,
+  "seed_first": 10,
+  "seed_any": 21,
   "words": 761
  },
  "root seeds s": {
@@ -200,48 +200,48 @@
   "plain_first": 2,
   "plain_any": 5,
   "seed_first": 1,
-  "seed_any": 6,
+  "seed_any": 5,
   "words": 607
  },
  "root seeds n": {
   "cases": 30,
-  "plain_first": 4,
-  "plain_any": 10,
-  "seed_first": 6,
-  "seed_any": 12,
+  "plain_first": 2,
+  "plain_any": 7,
+  "seed_first": 2,
+  "seed_any": 8,
   "words": 903
  },
  "joint primitive q": {
   "cases": 30,
-  "alone_first": 4,
-  "alone_any": 14,
-  "joint_first": 5,
-  "joint_any": 11,
-  "words": 390
+  "alone_first": 8,
+  "alone_any": 13,
+  "joint_first": 8,
+  "joint_any": 13,
+  "words": 392
  },
  "joint primitive mq": {
   "cases": 30,
-  "alone_first": 6,
+  "alone_first": 8,
   "alone_any": 21,
-  "joint_first": 6,
-  "joint_any": 21,
-  "words": 471
+  "joint_first": 8,
+  "joint_any": 19,
+  "words": 472
  },
  "joint primitive s": {
   "cases": 30,
-  "alone_first": 1,
-  "alone_any": 6,
-  "joint_first": 6,
-  "joint_any": 19,
-  "words": 409
+  "alone_first": 2,
+  "alone_any": 4,
+  "joint_first": 4,
+  "joint_any": 17,
+  "words": 412
  },
  "joint primitive n": {
   "cases": 30,
-  "alone_first": 2,
-  "alone_any": 6,
+  "alone_first": 3,
+  "alone_any": 5,
   "joint_first": 3,
   "joint_any": 16,
-  "words": 580
+  "words": 583
  },
  "root_candidates": {
   "q": {

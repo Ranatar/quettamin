@@ -15,7 +15,7 @@ from . import junctions as junction_table
 from .model import build
 from .source import ROOT, meta
 
-DATA_FILES = ('phonemes', 'rules', 'pairs', 'derivations', 'edges', 'chains', 'lexicon', 'junctions', 'affixes', 'calibration',
+DATA_FILES = ('phonemes', 'rules', 'pairs', 'derivations', 'edges', 'chains', 'lexicon', 'outside', 'junctions', 'affixes', 'calibration',
               'stages',
               'summary')
 
@@ -35,7 +35,8 @@ def prepare_branch(branch: str) -> dict:
     model = build(branch)
     edges, contextual = build_edges(model)
     chains, chain_summary = build_chains(model, edges)
-    lexicon = build_lexicon(branch, model['derivations'])
+    outside = []
+    lexicon = build_lexicon(branch, model['derivations'], outside)
     junction_rows = junction_table.cases(branch, lexicon)
     affix_rows = affixes.cases(branch, lexicon)
     codes = {l['code'] for l in model['languages']}
@@ -80,6 +81,7 @@ def prepare_branch(branch: str) -> dict:
         'edges': edges,
         'chains': chains,
         'lexicon': lexicon,
+        'outside': outside,
         'junctions': {'cases': junction_rows, **junction_table.table_json(junction_rows)},
         'affixes': {'cases': affix_rows},
         'summary': summary,

@@ -26078,6 +26078,16 @@
    ],
    "cognate": [
     {
+     "lang": "en",
+     "form": "arog",
+     "id": "1287569247"
+    },
+    {
+     "lang": "g",
+     "form": "arog",
+     "id": "3581289779"
+    },
+    {
      "lang": "g",
      "form": "raug",
      "id": "4183825243"
@@ -28085,6 +28095,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "-a",
+     "id": "3735402487"
+    },
+    {
+     "lang": "g",
      "form": "-n",
      "id": "4107581643"
     }
@@ -28881,6 +28896,11 @@
      "lang": "g",
      "form": "grann",
      "id": "1973874143"
+    },
+    {
+     "lang": "g",
+     "form": "-vran",
+     "id": "2095208013"
     }
    ]
   },
@@ -29498,6 +29518,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "egrin",
+     "id": "1754447541"
+    },
+    {
+     "lang": "g",
      "form": "eg²",
      "id": "636851925"
     }
@@ -29562,6 +29587,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "en",
+     "form": "Egallmoth",
+     "id": "1484528931"
+    },
     {
      "lang": "g",
      "form": "Egalmoth",
@@ -29911,6 +29941,11 @@
      "lang": "en",
      "form": "ailin",
      "id": "3161911239"
+    },
+    {
+     "lang": "g",
+     "form": "ailion",
+     "id": "3618577883"
     },
     {
      "lang": "et",
@@ -30637,6 +30672,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "ain¹",
+     "id": "4038927155"
+    },
     {
      "lang": "g",
      "form": "ainos",
@@ -32466,6 +32506,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Gar Lossion",
+     "id": "1832325783"
+    },
+    {
+     "lang": "g",
      "form": "Dor Lalmin",
      "id": "4172457625"
     }
@@ -32815,6 +32860,16 @@
    ],
    "cognate": [
     {
+     "lang": "g",
+     "form": "âl",
+     "id": "1491781643"
+    },
+    {
+     "lang": "g",
+     "form": "alwen",
+     "id": "3848344223"
+    },
+    {
      "lang": "en",
      "form": "alt",
      "id": "641812973"
@@ -33001,6 +33056,16 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Aldor",
+     "id": "2907568671"
+    },
+    {
+     "lang": "g",
+     "form": "Aulas",
+     "id": "3519568329"
+    },
     {
      "lang": "g",
      "form": "Galdor",
@@ -33817,6 +33882,11 @@
      "lang": "g",
      "form": "alfa",
      "id": "1980484413"
+    },
+    {
+     "lang": "en",
+     "form": "alf",
+     "id": "2012266225"
     }
    ]
   },
@@ -34553,6 +34623,21 @@
      "lang": "g",
      "form": "umbart",
      "id": "1164141323"
+    },
+    {
+     "lang": "et",
+     "form": "mars",
+     "id": "2971365293"
+    },
+    {
+     "lang": "en",
+     "form": "am(m)arth",
+     "id": "3037581719"
+    },
+    {
+     "lang": "et",
+     "form": "morta",
+     "id": "4201102781"
     }
    ]
   },
@@ -34675,6 +34760,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "amrint",
+     "id": "453916885"
+    },
     {
      "lang": "en",
      "form": "amrent",
@@ -34899,6 +34989,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "en",
+     "form": "bost",
+     "id": "4028219259"
+    },
     {
      "lang": "en",
      "form": "amoth",
@@ -35350,6 +35445,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "amon¹",
+     "id": "1286443639"
+    },
     {
      "lang": "g",
      "form": "am(b)ros(t)",
@@ -36198,6 +36298,21 @@
    ],
    "cognate": [
     {
+     "lang": "en",
+     "form": "ang",
+     "id": "140168657"
+    },
+    {
+     "lang": "eilk",
+     "form": "ank",
+     "id": "4005843179"
+    },
+    {
+     "lang": "et",
+     "form": "anga",
+     "id": "4163956157"
+    },
+    {
      "lang": "g",
      "form": "ang",
      "id": "748087071"
@@ -36463,9 +36578,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "n",
+     "form": "Angband",
+     "id": "251244905"
+    },
+    {
      "lang": "g",
      "form": "Angband",
      "id": "3113007753"
+    },
+    {
+     "lang": "en",
+     "form": "Angbann",
+     "id": "832858963"
     }
    ]
   },
@@ -37106,6 +37231,11 @@
      "lang": "en",
      "form": "ant",
      "id": "1321873265"
+    },
+    {
+     "lang": "g",
+     "form": "ant",
+     "id": "3695700555"
     }
    ]
   },
@@ -38856,6 +38986,11 @@
      "lang": "eilk",
      "form": "Aryador",
      "id": "496978471"
+    },
+    {
+     "lang": "g",
+     "form": "Garioth",
+     "id": "932016717"
     }
    ]
   },
@@ -39516,7 +39651,21 @@
   "speech": "place-name",
   "mark": "",
   "url": "https://eldamo.org/content/words/word-697071749.html",
-  "under": "914349023"
+  "under": "914349023",
+  "links": {
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "Hathwalin",
+     "id": "1125488343"
+    },
+    {
+     "lang": "g",
+     "form": "Arwalin",
+     "id": "4002817527"
+    }
+   ]
+  }
  },
  {
   "id": "2194190839",
@@ -43301,6 +43450,11 @@
      "lang": "g",
      "form": "Ioringli",
      "id": "3010549075"
+    },
+    {
+     "lang": "g",
+     "form": "Earendel",
+     "id": "3159545309"
     }
    ]
   }
@@ -44469,6 +44623,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "ecthel(uin)",
+     "id": "2811743967"
+    },
+    {
+     "lang": "g",
      "form": "aithl",
      "id": "3289257847"
     }
@@ -44638,6 +44797,16 @@
    ],
    "cognate": [
     {
+     "lang": "en",
+     "form": "Uidhel",
+     "id": "2506544985"
+    },
+    {
+     "lang": "et",
+     "form": "Illa",
+     "id": "2990211213"
+    },
+    {
      "lang": "g",
      "form": "Egla",
      "id": "3752399921"
@@ -44799,6 +44968,11 @@
      "lang": "g",
      "form": "Eglamar",
      "id": "1027427819"
+    },
+    {
+     "lang": "en",
+     "form": "Eglamar",
+     "id": "3522434445"
     }
    ]
   },
@@ -45848,6 +46022,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "elf",
+     "id": "2030164957"
+    },
+    {
+     "lang": "g",
      "form": "ilf",
      "id": "3390312511"
     }
@@ -46846,11 +47025,6 @@
    ],
    "cognate": [
     {
-     "lang": "en",
-     "form": "eneg",
-     "id": "2481356277"
-    },
-    {
      "lang": "g",
      "form": "engri",
      "id": "3923338517"
@@ -46905,18 +47079,6 @@
      "form": "enquë",
      "id": "2994670795"
     }
-   ],
-   "cognate": [
-    {
-     "lang": "en",
-     "form": "eneg",
-     "id": "2481356277"
-    },
-    {
-     "lang": "g",
-     "form": "engri",
-     "id": "3923338517"
-    }
    ]
   }
  },
@@ -46942,11 +47104,6 @@
      "lang": "en",
      "form": "eneg",
      "id": "2481356277"
-    },
-    {
-     "lang": "g",
-     "form": "engri",
-     "id": "3923338517"
     }
    ]
   }
@@ -51886,6 +52043,11 @@
    ],
    "cognate": [
     {
+     "lang": "en",
+     "form": "falch",
+     "id": "1996183801"
+    },
+    {
      "lang": "g",
      "form": "falc",
      "id": "683231535"
@@ -54842,6 +55004,11 @@
      "lang": "g",
      "form": "fileg",
      "id": "168424007"
+    },
+    {
+     "lang": "et",
+     "form": "felpa",
+     "id": "4194788283"
     }
    ]
   },
@@ -55491,6 +55658,11 @@
    "cognate": [
     {
      "lang": "en",
+     "form": "Finweg",
+     "id": "2408044989"
+    },
+    {
+     "lang": "en",
      "form": "Finn",
      "id": "3425282205"
     }
@@ -55535,6 +55707,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "en",
+     "form": "Fingolfin",
+     "id": "1591668003"
+    },
     {
      "lang": "g",
      "form": "Fingolma",
@@ -58514,6 +58691,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "g",
+     "form": "Hathwalin",
+     "id": "1125488343"
+    },
+    {
      "lang": "eilk",
      "form": "Habbanan",
      "id": "620086963"
@@ -59380,6 +59562,11 @@
      "lang": "en",
      "form": "hen(n)",
      "id": "3269343553"
+    },
+    {
+     "lang": "g",
+     "form": "hen",
+     "id": "98094257"
     }
    ]
   },
@@ -61236,6 +61423,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "hel-",
+     "id": "2287161805"
+    },
+    {
+     "lang": "g",
      "form": "heltha-",
      "id": "2734796837"
     }
@@ -61579,6 +61771,16 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "en",
+     "form": "Hithlum",
+     "id": "2989145193"
+    },
+    {
+     "lang": "g",
+     "form": "Dor Lómin",
+     "id": "3596135855"
+    },
     {
      "lang": "g",
      "form": "Hithlum",
@@ -62079,6 +62281,11 @@
      "lang": "g",
      "form": "honn",
      "id": "1309907903"
+    },
+    {
+     "lang": "en",
+     "form": "lhonn",
+     "id": "1525418943"
     }
    ]
   },
@@ -63459,6 +63666,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "huith",
+     "id": "1825445067"
+    },
     {
      "lang": "g",
      "form": "fuin¹",
@@ -68864,6 +69076,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Gon Indor",
+     "id": "1649916365"
+    },
+    {
+     "lang": "g",
      "form": "Indorild",
      "id": "4193360425"
     }
@@ -69039,6 +69256,11 @@
   "under": "1301429069",
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Gil",
+     "id": "514922373"
+    },
     {
      "lang": "g",
      "form": "Gilweth",
@@ -69542,6 +69764,21 @@
      "lang": "g",
      "form": "Githil",
      "id": "1584244623"
+    },
+    {
+     "lang": "g",
+     "form": "Inweg",
+     "id": "1638422161"
+    },
+    {
+     "lang": "g",
+     "form": "Im(b)",
+     "id": "3033587779"
+    },
+    {
+     "lang": "g",
+     "form": "Inwithiel",
+     "id": "4070885791"
     }
    ]
   },
@@ -70311,6 +70548,11 @@
      "lang": "g",
      "form": "Idril",
      "id": "3803071061"
+    },
+    {
+     "lang": "g",
+     "form": "Idhril",
+     "id": "742069347"
     }
    ]
   },
@@ -70908,6 +71150,11 @@
      "lang": "g",
      "form": "Gim Githil",
      "id": "2258946005"
+    },
+    {
+     "lang": "g",
+     "form": "Inwithiel",
+     "id": "4070885791"
     }
    ]
   },
@@ -70967,6 +71214,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Githilma",
+     "id": "4226724579"
+    },
     {
      "lang": "g",
      "form": "Gilweth",
@@ -73165,6 +73417,11 @@
      "lang": "g",
      "form": "glâ",
      "id": "1091590891"
+    },
+    {
+     "lang": "g",
+     "form": "gal(a)",
+     "id": "1147647749"
     }
    ]
   },
@@ -78782,6 +79039,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "carn(in)",
+     "id": "1974139119"
+    },
+    {
+     "lang": "g",
      "form": "crintha",
      "id": "1981098043"
     }
@@ -83343,6 +83605,11 @@
      "lang": "g",
      "form": "Cris a Teld Quing Ilon",
      "id": "2203118881"
+    },
+    {
+     "lang": "g",
+     "form": "Cris Ilbranteloth",
+     "id": "4029390255"
     }
    ]
   },
@@ -84184,6 +84451,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "en",
+     "form": "cuil",
+     "id": "1238907145"
+    },
     {
      "lang": "g",
      "form": "cuil",
@@ -86194,6 +86466,11 @@
      "lang": "g",
      "form": "gorin",
      "id": "2257625999"
+    },
+    {
+     "lang": "en",
+     "form": "gwerin",
+     "id": "2379361393"
     }
    ]
   },
@@ -86440,6 +86717,16 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Silgrost",
+     "id": "2499424803"
+    },
+    {
+     "lang": "g",
+     "form": "Crosailin(t)",
+     "id": "2730528255"
+    },
+    {
+     "lang": "g",
      "form": "Glincrost",
      "id": "682676019"
     },
@@ -86507,6 +86794,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Corthirion",
+     "id": "2416854301"
+    },
     {
      "lang": "g",
      "form": "Mindon Gwar",
@@ -89847,6 +90139,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Côr",
+     "id": "1917209663"
+    },
+    {
+     "lang": "g",
      "form": "Gwâr",
      "id": "2343028181"
     }
@@ -90589,6 +90886,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Laigolas",
+     "id": "2691871497"
+    },
     {
      "lang": "g",
      "form": "Legolas",
@@ -94412,6 +94714,16 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Glorlin",
+     "id": "1782947945"
+    },
+    {
+     "lang": "en",
+     "form": "Glingol",
+     "id": "2016578909"
+    },
+    {
+     "lang": "g",
      "form": "Glingol",
      "id": "535254837"
     }
@@ -98093,6 +98405,11 @@
    ],
    "cognate": [
     {
+     "lang": "en",
+     "form": "lhai",
+     "id": "2633428595"
+    },
+    {
      "lang": "g",
      "form": "lî",
      "id": "3567352031"
@@ -98934,6 +99251,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "lim¹",
+     "id": "3265389413"
+    },
+    {
+     "lang": "g",
      "form": "-lim",
      "id": "555684517"
     }
@@ -99381,6 +99703,11 @@
      "lang": "g",
      "form": "limp(elis)",
      "id": "2297117717"
+    },
+    {
+     "lang": "g",
+     "form": "limfa",
+     "id": "2849785995"
     }
    ]
   },
@@ -104017,6 +104344,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "lôs",
+     "id": "1714601705"
+    },
+    {
+     "lang": "g",
      "form": "Loth",
      "id": "233215507"
     }
@@ -106917,6 +107249,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "ulug¹",
+     "id": "3234808373"
+    },
     {
      "lang": "g",
      "form": "lûg",
@@ -112366,6 +112703,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "band",
+     "id": "1703939373"
+    },
+    {
+     "lang": "g",
      "form": "Bannoth",
      "id": "2663367873"
     }
@@ -113088,6 +113430,16 @@
      "lang": "g",
      "form": "Manweg",
      "id": "1626700371"
+    },
+    {
+     "lang": "g",
+     "form": "Gwanweg",
+     "id": "1949008215"
+    },
+    {
+     "lang": "g",
+     "form": "Man",
+     "id": "3272696973"
     }
    ]
   },
@@ -113597,6 +113949,11 @@
      "lang": "en",
      "form": "maith",
      "id": "1941713645"
+    },
+    {
+     "lang": "en",
+     "form": "maithod",
+     "id": "694790195"
     }
    ]
   },
@@ -114070,11 +114427,38 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Ôla Mar",
+     "id": "1164409779"
+    },
+    {
+     "lang": "g",
      "form": "Mardh",
      "id": "1976316283"
     }
    ]
-  }
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "MARA²",
+    "id": "1877883581",
+    "path": [
+     [
+      "k",
+      "1164409779"
+     ],
+     [
+      "e",
+      "524378209"
+     ],
+     [
+      "d",
+      "1877883581"
+     ]
+    ],
+    "via": "cognate"
+   }
+  ]
  },
  {
   "id": "3316505611",
@@ -116972,6 +117356,11 @@
      "lang": "g",
      "form": "mechor",
      "id": "1402993861"
+    },
+    {
+     "lang": "g",
+     "form": "mais",
+     "id": "4232153827"
     }
    ]
   },
@@ -117648,6 +118037,11 @@
      "lang": "g",
      "form": "Belcha",
      "id": "1410065615"
+    },
+    {
+     "lang": "en",
+     "form": "Maileg",
+     "id": "388601241"
     }
    ]
   },
@@ -117956,6 +118350,11 @@
      "lang": "g",
      "form": "miaug",
      "id": "1738358911"
+    },
+    {
+     "lang": "g",
+     "form": "miog",
+     "id": "971907183"
     }
    ]
   }
@@ -124250,6 +124649,11 @@
      "lang": "g",
      "form": "mô",
      "id": "331663359"
+    },
+    {
+     "lang": "g",
+     "form": "ma",
+     "id": "418139371"
     }
    ]
   },
@@ -124645,6 +125049,11 @@
      "lang": "g",
      "form": "mora",
      "id": "1087932721"
+    },
+    {
+     "lang": "en",
+     "form": "maur",
+     "id": "3733899105"
     }
    ]
   },
@@ -128255,6 +128664,11 @@
      "lang": "g",
      "form": "naugla",
      "id": "2069504945"
+    },
+    {
+     "lang": "g",
+     "form": "naug",
+     "id": "2781695963"
     }
    ]
   },
@@ -131468,6 +131882,11 @@
    ],
    "cognate": [
     {
+     "lang": "g",
+     "form": "drio",
+     "id": "1505581165"
+    },
+    {
      "lang": "en",
      "form": "nîr²",
      "id": "600379281"
@@ -133883,6 +134302,11 @@
    ],
    "cognate": [
     {
+     "lang": "g",
+     "form": "nimp",
+     "id": "1295352039"
+    },
+    {
      "lang": "en",
      "form": "nimp",
      "id": "3382533069"
@@ -134856,6 +135280,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "dolmeg",
+     "id": "1802862871"
+    },
+    {
+     "lang": "g",
      "form": "doldrin",
      "id": "2211687795"
     }
@@ -134994,8 +135423,23 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Goldothrim",
+     "id": "1184215219"
+    },
+    {
+     "lang": "g",
      "form": "Golda",
      "id": "3036203225"
+    },
+    {
+     "lang": "en",
+     "form": "Golodh",
+     "id": "3853251513"
+    },
+    {
+     "lang": "et",
+     "form": "goldo",
+     "id": "757130029"
     }
    ]
   },
@@ -135263,6 +135707,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Golthadriel",
+     "id": "1796130261"
+    },
     {
      "lang": "g",
      "form": "Goldriel",
@@ -139600,6 +140049,13 @@
      "form": "ní",
      "id": "1912527391"
     }
+   ],
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "nîr²",
+     "id": "3838010335"
+    }
    ]
   }
  },
@@ -139883,6 +140339,11 @@
      "lang": "g",
      "form": "dôr",
      "id": "2401737631"
+    },
+    {
+     "lang": "en",
+     "form": "dôr",
+     "id": "4158688021"
     }
    ]
   },
@@ -143454,6 +143915,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Maurelant",
+     "id": "2161455337"
+    },
+    {
+     "lang": "g",
      "form": "Malmaurien",
      "id": "2241453669"
     }
@@ -146670,6 +147136,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Ormaldor",
+     "id": "1394515071"
+    },
     {
      "lang": "g",
      "form": "Orma",
@@ -150771,6 +151242,11 @@
      "lang": "g",
      "form": "Belaurin",
      "id": "262548523"
+    },
+    {
+     "lang": "en",
+     "form": "Belaurin",
+     "id": "4014695079"
     }
    ]
   },
@@ -157625,6 +158101,11 @@
      "lang": "g",
      "form": "bont",
      "id": "1068994227"
+    },
+    {
+     "lang": "en",
+     "form": "bôn",
+     "id": "1873593821"
     }
    ]
   },
@@ -157920,6 +158401,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "en",
+     "form": "bod",
+     "id": "1498596085"
+    },
     {
      "lang": "g",
      "form": "bod",
@@ -162722,6 +163208,16 @@
    ],
    "cognate": [
     {
+     "lang": "et",
+     "form": "Bende",
+     "id": "3004244779"
+    },
+    {
+     "lang": "en",
+     "form": "Gwenn",
+     "id": "706655139"
+    },
+    {
      "lang": "g",
      "form": "Cwenn",
      "id": "838301691"
@@ -163342,6 +163838,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "cweth",
+     "id": "2031178467"
+    },
     {
      "lang": "en",
      "form": "peth",
@@ -167273,6 +167774,11 @@
    ],
    "cognate": [
     {
+     "lang": "g",
+     "form": "côma",
+     "id": "1958297599"
+    },
+    {
      "lang": "en",
      "form": "pau",
      "id": "2139052627"
@@ -167701,6 +168207,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "cwivros",
+     "id": "1693621209"
+    },
     {
      "lang": "g",
      "form": "cwim",
@@ -172084,6 +172595,11 @@
      "lang": "g",
      "form": "ram",
      "id": "4229456673"
+    },
+    {
+     "lang": "g",
+     "form": "rôma",
+     "id": "773956075"
     }
    ]
   },
@@ -172307,6 +172823,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "en",
+     "form": "rán",
+     "id": "1201825791"
+    },
     {
      "lang": "g",
      "form": "Rân",
@@ -173818,6 +174339,11 @@
      "lang": "g",
      "form": "saith",
      "id": "138626447"
+    },
+    {
+     "lang": "en",
+     "form": "hais",
+     "id": "3639039221"
     }
    ]
   },
@@ -174275,6 +174801,11 @@
      "lang": "g",
      "form": "saig",
      "id": "2601490679"
+    },
+    {
+     "lang": "en",
+     "form": "haib",
+     "id": "3165667"
     }
    ]
   },
@@ -181051,6 +181582,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "en",
+     "form": "Bansil",
+     "id": "3852142393"
+    },
+    {
      "lang": "g",
      "form": "Silpios",
      "id": "3853827877"
@@ -184458,6 +184994,16 @@
      "lang": "g",
      "form": "Thlossibrim",
      "id": "2123009873"
+    },
+    {
+     "lang": "g",
+     "form": "Flosibrim",
+     "id": "3075901647"
+    },
+    {
+     "lang": "g",
+     "form": "Simfi",
+     "id": "3914351851"
     }
    ]
   },
@@ -185354,6 +185900,11 @@
      "lang": "g",
      "form": "Thorndor",
      "id": "3069726757"
+    },
+    {
+     "lang": "en",
+     "form": "Thorndor",
+     "id": "3426338635"
     }
    ]
   },
@@ -188484,6 +189035,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Gwanweg",
+     "id": "1949008215"
+    },
+    {
+     "lang": "g",
      "form": "Solmoth",
      "id": "3753061181"
     }
@@ -189149,9 +189705,19 @@
    ],
    "cognate": [
     {
+     "lang": "eilk",
+     "form": "thacol",
+     "id": "2738696609"
+    },
+    {
      "lang": "en",
      "form": "dail",
      "id": "2888974737"
+    },
+    {
+     "lang": "et",
+     "form": "tagula",
+     "id": "3145058825"
     }
    ]
   },
@@ -190692,6 +191258,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "en",
+     "form": "Barthaglon",
+     "id": "1990179759"
+    },
+    {
      "lang": "g",
      "form": "Martaglos",
      "id": "806240559"
@@ -192170,6 +192741,11 @@
      "lang": "g",
      "form": "Danigwethil",
      "id": "1348110193"
+    },
+    {
+     "lang": "en",
+     "form": "Taingwethil",
+     "id": "3295162703"
     }
    ]
   },
@@ -192244,6 +192820,21 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "g",
+     "form": "tanc",
+     "id": "1975775841"
+    },
+    {
+     "lang": "eilk",
+     "form": "þór",
+     "id": "2316488797"
+    },
+    {
+     "lang": "en",
+     "form": "tanc",
+     "id": "3058033051"
+    },
     {
      "lang": "et",
      "form": "tanca",
@@ -194802,6 +195393,16 @@
   "links": {
    "cognate": [
     {
+     "lang": "g",
+     "form": "Nan Tathrin",
+     "id": "1418380525"
+    },
+    {
+     "lang": "g",
+     "form": "Dor-tathrin",
+     "id": "1470033543"
+    },
+    {
      "lang": "en",
      "form": "Nan Tathrin",
      "id": "3529139591"
@@ -195460,6 +196061,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Tavrobel",
+     "id": "1557311155"
+    },
     {
      "lang": "g",
      "form": "Tavrost",
@@ -196784,6 +197390,11 @@
      "lang": "g",
      "form": "Tilith",
      "id": "3330959951"
+    },
+    {
+     "lang": "en",
+     "form": "Tiledh",
+     "id": "873764269"
     }
    ]
   },
@@ -197218,6 +197829,21 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "eilk",
+     "form": "helh",
+     "id": "1927467357"
+    },
+    {
+     "lang": "et",
+     "form": "celpe",
+     "id": "2405420413"
+    },
+    {
+     "lang": "en",
+     "form": "celeb",
+     "id": "811896967"
+    },
     {
      "lang": "g",
      "form": "celeb",
@@ -200749,6 +201375,11 @@
      "lang": "g",
      "form": "Tifil",
      "id": "1626399011"
+    },
+    {
+     "lang": "g",
+     "form": "Tiberth",
+     "id": "2062884665"
     }
    ]
   },
@@ -202111,6 +202742,11 @@
      "lang": "g",
      "form": "Tinfang",
      "id": "3324512981"
+    },
+    {
+     "lang": "en",
+     "form": "Tinfang Gelion",
+     "id": "570907533"
     }
    ]
   },
@@ -202893,8 +203529,18 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Timbridhil",
+     "id": "1810608655"
+    },
+    {
+     "lang": "g",
      "form": "Tinthurwin",
      "id": "2023925535"
+    },
+    {
+     "lang": "en",
+     "form": "Timbridhil",
+     "id": "2091978661"
     }
    ]
   },
@@ -207441,6 +208087,15 @@
     "from_ref": true
    }
   ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "Tuilir",
+     "id": "3449068231"
+    }
+   ]
+  },
   "roots": [
    {
     "lang": "ep",
@@ -210329,6 +210984,11 @@
      "lang": "g",
      "form": "tûr",
      "id": "2862107765"
+    },
+    {
+     "lang": "en",
+     "form": "tîr",
+     "id": "3270459667"
     }
    ]
   },
@@ -210372,6 +211032,16 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "en",
+     "form": "Turumart",
+     "id": "1559950653"
+    },
+    {
+     "lang": "en",
+     "form": "Turmarth",
+     "id": "3348270011"
+    },
     {
      "lang": "g",
      "form": "Turumart",
@@ -211153,6 +211823,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "en",
+     "form": "Turgon",
+     "id": "2640721049"
+    },
+    {
      "lang": "g",
      "form": "Turgon",
      "id": "3050580123"
@@ -211363,6 +212038,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "g",
+     "form": "Duruchalm",
+     "id": "1083315755"
+    },
     {
      "lang": "g",
      "form": "Halmadhurwion",
@@ -213971,9 +214651,24 @@
    ],
    "cognate": [
     {
+     "lang": "eilk",
+     "form": "tök",
+     "id": "1962611011"
+    },
+    {
+     "lang": "et",
+     "form": "daga",
+     "id": "2141736275"
+    },
+    {
      "lang": "g",
      "form": "dâ",
      "id": "418737017"
+    },
+    {
+     "lang": "en",
+     "form": "dâ",
+     "id": "554635483"
     }
    ]
   },
@@ -217023,6 +217718,11 @@
      "lang": "g",
      "form": "Gulma",
      "id": "2042172209"
+    },
+    {
+     "lang": "en",
+     "form": "Ylmir",
+     "id": "2864228103"
     }
    ]
   },
@@ -217068,6 +217768,11 @@
      "lang": "g",
      "form": "Ingulma(n)",
      "id": "1921814589"
+    },
+    {
+     "lang": "g",
+     "form": "Baim Ulmgar",
+     "id": "4292098227"
     }
    ]
   },
@@ -217890,6 +218595,11 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "ungwi",
+     "id": "2598613087"
+    },
+    {
+     "lang": "g",
      "form": "gung",
      "id": "2612971263"
     }
@@ -218037,6 +218747,11 @@
      "lang": "g",
      "form": "Gungliont",
      "id": "3243008015"
+    },
+    {
+     "lang": "g",
+     "form": "Ungoliont",
+     "id": "4247225419"
     }
    ]
   },
@@ -219796,6 +220511,16 @@
      "lang": "g",
      "form": "Belmoth",
      "id": "1661640353"
+    },
+    {
+     "lang": "g",
+     "form": "Bairos",
+     "id": "3021570459"
+    },
+    {
+     "lang": "g",
+     "form": "Barios",
+     "id": "3514166221"
     }
    ]
   },
@@ -220810,6 +221535,11 @@
      "lang": "g",
      "form": "Ban¹",
      "id": "1158175361"
+    },
+    {
+     "lang": "g",
+     "form": "Gwala",
+     "id": "788296041"
     }
    ]
   },
@@ -221237,6 +221967,20 @@
     "id": "2159970759"
    }
   ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "Dor Gwalion",
+     "id": "1228976851"
+    },
+    {
+     "lang": "g",
+     "form": "Gwalien",
+     "id": "3079100023"
+    }
+   ]
+  },
   "roots": [
    {
     "lang": "ep",
@@ -223408,6 +224152,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "en",
+     "form": "Bredhil",
+     "id": "154494937"
+    },
+    {
      "lang": "g",
      "form": "Bridhil",
      "id": "495478849"
@@ -225496,8 +226245,18 @@
    "cognate": [
     {
      "lang": "g",
+     "form": "Gwivannoth",
+     "id": "2627130957"
+    },
+    {
+     "lang": "g",
      "form": "Gwifanthor",
      "id": "3007596095"
+    },
+    {
+     "lang": "g",
+     "form": "Bannoth Gwî",
+     "id": "3129727955"
     }
    ]
   },
@@ -226666,6 +227425,11 @@
    ],
    "cognate": [
     {
+     "lang": "en",
+     "form": "gwedhion",
+     "id": "1249803107"
+    },
+    {
      "lang": "g",
      "form": "benn¹",
      "id": "1783933571"
@@ -226940,6 +227704,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "en",
+     "form": "gwedhw",
+     "id": "1268166159"
+    },
     {
      "lang": "g",
      "form": "bedhgad",
@@ -228986,6 +229755,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "en",
+     "form": "Bronweg",
+     "id": "580284749"
+    },
     {
      "lang": "g",
      "form": "Bronweg",
@@ -233146,6 +233920,11 @@
      "lang": "g",
      "form": "gôtha-",
      "id": "915947711"
+    },
+    {
+     "lang": "g",
+     "form": "guira-",
+     "id": "920677389"
     }
    ]
   },
@@ -234687,6 +235466,11 @@
      "lang": "g",
      "form": "Ivon",
      "id": "2265008099"
+    },
+    {
+     "lang": "en",
+     "form": "Ivon",
+     "id": "3432510007"
     }
    ]
   },
@@ -235648,6 +236432,11 @@
      "lang": "g",
      "form": "golod",
      "id": "4079045017"
+    },
+    {
+     "lang": "en",
+     "form": "golw",
+     "id": "714537831"
     }
    ]
   },
@@ -236203,6 +236992,11 @@
      "lang": "g",
      "form": "gultha-",
      "id": "1860137295"
+    },
+    {
+     "lang": "g",
+     "form": "gaul¹",
+     "id": "473073231"
     }
    ]
   },
@@ -280426,6 +281220,16 @@
    ],
    "cognate": [
     {
+     "lang": "dan",
+     "form": "alm",
+     "id": "1230627833"
+    },
+    {
+     "lang": "n",
+     "form": "lalf",
+     "id": "181073899"
+    },
+    {
      "lang": "n",
      "form": "lhalorn",
      "id": "2222043839"
@@ -281075,6 +281879,11 @@
      "lang": "n",
      "form": "galadh",
      "id": "3695475717"
+    },
+    {
+     "lang": "ilk",
+     "form": "gald",
+     "id": "4058183179"
     }
    ]
   },
@@ -281250,6 +282059,11 @@
      "lang": "n",
      "form": "Tauros",
      "id": "1279134665"
+    },
+    {
+     "lang": "n",
+     "form": "Galadhon",
+     "id": "2294381421"
     }
    ]
   },
@@ -283193,6 +284007,16 @@
      "lang": "n",
      "form": "Airlond",
      "id": "209367293"
+    },
+    {
+     "lang": "n",
+     "form": "Alflon",
+     "id": "2206897387"
+    },
+    {
+     "lang": "n",
+     "form": "Alfobas",
+     "id": "2923452283"
     }
    ]
   },
@@ -284591,6 +285415,11 @@
    ],
    "cognate": [
     {
+     "lang": "ad",
+     "form": "ammê",
+     "id": "1369821233"
+    },
+    {
      "lang": "ilk",
      "form": "aman",
      "id": "3610107433"
@@ -285391,9 +286220,19 @@
    ],
    "cognate": [
     {
+     "lang": "ad",
+     "form": "ûri",
+     "id": "1153899743"
+    },
+    {
      "lang": "n",
      "form": "Anor",
      "id": "163041861"
+    },
+    {
+     "lang": "s",
+     "form": "Anor",
+     "id": "1930217087"
     }
    ]
   },
@@ -286508,6 +287347,11 @@
      "lang": "ad",
      "form": "Athânâtê",
      "id": "2122720985"
+    },
+    {
+     "lang": "ad",
+     "form": "Yôzâyan",
+     "id": "2886643733"
     }
    ]
   },
@@ -286857,6 +287701,11 @@
      "lang": "n",
      "form": "Angband",
      "id": "251244905"
+    },
+    {
+     "lang": "n",
+     "form": "Bannos",
+     "id": "2655265217"
     }
    ]
   },
@@ -290778,6 +291627,11 @@
      "lang": "s",
      "form": "adu",
      "id": "1588992675"
+    },
+    {
+     "lang": "ilk",
+     "form": "ado",
+     "id": "1852918475"
     }
    ]
   },
@@ -291531,6 +292385,11 @@
      "lang": "n",
      "form": "Afor",
      "id": "1734911573"
+    },
+    {
+     "lang": "on",
+     "form": "abōro",
+     "id": "3543489629"
     }
    ]
   },
@@ -292953,9 +293812,24 @@
    ],
    "cognate": [
     {
+     "lang": "dan",
+     "form": "Edel",
+     "id": "1941023699"
+    },
+    {
      "lang": "ad",
      "form": "Nimir",
      "id": "2763908381"
+    },
+    {
+     "lang": "ilk",
+     "form": "Egla",
+     "id": "3346833613"
+    },
+    {
+     "lang": "n",
+     "form": "Eledh",
+     "id": "3829010423"
     }
    ]
   },
@@ -294625,6 +295499,11 @@
      "lang": "mt",
      "form": "Elu",
      "id": "2056465503"
+    },
+    {
+     "lang": "n",
+     "form": "Elwe",
+     "id": "3500157649"
     }
    ]
   },
@@ -298474,6 +299353,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "n",
+     "form": "eriol",
+     "id": "1031139987"
+    },
+    {
      "lang": "s",
      "form": "air",
      "id": "3345570783"
@@ -298743,6 +299627,21 @@
      "lang": "on",
      "form": "Īde",
      "id": "241840443"
+    },
+    {
+     "lang": "n",
+     "form": "Îdh",
+     "id": "2846985415"
+    },
+    {
+     "lang": "dan",
+     "form": "Eord",
+     "id": "3047519207"
+    },
+    {
+     "lang": "ilk",
+     "form": "Êd",
+     "id": "96262049"
     }
    ]
   },
@@ -302221,6 +303120,11 @@
      "lang": "n",
      "form": "Finwe",
      "id": "1578983383"
+    },
+    {
+     "lang": "on",
+     "form": "Phinwe",
+     "id": "2340576295"
     }
    ]
   },
@@ -302415,6 +303319,11 @@
   "url": "https://eldamo.org/content/words/word-2044120887.html",
   "links": {
    "cognate": [
+    {
+     "lang": "n",
+     "form": "fern",
+     "id": "393278119"
+    },
     {
      "lang": "s",
      "form": "firin",
@@ -304492,6 +305401,11 @@
      "id": "1506313281"
     },
     {
+     "lang": "on",
+     "form": "anu",
+     "id": "2304332797"
+    },
+    {
      "lang": "n",
      "form": "anw",
      "id": "2966830065"
@@ -305225,6 +306139,11 @@
      "lang": "ilk",
      "form": "garon",
      "id": "1628822011"
+    },
+    {
+     "lang": "n",
+     "form": "aran",
+     "id": "3186503813"
     }
    ]
   },
@@ -306174,6 +307093,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "n",
+     "form": "helch",
+     "id": "2608904041"
+    },
     {
      "lang": "n",
      "form": "heleg",
@@ -308150,6 +309074,11 @@
      "lang": "n",
      "form": "Hithlum",
      "id": "3195854661"
+    },
+    {
+     "lang": "n",
+     "form": "Cílu",
+     "id": "3739342651"
     }
    ]
   },
@@ -310495,6 +311424,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "n",
+     "form": "Huan",
+     "id": "253018995"
+    },
     {
      "lang": "n",
      "form": "huan",
@@ -316307,6 +317241,11 @@
    "cognate": [
     {
      "lang": "n",
+     "form": "Angolonn",
+     "id": "3476304543"
+    },
+    {
+     "lang": "n",
      "form": "Geleidhien",
      "id": "810455521"
     }
@@ -317428,6 +318367,15 @@
     "id": "2177294239"
    }
   ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "Uilos",
+     "id": "3242611079"
+    }
+   ]
+  },
   "roots": [
    {
     "lang": "mp",
@@ -317652,6 +318600,16 @@
      "lang": "n",
      "form": "Ithil",
      "id": "3088056345"
+    },
+    {
+     "lang": "ilk",
+     "form": "Istil",
+     "id": "3971650919"
+    },
+    {
+     "lang": "ad",
+     "form": "nîlu",
+     "id": "92736233"
     }
    ]
   },
@@ -322582,6 +323540,11 @@
    ],
    "cognate": [
     {
+     "lang": "ilk",
+     "form": "cîr",
+     "id": "139463809"
+    },
+    {
      "lang": "n",
      "form": "ceir",
      "id": "3250778289"
@@ -326235,6 +327198,11 @@
    ],
    "cognate": [
     {
+     "lang": "on",
+     "form": "thlaiwa",
+     "id": "2692856483"
+    },
+    {
      "lang": "n",
      "form": "flaew",
      "id": "598563409"
@@ -328793,6 +329761,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "n",
+     "form": "Glingal",
+     "id": "3426206997"
+    },
     {
      "lang": "n",
      "form": "Glewellin",
@@ -333975,6 +334948,16 @@
      "lang": "n",
      "form": "lhost",
      "id": "1812583627"
+    },
+    {
+     "lang": "ilk",
+     "form": "lost",
+     "id": "275562465"
+    },
+    {
+     "lang": "ilk",
+     "form": "losgen",
+     "id": "966782309"
     }
    ]
   },
@@ -334758,6 +335741,11 @@
    ],
    "cognate": [
     {
+     "lang": "on",
+     "form": "thlīwe",
+     "id": "731938365"
+    },
+    {
      "lang": "n",
      "form": "fliw",
      "id": "906306671"
@@ -334965,9 +335953,29 @@
    ],
    "cognate": [
     {
+     "lang": "on",
+     "form": "doume",
+     "id": "1207913263"
+    },
+    {
+     "lang": "ad",
+     "form": "lômi",
+     "id": "1955776563"
+    },
+    {
      "lang": "n",
      "form": "dû",
      "id": "4053838795"
+    },
+    {
+     "lang": "ilk",
+     "form": "daum",
+     "id": "4178985233"
+    },
+    {
+     "lang": "n",
+     "form": "daw",
+     "id": "657726487"
     }
    ]
   },
@@ -335095,6 +336103,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "ilk",
+     "form": "myrilind",
+     "id": "2146165391"
+    },
     {
      "lang": "n",
      "form": "dúlin(n)",
@@ -336193,6 +337206,16 @@
      "lang": "n",
      "form": "maetha-",
      "id": "2307458309"
+    },
+    {
+     "lang": "n",
+     "form": "matha-",
+     "id": "4278919093"
+    },
+    {
+     "lang": "on",
+     "form": "mattha-",
+     "id": "948240049"
     }
    ]
   },
@@ -339331,6 +340354,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "ad",
+     "form": "manô",
+     "id": "1916204779"
+    },
+    {
      "lang": "n",
      "form": "mân",
      "id": "3657507999"
@@ -339378,9 +340406,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "n",
+     "form": "Manwe",
+     "id": "2984058687"
+    },
+    {
      "lang": "ad",
      "form": "Amân",
      "id": "4181786423"
+    },
+    {
+     "lang": "ad",
+     "form": "Manawē",
+     "id": "650560671"
     }
    ]
   },
@@ -339501,6 +340539,11 @@
   "url": "https://eldamo.org/content/words/word-3363646921.html",
   "links": {
    "cognate": [
+    {
+     "lang": "on",
+     "form": "map-",
+     "id": "1764469573"
+    },
     {
      "lang": "t",
      "form": "mapa-",
@@ -340030,6 +341073,11 @@
   "url": "https://eldamo.org/content/words/word-310759895.html",
   "links": {
    "cognate": [
+    {
+     "lang": "n",
+     "form": "barad²",
+     "id": "1328205345"
+    },
     {
      "lang": "n",
      "form": "ammarth",
@@ -341719,9 +342767,19 @@
    ],
    "cognate": [
     {
+     "lang": "ad",
+     "form": "minal",
+     "id": "2458069261"
+    },
+    {
      "lang": "n",
      "form": "menel",
      "id": "2867425647"
+    },
+    {
+     "lang": "ad",
+     "form": "menel",
+     "id": "825534959"
     }
    ]
   },
@@ -345668,6 +346726,11 @@
      "lang": "on",
      "form": "mīre",
      "id": "3450150737"
+    },
+    {
+     "lang": "ilk",
+     "form": "mîr",
+     "id": "3818439399"
     }
    ]
   },
@@ -347290,6 +348353,11 @@
      "lang": "dan",
      "form": "Danas",
      "id": "3152421629"
+    },
+    {
+     "lang": "n",
+     "form": "Dân",
+     "id": "452508223"
     }
    ]
   },
@@ -349535,6 +350603,16 @@
   "links": {
    "cognate": [
     {
+     "lang": "n",
+     "form": "nêl",
+     "id": "1132597183"
+    },
+    {
+     "lang": "n",
+     "form": "neleg",
+     "id": "2320145869"
+    },
+    {
      "lang": "on",
      "form": "nele",
      "id": "4064948977"
@@ -351101,6 +352179,11 @@
      "lang": "n",
      "form": "nifredil",
      "id": "3242429459"
+    },
+    {
+     "lang": "n",
+     "form": "nínim",
+     "id": "477860199"
     }
    ]
   },
@@ -352508,6 +353591,11 @@
      "lang": "on",
      "form": "ndissa",
      "id": "2087421237"
+    },
+    {
+     "lang": "n",
+     "form": "dess",
+     "id": "2302890301"
     }
    ]
   },
@@ -353046,9 +354134,29 @@
    ],
    "cognate": [
     {
+     "lang": "on",
+     "form": "ngolodo",
+     "id": "1091709123"
+    },
+    {
      "lang": "n",
      "form": "Golodh",
      "id": "212239823"
+    },
+    {
+     "lang": "mt",
+     "form": "golodo",
+     "id": "2829326885"
+    },
+    {
+     "lang": "dan",
+     "form": "golda",
+     "id": "3939319125"
+    },
+    {
+     "lang": "ilk",
+     "form": "(n)gold",
+     "id": "4232012993"
     }
    ]
   },
@@ -355044,6 +356152,16 @@
   "links": {
    "cognate": [
     {
+     "lang": "on",
+     "form": "nguru",
+     "id": "2176609865"
+    },
+    {
+     "lang": "n",
+     "form": "guru",
+     "id": "3358905163"
+    },
+    {
      "lang": "s",
      "form": "guru",
      "id": "831232163"
@@ -356390,6 +357508,16 @@
    ],
    "cognate": [
     {
+     "lang": "on",
+     "form": "dîr",
+     "id": "1358163031"
+    },
+    {
+     "lang": "n",
+     "form": "dîr",
+     "id": "1438395967"
+    },
+    {
      "lang": "n",
      "form": "doer",
      "id": "2424470793"
@@ -356736,6 +357864,13 @@
      "lang": "mq",
      "form": "inka",
      "id": "106175019"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "naw",
+     "id": "4058027947"
     }
    ]
   },
@@ -357233,6 +358368,16 @@
      "lang": "n",
      "form": "nûr¹",
      "id": "1360627025"
+    },
+    {
+     "lang": "ilk",
+     "form": "dôr",
+     "id": "1487027873"
+    },
+    {
+     "lang": "n",
+     "form": "dôr",
+     "id": "3305323391"
     }
    ]
   },
@@ -357709,6 +358854,11 @@
      "lang": "n",
      "form": "dúven",
      "id": "2427322527"
+    },
+    {
+     "lang": "ad",
+     "form": "adûn",
+     "id": "3308413061"
     },
     {
      "lang": "n",
@@ -359139,6 +360289,16 @@
      "lang": "n",
      "form": "Amon Uilos",
      "id": "1347868551"
+    },
+    {
+     "lang": "n",
+     "form": "Uilos",
+     "id": "3242611079"
+    },
+    {
+     "lang": "on",
+     "form": "Uigolosse",
+     "id": "3663823667"
     }
    ]
   },
@@ -361307,6 +362467,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "on",
+     "form": "wanūro",
+     "id": "195204551"
+    },
+    {
      "lang": "n",
      "form": "gwanur",
      "id": "3801320453"
@@ -361542,9 +362707,24 @@
   "links": {
    "cognate": [
     {
+     "lang": "on",
+     "form": "orko",
+     "id": "1790515531"
+    },
+    {
+     "lang": "ilk",
+     "form": "urch",
+     "id": "2243018077"
+    },
+    {
      "lang": "n",
      "form": "orch",
      "id": "2614175125"
+    },
+    {
+     "lang": "dan",
+     "form": "urc",
+     "id": "3663749859"
     }
    ]
   },
@@ -361948,6 +363128,20 @@
   "mark": "",
   "url": "https://eldamo.org/content/words/word-1881373113.html",
   "under": "1616152177",
+  "links": {
+   "cognate": [
+    {
+     "lang": "on",
+     "form": "Araume",
+     "id": "294533031"
+    },
+    {
+     "lang": "n",
+     "form": "Araw",
+     "id": "3330243741"
+    }
+   ]
+  },
   "written": {
    "2518077913": [
     [
@@ -364720,6 +365914,11 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "on",
+     "form": "pelthaksa",
+     "id": "3016246279"
+    },
     {
      "lang": "n",
      "form": "pelthaes",
@@ -367500,9 +368699,24 @@
    ],
    "cognate": [
     {
+     "lang": "ilk",
+     "form": "cwend",
+     "id": "2542741933"
+    },
+    {
      "lang": "n",
      "form": "penn²",
      "id": "2554173913"
+    },
+    {
+     "lang": "dan",
+     "form": "cwenda",
+     "id": "3796935529"
+    },
+    {
+     "lang": "n",
+     "form": "penedh",
+     "id": "768849965"
     }
    ]
   },
@@ -368115,6 +369329,11 @@
      "lang": "n",
      "form": "pent",
      "id": "110682783"
+    },
+    {
+     "lang": "n",
+     "form": "pennas",
+     "id": "2505779415"
     }
    ]
   },
@@ -368264,6 +369483,11 @@
      "lang": "n",
      "form": "Pennas-na-Ngoelaidh",
      "id": "2309188851"
+    },
+    {
+     "lang": "n",
+     "form": "Pennas inGeleidh",
+     "id": "2336604527"
     }
    ]
   },
@@ -368547,6 +369771,11 @@
      "lang": "on",
      "form": "pentro",
      "id": "3341586851"
+    },
+    {
+     "lang": "ilk",
+     "form": "cwindor",
+     "id": "3401940877"
     }
    ]
   },
@@ -375108,6 +376337,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "n",
+     "form": "tham",
+     "id": "3626698653"
+    },
+    {
      "lang": "s",
      "form": "sam",
      "id": "3971000791"
@@ -377141,6 +378375,16 @@
      "lang": "n",
      "form": "Thû",
      "id": "12982873"
+    },
+    {
+     "lang": "n",
+     "form": "Gorthû",
+     "id": "1796801611"
+    },
+    {
+     "lang": "ad",
+     "form": "Zigûr",
+     "id": "1915832795"
     }
    ]
   },
@@ -379038,6 +380282,16 @@
      "lang": "n",
      "form": "Silfion",
      "id": "1259994751"
+    },
+    {
+     "lang": "n",
+     "form": "Belthil",
+     "id": "1621519675"
+    },
+    {
+     "lang": "on",
+     "form": "Balthil",
+     "id": "636942733"
     }
    ]
   },
@@ -379428,9 +380682,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "mt",
+     "form": "Findo",
+     "id": "2010574785"
+    },
+    {
      "lang": "ilk",
      "form": "Thingol",
      "id": "2967691065"
+    },
+    {
+     "lang": "ilk",
+     "form": "Thind",
+     "id": "3232576919"
     }
    ]
   },
@@ -380782,6 +382046,16 @@
     }
    ],
    "cognate": [
+    {
+     "lang": "n",
+     "form": "thoron",
+     "id": "2422607973"
+    },
+    {
+     "lang": "ilk",
+     "form": "thorn",
+     "id": "2923693427"
+    },
     {
      "lang": "on",
      "form": "thoron",
@@ -382789,6 +384063,16 @@
   "verb_class": "basic-verb",
   "links": {
    "cognate": [
+    {
+     "lang": "ilk",
+     "form": "tag-",
+     "id": "245386081"
+    },
+    {
+     "lang": "n",
+     "form": "taetha-",
+     "id": "3190692743"
+    },
     {
      "lang": "s",
      "form": "tag-",
@@ -385056,6 +386340,11 @@
      "lang": "mt",
      "form": "tancul",
      "id": "2172969609"
+    },
+    {
+     "lang": "ilk",
+     "form": "tangol",
+     "id": "2555699775"
     },
     {
      "lang": "on",
@@ -387969,6 +389258,11 @@
   "url": "https://eldamo.org/content/words/word-3628804735.html",
   "links": {
    "cognate": [
+    {
+     "lang": "ilk",
+     "form": "tell",
+     "id": "2885111829"
+    },
     {
      "lang": "n",
      "form": "tele",
@@ -396081,6 +397375,11 @@
    ],
    "cognate": [
     {
+     "lang": "on",
+     "form": "tōra",
+     "id": "1913248655"
+    },
+    {
      "lang": "n",
      "form": "taur²",
      "id": "270027845"
@@ -396684,6 +397983,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "on",
+     "form": "Tūna",
+     "id": "110471249"
+    },
+    {
      "lang": "n",
      "form": "Tûn",
      "id": "2219069983"
@@ -397078,6 +398382,11 @@
      "lang": "n",
      "form": "Ulu",
      "id": "2215426989"
+    },
+    {
+     "lang": "n",
+     "form": "Uiar",
+     "id": "3413924877"
     }
    ]
   },
@@ -399804,6 +401113,21 @@
      "lang": "ad",
      "form": "Avalô",
      "id": "149570645"
+    },
+    {
+     "lang": "n",
+     "form": "Balan",
+     "id": "1841526965"
+    },
+    {
+     "lang": "on",
+     "form": "Bala",
+     "id": "3206954045"
+    },
+    {
+     "lang": "mt",
+     "form": "Bala",
+     "id": "388431339"
     }
    ]
   },
@@ -400386,6 +401710,15 @@
     "id": "3523781061"
    }
   ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "ilk",
+     "form": "Balthor",
+     "id": "1676998049"
+    }
+   ]
+  },
   "roots": [
    {
     "lang": "mp",
@@ -401510,9 +402843,29 @@
   "links": {
    "cognate": [
     {
+     "lang": "n",
+     "form": "Bredhil",
+     "id": "136181273"
+    },
+    {
      "lang": "ad",
      "form": "Avradî",
      "id": "2227591897"
+    },
+    {
+     "lang": "n",
+     "form": "Berethil",
+     "id": "2363615467"
+    },
+    {
+     "lang": "on",
+     "form": "Barathi(l)",
+     "id": "2863783273"
+    },
+    {
+     "lang": "mt",
+     "form": "Baradis",
+     "id": "906647635"
     }
    ]
   },
@@ -403868,6 +405221,16 @@
   "links": {
    "cognate": [
     {
+     "lang": "on",
+     "form": "Bronwega",
+     "id": "1684382203"
+    },
+    {
+     "lang": "ad",
+     "form": "Abrazân",
+     "id": "283068507"
+    },
+    {
      "lang": "n",
      "form": "Bronwe",
      "id": "3732297925"
@@ -405148,6 +406511,11 @@
      "lang": "ad",
      "form": "Rothinzil",
      "id": "1298376827"
+    },
+    {
+     "lang": "n",
+     "form": "Gwingloth",
+     "id": "1721243425"
     }
    ]
   },
@@ -406301,6 +407669,11 @@
      "lang": "n",
      "form": "ianw",
      "id": "1520115039"
+    },
+    {
+     "lang": "ilk",
+     "form": "adhum",
+     "id": "2469228609"
     }
    ]
   },
@@ -638485,6 +639858,11 @@
      "lang": "t",
      "form": "-o",
      "id": "1581535483"
+    },
+    {
+     "lang": "ad",
+     "form": "-ô",
+     "id": "2179391149"
     }
    ]
   },
@@ -640896,6 +642274,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "Goenor",
+     "id": "1224080873"
+    },
     {
      "lang": "s",
      "form": "Aegnor",
@@ -644378,6 +645761,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "nan",
+     "form": "galad",
+     "id": "1064907937"
+    },
+    {
      "lang": "s",
      "form": "galadh",
      "id": "3005081253"
@@ -646382,6 +647770,11 @@
      "lang": "s",
      "form": "alph",
      "id": "2924025105"
+    },
+    {
+     "lang": "t",
+     "form": "alpa",
+     "id": "3103487487"
     }
    ]
   },
@@ -646612,6 +648005,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "t",
+     "form": "Alatáriel",
+     "id": "4016468511"
+    },
     {
      "lang": "s",
      "form": "Galadriel",
@@ -647339,6 +648737,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "ad",
+     "form": "Aphanuzîr",
+     "id": "2313573009"
+    },
     {
      "lang": "ad",
      "form": "Arbazân",
@@ -651650,6 +653053,11 @@
      "lang": "ns",
      "form": "and",
      "id": "1779573821"
+    },
+    {
+     "lang": "s",
+     "form": "annon",
+     "id": "3606114301"
     }
    ]
   },
@@ -652663,6 +654071,11 @@
   "url": "https://eldamo.org/content/words/word-3314352465.html",
   "links": {
    "cognate": [
+    {
+     "lang": "t",
+     "form": "anga",
+     "id": "1797676593"
+    },
     {
      "lang": "s",
      "form": "ang",
@@ -656688,9 +658101,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "raud¹",
+     "id": "1278836527"
+    },
+    {
      "lang": "t",
      "form": "aráto",
      "id": "331961651"
+    },
+    {
+     "lang": "s",
+     "form": "arod",
+     "id": "876008275"
     }
    ]
   },
@@ -664065,6 +665488,11 @@
      "lang": "s",
      "form": "tâd",
      "id": "4250276895"
+    },
+    {
+     "lang": "ad",
+     "form": "satta",
+     "id": "627869119"
     }
    ]
   },
@@ -665603,6 +667031,11 @@
      "id": "1652236653"
     },
     {
+     "lang": "s",
+     "form": "Ódhel",
+     "id": "2486360943"
+    },
+    {
      "lang": "van",
      "form": "Auzel",
      "id": "2810330363"
@@ -665854,6 +667287,11 @@
   "verb_class": "irregular-verb",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "gwae-",
+     "id": "1773047519"
+    },
     {
      "lang": "t",
      "form": "auta-",
@@ -667113,6 +668551,11 @@
      "lang": "t",
      "form": "Abar",
      "id": "3316979453"
+    },
+    {
+     "lang": "s",
+     "form": "Avar",
+     "id": "4187250683"
     }
    ]
   },
@@ -667547,6 +668990,11 @@
   "url": "https://eldamo.org/content/words/word-446669823.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "ach¹",
+     "id": "1405976901"
+    },
     {
      "lang": "s",
      "form": "achad",
@@ -670714,6 +672162,11 @@
      "lang": "t",
      "form": "car-",
      "id": "3230795619"
+    },
+    {
+     "lang": "s",
+     "form": "car-",
+     "id": "3736354243"
     }
    ]
   },
@@ -672249,6 +673702,11 @@
   "url": "https://eldamo.org/content/words/word-1711514627.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "cadhad",
+     "id": "2106601045"
+    },
     {
      "lang": "s",
      "form": "Hadhod",
@@ -678860,6 +680318,11 @@
      "lang": "t",
      "form": "cáno",
      "id": "239028445"
+    },
+    {
+     "lang": "s",
+     "form": "-gon",
+     "id": "3549506187"
     }
    ]
   },
@@ -680305,6 +681768,31 @@
   "url": "https://eldamo.org/content/words/word-3583944535.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "Eledh",
+     "id": "1276339543"
+    },
+    {
+     "lang": "s",
+     "form": "Ellon",
+     "id": "1468711037"
+    },
+    {
+     "lang": "s",
+     "form": "Ell",
+     "id": "2317265663"
+    },
+    {
+     "lang": "s",
+     "form": "Edhel",
+     "id": "311394245"
+    },
+    {
+     "lang": "t",
+     "form": "Ello",
+     "id": "3417378539"
+    },
     {
      "lang": "t",
      "form": "Ella",
@@ -683004,6 +684492,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "Edhel",
+     "id": "311394245"
+    },
+    {
      "lang": "t",
      "form": "Ello",
      "id": "3417378539"
@@ -683239,6 +684732,16 @@
   "url": "https://eldamo.org/content/words/word-1319998893.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "êl",
+     "id": "1938686765"
+    },
+    {
+     "lang": "t",
+     "form": "elen",
+     "id": "4098290317"
+    },
     {
      "lang": "t",
      "form": "él",
@@ -686718,6 +688221,11 @@
      "lang": "s",
      "form": "enedh",
      "id": "1623970613"
+    },
+    {
+     "lang": "t",
+     "form": "ened",
+     "id": "3456098893"
     }
    ]
   },
@@ -686838,6 +688346,16 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "Ennorath",
+     "id": "322794511"
+    },
+    {
+     "lang": "t",
+     "form": "Hendor",
+     "id": "3709225377"
+    },
     {
      "lang": "s",
      "form": "Ennor",
@@ -690245,6 +691763,20 @@
     "id": "371152313"
    }
   ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "ad",
+     "form": "Êruhin",
+     "id": "1523256799"
+    },
+    {
+     "lang": "s",
+     "form": "Eruchîn",
+     "id": "1835433847"
+    }
+   ]
+  },
   "roots": [
    {
     "lang": "p",
@@ -691558,6 +693090,11 @@
      "lang": "t",
      "form": "Éde",
      "id": "1406305707"
+    },
+    {
+     "lang": "s",
+     "form": "Îdh",
+     "id": "3492399165"
     }
    ]
   },
@@ -692916,6 +694453,11 @@
      "lang": "ad",
      "form": "Azrubêl",
      "id": "379383095"
+    },
+    {
+     "lang": "s",
+     "form": "Gaerdil",
+     "id": "768720075"
     }
    ]
   },
@@ -694939,6 +696481,11 @@
   "url": "https://eldamo.org/content/words/word-1526784729.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "fain",
+     "id": "2030028405"
+    },
     {
      "lang": "s",
      "form": "fân",
@@ -697238,6 +698785,11 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "fîn",
+     "id": "3508880117"
+    },
+    {
+     "lang": "s",
      "form": "find",
      "id": "4060086335"
     }
@@ -698093,6 +699645,11 @@
      "lang": "s",
      "form": "forn",
      "id": "196480175"
+    },
+    {
+     "lang": "s",
+     "form": "forod",
+     "id": "348549421"
     },
     {
      "lang": "s",
@@ -700298,6 +701855,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "haudh",
+     "id": "292514129"
+    },
+    {
      "lang": "t",
      "form": "hamna",
      "id": "3367034621"
@@ -701301,6 +702863,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "Eglan",
+     "id": "3564176873"
+    },
+    {
      "lang": "t",
      "form": "Hecello",
      "id": "3718900795"
@@ -701479,6 +703046,11 @@
      "lang": "t",
      "form": "Heculbar",
      "id": "3084040807"
+    },
+    {
+     "lang": "s",
+     "form": "Eglamar",
+     "id": "416654487"
     }
    ]
   },
@@ -702383,6 +703955,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "ns",
+     "form": "eb",
+     "id": "1132986921"
+    },
+    {
      "lang": "t",
      "form": "heco",
      "id": "1143931885"
@@ -702580,6 +704157,11 @@
   "url": "https://eldamo.org/content/words/word-3187467167.html",
   "links": {
    "cognate": [
+    {
+     "lang": "ad",
+     "form": "khôr",
+     "id": "150042661"
+    },
     {
      "lang": "s",
      "form": "hîr",
@@ -705612,6 +707194,11 @@
      "lang": "s",
      "form": "rhaw¹",
      "id": "31641923"
+    },
+    {
+     "lang": "s",
+     "form": "Drû",
+     "id": "4055631375"
     }
    ]
   },
@@ -706660,6 +708247,11 @@
      "lang": "s",
      "form": "fuin",
      "id": "2399437541"
+    },
+    {
+     "lang": "t",
+     "form": "fuinë",
+     "id": "668505569"
     }
    ]
   },
@@ -709032,6 +710624,11 @@
      "lang": "s",
      "form": "hên",
      "id": "1512724021"
+    },
+    {
+     "lang": "ad",
+     "form": "-hin",
+     "id": "2916144863"
     }
    ]
   },
@@ -709185,6 +710782,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "Hithlû",
+     "id": "1501471583"
+    },
     {
      "lang": "norths",
      "form": "Hithlum",
@@ -714323,6 +715925,11 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "Fingolfin",
+     "id": "2298270567"
+    },
+    {
+     "lang": "s",
      "form": "Angolodh",
      "id": "2785855645"
     }
@@ -718267,6 +719874,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "nan",
+     "form": "lego",
+     "id": "1440859657"
+    },
+    {
      "lang": "s",
      "form": "laeg",
      "id": "3458303167"
@@ -719423,6 +721035,16 @@
   "links": {
    "cognate": [
     {
+     "lang": "t",
+     "form": "glada-",
+     "id": "1633132399"
+    },
+    {
+     "lang": "s",
+     "form": "gladh-",
+     "id": "2939308023"
+    },
+    {
      "lang": "s",
      "form": "lala-",
      "id": "4255490933"
@@ -720451,9 +722073,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "kh",
+     "form": "aglâb",
+     "id": "2118974069"
+    },
+    {
      "lang": "s",
      "form": "lam¹",
      "id": "3738278997"
+    },
+    {
+     "lang": "t",
+     "form": "lambë",
+     "id": "4232014917"
     }
    ]
   },
@@ -722099,6 +723731,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "nan",
+     "form": "las",
+     "id": "2035721545"
+    },
+    {
      "lang": "s",
      "form": "las(s)",
      "id": "3362852287"
@@ -722935,6 +724572,11 @@
   "url": "https://eldamo.org/content/words/word-1138081385.html",
   "links": {
    "cognate": [
+    {
+     "lang": "nan",
+     "form": "lóri",
+     "id": "1748457435"
+    },
     {
      "lang": "s",
      "form": "glawar",
@@ -723878,6 +725520,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "levnui",
+     "id": "1781456437"
+    },
     {
      "lang": "t",
      "form": "lepenya",
@@ -726523,9 +728170,29 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "Lindel",
+     "id": "1347956775"
+    },
+    {
+     "lang": "nan",
+     "form": "Lindē",
+     "id": "279184291"
+    },
+    {
+     "lang": "s",
+     "form": "Glinnel",
+     "id": "3454641215"
+    },
+    {
      "lang": "t",
      "form": "Linda",
      "id": "3591894489"
+    },
+    {
+     "lang": "nan",
+     "form": "Lindi",
+     "id": "818088185"
     }
    ]
   },
@@ -727803,6 +729470,11 @@
      "lang": "s",
      "form": "liss",
      "id": "1798132415"
+    },
+    {
+     "lang": "s",
+     "form": "laich",
+     "id": "3698039951"
     }
    ]
   },
@@ -729596,6 +731268,11 @@
   "url": "https://eldamo.org/content/words/word-3042849385.html",
   "links": {
    "cognate": [
+    {
+     "lang": "ns",
+     "form": "duida-",
+     "id": "462091191"
+    },
     {
      "lang": "t",
      "form": "duita-",
@@ -733201,6 +734878,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "loth",
+     "id": "1114592353"
+    },
     {
      "lang": "s",
      "form": "lûth",
@@ -743546,6 +745228,11 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "mein",
+     "id": "1554004061"
+    },
+    {
+     "lang": "s",
      "form": "minui",
      "id": "3227474549"
     },
@@ -750943,6 +752630,16 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "Danwaith",
+     "id": "1560394967"
+    },
+    {
+     "lang": "s",
+     "form": "Danedhel",
+     "id": "1793507549"
+    },
+    {
+     "lang": "s",
      "form": "Danathrim",
      "id": "2048429323"
     }
@@ -752465,6 +754162,16 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "naug",
+     "id": "1009966641"
+    },
+    {
+     "lang": "s",
+     "form": "Nogoth",
+     "id": "1973906879"
+    },
     {
      "lang": "s",
      "form": "Naugrim",
@@ -755816,6 +757523,21 @@
    "cognate": [
     {
      "lang": "t",
+     "form": "netticë",
+     "id": "2119342787"
+    },
+    {
+     "lang": "s",
+     "form": "neth",
+     "id": "3777901293"
+    },
+    {
+     "lang": "s",
+     "form": "nethig",
+     "id": "734403087"
+    },
+    {
+     "lang": "t",
      "form": "nettë¹",
      "id": "888464515"
     }
@@ -756066,6 +757788,11 @@
   "url": "https://eldamo.org/content/words/word-3864516415.html",
   "links": {
    "cognate": [
+    {
+     "lang": "ns",
+     "form": "ni",
+     "id": "1556186409"
+    },
     {
      "lang": "t",
      "form": "ni",
@@ -757119,6 +758846,11 @@
      "lang": "s",
      "form": "nim",
      "id": "1181190183"
+    },
+    {
+     "lang": "s",
+     "form": "nimp",
+     "id": "2854880019"
     }
    ]
   },
@@ -757380,6 +759112,16 @@
      "lang": "ns",
      "form": "nista-",
      "id": "2028366443"
+    },
+    {
+     "lang": "t",
+     "form": "nid-",
+     "id": "2901712831"
+    },
+    {
+     "lang": "s",
+     "form": "nidh-",
+     "id": "524470103"
     }
    ]
   },
@@ -757854,6 +759596,31 @@
   "url": "https://eldamo.org/content/words/word-840869727.html",
   "links": {
    "cognate": [
+    {
+     "lang": "t",
+     "form": "Goldo",
+     "id": "1162684191"
+    },
+    {
+     "lang": "ed",
+     "form": "Nóm",
+     "id": "194094635"
+    },
+    {
+     "lang": "s",
+     "form": "Gódhel",
+     "id": "365331841"
+    },
+    {
+     "lang": "s",
+     "form": "Golodh",
+     "id": "3816813615"
+    },
+    {
+     "lang": "ed",
+     "form": "Sômar",
+     "id": "47625889"
+    },
     {
      "lang": "s",
      "form": "golodh",
@@ -761656,6 +763423,11 @@
      "lang": "t",
      "form": "nápa",
      "id": "3996071351"
+    },
+    {
+     "lang": "s",
+     "form": "naub",
+     "id": "885700603"
     }
    ]
   },
@@ -762280,9 +764052,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "kh",
+     "form": "Tumunzahar",
+     "id": "3120347657"
+    },
+    {
      "lang": "s",
      "form": "Nogrod",
      "id": "3455220253"
+    },
+    {
+     "lang": "norths",
+     "form": "Novrod",
+     "id": "780517281"
     }
    ]
   },
@@ -763737,6 +765519,11 @@
      "lang": "t",
      "form": "góle",
      "id": "1472224911"
+    },
+    {
+     "lang": "bs",
+     "form": "gûl",
+     "id": "1982812231"
     }
    ]
   },
@@ -764559,6 +766346,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "annûn",
+     "id": "1864027637"
+    },
     {
      "lang": "ad",
      "form": "adûn",
@@ -766575,6 +768367,11 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "Amon Uilos",
+     "id": "1502997501"
+    },
+    {
+     "lang": "s",
      "form": "Uilos",
      "id": "689941279"
     }
@@ -768481,6 +770278,11 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "Gon(g)lin",
+     "id": "1833873953"
+    },
+    {
+     "lang": "s",
      "form": "Gondolin",
      "id": "3909485407"
     }
@@ -770288,6 +772090,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "gor-²",
+     "id": "2804380087"
+    },
+    {
      "lang": "t",
      "form": "hor-",
      "id": "85004415"
@@ -770322,6 +772129,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "kh",
+     "form": "rukhs",
+     "id": "1109782301"
+    },
+    {
      "lang": "bs",
      "form": "uruk",
      "id": "269221997"
@@ -770330,6 +772142,11 @@
      "lang": "wes",
      "form": "orka",
      "id": "282748399"
+    },
+    {
+     "lang": "ad",
+     "form": "uruk",
+     "id": "3900979519"
     },
     {
      "lang": "s",
@@ -771321,6 +773138,21 @@
   "url": "https://eldamo.org/content/words/word-1616152177.html",
   "links": {
    "cognate": [
+    {
+     "lang": "val",
+     "form": "Arǭmēz",
+     "id": "1338367829"
+    },
+    {
+     "lang": "norths",
+     "form": "Arum",
+     "id": "1710724931"
+    },
+    {
+     "lang": "roh",
+     "form": "Béma",
+     "id": "282359099"
+    },
     {
      "lang": "s",
      "form": "Araw",
@@ -773698,6 +775530,11 @@
      "lang": "s",
      "form": "Gwahaedir",
      "id": "2508691339"
+    },
+    {
+     "lang": "s",
+     "form": "palan-díriel",
+     "id": "3282645679"
     }
    ]
   },
@@ -781100,6 +782937,11 @@
      "lang": "t",
      "form": "pet-",
      "id": "1239400501"
+    },
+    {
+     "lang": "s",
+     "form": "ped-",
+     "id": "599418975"
     }
    ]
   },
@@ -783477,6 +785319,11 @@
      "lang": "ns",
      "form": "rig-²",
      "id": "2151576417"
+    },
+    {
+     "lang": "s",
+     "form": "ritha-",
+     "id": "2793346771"
     }
    ]
   },
@@ -783634,6 +785481,11 @@
   "url": "https://eldamo.org/content/words/word-776021233.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "-rim",
+     "id": "1899898197"
+    },
     {
      "lang": "s",
      "form": "rim",
@@ -785035,6 +786887,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "ns",
+     "form": "rosg",
+     "id": "2620121279"
+    },
     {
      "lang": "s",
      "form": "rusc",
@@ -786798,6 +788655,11 @@
   "url": "https://eldamo.org/content/words/word-345487553.html",
   "links": {
    "cognate": [
+    {
+     "lang": "wes",
+     "form": "Rôg",
+     "id": "1385439131"
+    },
     {
      "lang": "wos",
      "form": "Drughu",
@@ -789385,6 +791247,11 @@
      "lang": "s",
      "form": "saur",
      "id": "2606521445"
+    },
+    {
+     "lang": "s",
+     "form": "thaur",
+     "id": "3613078047"
     }
    ]
   },
@@ -790409,6 +792276,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "síla-",
+     "id": "3093716127"
+    },
+    {
      "lang": "t",
      "form": "sil-",
      "id": "932308805"
@@ -791405,6 +793277,11 @@
      "lang": "s",
      "form": "Thend",
      "id": "2053083691"
+    },
+    {
+     "lang": "s",
+     "form": "Thindrim",
+     "id": "3948057659"
     }
    ]
   },
@@ -796242,6 +798119,11 @@
    "cognate": [
     {
      "lang": "s",
+     "form": "talan",
+     "id": "2686408379"
+    },
+    {
+     "lang": "s",
      "form": "talf",
      "id": "457539309"
     }
@@ -797145,6 +799027,11 @@
      "lang": "s",
      "form": "tachol",
      "id": "1361082887"
+    },
+    {
+     "lang": "norths",
+     "form": "tachol",
+     "id": "2040203201"
     }
    ]
   },
@@ -802845,6 +804732,11 @@
      "lang": "t",
      "form": "Telperimpar",
      "id": "2678209661"
+    },
+    {
+     "lang": "s",
+     "form": "Celebrimbor",
+     "id": "3689389101"
     }
    ]
   },
@@ -803027,6 +804919,11 @@
      "lang": "t",
      "form": "Teleporno",
      "id": "2503962097"
+    },
+    {
+     "lang": "s",
+     "form": "Celeborn¹",
+     "id": "3761905419"
     }
    ]
   },
@@ -803151,6 +805048,11 @@
   ],
   "links": {
    "cognate": [
+    {
+     "lang": "kh",
+     "form": "kibil",
+     "id": "1259491771"
+    },
     {
      "lang": "t",
      "form": "telpe",
@@ -805853,6 +807755,11 @@
      "lang": "s",
      "form": "tinnu",
      "id": "2339283191"
+    },
+    {
+     "lang": "s",
+     "form": "minuial",
+     "id": "2850476043"
     }
    ]
   },
@@ -807813,9 +809720,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "s",
+     "form": "ethuil",
+     "id": "1008917403"
+    },
+    {
      "lang": "van",
      "form": "twílë",
      "id": "3690616025"
+    },
+    {
+     "lang": "s",
+     "form": "tuil",
+     "id": "3824133689"
     }
    ]
   },
@@ -812268,6 +814185,11 @@
      "lang": "s",
      "form": "Belegost",
      "id": "1938932211"
+    },
+    {
+     "lang": "kh",
+     "form": "Gabilgathol",
+     "id": "4227739161"
     }
    ]
   },
@@ -814384,6 +816306,11 @@
      "lang": "s",
      "form": "gor",
      "id": "2957890527"
+    },
+    {
+     "lang": "s",
+     "form": "gor-¹",
+     "id": "3037100741"
     }
    ]
   },
@@ -817126,6 +819053,11 @@
      "lang": "s",
      "form": "Dor-Rodyn",
      "id": "1761423637"
+    },
+    {
+     "lang": "s",
+     "form": "Balannor",
+     "id": "976994683"
     }
    ]
   },
@@ -817947,6 +819879,11 @@
      "lang": "s",
      "form": "wanedhel",
      "id": "2622402411"
+    },
+    {
+     "lang": "s",
+     "form": "edhelvein",
+     "id": "422345303"
     }
    ]
   },
@@ -818468,6 +820405,11 @@
   "url": "https://eldamo.org/content/words/word-1127545279.html",
   "links": {
    "cognate": [
+    {
+     "lang": "s",
+     "form": "gwain²",
+     "id": "2462691059"
+    },
     {
      "lang": "s",
      "form": "gwân",
@@ -820030,6 +821972,11 @@
      "lang": "s",
      "form": "-wen",
      "id": "1299906099"
+    },
+    {
+     "lang": "s",
+     "form": "gwend",
+     "id": "3168690083"
     }
    ]
   },
@@ -820646,6 +822593,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "ad",
+     "form": "Rothinzil",
+     "id": "1298376827"
+    },
+    {
      "lang": "s",
      "form": "Gwingloth",
      "id": "1386243295"
@@ -820703,6 +822655,11 @@
      "lang": "s",
      "form": "gwing",
      "id": "3531217223"
+    },
+    {
+     "lang": "nan",
+     "form": "wing",
+     "id": "667272805"
     }
    ]
   },
@@ -821623,6 +823580,11 @@
   "links": {
    "cognate": [
     {
+     "lang": "ad",
+     "form": "bâ",
+     "id": "1637203073"
+    },
+    {
      "lang": "s",
      "form": "baw¹",
      "id": "2954987583"
@@ -821631,6 +823593,11 @@
      "lang": "t",
      "form": "bá",
      "id": "355390715"
+    },
+    {
+     "lang": "s",
+     "form": "ava-",
+     "id": "3865426267"
     }
    ]
   },
@@ -828493,9 +830460,19 @@
   "links": {
    "cognate": [
     {
+     "lang": "t",
+     "form": "aba-¹",
+     "id": "3086337745"
+    },
+    {
      "lang": "s",
      "form": "ava-",
      "id": "3865426267"
+    },
+    {
+     "lang": "t",
+     "form": "abá",
+     "id": "3888537273"
     }
    ]
   },
@@ -828877,6 +830854,11 @@
      "lang": "s",
      "form": "gaear",
      "id": "3259339243"
+    },
+    {
+     "lang": "t",
+     "form": "gaiar",
+     "id": "4150995727"
     }
    ]
   },
@@ -835958,6 +837940,11 @@
      "id": "1652236653"
     },
     {
+     "lang": "s",
+     "form": "Ódhel",
+     "id": "2486360943"
+    },
+    {
      "lang": "q",
      "form": "Aurel",
      "id": "3797460735"
@@ -836175,6 +838162,11 @@
   "url": "https://eldamo.org/content/words/word-2027492001.html",
   "links": {
    "cognate": [
+    {
+     "lang": "t",
+     "form": "Pendia",
+     "id": "2545283685"
+    },
     {
      "lang": "q",
      "form": "Quenya",

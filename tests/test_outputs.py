@@ -220,15 +220,34 @@ class GraphPage(unittest.TestCase):
 
     def test_unexpected_etymologies_on_graph(self):
         # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph: every entry keeps a word
-        # (pages of ᴱN. and of words Tolkien rejected are absent here: those alone drop out)
+        # (a Valarin or Nandorin word of an entry may be absent: not every cognate is a node here)
         from shared.graph_page import build
         graph = build(branches())
         ids = set(graph['ids'])
         entries = graph['unexpected']['entries']
         lost = [e['en'] for e in entries if not any(x in ids for x in e['ids'])]
-        self.assertLessEqual(len(lost), 3, lost)
+        self.assertEqual(lost, [])
         missing = sum(1 for e in entries for x in e['ids'] if x not in ids)
-        self.assertLess(missing, 10)
+        self.assertLess(missing, 4)
+
+    def test_outside_words_and_cognates(self):
+        # words outside the research are on the graph only, under the switch of other ⚠️ words: S. ron, which
+        # Tolkien rejected (and Eldamo deprecates), and Early Noldorin ᴱN. lamthanc; the lexicon has neither.
+        # Cognates are Eldamo's section as neo-roots computes it: ᴱQ. Mar gets ᴱ√MARA² through one
+        from shared.graph_page import build
+        data = branches()
+        graph = build(data)
+        nodes = dict(zip(graph['ids'], graph['nodes']))
+        ron = nodes['1000921727']
+        self.assertEqual(ron['x'], 'd')
+        self.assertIn(graph['warn'].index('rejected'), ron['wn'])
+        self.assertEqual(nodes['4219651295']['l'], 'en')
+        lexicon_ids = {e['id'] for b in data for e in data[b]['lexicon']}
+        self.assertNotIn('1000921727', lexicon_ids)
+        self.assertNotIn('4219651295', lexicon_ids)
+        self.assertTrue(any(e['id'] == '1000921727' for e in data['sindarin']['outside']))
+        mar = next(e for e in data['quenya']['lexicon'] if e['lang'] == 'eq' and e['form'] == 'Mar')
+        self.assertIn('MARA²', {r['form'] for r in mar.get('roots', [])})
 
     def test_base_of_neo_word(self):
         # ᴺQ.[ᴱQ.] yaxë is made from ᴱQ. yaksi, not from ᴱQ. mui, which it replaced

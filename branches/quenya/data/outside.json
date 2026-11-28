@@ -1,0 +1,12148 @@
+[
+ {
+  "id": "2853969071",
+  "lang": "ep",
+  "form": "aı̯·ind",
+  "gloss": "birds nest",
+  "speech": "n",
+  "mark": "-‽",
+  "url": "https://eldamo.org/content/words/word-2853969071.html",
+  "outside": "rejected",
+  "under": "3544727919",
+  "elements": [
+   {
+    "lang": "ep",
+    "form": "AYA²",
+    "id": "3525887041"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "AYA²",
+    "id": "3525887041",
+    "path": [
+     [
+      "e",
+      "3525887041"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2159295965",
+  "lang": "ep",
+  "form": "baχa",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2159295965.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "VAẎA",
+    "id": "560790677",
+    "path": [
+     [
+      "d",
+      "560790677"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2251133767",
+  "lang": "ep",
+  "form": "ektĭ",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2251133767.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "EKE",
+    "id": "444321921"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "EKE",
+    "id": "444321921",
+    "path": [
+     [
+      "d",
+      "444321921"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1747801325",
+  "lang": "ep",
+  "form": "guin·wen",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1747801325.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "3448723479",
+  "lang": "ep",
+  "form": "gu̯ara-",
+  "gloss": "to dwell",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3448723479.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "ẆAÐA",
+    "id": "3285298903"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "ẆAÐA",
+    "id": "3285298903",
+    "path": [
+     [
+      "d",
+      "3285298903"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4157928033",
+  "lang": "ep",
+  "form": "gwa·lē·st·a",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4157928033.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "LESE",
+    "id": "2549689223"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LESE",
+    "id": "2549689223",
+    "path": [
+     [
+      "d",
+      "2549689223"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2087907929",
+  "lang": "ep",
+  "form": "HUHU²",
+  "gloss": "*pine",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2087907929.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "thŏno",
+     "id": "1085895917"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3196479659",
+  "lang": "ep",
+  "form": "kalā",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3196479659.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "KALA¹",
+    "id": "736884201"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "KALA¹",
+    "id": "736884201",
+    "path": [
+     [
+      "d",
+      "736884201"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1121615647",
+  "lang": "ep",
+  "form": "kamba",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1121615647.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "KAMA¹",
+    "id": "865996711"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "KAMA¹",
+    "id": "865996711",
+    "path": [
+     [
+      "d",
+      "865996711"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2888087287",
+  "lang": "ep",
+  "form": "koile",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2888087287.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "KOẎO",
+    "id": "517819079"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "KOẎO",
+    "id": "517819079",
+    "path": [
+     [
+      "d",
+      "517819079"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1848164513",
+  "lang": "ep",
+  "form": "megđana",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1848164513.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "1677707643",
+  "lang": "ep",
+  "form": "qāmē",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1677707643.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "QAMA",
+    "id": "1493755133"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "QAMA",
+    "id": "1493755133",
+    "path": [
+     [
+      "d",
+      "1493755133"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2201642193",
+  "lang": "ep",
+  "form": "talqă",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2201642193.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "1434505677",
+  "lang": "ep",
+  "form": "Tur(u)konda",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1434505677.html",
+  "outside": "rejected",
+  "under": "2302492525"
+ },
+ {
+  "id": "1921944589",
+  "lang": "ep",
+  "form": "tṝqă",
+  "gloss": "",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1921944589.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "TṚQṚ",
+    "id": "883230183"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TṚQṚ",
+    "id": "883230183",
+    "path": [
+     [
+      "d",
+      "883230183"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "452731769",
+  "lang": "ep",
+  "form": "t’lépe",
+  "gloss": "silver",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-452731769.html",
+  "outside": "rejected",
+  "under": "2335338019"
+ },
+ {
+  "id": "597671361",
+  "lang": "ep",
+  "form": "āra",
+  "gloss": "smith",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-597671361.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2954678153",
+  "lang": "ep",
+  "form": "ḷkălā́",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2954678153.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "3152684947",
+  "lang": "ep",
+  "form": "ḶÐḶ",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3152684947.html",
+  "outside": "rejected",
+  "under": "2465105613"
+ },
+ {
+  "id": "3125405013",
+  "lang": "eq",
+  "form": "(or)tande",
+  "gloss": "above (of motion upwards)",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3125405013.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "orta",
+    "id": "299914115",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "ORO¹",
+    "id": "2921863187",
+    "path": [
+     [
+      "e",
+      "299914115"
+     ],
+     [
+      "d",
+      "2921863187"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3544594327",
+  "lang": "eq",
+  "form": "aru",
+  "gloss": "in addition, as well, besides",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3544594327.html",
+  "outside": "rejected",
+  "under": "1193075365",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "aryë",
+     "id": "1193075365"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "ƷARA",
+    "id": "3773296893",
+    "path": [
+     [
+      "d",
+      "3773296893"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1430316319",
+  "lang": "eq",
+  "form": "atta³",
+  "gloss": "above",
+  "speech": "prep",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1430316319.html",
+  "outside": "rejected",
+  "under": "299914115",
+  "links": {
+   "see": [
+    {
+     "lang": "eq",
+     "form": "orta",
+     "id": "299914115"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "ORO¹",
+    "id": "2921863187",
+    "path": [
+     [
+      "s",
+      "299914115"
+     ],
+     [
+      "d",
+      "2921863187"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "3847990735",
+  "lang": "eq",
+  "form": "avarna",
+  "gloss": "very rich",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3847990735.html",
+  "outside": "rejected",
+  "under": "2850072607",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "alya",
+     "id": "1237975119"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "AW̯A",
+    "id": "3847414239",
+    "path": [
+     [
+      "d",
+      "3847414239"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1765507945",
+  "lang": "eq",
+  "form": "Elwenil(do)",
+  "gloss": "Littleheart",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1765507945.html",
+  "outside": "rejected",
+  "under": "1583932345",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "elwen",
+    "id": "3588622303",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "Elfrith",
+     "id": "2745956009"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LEFE¹",
+    "id": "3345260113",
+    "path": [
+     [
+      "e",
+      "3588622303"
+     ],
+     [
+      "d",
+      "3345260113"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3385640519",
+  "lang": "eq",
+  "form": "ere-²",
+  "gloss": "to go",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3385640519.html",
+  "outside": "rejected",
+  "under": "517108021",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "men-",
+     "id": "1811784975"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "EÐE¹",
+    "id": "1134104361"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "EÐE¹",
+    "id": "1134104361",
+    "path": [
+     [
+      "d",
+      "1134104361"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2033296599",
+  "lang": "eq",
+  "form": "esta-",
+  "gloss": "to send",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2033296599.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "menta-¹",
+     "id": "2578722297"
+    },
+    {
+     "lang": "mq",
+     "form": "esta-¹",
+     "id": "2392950285"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "EÐE¹",
+    "id": "1134104361"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "EÐE¹",
+    "id": "1134104361",
+    "path": [
+     [
+      "d",
+      "1134104361"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3372374457",
+  "lang": "eq",
+  "form": "ildi",
+  "gloss": "men",
+  "speech": "collective-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3372374457.html",
+  "outside": "rejected",
+  "under": "3463729623",
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "ḶÐḶ",
+    "id": "3152684947",
+    "path": [
+     [
+      "d",
+      "3152684947"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3954119255",
+  "lang": "eq",
+  "form": "Ing",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3954119255.html",
+  "outside": "rejected",
+  "under": "2665752009"
+ },
+ {
+  "id": "3198906185",
+  "lang": "eq",
+  "form": "kale",
+  "gloss": "day",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3198906185.html",
+  "outside": "rejected",
+  "under": "2435708419",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "KALA¹",
+    "id": "736884201"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "KALA¹",
+    "id": "736884201",
+    "path": [
+     [
+      "d",
+      "736884201"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3867902155",
+  "lang": "eq",
+  "form": "kuptulo",
+  "gloss": "camel",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3867902155.html",
+  "outside": "rejected",
+  "under": "3896387281",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "ulumpë",
+     "id": "2123550953"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "KUPU",
+    "id": "1356432393",
+    "path": [
+     [
+      "d",
+      "1356432393"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3864092145",
+  "lang": "eq",
+  "form": "laume²",
+  "gloss": "life",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3864092145.html",
+  "outside": "rejected",
+  "under": "1543826839",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "laulë",
+     "id": "804037693"
+    }
+   ],
+   "see": [
+    {
+     "lang": "eq",
+     "form": "laule",
+     "id": "1543826839"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LAWA",
+    "id": "3178149759",
+    "path": [
+     [
+      "s",
+      "1543826839"
+     ],
+     [
+      "d",
+      "3178149759"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "1350642679",
+  "lang": "eq",
+  "form": "Liltassi",
+  "gloss": "",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1350642679.html",
+  "outside": "rejected",
+  "under": "2446225011",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "lilt-",
+    "id": "731831447"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LḶTḶ",
+    "id": "27471721",
+    "path": [
+     [
+      "e",
+      "731831447"
+     ],
+     [
+      "d",
+      "27471721"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "731831447"
+      ],
+      [
+       "d",
+       "1984515597"
+      ],
+      [
+       "d",
+       "27471721"
+      ]
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1984691603",
+  "lang": "eq",
+  "form": "Lindelóte",
+  "gloss": "",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1984691603.html",
+  "outside": "rejected",
+  "under": "3675566739",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "lin¹",
+    "id": "60355713"
+   },
+   {
+    "lang": "eq",
+    "form": "lóte",
+    "id": "1508718791"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LIÐI",
+    "id": "2340811897",
+    "path": [
+     [
+      "e",
+      "60355713"
+     ],
+     [
+      "d",
+      "2340811897"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "ep",
+    "form": "LOHO",
+    "id": "3119455555",
+    "path": [
+     [
+      "e",
+      "1508718791"
+     ],
+     [
+      "d",
+      "3119455555"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "4183436489",
+  "lang": "eq",
+  "form": "Linqil",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4183436489.html",
+  "outside": "rejected",
+  "under": "632929687",
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "LIQI",
+    "id": "1528203599"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LIQI",
+    "id": "1528203599",
+    "path": [
+     [
+      "d",
+      "1528203599"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1382162705",
+  "lang": "eq",
+  "form": "lutto-",
+  "gloss": "to swill, wash",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1382162705.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "hwal-",
+     "id": "1125212447"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "LUTU",
+    "id": "731784327",
+    "path": [
+     [
+      "d",
+      "731784327"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2344982599",
+  "lang": "eq",
+  "form": "malka",
+  "gloss": "giving pain, hurtful",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2344982599.html",
+  "outside": "rejected",
+  "links": {
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "balc",
+     "id": "3576037001"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "MBALA",
+    "id": "1819274519",
+    "path": [
+     [
+      "d",
+      "1819274519"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2058037205",
+  "lang": "eq",
+  "form": "malkane",
+  "gloss": "torture",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2058037205.html",
+  "outside": "rejected",
+  "under": "4073859707",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "malka",
+    "id": "2344982599",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "-ine",
+    "id": "3898706877",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "ungwale",
+     "id": "4073859707"
+    }
+   ]
+  },
+  "written_origins": [
+   "MBALA"
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "MBALA",
+    "id": "1819274519",
+    "path": [
+     [
+      "d",
+      "1819274519"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2316563267",
+  "lang": "eq",
+  "form": "Malko",
+  "gloss": "",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2316563267.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "143631261",
+  "lang": "eq",
+  "form": "Mistarin",
+  "gloss": "",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-143631261.html",
+  "outside": "rejected",
+  "stems": [
+   "Mistarimb-"
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "en",
+     "form": "Hithlum",
+     "id": "2989145193"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2090375155",
+  "lang": "eq",
+  "form": "Morniento",
+  "gloss": "",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2090375155.html",
+  "outside": "rejected",
+  "under": "3995072273",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "Mornie",
+    "id": "13397699",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "MORO",
+    "id": "1429322425",
+    "path": [
+     [
+      "e",
+      "13397699"
+     ],
+     [
+      "e",
+      "1429322425"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "ep",
+    "form": "NYEHE",
+    "id": "858705297",
+    "path": [
+     [
+      "e",
+      "13397699"
+     ],
+     [
+      "e",
+      "1241406169"
+     ],
+     [
+      "d",
+      "858705297"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1183035525",
+  "lang": "eq",
+  "form": "na",
+  "gloss": "for",
+  "speech": "prep",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1183035525.html",
+  "outside": "rejected",
+  "under": "1060041221",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "an",
+     "id": "1060041221"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2940040405",
+  "lang": "eq",
+  "form": "noldovike",
+  "gloss": "like a gnome, after the gnomes’ way",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2940040405.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "-víke",
+    "id": "3338903383",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "VĪ",
+    "id": "2101497799",
+    "path": [
+     [
+      "e",
+      "3338903383"
+     ],
+     [
+      "e",
+      "2464944057"
+     ],
+     [
+      "d",
+      "2101497799"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2068917365",
+  "lang": "eq",
+  "form": "Numessir",
+  "gloss": "",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2068917365.html",
+  "outside": "rejected",
+  "under": "1725389051"
+ },
+ {
+  "id": "320314613",
+  "lang": "eq",
+  "form": "orome",
+  "gloss": "oak",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-320314613.html",
+  "outside": "rejected",
+  "links": {
+   "cognate": [
+    {
+     "lang": "en",
+     "form": "gorw",
+     "id": "3830484733"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2796516983",
+  "lang": "eq",
+  "form": "par-",
+  "gloss": "to peel",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2796516983.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "par-",
+     "id": "2861952767"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "PARA",
+    "id": "382195223"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "PARA",
+    "id": "382195223",
+    "path": [
+     [
+      "d",
+      "382195223"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "864954763",
+  "lang": "eq",
+  "form": "qintl",
+  "gloss": "lyre",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-864954763.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "QINI",
+    "id": "2763217291",
+    "path": [
+     [
+      "d",
+      "2763217291"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2059501505",
+  "lang": "eq",
+  "form": "Ramandur",
+  "gloss": "Shouter, Screecher",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2059501505.html",
+  "outside": "rejected",
+  "under": "1653115741",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "rama-",
+    "id": "4129978871"
+   }
+  ],
+  "written_origins": [
+   "Rāmanařūs-"
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "RAMA",
+    "id": "1622838813",
+    "path": [
+     [
+      "d",
+      "1622838813"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4030809621",
+  "lang": "eq",
+  "form": "sar",
+  "gloss": "earth, soil",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4030809621.html",
+  "outside": "rejected",
+  "under": "4281546245",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "cemen",
+     "id": "2394428783"
+    },
+    {
+     "lang": "q",
+     "form": "sar",
+     "id": "3855390275"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2510167021",
+  "lang": "eq",
+  "form": "sinqe??",
+  "gloss": "sparkle as with gems",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2510167021.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "sink",
+    "id": "211432231",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "SINI",
+    "id": "3021384651",
+    "path": [
+     [
+      "e",
+      "211432231"
+     ],
+     [
+      "d",
+      "3021384651"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1853756751",
+  "lang": "eq",
+  "form": "Taimósi",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1853756751.html",
+  "outside": "rejected",
+  "under": "4210889875",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "taime",
+    "id": "2743260031"
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "Anarya",
+     "id": "2057863699"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "DAHA",
+    "id": "797970543",
+    "path": [
+     [
+      "e",
+      "2743260031"
+     ],
+     [
+      "d",
+      "797970543"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3186118091",
+  "lang": "eq",
+  "form": "tekse",
+  "gloss": "attraction",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3186118091.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "telyantassë",
+     "id": "3985296619"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TEHE",
+    "id": "1448914031",
+    "path": [
+     [
+      "d",
+      "1448914031"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1656166513",
+  "lang": "eq",
+  "form": "Telimpe",
+  "gloss": "",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1656166513.html",
+  "outside": "rejected",
+  "under": "2886895381",
+  "links": {
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "Celebron",
+     "id": "1208026331"
+    }
+   ]
+  },
+  "written": {
+   "1966449215": [
+    [
+     "LT1A/Telimpë.001",
+     "TELPE",
+     []
+    ]
+   ]
+  },
+  "written_origins": [
+   "TELPE"
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TELEPE",
+    "id": "1966449215",
+    "path": [
+     [
+      "d",
+      "1966449215"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "85534503",
+  "lang": "eq",
+  "form": "tie-",
+  "gloss": "to go",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-85534503.html",
+  "outside": "rejected",
+  "under": "517108021",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "men-",
+     "id": "1811784975"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "ep",
+    "form": "TEHE",
+    "id": "1448914031"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TEHE",
+    "id": "1448914031",
+    "path": [
+     [
+      "d",
+      "1448914031"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2163125959",
+  "lang": "eq",
+  "form": "Tindriel",
+  "gloss": "",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2163125959.html",
+  "outside": "rejected",
+  "under": "3571108177"
+ },
+ {
+  "id": "1720709381",
+  "lang": "eq",
+  "form": "tong??a",
+  "gloss": "of iron",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1720709381.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "angaina",
+     "id": "3323195989"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TOŊO",
+    "id": "899618549",
+    "path": [
+     [
+      "d",
+      "899618549"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3123435423",
+  "lang": "eq",
+  "form": "tongo",
+  "gloss": "iron",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3123435423.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "anga",
+     "id": "3314352465"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TOŊO",
+    "id": "899618549",
+    "path": [
+     [
+      "d",
+      "899618549"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2321894489",
+  "lang": "eq",
+  "form": "tongwa",
+  "gloss": "like iron",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2321894489.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "angaina",
+     "id": "3323195989"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TOŊO",
+    "id": "899618549",
+    "path": [
+     [
+      "d",
+      "899618549"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1919711583",
+  "lang": "eq",
+  "form": "tu²",
+  "gloss": "he",
+  "speech": "pron",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1919711583.html",
+  "outside": "rejected",
+  "under": "709783847"
+ },
+ {
+  "id": "3342909991",
+  "lang": "eq",
+  "form": "turinqia",
+  "gloss": "royal, Queenly",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3342909991.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "turinqi",
+    "id": "2476443527",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "-a",
+    "id": "3491135807",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TURU",
+    "id": "2329247995",
+    "path": [
+     [
+      "e",
+      "2476443527"
+     ],
+     [
+      "e",
+      "2048997825"
+     ],
+     [
+      "d",
+      "2329247995"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "eq",
+    "form": "-a",
+    "id": "3491135807",
+    "path": [
+     [
+      "e",
+      "3491135807"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "255679577",
+  "lang": "eq",
+  "form": "turqima",
+  "gloss": "haughty",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-255679577.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TURU",
+    "id": "2329247995",
+    "path": [
+     [
+      "d",
+      "2329247995"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "557840857",
+  "lang": "eq",
+  "form": "turqin",
+  "gloss": "queen",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-557840857.html",
+  "outside": "rejected",
+  "under": "2476443527",
+  "stems": [
+   "turqim-"
+  ],
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "tur",
+    "id": "2048997825",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "qin¹",
+    "id": "705831773",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "tári",
+     "id": "771124993"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "TURU",
+    "id": "2329247995",
+    "path": [
+     [
+      "e",
+      "2048997825"
+     ],
+     [
+      "d",
+      "2329247995"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "ep",
+    "form": "QIMI",
+    "id": "2959701005",
+    "path": [
+     [
+      "e",
+      "705831773"
+     ],
+     [
+      "d",
+      "2959701005"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3866764141",
+  "lang": "eq",
+  "form": "uilosse",
+  "gloss": "foam",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3866764141.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2512341983",
+  "lang": "eq",
+  "form": "uivi",
+  "gloss": "both",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2512341983.html",
+  "outside": "rejected",
+  "under": "3302991239",
+  "links": {
+   "see": [
+    {
+     "lang": "eq",
+     "form": "ui",
+     "id": "3302991239"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "WI¹",
+    "id": "828779427",
+    "path": [
+     [
+      "s",
+      "3302991239"
+     ],
+     [
+      "d",
+      "462426529"
+     ],
+     [
+      "d",
+      "828779427"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "1984889851",
+  "lang": "eq",
+  "form": "ulwe nornelassea",
+  "gloss": "oakleaved alder",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1984889851.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "ulwe",
+    "id": "4151187543",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "nornelassea",
+    "id": "2793129339",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "NDOÐO",
+    "id": "1855309421",
+    "path": [
+     [
+      "e",
+      "2793129339"
+     ],
+     [
+      "e",
+      "297272787"
+     ],
+     [
+      "d",
+      "1855309421"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   },
+   {
+    "lang": "ep",
+    "form": "LASA",
+    "id": "3964199935",
+    "path": [
+     [
+      "e",
+      "2793129339"
+     ],
+     [
+      "e",
+      "3377421377"
+     ],
+     [
+      "e",
+      "1591908641"
+     ],
+     [
+      "d",
+      "3964199935"
+     ]
+    ],
+    "part": 2,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "eq",
+    "form": "ulwe",
+    "id": "4151187543",
+    "path": [
+     [
+      "e",
+      "4151187543"
+     ]
+    ],
+    "part": 0
+   },
+   {
+    "lang": "eq",
+    "form": "-a",
+    "id": "3491135807",
+    "path": [
+     [
+      "e",
+      "2793129339"
+     ],
+     [
+      "e",
+      "3377421377"
+     ],
+     [
+      "e",
+      "3491135807"
+     ]
+    ],
+    "part": 3
+   }
+  ]
+ },
+ {
+  "id": "4118593893",
+  "lang": "eq",
+  "form": "ulwenoite",
+  "gloss": "alderlike",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4118593893.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "ulwe",
+    "id": "4151187543",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "-noite",
+    "id": "1572721463",
+    "from_ref": true
+   }
+  ]
+ },
+ {
+  "id": "867060343",
+  "lang": "eq",
+  "form": "ulwesse",
+  "gloss": "alder-thicket",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-867060343.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "ulwe",
+    "id": "4151187543",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "-sse²",
+    "id": "1301238655",
+    "from_ref": true
+   }
+  ]
+ },
+ {
+  "id": "1965112135",
+  "lang": "eq",
+  "form": "Veneste",
+  "gloss": "",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1965112135.html",
+  "outside": "rejected",
+  "under": "2128296051"
+ },
+ {
+  "id": "2317197181",
+  "lang": "eq",
+  "form": "vil(de)",
+  "gloss": "matter, business, affair, thing",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2317197181.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "caraitië",
+     "id": "2191725775"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "VḶÐḶ",
+    "id": "3022839391",
+    "path": [
+     [
+      "d",
+      "3022839391"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "547802831",
+  "lang": "eq",
+  "form": "vorne",
+  "gloss": "an aeon",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-547802831.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "oi(o)",
+     "id": "888760543"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "g",
+     "form": "born",
+     "id": "562183547"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "VORO",
+    "id": "2648418415",
+    "path": [
+     [
+      "d",
+      "2648418415"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3427670593",
+  "lang": "eq",
+  "form": "vílyava",
+  "gloss": "airy",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3427670593.html",
+  "outside": "rejected",
+  "under": "33991829",
+  "elements": [
+   {
+    "lang": "eq",
+    "form": "Vilna",
+    "id": "767120095",
+    "from_ref": true
+   },
+   {
+    "lang": "eq",
+    "form": "-va",
+    "id": "3053249097",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "vilina",
+     "id": "33991829"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "VILI",
+    "id": "3801603119",
+    "path": [
+     [
+      "e",
+      "767120095"
+     ],
+     [
+      "d",
+      "3801603119"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "eq",
+    "form": "-va",
+    "id": "3053249097",
+    "path": [
+     [
+      "e",
+      "3053249097"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "4292908987",
+  "lang": "eq",
+  "form": "warda-",
+  "gloss": "to rule",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4292908987.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "cunya-",
+     "id": "2543005393"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "GWṚÐṚ",
+    "id": "3842252107",
+    "path": [
+     [
+      "d",
+      "3842252107"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3859186685",
+  "lang": "mp",
+  "form": "(N)DUB",
+  "gloss": "lay base, foundation, root; found",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3859186685.html",
+  "outside": "rejected",
+  "under": "3878463621",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "STUD",
+     "id": "3878463621"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3855044601",
+  "lang": "mp",
+  "form": "(O)LOR",
+  "gloss": "sleep; dream",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3855044601.html",
+  "outside": "rejected",
+  "under": "2116024331",
+  "links": {
+   "combine": [
+    {
+     "lang": "p",
+     "form": "(O)LOR",
+     "id": "2116024331"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2583242991",
+  "lang": "mp",
+  "form": "alar-si",
+  "gloss": "hail!",
+  "speech": "interj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2583242991.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LAR",
+    "id": "1392120431",
+    "path": [
+     [
+      "d",
+      "1392120431"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "alar-si"
+  ]
+ },
+ {
+  "id": "3193868463",
+  "lang": "mp",
+  "form": "alā́ri",
+  "gloss": "bliss",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3193868463.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LAR",
+    "id": "1392120431",
+    "path": [
+     [
+      "d",
+      "1392120431"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "alā́ri"
+  ]
+ },
+ {
+  "id": "3308801799",
+  "lang": "mp",
+  "form": "azya",
+  "gloss": "",
+  "speech": "pron",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3308801799.html",
+  "outside": "rejected",
+  "proto_forms": [
+   "azja"
+  ]
+ },
+ {
+  "id": "2671734755",
+  "lang": "mp",
+  "form": "BAY",
+  "gloss": "[unglossed]",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2671734755.html",
+  "outside": "rejected",
+  "under": "2840544057",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "WAY",
+     "id": "2840544057"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2971107217",
+  "lang": "mp",
+  "form": "b’radil-",
+  "gloss": "",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2971107217.html",
+  "outside": "rejected",
+  "under": "3250327673",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "BARAD",
+    "id": "3888471775",
+    "path": [
+     [
+      "d",
+      "3888471775"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "b’radil-"
+  ]
+ },
+ {
+  "id": "972935071",
+  "lang": "mp",
+  "form": "DAG",
+  "gloss": "dig",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-972935071.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "np",
+     "form": "SAP",
+     "id": "320434053"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3910856563",
+  "lang": "mp",
+  "form": "dagdā",
+  "gloss": "pit",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3910856563.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "DAG",
+    "id": "972935071",
+    "path": [
+     [
+      "d",
+      "972935071"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "dagdā"
+  ]
+ },
+ {
+  "id": "2377048185",
+  "lang": "mp",
+  "form": "DAƷ",
+  "gloss": "great",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2377048185.html",
+  "outside": "rejected",
+  "under": "2128212645",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "DAY",
+     "id": "2128212645"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3158395835",
+  "lang": "mp",
+  "form": "daʒrā",
+  "gloss": "great, large",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3158395835.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "DAƷ",
+    "id": "2377048185",
+    "path": [
+     [
+      "d",
+      "2377048185"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "daɣrā"
+  ]
+ },
+ {
+  "id": "1177829771",
+  "lang": "mp",
+  "form": "DUR",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1177829771.html",
+  "outside": "rejected",
+  "under": "3684699955"
+ },
+ {
+  "id": "3080225243",
+  "lang": "mp",
+  "form": "DYELEK",
+  "gloss": "sword?",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3080225243.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "MAK",
+     "id": "3500848371"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1604910535",
+  "lang": "mp",
+  "form": "ED(ER)",
+  "gloss": "open",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1604910535.html",
+  "outside": "rejected",
+  "under": "1401634947"
+ },
+ {
+  "id": "3267830125",
+  "lang": "mp",
+  "form": "EDE(L)",
+  "gloss": "precede, come forward, hence",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3267830125.html",
+  "outside": "rejected",
+  "under": "4136487061",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "DEL¹",
+     "id": "4136487061"
+    },
+    {
+     "lang": "p",
+     "form": "MIN",
+     "id": "2926213191"
+    }
+   ]
+  }
+ },
+ {
+  "id": "4169522495",
+  "lang": "mp",
+  "form": "edenā",
+  "gloss": "first",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4169522495.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "EDE(L)",
+    "id": "3267830125",
+    "path": [
+     [
+      "d",
+      "3267830125"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "edenā"
+  ]
+ },
+ {
+  "id": "1353382305",
+  "lang": "mp",
+  "form": "ednōno",
+  "gloss": "firstborn",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1353382305.html",
+  "outside": "rejected",
+  "under": "2611912093",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "EDE(L)",
+    "id": "3267830125",
+    "from_ref": true
+   },
+   {
+    "lang": "mp",
+    "form": "NŌ/ONO",
+    "id": "731283643",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "EDE(L)",
+    "id": "3267830125",
+    "path": [
+     [
+      "e",
+      "3267830125"
+     ]
+    ],
+    "part": 0
+   },
+   {
+    "lang": "mp",
+    "form": "NŌ/ONO",
+    "id": "731283643",
+    "path": [
+     [
+      "e",
+      "731283643"
+     ]
+    ],
+    "part": 1
+   }
+  ],
+  "proto_forms": [
+   "ednōno"
+  ]
+ },
+ {
+  "id": "165518329",
+  "lang": "mp",
+  "form": "edēlā",
+  "gloss": "firstborn, eldest",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-165518329.html",
+  "outside": "rejected",
+  "under": "2611912093",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "EDE(L)",
+    "id": "3267830125",
+    "path": [
+     [
+      "d",
+      "3267830125"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "edēlā"
+  ]
+ },
+ {
+  "id": "108302047",
+  "lang": "mp",
+  "form": "ES²",
+  "gloss": "*place",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-108302047.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "NOM",
+     "id": "845997989"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1173019149",
+  "lang": "mp",
+  "form": "ESE(T)",
+  "gloss": "precede (forward)",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1173019149.html",
+  "outside": "rejected",
+  "under": "747584005",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "YESET",
+     "id": "747584005"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3632476737",
+  "lang": "mp",
+  "form": "etkoitu-",
+  "gloss": "to bud, open (of flowers and leaves)",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3632476737.html",
+  "outside": "rejected",
+  "under": "835409607",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "et",
+    "id": "895085181",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "tuilu-",
+     "id": "835409607"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "mp",
+    "form": "KOY",
+    "id": "1378176997"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KOY",
+    "id": "1378176997",
+    "path": [
+     [
+      "d",
+      "1378176997"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "etkoitu-"
+  ]
+ },
+ {
+  "id": "838583979",
+  "lang": "mp",
+  "form": "EZGE",
+  "gloss": "rustle, noise of leaves; shade",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-838583979.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "SKAL",
+     "id": "3484711051"
+    }
+   ]
+  }
+ },
+ {
+  "id": "561808887",
+  "lang": "mp",
+  "form": "Geigolosse",
+  "gloss": "ever-snow",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-561808887.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "path": [
+     [
+      "d",
+      "3053127009"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "Geigolosse"
+  ]
+ },
+ {
+  "id": "703850063",
+  "lang": "mp",
+  "form": "geiā",
+  "gloss": "ever",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-703850063.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "path": [
+     [
+      "d",
+      "3053127009"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "geiā"
+  ]
+ },
+ {
+  "id": "3053127009",
+  "lang": "mp",
+  "form": "GEY",
+  "gloss": "ever, everlasting",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3053127009.html",
+  "outside": "rejected",
+  "under": "3802493823",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "OY",
+     "id": "1860127531"
+    }
+   ]
+  }
+ },
+ {
+  "id": "411449851",
+  "lang": "mp",
+  "form": "glamba",
+  "gloss": "shouting, din",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-411449851.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GLAM",
+    "id": "824501063",
+    "path": [
+     [
+      "d",
+      "824501063"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "glamba"
+  ]
+ },
+ {
+  "id": "1873764217",
+  "lang": "mp",
+  "form": "GLINDI",
+  "gloss": "pale blue",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1873764217.html",
+  "outside": "rejected",
+  "under": "2821767929"
+ },
+ {
+  "id": "1777805129",
+  "lang": "mp",
+  "form": "GOROM",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1777805129.html",
+  "outside": "rejected",
+  "under": "2518077913",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "ROM",
+     "id": "3458420415"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GOR",
+    "id": "2845759749",
+    "path": [
+     [
+      "d",
+      "2845759749"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1563543647",
+  "lang": "mp",
+  "form": "GYĒ",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1563543647.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "3627753747",
+  "lang": "mp",
+  "form": "Górōmē",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3627753747.html",
+  "outside": "rejected",
+  "under": "2988541181",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GOROM",
+    "id": "1777805129",
+    "path": [
+     [
+      "d",
+      "1777805129"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "Górōmē"
+  ]
+ },
+ {
+  "id": "581403641",
+  "lang": "mp",
+  "form": "gālæ",
+  "gloss": "light",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-581403641.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KAL",
+    "id": "4016638257",
+    "path": [
+     [
+      "d",
+      "4016638257"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "gālæ"
+  ]
+ },
+ {
+  "id": "484374645",
+  "lang": "mp",
+  "form": "Helwe",
+  "gloss": "Elwe",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-484374645.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ƷEL",
+    "id": "2569071921",
+    "path": [
+     [
+      "d",
+      "2569071921"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "Helwe"
+  ]
+ },
+ {
+  "id": "2734306981",
+  "lang": "mp",
+  "form": "Ingwege",
+  "gloss": "Ingwe",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2734306981.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "ing",
+    "id": "2532386253",
+    "from_ref": true
+   },
+   {
+    "lang": "mp",
+    "form": "wegō",
+    "id": "3234737201",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ING",
+    "id": "2268960111",
+    "path": [
+     [
+      "e",
+      "2532386253"
+     ],
+     [
+      "d",
+      "2268960111"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "WEG",
+    "id": "2898061345",
+    "path": [
+     [
+      "e",
+      "3234737201"
+     ],
+     [
+      "d",
+      "2898061345"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ],
+  "proto_forms": [
+   "Iŋgwege"
+  ]
+ },
+ {
+  "id": "2889430119",
+  "lang": "mp",
+  "form": "karanā́",
+  "gloss": "ruddy, scarlet",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2889430119.html",
+  "outside": "rejected",
+  "under": "2744799111",
+  "proto_forms": [
+   "karanā́"
+  ]
+ },
+ {
+  "id": "276137081",
+  "lang": "mp",
+  "form": "KEN²",
+  "gloss": "spearhead, gore",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-276137081.html",
+  "outside": "rejected",
+  "under": "630619653",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "NEK¹",
+     "id": "860434011"
+    }
+   ]
+  }
+ },
+ {
+  "id": "230807279",
+  "lang": "mp",
+  "form": "KEPER",
+  "gloss": "ridge; knob, head, top",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-230807279.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "4080259583",
+  "lang": "mp",
+  "form": "KHAL¹",
+  "gloss": "(small) fish",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4080259583.html",
+  "outside": "rejected",
+  "under": "618195601",
+  "links": {
+   "see": [
+    {
+     "lang": "mp",
+     "form": "SKAL²",
+     "id": "618195601"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2167582061",
+  "lang": "mp",
+  "form": "KHAN(AK)",
+  "gloss": "giant",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2167582061.html",
+  "outside": "rejected",
+  "under": "2317890399",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "NOROTH",
+     "id": "2317890399"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2645613253",
+  "lang": "mp",
+  "form": "KHOL",
+  "gloss": "(small) fish",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2645613253.html",
+  "outside": "rejected",
+  "under": "618195601",
+  "links": {
+   "see": [
+    {
+     "lang": "mp",
+     "form": "SKAL²",
+     "id": "618195601"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1699467173",
+  "lang": "mp",
+  "form": "KHUS",
+  "gloss": "up from below ground, to ground level",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1699467173.html",
+  "outside": "rejected",
+  "under": "1181040629",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "np",
+     "form": "EPH",
+     "id": "675482035"
+    }
+   ]
+  }
+ },
+ {
+  "id": "196380139",
+  "lang": "mp",
+  "form": "KOL",
+  "gloss": "round, (?rim)",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-196380139.html",
+  "outside": "rejected",
+  "under": "2338133529",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "KOR",
+     "id": "3368191295"
+    },
+    {
+     "lang": "p",
+     "form": "KOL",
+     "id": "2338133529"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1110036911",
+  "lang": "mp",
+  "form": "KOPAR",
+  "gloss": "knob, head, tip",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1110036911.html",
+  "outside": "rejected",
+  "under": "230807279"
+ },
+ {
+  "id": "2132857163",
+  "lang": "mp",
+  "form": "kēm",
+  "gloss": "*earth",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2132857163.html",
+  "outside": "rejected",
+  "under": "929219851",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KEM",
+    "id": "2828293081",
+    "path": [
+     [
+      "d",
+      "2828293081"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "kēm"
+  ]
+ },
+ {
+  "id": "805178473",
+  "lang": "mp",
+  "form": "LAƷ",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-805178473.html",
+  "outside": "rejected",
+  "under": "3978682679",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "AL(A)",
+     "id": "3010949305"
+    },
+    {
+     "lang": "p",
+     "form": "LAƷ",
+     "id": "1942130596"
+    }
+   ]
+  }
+ },
+ {
+  "id": "379113861",
+  "lang": "mp",
+  "form": "lepti",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-379113861.html",
+  "outside": "rejected",
+  "under": "2953589645",
+  "written_origins": [
+   "lep-"
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LEPET",
+    "id": "3628114383",
+    "path": [
+     [
+      "d",
+      "3628114383"
+     ]
+    ]
+   },
+   {
+    "lang": "mp",
+    "form": "LEP",
+    "id": "3565275959",
+    "path": [
+     [
+      "d",
+      "3565275959"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "lepti"
+  ]
+ },
+ {
+  "id": "52841379",
+  "lang": "mp",
+  "form": "lingikā̆la",
+  "gloss": "Hanging-flame",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-52841379.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "KAL",
+    "id": "4016638257",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KAL",
+    "id": "4016638257",
+    "path": [
+     [
+      "d",
+      "4016638257"
+     ]
+    ]
+   },
+   {
+    "lang": "mp",
+    "form": "KUL",
+    "id": "2236561015",
+    "path": [
+     [
+      "d",
+      "2236561015"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "liŋgikā̆la"
+  ]
+ },
+ {
+  "id": "354846791",
+  "lang": "mp",
+  "form": "magā",
+  "gloss": "hand",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-354846791.html",
+  "outside": "rejected",
+  "under": "3236261125",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MAG",
+    "id": "3499375961",
+    "path": [
+     [
+      "d",
+      "3499375961"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "magā"
+  ]
+ },
+ {
+  "id": "1975640439",
+  "lang": "mp",
+  "form": "Manwege",
+  "gloss": "Manwe",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1975640439.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "MAN",
+    "id": "2814326125",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MAN",
+    "id": "2814326125",
+    "path": [
+     [
+      "d",
+      "2814326125"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "Manwege"
+  ]
+ },
+ {
+  "id": "3352175999",
+  "lang": "mp",
+  "form": "manō",
+  "gloss": "departed spirit",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3352175999.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MAN",
+    "id": "2814326125",
+    "path": [
+     [
+      "d",
+      "2814326125"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "manō"
+  ]
+ },
+ {
+  "id": "1549253409",
+  "lang": "mp",
+  "form": "matna",
+  "gloss": "food",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1549253409.html",
+  "outside": "rejected",
+  "under": "2829757629",
+  "links": {
+   "combine": [
+    {
+     "lang": "p",
+     "form": "matnā",
+     "id": "2829757629"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MAT",
+    "id": "386292013",
+    "path": [
+     [
+      "d",
+      "386292013"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "matna"
+  ]
+ },
+ {
+  "id": "1488934069",
+  "lang": "mp",
+  "form": "mbandō",
+  "gloss": "doomsman, judge",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1488934069.html",
+  "outside": "rejected",
+  "under": "238584101",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "(M)BAD",
+    "id": "1027069297",
+    "path": [
+     [
+      "d",
+      "1027069297"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "mbandō"
+  ]
+ },
+ {
+  "id": "2189572365",
+  "lang": "mp",
+  "form": "mbād-",
+  "gloss": "judgement, sentence",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2189572365.html",
+  "outside": "rejected",
+  "under": "2695172409",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "(M)BAD",
+    "id": "1027069297",
+    "path": [
+     [
+      "d",
+      "1027069297"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "mbād-"
+  ]
+ },
+ {
+  "id": "853360629",
+  "lang": "mp",
+  "form": "MEREK",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-853360629.html",
+  "outside": "rejected",
+  "under": "3746393753",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "BEREK",
+     "id": "3746393753"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3113913661",
+  "lang": "mp",
+  "form": "MIT",
+  "gloss": "small",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3113913661.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "NIK",
+     "id": "2751213059"
+    }
+   ]
+  }
+ },
+ {
+  "id": "833193701",
+  "lang": "mp",
+  "form": "mitra",
+  "gloss": "small",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-833193701.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MIT",
+    "id": "3113913661",
+    "path": [
+     [
+      "d",
+      "3113913661"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "mitra"
+  ]
+ },
+ {
+  "id": "4283522045",
+  "lang": "mp",
+  "form": "mrekyā",
+  "gloss": "wild, fierce",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4283522045.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MEREK",
+    "id": "853360629",
+    "path": [
+     [
+      "d",
+      "853360629"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "mrekjā"
+  ]
+ },
+ {
+  "id": "1920322899",
+  "lang": "mp",
+  "form": "NDAR",
+  "gloss": "sign",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1920322899.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "TAN²",
+     "id": "3303916263"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3521866409",
+  "lang": "mp",
+  "form": "ndē̆-",
+  "gloss": "in, inside",
+  "speech": "pref",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3521866409.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "NE",
+    "id": "701169893",
+    "path": [
+     [
+      "d",
+      "701169893"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "ndē̆-"
+  ]
+ },
+ {
+  "id": "701169893",
+  "lang": "mp",
+  "form": "NE",
+  "gloss": "*in",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-701169893.html",
+  "outside": "rejected",
+  "under": "830252643",
+  "links": {
+   "combine": [
+    {
+     "lang": "np",
+     "form": "NE",
+     "id": "830252643"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3502602513",
+  "lang": "mp",
+  "form": "neñrē",
+  "gloss": "tear, weeping",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3502602513.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "NEY",
+    "id": "1677741011",
+    "path": [
+     [
+      "d",
+      "1677741011"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "neŋrē"
+  ]
+ },
+ {
+  "id": "3604522033",
+  "lang": "mp",
+  "form": "NID²",
+  "gloss": "hurt, injure",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3604522033.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "NID",
+     "id": "833503711"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3263468799",
+  "lang": "mp",
+  "form": "olro-",
+  "gloss": "to dream",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3263468799.html",
+  "outside": "rejected",
+  "under": "2464163005",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "(O)LOR",
+    "id": "3855044601",
+    "path": [
+     [
+      "d",
+      "3855044601"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "olro-"
+  ]
+ },
+ {
+  "id": "2224192915",
+  "lang": "mp",
+  "form": "PHAN",
+  "gloss": "[unglossed]",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2224192915.html",
+  "outside": "rejected",
+  "under": "65736881",
+  "links": {
+   "combine": [
+    {
+     "lang": "p",
+     "form": "PHAN",
+     "id": "65736881"
+    }
+   ]
+  }
+ },
+ {
+  "id": "4235030851",
+  "lang": "mp",
+  "form": "PHARAN",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4235030851.html",
+  "outside": "rejected",
+  "under": "3701219211",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "PHAS",
+     "id": "1776917657"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3218894577",
+  "lang": "mp",
+  "form": "PHELEK",
+  "gloss": "(animal’s) horn; steep mountain peak",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3218894577.html",
+  "outside": "rejected",
+  "under": "2011487267",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "RAS",
+     "id": "1563612417"
+    }
+   ]
+  }
+ },
+ {
+  "id": "883610509",
+  "lang": "mp",
+  "form": "rīʒende",
+  "gloss": "queen, lit. ‘crowned’ or crowned-lady",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-883610509.html",
+  "outside": "rejected",
+  "under": "3141624183",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "RIG",
+    "id": "947680133",
+    "path": [
+     [
+      "d",
+      "947680133"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "rīɣende"
+  ]
+ },
+ {
+  "id": "1964613513",
+  "lang": "mp",
+  "form": "settā",
+  "gloss": "first",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1964613513.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "d",
+      "1173019149"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "settā"
+  ]
+ },
+ {
+  "id": "2112756549",
+  "lang": "mp",
+  "form": "SON",
+  "gloss": "love, befriend, cherish",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2112756549.html",
+  "outside": "rejected",
+  "under": "1380516427",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "SER",
+     "id": "1380516427"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1185480337",
+  "lang": "mp",
+  "form": "STIN",
+  "gloss": "[unglossed]",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1185480337.html",
+  "outside": "rejected",
+  "under": "3634460659",
+  "links": {
+   "combine": [
+    {
+     "lang": "p",
+     "form": "STIN",
+     "id": "3634460659"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2652804927",
+  "lang": "mp",
+  "form": "STĀ",
+  "gloss": "[unglossed]",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2652804927.html",
+  "outside": "rejected",
+  "under": "2379785773"
+ },
+ {
+  "id": "2729983077",
+  "lang": "mp",
+  "form": "THIR",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2729983077.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2797523261",
+  "lang": "mp",
+  "form": "tēra",
+  "gloss": "straight, right",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2797523261.html",
+  "outside": "rejected",
+  "under": "4008402381",
+  "links": {
+   "see": [
+    {
+     "lang": "mp",
+     "form": "teñrā",
+     "id": "4008402381"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "TEÑ",
+    "id": "3477668129",
+    "path": [
+     [
+      "s",
+      "4008402381"
+     ],
+     [
+      "d",
+      "3477668129"
+     ]
+    ],
+    "via": "see"
+   }
+  ],
+  "proto_forms": [
+   "tēra"
+  ]
+ },
+ {
+  "id": "2393343545",
+  "lang": "mp",
+  "form": "UR¹",
+  "gloss": "be hot",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2393343545.html",
+  "outside": "rejected",
+  "under": "2689781023",
+  "links": {
+   "combine": [
+    {
+     "lang": "p",
+     "form": "UR",
+     "id": "2689781023"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2821767929",
+  "lang": "mp",
+  "form": "WIN(I)D",
+  "gloss": "pale blue",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2821767929.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "3781232633",
+  "lang": "mp",
+  "form": "windı̯ā",
+  "gloss": "pale blue",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3781232633.html",
+  "outside": "rejected",
+  "written": {
+   "2821767929": [
+    [
+     "Ety/WIN.078",
+     "WIN/WIND",
+     []
+    ]
+   ]
+  },
+  "written_origins": [
+   "WIN/WIND"
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WIN(I)D",
+    "id": "2821767929",
+    "path": [
+     [
+      "d",
+      "2821767929"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "windjā"
+  ]
+ },
+ {
+  "id": "1905254039",
+  "lang": "mp",
+  "form": "winyē",
+  "gloss": "evening",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1905254039.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WIN(I)D",
+    "id": "2821767929",
+    "path": [
+     [
+      "d",
+      "2821767929"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "winjē"
+  ]
+ },
+ {
+  "id": "292376591",
+  "lang": "mp",
+  "form": "wínda-",
+  "gloss": "fade",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-292376591.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WIN(I)D",
+    "id": "2821767929",
+    "path": [
+     [
+      "d",
+      "2821767929"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "wínda-"
+  ]
+ },
+ {
+  "id": "1880806207",
+  "lang": "mp",
+  "form": "yatta",
+  "gloss": "across",
+  "speech": "prep",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1880806207.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YAT",
+    "id": "2323310591",
+    "path": [
+     [
+      "d",
+      "2323310591"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "jatta"
+  ]
+ },
+ {
+  "id": "2081922161",
+  "lang": "mp",
+  "form": "YEL²",
+  "gloss": "friend",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2081922161.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "522537585",
+  "lang": "mp",
+  "form": "ÑEL",
+  "gloss": "friendship",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-522537585.html",
+  "outside": "rejected",
+  "under": "771268719",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "N(D)IL",
+     "id": "657238579"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1833071519",
+  "lang": "mp",
+  "form": "ÑGOW",
+  "gloss": "*thigh",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1833071519.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mp",
+     "form": "tiukō",
+     "id": "846990727"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3594095081",
+  "lang": "mp",
+  "form": "ÑO(N)",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3594095081.html",
+  "outside": "rejected",
+  "under": "110130219",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "ÑGAW",
+     "id": "3184130133"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2890110779",
+  "lang": "mp",
+  "form": "ñōn-",
+  "gloss": "idea, thought",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2890110779.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "NOW",
+    "id": "1600751749",
+    "path": [
+     [
+      "d",
+      "1600751749"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "ŋōn-"
+  ]
+ },
+ {
+  "id": "2017183087",
+  "lang": "mp",
+  "form": "Ēntrende",
+  "gloss": "Outer Lands, East",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2017183087.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "EN",
+    "id": "1593344599",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "EN",
+    "id": "1593344599",
+    "path": [
+     [
+      "d",
+      "1593344599"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "Ēntrende"
+  ]
+ },
+ {
+  "id": "4218357681",
+  "lang": "mq",
+  "form": "-ando",
+  "gloss": "agent (male)",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4218357681.html",
+  "outside": "rejected",
+  "under": "489390505",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "-ndo",
+     "id": "3334912475"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ƷAN",
+    "id": "395974053",
+    "path": [
+     [
+      "d",
+      "395974053"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1661905159",
+  "lang": "mq",
+  "form": "-el",
+  "gloss": "friend",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1661905159.html",
+  "outside": "rejected",
+  "under": "3066552499",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "d",
+      "522537585"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1975653575",
+  "lang": "mq",
+  "form": "-iel¹",
+  "gloss": "daughter",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1975653575.html",
+  "outside": "rejected",
+  "under": "1576586721",
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "-iel",
+     "id": "1576586721"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "-iel¹",
+     "id": "2745863789"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YEL¹",
+    "id": "2314642815",
+    "path": [
+     [
+      "d",
+      "1697752271"
+     ],
+     [
+      "d",
+      "2314642815"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3351248103",
+  "lang": "mq",
+  "form": "-iel²",
+  "gloss": "-friend",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3351248103.html",
+  "outside": "rejected",
+  "under": "1975653575",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "-(n)dil",
+     "id": "3404386397"
+    },
+    {
+     "lang": "q",
+     "form": "-iel",
+     "id": "1576586721"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YEL²",
+    "id": "2081922161",
+    "path": [
+     [
+      "d",
+      "2081922161"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "405336831",
+  "lang": "mq",
+  "form": "-ssa²",
+  "gloss": "*their",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-405336831.html",
+  "outside": "rejected",
+  "under": "779322393",
+  "links": {
+   "see": [
+    {
+     "lang": "mq",
+     "form": "-nta¹",
+     "id": "625748793"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1258325053",
+  "lang": "mq",
+  "form": "ala",
+  "gloss": "day",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1258325053.html",
+  "outside": "rejected",
+  "under": "1679927161",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "are",
+     "id": "1679927161"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GAL¹",
+    "id": "2764470521",
+    "path": [
+     [
+      "d",
+      "2764470521"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1824980765",
+  "lang": "mq",
+  "form": "ala-",
+  "gloss": "to grow",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1824980765.html",
+  "outside": "rejected",
+  "under": "1613809687",
+  "verb_class": "a-verb",
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "ala-¹",
+     "id": "1613809687"
+    }
+   ]
+  },
+  "written_origins": [
+   "galā"
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GAL²",
+    "id": "2531749867",
+    "path": [
+     [
+      "d",
+      "488493673"
+     ],
+     [
+      "d",
+      "2531749867"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2603121119",
+  "lang": "mq",
+  "form": "alan",
+  "gloss": "daytime",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2603121119.html",
+  "outside": "rejected",
+  "under": "2225032601",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "arie",
+     "id": "2225032601"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GALAN",
+    "id": "2920866671",
+    "path": [
+     [
+      "d",
+      "2920866671"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2837535127",
+  "lang": "mq",
+  "form": "alas(ka)-",
+  "gloss": "not different, no other",
+  "speech": "pref",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2837535127.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2135457377",
+  "lang": "mq",
+  "form": "Alkorin",
+  "gloss": "",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2135457377.html",
+  "outside": "rejected",
+  "under": "1174079329",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "al(a)-",
+    "id": "3155964815"
+   },
+   {
+    "lang": "mq",
+    "form": "Kôr",
+    "id": "4124000811"
+   },
+   {
+    "lang": "mq",
+    "form": "?"
+   }
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "Alchorin",
+     "id": "1732662725"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LA",
+    "id": "2255348005",
+    "path": [
+     [
+      "e",
+      "3155964815"
+     ],
+     [
+      "d",
+      "2971721925"
+     ],
+     [
+      "d",
+      "2255348005"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "KOR",
+    "id": "2063399813",
+    "path": [
+     [
+      "e",
+      "4124000811"
+     ],
+     [
+      "d",
+      "2063399813"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "4124000811"
+      ],
+      [
+       "d",
+       "1494107711"
+      ],
+      [
+       "d",
+       "2063399813"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2424251167",
+  "lang": "mq",
+  "form": "alta-",
+  "gloss": "to (make) grow",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2424251167.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "ala-¹",
+     "id": "1613809687"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GAL²",
+    "id": "2531749867",
+    "path": [
+     [
+      "d",
+      "2531749867"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3262896327",
+  "lang": "mq",
+  "form": "Aláriel",
+  "gloss": "Eadwine",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3262896327.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "alā́ri",
+    "id": "3193868463"
+   },
+   {
+    "lang": "mq",
+    "form": "-el",
+    "id": "1661905159"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LAR",
+    "id": "1392120431",
+    "path": [
+     [
+      "e",
+      "3193868463"
+     ],
+     [
+      "d",
+      "1392120431"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "e",
+      "1661905159"
+     ],
+     [
+      "d",
+      "522537585"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3468704303",
+  "lang": "mq",
+  "form": "Angor",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3468704303.html",
+  "outside": "rejected",
+  "under": "362708179"
+ },
+ {
+  "id": "845417543",
+  "lang": "mq",
+  "form": "Elériel",
+  "gloss": "Ælfwine",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-845417543.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mp",
+    "form": "ELED",
+    "id": "2397878515"
+   },
+   {
+    "lang": "mq",
+    "form": "-el",
+    "id": "1661905159"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ELED",
+    "id": "2397878515",
+    "path": [
+     [
+      "e",
+      "2397878515"
+     ]
+    ],
+    "part": 0
+   },
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "e",
+      "1661905159"
+     ],
+     [
+      "d",
+      "522537585"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1325682359",
+  "lang": "mq",
+  "form": "enna²",
+  "gloss": "first",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1325682359.html",
+  "outside": "rejected",
+  "under": "1717737191",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "minya",
+     "id": "513222137"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "EDE(L)",
+    "id": "3267830125",
+    "path": [
+     [
+      "d",
+      "4169522495"
+     ],
+     [
+      "d",
+      "3267830125"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2918468295",
+  "lang": "mq",
+  "form": "erde²",
+  "gloss": "repose",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2918468295.html",
+  "outside": "rejected",
+  "under": "3813201163",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "sérë",
+     "id": "1883328375"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SED",
+    "id": "2749664709",
+    "path": [
+     [
+      "d",
+      "2749664709"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "665961295",
+  "lang": "mq",
+  "form": "eske",
+  "gloss": "rustle, noise of leaves",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-665961295.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "EZGE",
+    "id": "838583979",
+    "path": [
+     [
+      "d",
+      "838583979"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1161351743",
+  "lang": "mq",
+  "form": "esse²",
+  "gloss": "beginning",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1161351743.html",
+  "outside": "rejected",
+  "under": "1355197773",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "yesta",
+     "id": "1355197773"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "d",
+      "1173019149"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "964838239",
+  "lang": "mq",
+  "form": "esse³",
+  "gloss": "place",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-964838239.html",
+  "outside": "rejected",
+  "under": "39998247",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nómë",
+     "id": "3103644803"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ES²",
+    "id": "108302047",
+    "path": [
+     [
+      "d",
+      "108302047"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4081454049",
+  "lang": "mq",
+  "form": "essea²",
+  "gloss": "in place, local",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4081454049.html",
+  "outside": "rejected",
+  "under": "3968043793",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "esse³",
+    "id": "964838239",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "nómëa",
+     "id": "3968043793"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ES²",
+    "id": "108302047",
+    "path": [
+     [
+      "e",
+      "964838239"
+     ],
+     [
+      "d",
+      "108302047"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "92729135",
+  "lang": "mq",
+  "form": "essea¹",
+  "gloss": "first, ?primary",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-92729135.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "esse²",
+    "id": "1161351743",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "minya",
+     "id": "513222137"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "e",
+      "1161351743"
+     ],
+     [
+      "d",
+      "1173019149"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2351359757",
+  "lang": "mq",
+  "form": "Esselda",
+  "gloss": "*First-elf",
+  "speech": "collective-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2351359757.html",
+  "outside": "rejected",
+  "under": "3945644511",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "esse²",
+    "id": "1161351743"
+   },
+   {
+    "lang": "mq",
+    "form": "Elda",
+    "id": "3914447759"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "e",
+      "1161351743"
+     ],
+     [
+      "d",
+      "1173019149"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "ELED",
+    "id": "2397878515",
+    "path": [
+     [
+      "e",
+      "3914447759"
+     ],
+     [
+      "d",
+      "2397878515"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "3914447759"
+      ],
+      [
+       "d",
+       "2611912093"
+      ],
+      [
+       "d",
+       "2397878515"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1717737191",
+  "lang": "mq",
+  "form": "esta²",
+  "gloss": "first",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1717737191.html",
+  "outside": "rejected",
+  "under": "92729135",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "minya",
+     "id": "513222137"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "d",
+      "1173019149"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2086707903",
+  "lang": "mq",
+  "form": "esta-²",
+  "gloss": "to place, set, plant",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2086707903.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "sesta-",
+     "id": "3609939425"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ES²",
+    "id": "108302047",
+    "path": [
+     [
+      "d",
+      "108302047"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "289756545",
+  "lang": "mq",
+  "form": "esta-³",
+  "gloss": "to precede",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-289756545.html",
+  "outside": "rejected",
+  "under": "207476837",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "nópata-",
+     "id": "207476837"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "d",
+      "1173019149"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1225933607",
+  "lang": "mq",
+  "form": "Estanosse",
+  "gloss": "Firstborn",
+  "speech": "collective-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1225933607.html",
+  "outside": "rejected",
+  "under": "3945644511",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "esta²",
+    "id": "1717737191"
+   },
+   {
+    "lang": "mq",
+    "form": "nosse",
+    "id": "873954055"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ESE(T)",
+    "id": "1173019149",
+    "path": [
+     [
+      "e",
+      "1717737191"
+     ],
+     [
+      "d",
+      "1173019149"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "NŌ/ONO",
+    "id": "731283643",
+    "path": [
+     [
+      "e",
+      "873954055"
+     ],
+     [
+      "d",
+      "731283643"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1917778053",
+  "lang": "mq",
+  "form": "Firiel",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1917778053.html",
+  "outside": "rejected",
+  "under": "989170191"
+ },
+ {
+  "id": "3498573779",
+  "lang": "mq",
+  "form": "halla²",
+  "gloss": "naked",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3498573779.html",
+  "outside": "rejected",
+  "under": "1870275071",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "helda¹",
+     "id": "1870275071"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "on",
+     "form": "skhella",
+     "id": "3086561533"
+    },
+    {
+     "lang": "n",
+     "form": "hell¹",
+     "id": "525511067"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SKEL",
+    "id": "166672369",
+    "path": [
+     [
+      "d",
+      "396479435"
+     ],
+     [
+      "d",
+      "166672369"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1895030089",
+  "lang": "mq",
+  "form": "halma",
+  "gloss": "skin, fell",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1895030089.html",
+  "outside": "rejected",
+  "under": "835934665",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "helma",
+     "id": "835934665"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SKEL",
+    "id": "166672369",
+    "path": [
+     [
+      "d",
+      "267366925"
+     ],
+     [
+      "d",
+      "166672369"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2846513369",
+  "lang": "mq",
+  "form": "hanako",
+  "gloss": "giant",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2846513369.html",
+  "outside": "rejected",
+  "under": "2275877897",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "norsa",
+     "id": "2275877897"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KHAN(AK)",
+    "id": "2167582061",
+    "path": [
+     [
+      "d",
+      "2167582061"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "421533353",
+  "lang": "mq",
+  "form": "handa²",
+  "gloss": "chair",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-421533353.html",
+  "outside": "rejected",
+  "under": "2024142599",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "hanwa",
+     "id": "1333065305"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KHAD",
+    "id": "2469577131",
+    "path": [
+     [
+      "d",
+      "2469577131"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2775585067",
+  "lang": "mq",
+  "form": "hando",
+  "gloss": "agent (male)",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2775585067.html",
+  "outside": "rejected",
+  "under": "4218357681",
+  "links": {
+   "see": [
+    {
+     "lang": "mq",
+     "form": "-ando",
+     "id": "4218357681"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ƷAN",
+    "id": "395974053",
+    "path": [
+     [
+      "s",
+      "4218357681"
+     ],
+     [
+      "d",
+      "395974053"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "2620793043",
+  "lang": "mq",
+  "form": "hapar(yas)",
+  "gloss": "at the same day",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2620793043.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "hap-",
+    "id": "2367662579"
+   },
+   {
+    "lang": "mq",
+    "form": "-ar(yas)",
+    "id": "3531638739"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "AR¹",
+    "id": "2012857119",
+    "path": [
+     [
+      "e",
+      "3531638739"
+     ],
+     [
+      "e",
+      "2012096039"
+     ],
+     [
+      "d",
+      "2012857119"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "mq",
+    "form": "hap-",
+    "id": "2367662579",
+    "path": [
+     [
+      "e",
+      "2367662579"
+     ]
+    ],
+    "part": 0
+   }
+  ]
+ },
+ {
+  "id": "172776209",
+  "lang": "mq",
+  "form": "harma²",
+  "gloss": "wolf, hound",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-172776209.html",
+  "outside": "rejected",
+  "under": "1528181925",
+  "links": {
+   "cognate": [
+    {
+     "lang": "ilk",
+     "form": "garm",
+     "id": "185583147"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑGARAM",
+    "id": "3060564055",
+    "path": [
+     [
+      "d",
+      "3060564055"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1564032689",
+  "lang": "mq",
+  "form": "helda²",
+  "gloss": "friendly, having love (for)",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1564032689.html",
+  "outside": "rejected",
+  "under": "1564402169",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "melda",
+     "id": "3417752301"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "d",
+      "522537585"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1702194047",
+  "lang": "mq",
+  "form": "helde",
+  "gloss": "friend",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1702194047.html",
+  "outside": "rejected",
+  "under": "3112865501",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "nilde",
+     "id": "1794011805"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "d",
+      "522537585"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4034917043",
+  "lang": "mq",
+  "form": "heldo",
+  "gloss": "friend",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4034917043.html",
+  "outside": "rejected",
+  "under": "1376823241",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "nildo",
+     "id": "4241162001"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "d",
+      "522537585"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3386498771",
+  "lang": "mq",
+  "form": "helle²",
+  "gloss": "frost",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3386498771.html",
+  "outside": "rejected",
+  "under": "1746877151",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nixë",
+     "id": "1746877151"
+    },
+    {
+     "lang": "mq",
+     "form": "helle¹",
+     "id": "1101878471"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KHEL",
+    "id": "227090317",
+    "path": [
+     [
+      "d",
+      "227090317"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3599895369",
+  "lang": "mq",
+  "form": "helme",
+  "gloss": "friendship",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3599895369.html",
+  "outside": "rejected",
+  "under": "3806139397",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "nilme",
+     "id": "3806139397"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "d",
+      "522537585"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1724371709",
+  "lang": "mq",
+  "form": "helmo",
+  "gloss": "friend",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1724371709.html",
+  "outside": "rejected",
+  "under": "2275324845",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "nilmo",
+     "id": "1182863741"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑEL",
+    "id": "522537585",
+    "path": [
+     [
+      "d",
+      "522537585"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "919190617",
+  "lang": "mq",
+  "form": "hu",
+  "gloss": "howl",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-919190617.html",
+  "outside": "rejected",
+  "under": "1152561717",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nwámë",
+     "id": "3921849269"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑO(N)",
+    "id": "3594095081",
+    "path": [
+     [
+      "d",
+      "3594095081"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3698753273",
+  "lang": "mq",
+  "form": "húna-",
+  "gloss": "to howl",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3698753273.html",
+  "outside": "rejected",
+  "under": "767093023",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "nauna-",
+     "id": "767093023"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑO(N)",
+    "id": "3594095081",
+    "path": [
+     [
+      "d",
+      "3594095081"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2091584007",
+  "lang": "mq",
+  "form": "ia",
+  "gloss": "ever",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2091584007.html",
+  "outside": "rejected",
+  "under": "2468848515",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "oi(o)",
+     "id": "888760543"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "path": [
+     [
+      "d",
+      "703850063"
+     ],
+     [
+      "d",
+      "3053127009"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3151554783",
+  "lang": "mq",
+  "form": "iale",
+  "gloss": "everlasting age",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3151554783.html",
+  "outside": "rejected",
+  "under": "10290571",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "ia",
+    "id": "2091584007",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "oire",
+     "id": "1374593943"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "path": [
+     [
+      "e",
+      "2091584007"
+     ],
+     [
+      "d",
+      "703850063"
+     ],
+     [
+      "d",
+      "3053127009"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2300096207",
+  "lang": "mq",
+  "form": "ilin",
+  "gloss": "pale blue",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2300096207.html",
+  "outside": "rejected",
+  "under": "2302706389",
+  "stems": [
+   "*ilind-"
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "helwa",
+     "id": "46290389"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GLINDI",
+    "id": "1873764217",
+    "path": [
+     [
+      "d",
+      "1873764217"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "947060499",
+  "lang": "mq",
+  "form": "kalumet",
+  "gloss": "lamp",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-947060499.html",
+  "outside": "rejected",
+  "under": "4063999805",
+  "stems": [
+   "kalumett-"
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "calma",
+     "id": "4063999805"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "ep",
+    "form": "KALA¹",
+    "id": "736884201",
+    "path": [
+     [
+      "c",
+      "3307001461"
+     ],
+     [
+      "e",
+      "4240468177"
+     ],
+     [
+      "e",
+      "3629101233"
+     ],
+     [
+      "d",
+      "736884201"
+     ]
+    ],
+    "part": 0,
+    "via": "combine"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "eq",
+    "form": "-me",
+    "id": "521895863",
+    "path": [
+     [
+      "c",
+      "3307001461"
+     ],
+     [
+      "e",
+      "4240468177"
+     ],
+     [
+      "e",
+      "521895863"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "501264327",
+  "lang": "mq",
+  "form": "kar²",
+  "gloss": "deed",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-501264327.html",
+  "outside": "rejected",
+  "under": "3640840225",
+  "stems": [
+   "kard-"
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "carda",
+     "id": "3640840225"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KAR",
+    "id": "1588604145",
+    "path": [
+     [
+      "d",
+      "1588604145"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "725406077",
+  "lang": "mq",
+  "form": "karino-",
+  "gloss": "to get finished/made",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-725406077.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "karina",
+    "id": "1043812199"
+   },
+   {
+    "lang": "mq",
+    "form": "-nta²",
+    "id": "1171929929"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KAR",
+    "id": "1588604145",
+    "path": [
+     [
+      "e",
+      "1043812199"
+     ],
+     [
+      "e",
+      "2361973131"
+     ],
+     [
+      "d",
+      "1588604145"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "mq",
+    "form": "-nta²",
+    "id": "1171929929",
+    "path": [
+     [
+      "e",
+      "1171929929"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "895646535",
+  "lang": "mq",
+  "form": "khus-",
+  "gloss": "to come up, emerge",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-895646535.html",
+  "outside": "rejected",
+  "under": "3606689129",
+  "verb_class": "basic-verb",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "ef-",
+     "id": "3101130535"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KHUS",
+    "id": "1699467173",
+    "path": [
+     [
+      "d",
+      "1699467173"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "855694859",
+  "lang": "mq",
+  "form": "kolma",
+  "gloss": "ring (?on finger)",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-855694859.html",
+  "outside": "rejected",
+  "under": "3681532269",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "corma",
+     "id": "3681532269"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KOL",
+    "id": "196380139",
+    "path": [
+     [
+      "d",
+      "196380139"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "753321491",
+  "lang": "mq",
+  "form": "Korolóra",
+  "gloss": "?Ilkorin",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-753321491.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "Kôr",
+    "id": "4124000811"
+   },
+   {
+    "lang": "mq",
+    "form": "-lóra",
+    "id": "55154845"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KOR",
+    "id": "2063399813",
+    "path": [
+     [
+      "e",
+      "4124000811"
+     ],
+     [
+      "d",
+      "2063399813"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "4124000811"
+      ],
+      [
+       "d",
+       "1494107711"
+      ],
+      [
+       "d",
+       "2063399813"
+      ]
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "LŌ",
+    "id": "2995989279",
+    "path": [
+     [
+      "e",
+      "55154845"
+     ],
+     [
+      "d",
+      "2995989279"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1228634295",
+  "lang": "mq",
+  "form": "kulo",
+  "gloss": "flame",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1228634295.html",
+  "outside": "rejected",
+  "under": "2749739759",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "runya",
+     "id": "599940467"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KUL",
+    "id": "2236561015",
+    "path": [
+     [
+      "d",
+      "2236561015"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3268811451",
+  "lang": "mq",
+  "form": "kulu",
+  "gloss": "gold (metal)",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3268811451.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "malta",
+     "id": "4049611703"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KUL",
+    "id": "2236561015",
+    "path": [
+     [
+      "d",
+      "2236561015"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39342253",
+  "lang": "mq",
+  "form": "káno",
+  "gloss": "chief",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-39342253.html",
+  "outside": "rejected",
+  "under": "1755704227",
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "cáno",
+     "id": "1755704227"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KAN",
+    "id": "3207293553",
+    "path": [
+     [
+      "d",
+      "3207293553"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3548287273",
+  "lang": "mq",
+  "form": "káro",
+  "gloss": "doer, actor, agent",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3548287273.html",
+  "outside": "rejected",
+  "under": "1750770867",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "tyaro",
+     "id": "1750770867"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KAR",
+    "id": "1588604145",
+    "path": [
+     [
+      "d",
+      "1588604145"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2856625527",
+  "lang": "mq",
+  "form": "lai",
+  "gloss": "very",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2856625527.html",
+  "outside": "rejected",
+  "under": "2351066933",
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "lai",
+     "id": "2351066933"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "DAƷ",
+    "id": "2377048185",
+    "path": [
+     [
+      "d",
+      "2377048185"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3497560297",
+  "lang": "mq",
+  "form": "laqalka",
+  "gloss": "*no quantity",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3497560297.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "alla²",
+    "id": "3561056767"
+   },
+   {
+    "lang": "mq",
+    "form": "-lka",
+    "id": "2239425265"
+   }
+  ]
+ },
+ {
+  "id": "2636887477",
+  "lang": "mq",
+  "form": "laqe[t]-",
+  "gloss": "[unglossed]",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2636887477.html",
+  "outside": "rejected",
+  "under": "2123110815",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "lá¹",
+    "id": "1131879447"
+   },
+   {
+    "lang": "mq",
+    "form": "qet-",
+    "id": "4149329103"
+   }
+  ],
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "láquet-",
+     "id": "2123110815"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LA",
+    "id": "2255348005",
+    "path": [
+     [
+      "e",
+      "1131879447"
+     ],
+     [
+      "d",
+      "2255348005"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "KWET",
+    "id": "1765906441",
+    "path": [
+     [
+      "e",
+      "4149329103"
+     ],
+     [
+      "d",
+      "1765906441"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3295567465",
+  "lang": "mq",
+  "form": "lesta-",
+  "gloss": "to leave",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3295567465.html",
+  "outside": "rejected",
+  "under": "3288808295",
+  "verb_class": "ta-formative",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "auta-¹",
+     "id": "3752445525"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LED",
+    "id": "4125252517",
+    "path": [
+     [
+      "d",
+      "4125252517"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3516381393",
+  "lang": "mq",
+  "form": "Lie-númen",
+  "gloss": "Númenoreans",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3516381393.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "lie",
+    "id": "2904279047"
+   },
+   {
+    "lang": "mq",
+    "form": "númen",
+    "id": "4179017607"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LI",
+    "id": "765681189",
+    "path": [
+     [
+      "e",
+      "2904279047"
+     ],
+     [
+      "d",
+      "765681189"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "NDŪ",
+    "id": "2530143115",
+    "path": [
+     [
+      "e",
+      "4179017607"
+     ],
+     [
+      "e",
+      "2530143115"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "MEN",
+    "id": "4178136949",
+    "path": [
+     [
+      "e",
+      "4179017607"
+     ],
+     [
+      "e",
+      "4178136949"
+     ]
+    ],
+    "part": 2,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1566140365",
+  "lang": "mq",
+  "form": "linímen",
+  "gloss": "*aiming at many things",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1566140365.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "li(n)-",
+    "id": "3008079583"
+   },
+   {
+    "lang": "mq",
+    "form": "men-",
+    "id": "517108021"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LI",
+    "id": "765681189",
+    "path": [
+     [
+      "e",
+      "3008079583"
+     ],
+     [
+      "d",
+      "765681189"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "MEN",
+    "id": "4178136949",
+    "path": [
+     [
+      "e",
+      "517108021"
+     ],
+     [
+      "d",
+      "4178136949"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "643228697",
+  "lang": "mq",
+  "form": "luina",
+  "gloss": "pale",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-643228697.html",
+  "outside": "rejected",
+  "links": {
+   "cognate": [
+    {
+     "lang": "ilk",
+     "form": "lûn",
+     "id": "1700597381"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LUG²",
+    "id": "2757102805",
+    "path": [
+     [
+      "d",
+      "2757102805"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3559919139",
+  "lang": "mq",
+  "form": "lá³",
+  "gloss": "(?please)",
+  "speech": "interj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3559919139.html",
+  "outside": "rejected",
+  "under": "441051823",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "mecin",
+     "id": "3759075559"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LAƷ",
+    "id": "805178473",
+    "path": [
+     [
+      "d",
+      "805178473"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "124770885",
+  "lang": "mq",
+  "form": "lár-",
+  "gloss": "to happen",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-124770885.html",
+  "outside": "rejected",
+  "verb_class": "basic-verb",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "LAR",
+    "id": "1392120431",
+    "path": [
+     [
+      "d",
+      "1392120431"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3416962055",
+  "lang": "mq",
+  "form": "lára²",
+  "gloss": "grave",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3416962055.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "sapta",
+     "id": "460017731"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "DAG",
+    "id": "972935071",
+    "path": [
+     [
+      "d",
+      "972935071"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4139628151",
+  "lang": "mq",
+  "form": "mandos",
+  "gloss": "doomsman, judge",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4139628151.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "(M)BAD",
+    "id": "1027069297",
+    "path": [
+     [
+      "d",
+      "1488934069"
+     ],
+     [
+      "d",
+      "1027069297"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1510847793",
+  "lang": "mq",
+  "form": "meldo",
+  "gloss": "(friend), lover",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1510847793.html",
+  "outside": "rejected",
+  "under": "3970214129",
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "meldo",
+     "id": "3970214129"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "meldis",
+     "id": "2741193957"
+    },
+    {
+     "lang": "n",
+     "form": "mellon",
+     "id": "3655358721"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MEL",
+    "id": "692485527",
+    "path": [
+     [
+      "d",
+      "692485527"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2679341051",
+  "lang": "mq",
+  "form": "merka",
+  "gloss": "wild, untamed",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2679341051.html",
+  "outside": "rejected",
+  "under": "2424284601",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "verka",
+     "id": "2424284601"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MEREK",
+    "id": "853360629",
+    "path": [
+     [
+      "d",
+      "853360629"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "389553031",
+  "lang": "mq",
+  "form": "mitsa",
+  "gloss": "small",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-389553031.html",
+  "outside": "rejected",
+  "under": "2323045631",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nitya",
+     "id": "2323045631"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "MIT",
+    "id": "3113913661",
+    "path": [
+     [
+      "d",
+      "3113913661"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "d",
+       "833193701"
+      ],
+      [
+       "d",
+       "3113913661"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2141682759",
+  "lang": "mq",
+  "form": "narwe",
+  "gloss": "sign, token",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2141682759.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "tanna¹",
+     "id": "2286479807"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "NDAR",
+    "id": "1920322899",
+    "path": [
+     [
+      "d",
+      "1920322899"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "595272665",
+  "lang": "mq",
+  "form": "nirwa²",
+  "gloss": "scarred",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-595272665.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "NID²",
+    "id": "3604522033",
+    "path": [
+     [
+      "d",
+      "3604522033"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3791948591",
+  "lang": "mq",
+  "form": "nirwe",
+  "gloss": "scar",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3791948591.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "NID²",
+    "id": "3604522033",
+    "path": [
+     [
+      "d",
+      "3604522033"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "548634403",
+  "lang": "mq",
+  "form": "noa²",
+  "gloss": "thigh",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-548634403.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "tiuko",
+     "id": "2876592653"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑGOW",
+    "id": "1833071519",
+    "path": [
+     [
+      "d",
+      "1833071519"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "224878729",
+  "lang": "mq",
+  "form": "numbe",
+  "gloss": "root, foundation",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-224878729.html",
+  "outside": "rejected",
+  "under": "2862091765",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "sundo",
+     "id": "689621907"
+    },
+    {
+     "lang": "q",
+     "form": "talma¹",
+     "id": "2742326269"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "(N)DUB",
+    "id": "3859186685",
+    "path": [
+     [
+      "d",
+      "3859186685"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3159521523",
+  "lang": "mq",
+  "form": "ohtakáro",
+  "gloss": "warrior",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3159521523.html",
+  "outside": "rejected",
+  "under": "1774309027",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "ohta",
+    "id": "1302961429"
+   },
+   {
+    "lang": "mq",
+    "form": "káro",
+    "id": "3548287273"
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "ohtar",
+     "id": "1659068133"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KOT(H)",
+    "id": "218413447",
+    "path": [
+     [
+      "e",
+      "1302961429"
+     ],
+     [
+      "d",
+      "1855554779"
+     ],
+     [
+      "d",
+      "218413447"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "1302961429"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "218413447"
+      ]
+     ],
+     [
+      [
+       "e",
+       "1302961429"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "218413447"
+      ]
+     ],
+     [
+      [
+       "e",
+       "1302961429"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "218413447"
+      ]
+     ],
+     [
+      [
+       "e",
+       "1302961429"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "1855554779"
+      ],
+      [
+       "d",
+       "218413447"
+      ]
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "KAR",
+    "id": "1588604145",
+    "path": [
+     [
+      "e",
+      "3548287273"
+     ],
+     [
+      "d",
+      "1588604145"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2882816973",
+  "lang": "mq",
+  "form": "ororia-",
+  "gloss": "to keep on rising (and falling)",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2882816973.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "orya-",
+    "id": "2832536067"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "RŌ/ORO",
+    "id": "124470579",
+    "path": [
+     [
+      "e",
+      "2832536067"
+     ],
+     [
+      "d",
+      "124470579"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "86635663",
+  "lang": "mq",
+  "form": "ovesta",
+  "gloss": "contract, compact, treaty",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-86635663.html",
+  "outside": "rejected",
+  "under": "4001407885",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "o-",
+    "id": "384656067"
+   },
+   {
+    "lang": "mq",
+    "form": "vesta²",
+    "id": "193161609"
+   }
+  ],
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "ovesta",
+     "id": "4001407885"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "gowest",
+     "id": "2685132685"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WO",
+    "id": "3786969797",
+    "path": [
+     [
+      "e",
+      "384656067"
+     ],
+     [
+      "d",
+      "2686009407"
+     ],
+     [
+      "d",
+      "3786969797"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "WED",
+    "id": "1963614533",
+    "path": [
+     [
+      "e",
+      "193161609"
+     ],
+     [
+      "d",
+      "1052626073"
+     ],
+     [
+      "d",
+      "1963614533"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "965755677",
+  "lang": "mq",
+  "form": "Sirvinya",
+  "gloss": "New Sirion",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-965755677.html",
+  "outside": "rejected",
+  "under": "781167611",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "síre",
+    "id": "920363027"
+   },
+   {
+    "lang": "mq",
+    "form": "vinya¹",
+    "id": "2547641319"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SIR",
+    "id": "2744327251",
+    "path": [
+     [
+      "e",
+      "920363027"
+     ],
+     [
+      "d",
+      "2744327251"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "WIN",
+    "id": "3576851163",
+    "path": [
+     [
+      "e",
+      "2547641319"
+     ],
+     [
+      "d",
+      "3576851163"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3216765161",
+  "lang": "mq",
+  "form": "sisíria-",
+  "gloss": "[unglossed]",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3216765161.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "sirya-",
+    "id": "611172011"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SIR",
+    "id": "2744327251",
+    "path": [
+     [
+      "e",
+      "611172011"
+     ],
+     [
+      "d",
+      "1455614091"
+     ],
+     [
+      "d",
+      "2744327251"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "157602881",
+  "lang": "mq",
+  "form": "sonda",
+  "gloss": "dear, fond",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-157602881.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "melda",
+     "id": "3417752301"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SON",
+    "id": "2112756549",
+    "path": [
+     [
+      "d",
+      "2112756549"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "327540525",
+  "lang": "mq",
+  "form": "sondo",
+  "gloss": "friend",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-327540525.html",
+  "outside": "rejected",
+  "under": "2275324845",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "nilmo",
+     "id": "1182863741"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "SON",
+    "id": "2112756549",
+    "path": [
+     [
+      "d",
+      "2112756549"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3955744609",
+  "lang": "mq",
+  "form": "ta²",
+  "gloss": "it (3rd sg. inanimate)",
+  "speech": "pron",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3955744609.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2540656595",
+  "lang": "mq",
+  "form": "Taltelepsa",
+  "gloss": "*Silverfoot",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2540656595.html",
+  "outside": "rejected",
+  "under": "1407580121",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "telepsa",
+    "id": "2813669747",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "Celebrindal",
+     "id": "447305977"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KYELEP",
+    "id": "1027291727",
+    "path": [
+     [
+      "e",
+      "2813669747"
+     ],
+     [
+      "d",
+      "1027291727"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3011260615",
+  "lang": "mq",
+  "form": "tama",
+  "gloss": "thing",
+  "speech": "pron",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3011260615.html",
+  "outside": "rejected",
+  "under": "3831904253",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "ta¹",
+    "id": "4082632479"
+   }
+  ],
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "tama",
+     "id": "3831904253"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "TA",
+    "id": "3312936485",
+    "path": [
+     [
+      "e",
+      "4082632479"
+     ],
+     [
+      "d",
+      "3312936485"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "960980357",
+  "lang": "mq",
+  "form": "Tarkilion",
+  "gloss": "",
+  "speech": "place-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-960980357.html",
+  "outside": "rejected",
+  "links": {
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "Dunhirion",
+     "id": "4202481677"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2358290377",
+  "lang": "mq",
+  "form": "tatalta-",
+  "gloss": "[unglossed]",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2358290377.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "talta-",
+    "candidates": [
+     "900447911",
+     "186945857"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "TALAT",
+    "id": "3764319807",
+    "path": [
+     [
+      "e",
+      "900447911"
+     ],
+     [
+      "d",
+      "3764319807"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "900447911"
+      ],
+      [
+       "d",
+       "1182213023"
+      ],
+      [
+       "d",
+       "3764319807"
+      ]
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2813669747",
+  "lang": "mq",
+  "form": "telepsa",
+  "gloss": "of silver",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2813669747.html",
+  "outside": "rejected",
+  "under": "2398301613",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "telepta",
+     "id": "2398301613"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KYELEP",
+    "id": "1027291727",
+    "path": [
+     [
+      "d",
+      "1027291727"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "973266189",
+  "lang": "mq",
+  "form": "túlima",
+  "gloss": "*able to come",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-973266189.html",
+  "outside": "rejected",
+  "under": "564471755",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "tul-",
+    "id": "3133732073"
+   },
+   {
+    "lang": "mq",
+    "form": "-ima",
+    "id": "2942226415"
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "tuluitë",
+     "id": "564471755"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "TUL",
+    "id": "469101319",
+    "path": [
+     [
+      "e",
+      "3133732073"
+     ],
+     [
+      "d",
+      "469101319"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "mq",
+    "form": "-ima",
+    "id": "2942226415",
+    "path": [
+     [
+      "e",
+      "2942226415"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "2548652353",
+  "lang": "mq",
+  "form": "unda-",
+  "gloss": "to sink",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2548652353.html",
+  "outside": "rejected",
+  "under": "327353017",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "unda-",
+     "id": "2548652353"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3113043335",
+  "lang": "mq",
+  "form": "uphto",
+  "gloss": "pit",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3113043335.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2058545775",
+  "lang": "mq",
+  "form": "uruite",
+  "gloss": "fiery",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2058545775.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "úruva",
+     "id": "1957687621"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "UR¹",
+    "id": "2393343545",
+    "path": [
+     [
+      "d",
+      "2393343545"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4094212249",
+  "lang": "mq",
+  "form": "urya-",
+  "gloss": "to blaze",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4094212249.html",
+  "outside": "rejected",
+  "under": "2945289967",
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "urya-",
+     "id": "2945289967"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "UR¹",
+    "id": "2393343545",
+    "path": [
+     [
+      "d",
+      "2393343545"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3128994017",
+  "lang": "mq",
+  "form": "uvana",
+  "gloss": "wicked",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3128994017.html",
+  "outside": "rejected",
+  "under": "3516003693",
+  "parents": [
+   {
+    "lang": "mp",
+    "form": "BAN",
+    "id": "680679683"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "BAN",
+    "id": "680679683",
+    "path": [
+     [
+      "d",
+      "680679683"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "122841133",
+  "lang": "mq",
+  "form": "varile",
+  "gloss": "protection",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-122841133.html",
+  "outside": "rejected",
+  "under": "2811893949",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "varnasse",
+     "id": "2811893949"
+    },
+    {
+     "lang": "q",
+     "form": "cauma",
+     "id": "776340551"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "BAR",
+    "id": "3356957571",
+    "path": [
+     [
+      "d",
+      "3356957571"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "193161609",
+  "lang": "mq",
+  "form": "vesta²",
+  "gloss": "contract",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-193161609.html",
+  "outside": "rejected",
+  "under": "4001407885",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "ovesta",
+     "id": "4001407885"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "gwest",
+     "id": "1620015377"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WED",
+    "id": "1963614533",
+    "path": [
+     [
+      "d",
+      "1052626073"
+     ],
+     [
+      "d",
+      "1963614533"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3614698303",
+  "lang": "mq",
+  "form": "vesta-²",
+  "gloss": "to swear (to do something), contract, make a compact",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3614698303.html",
+  "outside": "rejected",
+  "under": "1567802751",
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "vesta-",
+     "id": "1567802751"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "gwesta-",
+     "id": "1531955601"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WED",
+    "id": "1963614533",
+    "path": [
+     [
+      "d",
+      "1052626073"
+     ],
+     [
+      "d",
+      "1963614533"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2408570135",
+  "lang": "mq",
+  "form": "vestale²",
+  "gloss": "oath",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2408570135.html",
+  "outside": "rejected",
+  "under": "959060637",
+  "elements": [
+   {
+    "lang": "mq",
+    "form": "vesta-²",
+    "id": "3614698303",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "vanda",
+     "id": "959060637"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WED",
+    "id": "1963614533",
+    "path": [
+     [
+      "e",
+      "3614698303"
+     ],
+     [
+      "d",
+      "1052626073"
+     ],
+     [
+      "d",
+      "1963614533"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2821336919",
+  "lang": "mq",
+  "form": "vinda-",
+  "gloss": "to fade",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2821336919.html",
+  "outside": "rejected",
+  "under": "4100331207",
+  "verb_class": "ta-formative",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "sinta-",
+     "id": "4100331207"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WIN(I)D",
+    "id": "2821767929",
+    "path": [
+     [
+      "d",
+      "292376591"
+     ],
+     [
+      "d",
+      "2821767929"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2302706389",
+  "lang": "mq",
+  "form": "vinde",
+  "gloss": "pale blue",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2302706389.html",
+  "outside": "rejected",
+  "under": "2241398937",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "helwa",
+     "id": "46290389"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WIN(I)D",
+    "id": "2821767929",
+    "path": [
+     [
+      "d",
+      "2821767929"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "d",
+       "3781232633"
+      ],
+      [
+       "d",
+       "2821767929"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4227180715",
+  "lang": "mq",
+  "form": "vinye",
+  "gloss": "evening",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4227180715.html",
+  "outside": "rejected",
+  "under": "1448889201",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "sinye",
+     "id": "1448889201"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WIN(I)D",
+    "id": "2821767929",
+    "path": [
+     [
+      "d",
+      "1905254039"
+     ],
+     [
+      "d",
+      "2821767929"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1061979535",
+  "lang": "mq",
+  "form": "wenda",
+  "gloss": "female",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1061979535.html",
+  "outside": "rejected",
+  "under": "2093635753",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "eq",
+     "form": "nisíte",
+     "id": "1901571499"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "WEN(ED)",
+    "id": "790340239",
+    "path": [
+     [
+      "d",
+      "790340239"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4087633393",
+  "lang": "mq",
+  "form": "yelda",
+  "gloss": "friendly, dear as friend",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4087633393.html",
+  "outside": "rejected",
+  "under": "1564402169",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "melda",
+     "id": "3417752301"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YEL²",
+    "id": "2081922161",
+    "path": [
+     [
+      "d",
+      "2081922161"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1697752271",
+  "lang": "mq",
+  "form": "yelde",
+  "gloss": "daughter",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1697752271.html",
+  "outside": "rejected",
+  "under": "3958295597",
+  "links": {
+   "combine": [
+    {
+     "lang": "q",
+     "form": "yeldë",
+     "id": "3958295597"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "iell",
+     "id": "2361617535"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YEL¹",
+    "id": "2314642815",
+    "path": [
+     [
+      "d",
+      "2314642815"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "133078749",
+  "lang": "mq",
+  "form": "yelka",
+  "gloss": "sword?",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-133078749.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "macil",
+     "id": "2503579977"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "DYELEK",
+    "id": "3080225243",
+    "path": [
+     [
+      "d",
+      "3080225243"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3119423355",
+  "lang": "mq",
+  "form": "yelme²",
+  "gloss": "[unglossed]",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3119423355.html",
+  "outside": "rejected",
+  "under": "1075826119",
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YEL²",
+    "id": "2081922161",
+    "path": [
+     [
+      "d",
+      "2081922161"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1419218433",
+  "lang": "mq",
+  "form": "yonda",
+  "gloss": "manly, masculine",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1419218433.html",
+  "outside": "rejected",
+  "under": "1103348385",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "neríte",
+     "id": "1103348385"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YO(N)",
+    "id": "4131568527",
+    "path": [
+     [
+      "d",
+      "4131568527"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3779145703",
+  "lang": "mq",
+  "form": "yul-",
+  "gloss": "to smoulder",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3779145703.html",
+  "outside": "rejected",
+  "under": "2810574469",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "yol-",
+     "id": "2810574469"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "YUL",
+    "id": "3781534725",
+    "path": [
+     [
+      "d",
+      "3781534725"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "881685147",
+  "lang": "mq",
+  "form": "Árundil",
+  "gloss": "",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-881685147.html",
+  "outside": "rejected",
+  "under": "730008961"
+ },
+ {
+  "id": "1556775815",
+  "lang": "mq",
+  "form": "íra",
+  "gloss": "eternal",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1556775815.html",
+  "outside": "rejected",
+  "under": "4194927895",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "oira",
+     "id": "4194927895"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "uireb",
+     "id": "3247361335"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "path": [
+     [
+      "d",
+      "3053127009"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "482453529",
+  "lang": "mq",
+  "form": "íre³",
+  "gloss": "eternal, eternity?",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-482453529.html",
+  "outside": "rejected",
+  "under": "1374593943",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "oire",
+     "id": "1374593943"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "n",
+     "form": "uir",
+     "id": "911049431"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "GEY",
+    "id": "3053127009",
+    "path": [
+     [
+      "d",
+      "3053127009"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "730143913",
+  "lang": "mq",
+  "form": "ñón",
+  "gloss": "growl, groan",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-730143913.html",
+  "outside": "rejected",
+  "under": "919190617",
+  "links": {
+   "see": [
+    {
+     "lang": "mq",
+     "form": "hu",
+     "id": "919190617"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑO(N)",
+    "id": "3594095081",
+    "path": [
+     [
+      "s",
+      "919190617"
+     ],
+     [
+      "d",
+      "3594095081"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "920206377",
+  "lang": "mq",
+  "form": "ñóna-",
+  "gloss": "to groan",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-920206377.html",
+  "outside": "rejected",
+  "under": "3698753273",
+  "links": {
+   "see": [
+    {
+     "lang": "mq",
+     "form": "húna-",
+     "id": "3698753273"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "ÑO(N)",
+    "id": "3594095081",
+    "path": [
+     [
+      "s",
+      "3698753273"
+     ],
+     [
+      "d",
+      "3594095081"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "2926130823",
+  "lang": "mq",
+  "form": "úruva",
+  "gloss": "fiery",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2926130823.html",
+  "outside": "rejected",
+  "under": "1957687621",
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "úruva",
+     "id": "1957687621"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "UR¹",
+    "id": "2393343545",
+    "path": [
+     [
+      "d",
+      "2393343545"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1671498887",
+  "lang": "p",
+  "form": "amtā",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1671498887.html",
+  "outside": "rejected",
+  "under": "562144737",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "ankā",
+     "id": "562144737"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MAT",
+    "id": "2898449047",
+    "path": [
+     [
+      "d",
+      "2898449047"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "amtā"
+  ]
+ },
+ {
+  "id": "1428329697",
+  "lang": "p",
+  "form": "at",
+  "gloss": "once again",
+  "speech": "pref",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1428329697.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "p",
+    "form": "AT",
+    "id": "2176818521"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "AT",
+    "id": "2176818521",
+    "path": [
+     [
+      "d",
+      "2176818521"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "at"
+  ]
+ },
+ {
+  "id": "2269559637",
+  "lang": "p",
+  "form": "DEL³",
+  "gloss": "thick, dense",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2269559637.html",
+  "outside": "rejected",
+  "under": "2965274467",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "np",
+     "form": "NDEL",
+     "id": "2965274467"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3850403715",
+  "lang": "p",
+  "form": "delkā",
+  "gloss": "dense",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3850403715.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "DEL³",
+    "id": "2269559637",
+    "path": [
+     [
+      "d",
+      "2269559637"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "delkā"
+  ]
+ },
+ {
+  "id": "2835157045",
+  "lang": "p",
+  "form": "delwa",
+  "gloss": "thick (of a single thing)",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2835157045.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "DEL³",
+    "id": "2269559637",
+    "path": [
+     [
+      "d",
+      "2269559637"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "delwa"
+  ]
+ },
+ {
+  "id": "834057401",
+  "lang": "p",
+  "form": "delya-²",
+  "gloss": "?thick, thicken & congeal",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-834057401.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "DEL³",
+    "id": "2269559637",
+    "path": [
+     [
+      "d",
+      "2269559637"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "delja-²"
+  ]
+ },
+ {
+  "id": "1043573163",
+  "lang": "p",
+  "form": "GALAB",
+  "gloss": "flower",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1043573163.html",
+  "outside": "rejected",
+  "under": "2636564341",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "galmā",
+     "id": "1976827149"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "GAL²",
+    "id": "214205559",
+    "path": [
+     [
+      "d",
+      "214205559"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2636564341",
+  "lang": "p",
+  "form": "GALAM",
+  "gloss": "elm",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2636564341.html",
+  "outside": "rejected",
+  "under": "1025041737",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "ALAB",
+     "id": "1025041737"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1769475899",
+  "lang": "p",
+  "form": "GWEN",
+  "gloss": "fair, beautiful; (probably originally) fresh, fair, unblemished (especially of beauty of youth)",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1769475899.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "3254144809",
+  "lang": "p",
+  "form": "gwenyā",
+  "gloss": "fair, beautiful",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3254144809.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "GWEN",
+    "id": "1769475899",
+    "path": [
+     [
+      "d",
+      "1769475899"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "gwenjā"
+  ]
+ },
+ {
+  "id": "929219851",
+  "lang": "p",
+  "form": "keme",
+  "gloss": "earth",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-929219851.html",
+  "outside": "rejected",
+  "parents": [
+   {
+    "lang": "mp",
+    "form": "KEM",
+    "id": "2828293081"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "KEM",
+    "id": "2828293081",
+    "path": [
+     [
+      "d",
+      "2828293081"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "keme"
+  ]
+ },
+ {
+  "id": "63991651",
+  "lang": "p",
+  "form": "miru̯(a)-wōrĭ",
+  "gloss": "precious juice",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-63991651.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "p",
+    "form": "MIR",
+    "id": "2181260743",
+    "from_ref": true
+   },
+   {
+    "lang": "p",
+    "form": "wōri",
+    "id": "432145187",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MIR",
+    "id": "2181260743",
+    "path": [
+     [
+      "e",
+      "2181260743"
+     ]
+    ],
+    "part": 0
+   },
+   {
+    "lang": "p",
+    "form": "WOR",
+    "id": "3153696421",
+    "path": [
+     [
+      "e",
+      "432145187"
+     ],
+     [
+      "d",
+      "3153696421"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ],
+  "proto_forms": [
+   "mirw(a)-wōrĭ"
+  ]
+ },
+ {
+  "id": "707653993",
+  "lang": "p",
+  "form": "nesī/nese",
+  "gloss": "a person of female nature",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-707653993.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "NETH",
+    "id": "2404050475",
+    "path": [
+     [
+      "d",
+      "2404050475"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "nesī/nese"
+  ]
+ },
+ {
+  "id": "2190033301",
+  "lang": "p",
+  "form": "OTO",
+  "gloss": "",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2190033301.html",
+  "outside": "rejected",
+  "under": "4187892583",
+  "links": {
+   "see": [
+    {
+     "lang": "p",
+     "form": "TŌ/OTO",
+     "id": "4187892583"
+    }
+   ]
+  }
+ },
+ {
+  "id": "482398999",
+  "lang": "p",
+  "form": "Phiniñgornā",
+  "gloss": "Fingon",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-482398999.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "p",
+    "form": "ñgornā",
+    "id": "2487130781",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "ÑGOR",
+    "id": "3531228993",
+    "path": [
+     [
+      "e",
+      "2487130781"
+     ],
+     [
+      "d",
+      "3531228993"
+     ]
+    ],
+    "via": "element"
+   }
+  ],
+  "proto_forms": [
+   "Phiniŋgornā"
+  ]
+ },
+ {
+  "id": "3622696555",
+  "lang": "p",
+  "form": "SRITH",
+  "gloss": "snow",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3622696555.html",
+  "outside": "rejected",
+  "under": "4151723885",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "SRIS",
+     "id": "4151723885"
+    }
+   ]
+  }
+ },
+ {
+  "id": "629566207",
+  "lang": "p",
+  "form": "tandā",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-629566207.html",
+  "outside": "rejected",
+  "under": "3512563265",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "TAN¹",
+    "id": "2618686727",
+    "path": [
+     [
+      "d",
+      "2618686727"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "tandā"
+  ]
+ },
+ {
+  "id": "1761134409",
+  "lang": "p",
+  "form": "TOT",
+  "gloss": "non-resonant sounds",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1761134409.html",
+  "outside": "rejected",
+  "under": "2144612277",
+  "links": {
+   "see": [
+    {
+     "lang": "p",
+     "form": "TOK",
+     "id": "2144612277"
+    }
+   ]
+  }
+ },
+ {
+  "id": "4187892583",
+  "lang": "p",
+  "form": "TŌ/OTO",
+  "gloss": "back",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4187892583.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "p",
+     "form": "KHAN²",
+     "id": "240764099"
+    }
+   ]
+  }
+ },
+ {
+  "id": "533645631",
+  "lang": "p",
+  "form": "wanasō",
+  "gloss": "",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-533645631.html",
+  "outside": "rejected",
+  "proto_forms": [
+   "wanasō"
+  ]
+ },
+ {
+  "id": "3153696421",
+  "lang": "p",
+  "form": "WOR",
+  "gloss": "express, cause to exude (by pressure)",
+  "speech": "root",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3153696421.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "val",
+     "form": "mirub",
+     "id": "1738614955"
+    }
+   ]
+  }
+ },
+ {
+  "id": "4215850641",
+  "lang": "p",
+  "form": "wā(w)",
+  "gloss": "dog",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4215850641.html",
+  "outside": "rejected",
+  "under": "1568114685",
+  "proto_forms": [
+   "wā(w)"
+  ]
+ },
+ {
+  "id": "432145187",
+  "lang": "p",
+  "form": "wōri",
+  "gloss": "juice (esp. of fruit)",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-432145187.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "WOR",
+    "id": "3153696421",
+    "path": [
+     [
+      "d",
+      "3153696421"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "wōri"
+  ]
+ },
+ {
+  "id": "3109845713",
+  "lang": "p",
+  "form": "ṇ̃kwalē",
+  "gloss": "torment",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3109845713.html",
+  "outside": "rejected",
+  "proto_forms": [
+   "ṇ̃kwalē"
+  ]
+ },
+ {
+  "id": "3516091267",
+  "lang": "q",
+  "form": "-lda³",
+  "gloss": "a comparative suffix",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3516091267.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "1186444265",
+  "lang": "q",
+  "form": "-ndon",
+  "gloss": "-like, -ily",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1186444265.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2245648137",
+  "lang": "q",
+  "form": "-ntyë",
+  "gloss": "you (plural familiar)",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2245648137.html",
+  "outside": "rejected",
+  "under": "4210222447"
+ },
+ {
+  "id": "3068762577",
+  "lang": "q",
+  "form": "-tië",
+  "gloss": "verbal suffix",
+  "speech": "suf",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3068762577.html",
+  "outside": "rejected",
+  "under": "948396235"
+ },
+ {
+  "id": "3006823647",
+  "lang": "q",
+  "form": "a²",
+  "gloss": "accusative definite article",
+  "speech": "article",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3006823647.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "2505300943",
+  "lang": "q",
+  "form": "aimenal",
+  "gloss": "lark",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2505300943.html",
+  "outside": "rejected",
+  "under": "1752105637",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "lirulin",
+     "id": "1752105637"
+    }
+   ]
+  }
+ },
+ {
+  "id": "319331855",
+  "lang": "q",
+  "form": "aista",
+  "gloss": "*holy",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-319331855.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "aira",
+     "id": "1594792097"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "p",
+    "form": "AYA(N)",
+    "id": "2839240697"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "AYA(N)",
+    "id": "2839240697",
+    "path": [
+     [
+      "d",
+      "2839240697"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2953823883",
+  "lang": "q",
+  "form": "alalbë",
+  "gloss": "inflorescence",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2953823883.html",
+  "outside": "rejected",
+  "under": "376464289",
+  "links": {
+   "see": [
+    {
+     "lang": "q",
+     "form": "alalmë",
+     "id": "376464289"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "GAL²",
+    "id": "214205559",
+    "path": [
+     [
+      "s",
+      "376464289"
+     ],
+     [
+      "d",
+      "214205559"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "4154712331",
+  "lang": "q",
+  "form": "alba",
+  "gloss": "flower",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4154712331.html",
+  "outside": "rejected",
+  "under": "1452592063",
+  "links": {
+   "see": [
+    {
+     "lang": "q",
+     "form": "alma",
+     "id": "1452592063"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "GALAM",
+    "id": "2636564341",
+    "path": [
+     [
+      "s",
+      "1452592063"
+     ],
+     [
+      "d",
+      "1976827149"
+     ],
+     [
+      "d",
+      "2636564341"
+     ]
+    ],
+    "via": "see"
+   },
+   {
+    "lang": "p",
+    "form": "GAL²",
+    "id": "214205559",
+    "path": [
+     [
+      "s",
+      "1452592063"
+     ],
+     [
+      "d",
+      "1976827149"
+     ],
+     [
+      "d",
+      "214205559"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "2293400207",
+  "lang": "q",
+  "form": "aleldarinwa",
+  "gloss": "unElvish",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2293400207.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "al(a)-¹",
+    "id": "4051074567",
+    "from_ref": true
+   },
+   {
+    "lang": "q",
+    "form": "Eldarin",
+    "id": "2052339749",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "LA",
+    "id": "2805470303",
+    "path": [
+     [
+      "e",
+      "4051074567"
+     ],
+     [
+      "d",
+      "2805470303"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "EL",
+    "id": "1202836337",
+    "path": [
+     [
+      "e",
+      "2052339749"
+     ],
+     [
+      "e",
+      "3583944535"
+     ],
+     [
+      "d",
+      "3593457715"
+     ],
+     [
+      "e",
+      "1825557517"
+     ],
+     [
+      "d",
+      "1202836337"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "2052339749"
+      ],
+      [
+       "e",
+       "3583944535"
+      ],
+      [
+       "d",
+       "1234785859"
+      ],
+      [
+       "d",
+       "1202836337"
+      ]
+     ],
+     [
+      [
+       "e",
+       "2052339749"
+      ],
+      [
+       "e",
+       "3583944535"
+      ],
+      [
+       "d",
+       "661114605"
+      ],
+      [
+       "d",
+       "1234785859"
+      ],
+      [
+       "d",
+       "1202836337"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "DEL²",
+    "id": "526749301",
+    "path": [
+     [
+      "e",
+      "2052339749"
+     ],
+     [
+      "e",
+      "3583944535"
+     ],
+     [
+      "d",
+      "2924983363"
+     ],
+     [
+      "d",
+      "526749301"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "DEL¹",
+    "id": "4136487061",
+    "path": [
+     [
+      "e",
+      "2052339749"
+     ],
+     [
+      "e",
+      "3583944535"
+     ],
+     [
+      "d",
+      "2997397723"
+     ],
+     [
+      "d",
+      "4136487061"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "p",
+    "form": "-ā",
+    "id": "2252478425",
+    "path": [
+     [
+      "e",
+      "2052339749"
+     ],
+     [
+      "e",
+      "3583944535"
+     ],
+     [
+      "d",
+      "3593457715"
+     ],
+     [
+      "e",
+      "2252478425"
+     ]
+    ],
+    "part": 2
+   },
+   {
+    "lang": "q",
+    "form": "-rin",
+    "id": "358859415",
+    "path": [
+     [
+      "e",
+      "2052339749"
+     ],
+     [
+      "e",
+      "358859415"
+     ]
+    ],
+    "part": 3
+   }
+  ]
+ },
+ {
+  "id": "2350197575",
+  "lang": "q",
+  "form": "ama-",
+  "gloss": "*well, happily",
+  "speech": "pref",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2350197575.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MAN",
+    "id": "1868394071",
+    "path": [
+     [
+      "d",
+      "1868394071"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "811461593",
+  "lang": "q",
+  "form": "amatulya",
+  "gloss": "welcome (of something blessed)",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-811461593.html",
+  "outside": "rejected",
+  "under": "1219362297",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "ama-",
+    "id": "2350197575",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MAN",
+    "id": "1868394071",
+    "path": [
+     [
+      "e",
+      "2350197575"
+     ],
+     [
+      "d",
+      "1868394071"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2579883895",
+  "lang": "q",
+  "form": "amatúlië",
+  "gloss": "blessed arrival",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2579883895.html",
+  "outside": "rejected",
+  "under": "3576032727",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "ama-",
+    "id": "2350197575",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MAN",
+    "id": "1868394071",
+    "path": [
+     [
+      "e",
+      "2350197575"
+     ],
+     [
+      "d",
+      "1868394071"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "3410404799",
+  "lang": "q",
+  "form": "amya-²",
+  "gloss": "[unglossed]",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3410404799.html",
+  "outside": "rejected",
+  "verb_class": "ya-formative",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "-ya⁴",
+    "id": "3055671527"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "AM²",
+    "id": "77954691",
+    "path": [
+     [
+      "d",
+      "77954691"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3460259519",
+  "lang": "q",
+  "form": "Aran Endór",
+  "gloss": "King of Middle-earth",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3460259519.html",
+  "outside": "rejected",
+  "under": "2261984571",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "aran",
+    "id": "1669828031",
+    "from_ref": true
+   },
+   {
+    "lang": "q",
+    "form": "Endórë",
+    "id": "82428757",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "RĀ/ARA",
+    "id": "769706239",
+    "path": [
+     [
+      "e",
+      "1669828031"
+     ],
+     [
+      "d",
+      "769706239"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "ARAN",
+    "id": "3579827261",
+    "path": [
+     [
+      "e",
+      "1669828031"
+     ],
+     [
+      "d",
+      "3579827261"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "ENED",
+    "id": "2587806669",
+    "path": [
+     [
+      "e",
+      "82428757"
+     ],
+     [
+      "e",
+      "1541464741"
+     ],
+     [
+      "d",
+      "2587806669"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "NDOR",
+    "id": "3295391993",
+    "path": [
+     [
+      "e",
+      "82428757"
+     ],
+     [
+      "e",
+      "2657320935"
+     ],
+     [
+      "d",
+      "3295391993"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "82428757"
+      ],
+      [
+       "e",
+       "2657320935"
+      ],
+      [
+       "d",
+       "149802421"
+      ],
+      [
+       "d",
+       "3295391993"
+      ]
+     ]
+    ],
+    "part": 2,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "NŌ/ONO",
+    "id": "1599616155",
+    "path": [
+     [
+      "e",
+      "82428757"
+     ],
+     [
+      "e",
+      "2657320935"
+     ],
+     [
+      "d",
+      "3649441497"
+     ],
+     [
+      "d",
+      "1599616155"
+     ]
+    ],
+    "part": 2,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "DOR",
+    "id": "3135262111",
+    "path": [
+     [
+      "e",
+      "82428757"
+     ],
+     [
+      "e",
+      "2657320935"
+     ],
+     [
+      "d",
+      "149802421"
+     ],
+     [
+      "d",
+      "3135262111"
+     ]
+    ],
+    "part": 2,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1252672555",
+  "lang": "q",
+  "form": "ataquetië",
+  "gloss": "saying again, repetition",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1252672555.html",
+  "outside": "rejected",
+  "under": "3913555393",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "at(a)-",
+    "id": "2205424493"
+   },
+   {
+    "lang": "q",
+    "form": "quet-",
+    "id": "2355375457"
+   },
+   {
+    "lang": "q",
+    "form": "-ië²",
+    "id": "1633625561"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "AT",
+    "id": "2176818521",
+    "path": [
+     [
+      "e",
+      "2205424493"
+     ],
+     [
+      "d",
+      "2176818521"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "KWET",
+    "id": "743690107",
+    "path": [
+     [
+      "e",
+      "2355375457"
+     ],
+     [
+      "d",
+      "743690107"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "p",
+    "form": "-iyē²",
+    "id": "1458686321",
+    "path": [
+     [
+      "e",
+      "1633625561"
+     ],
+     [
+      "d",
+      "1458686321"
+     ]
+    ],
+    "part": 2
+   }
+  ]
+ },
+ {
+  "id": "3749975063",
+  "lang": "q",
+  "form": "Caltáriel",
+  "gloss": "woman crowned with glory, radiance",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3749975063.html",
+  "outside": "rejected",
+  "under": "1362129291",
+  "elements": [
+   {
+    "lang": "p",
+    "form": "KAL",
+    "id": "3708293651",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "Galadriel",
+     "id": "757674465"
+    }
+   ]
+  },
+  "written": {
+   "1674687663": [
+    [
+     "PE17/050.1504",
+     "Kalatā-rigelle",
+     []
+    ]
+   ]
+  },
+  "written_origins": [
+   "Kalatā-rigelle"
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KAL",
+    "id": "3708293651",
+    "path": [
+     [
+      "d",
+      "3708293651"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2294100523",
+  "lang": "q",
+  "form": "carma³",
+  "gloss": "deed",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2294100523.html",
+  "outside": "rejected",
+  "under": "3640840225",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "carda",
+     "id": "3640840225"
+    }
+   ],
+   "see": [
+    {
+     "lang": "q",
+     "form": "carda",
+     "id": "3640840225"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KAR",
+    "id": "443381331",
+    "path": [
+     [
+      "s",
+      "3640840225"
+     ],
+     [
+      "e",
+      "452504165"
+     ],
+     [
+      "d",
+      "3762328759"
+     ],
+     [
+      "d",
+      "443381331"
+     ]
+    ],
+    "part": 0,
+    "via": "see"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "p",
+    "form": "-dā",
+    "id": "23219073",
+    "path": [
+     [
+      "s",
+      "3640840225"
+     ],
+     [
+      "e",
+      "4180597497"
+     ],
+     [
+      "d",
+      "23219073"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "3920638147",
+  "lang": "q",
+  "form": "conta-",
+  "gloss": "[unglossed]",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3920638147.html",
+  "outside": "rejected",
+  "under": "564457667",
+  "verb_class": "weak-verb",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "-ta",
+    "id": "2000792191"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KOM",
+    "id": "52539965",
+    "path": [
+     [
+      "d",
+      "52539965"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1679982971",
+  "lang": "q",
+  "form": "cuiva",
+  "gloss": "animal",
+  "speech": "n",
+  "mark": "-#",
+  "url": "https://eldamo.org/content/words/word-1679982971.html",
+  "outside": "rejected",
+  "under": "3448600547",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "celva",
+     "id": "2813615889"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KUY",
+    "id": "2857715871",
+    "path": [
+     [
+      "d",
+      "2857715871"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3982349867",
+  "lang": "q",
+  "form": "Elerondorel",
+  "gloss": "*Daughter of Elrond",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3982349867.html",
+  "outside": "rejected",
+  "under": "3829806555",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "Elerondo",
+    "id": "2578332185"
+   },
+   {
+    "lang": "q",
+    "form": "seldë",
+    "id": "1423746157"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "EL",
+    "id": "1202836337",
+    "path": [
+     [
+      "e",
+      "2578332185"
+     ],
+     [
+      "e",
+      "1319998893"
+     ],
+     [
+      "d",
+      "1202836337"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "2578332185"
+      ],
+      [
+       "e",
+       "1319998893"
+      ],
+      [
+       "d",
+       "1825557517"
+      ],
+      [
+       "d",
+       "1202836337"
+      ]
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "RON¹",
+    "id": "3473434017",
+    "path": [
+     [
+      "e",
+      "2578332185"
+     ],
+     [
+      "e",
+      "3140790847"
+     ],
+     [
+      "d",
+      "3473434017"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "2578332185"
+      ],
+      [
+       "e",
+       "3140790847"
+      ],
+      [
+       "d",
+       "3191097039"
+      ],
+      [
+       "d",
+       "3473434017"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "SEL(D)",
+    "id": "1646481185",
+    "path": [
+     [
+      "e",
+      "1423746157"
+     ],
+     [
+      "d",
+      "3717437409"
+     ],
+     [
+      "d",
+      "1646481185"
+     ]
+    ],
+    "part": 2,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2866042679",
+  "lang": "q",
+  "form": "Elpino",
+  "gloss": "*Christ",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2866042679.html",
+  "outside": "rejected",
+  "under": "3878627695",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "elp-",
+    "id": "2606956895",
+    "from_ref": true
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "LIP",
+    "id": "2213706821",
+    "path": [
+     [
+      "e",
+      "2606956895"
+     ],
+     [
+      "d",
+      "2213706821"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "4004674509",
+  "lang": "q",
+  "form": "entar",
+  "gloss": "tomorrow",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4004674509.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "enar",
+     "id": "889390947"
+    }
+   ]
+  }
+ },
+ {
+  "id": "1856962085",
+  "lang": "q",
+  "form": "Falarombar",
+  "gloss": "",
+  "speech": "proper-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1856962085.html",
+  "outside": "rejected",
+  "under": "1483899371",
+  "elements": [
+   {
+    "lang": "p",
+    "form": "PHAL",
+    "id": "875081585"
+   },
+   {
+    "lang": "q",
+    "form": "romba",
+    "tag": "plural",
+    "id": "1836034401"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "PHAL",
+    "id": "875081585",
+    "path": [
+     [
+      "e",
+      "875081585"
+     ]
+    ],
+    "part": 0
+   },
+   {
+    "lang": "p",
+    "form": "ROM",
+    "id": "3458420415",
+    "path": [
+     [
+      "e",
+      "1836034401"
+     ],
+     [
+      "d",
+      "3458420415"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "505024365",
+  "lang": "q",
+  "form": "ham-",
+  "gloss": "to judge",
+  "speech": "vb",
+  "mark": "-#",
+  "url": "https://eldamo.org/content/words/word-505024365.html",
+  "outside": "rejected",
+  "under": "1593747351",
+  "verb_class": "basic-verb",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nam-",
+     "id": "2608222935"
+    }
+   ]
+  }
+ },
+ {
+  "id": "647031429",
+  "lang": "q",
+  "form": "hela",
+  "gloss": "*other than",
+  "speech": "conj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-647031429.html",
+  "outside": "rejected",
+  "under": "2462443855",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "he",
+    "id": "2204024909"
+   },
+   {
+    "lang": "q",
+    "form": "?"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KHY-",
+    "id": "3989012805",
+    "path": [
+     [
+      "e",
+      "2204024909"
+     ],
+     [
+      "s",
+      "2487792493"
+     ],
+     [
+      "d",
+      "3989012805"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "2204024909"
+      ],
+      [
+       "s",
+       "2487792493"
+      ],
+      [
+       "d",
+       "3612907069"
+      ],
+      [
+       "d",
+       "3989012805"
+      ]
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "2362339473",
+  "lang": "q",
+  "form": "hindo",
+  "gloss": "[unglossed]",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2362339473.html",
+  "outside": "rejected",
+  "under": "371152313",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "hína",
+     "id": "371152313"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KHIN",
+    "id": "3187284057",
+    "path": [
+     [
+      "d",
+      "3187284057"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1576285637",
+  "lang": "q",
+  "form": "hindë",
+  "gloss": "[unglossed]",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1576285637.html",
+  "outside": "rejected",
+  "under": "371152313",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "hína",
+     "id": "371152313"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KHIN",
+    "id": "3187284057",
+    "path": [
+     [
+      "d",
+      "3187284057"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2127589783",
+  "lang": "q",
+  "form": "hrainotë",
+  "gloss": "*hard to count",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2127589783.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "hrai-",
+    "id": "1069336479"
+   },
+   {
+    "lang": "q",
+    "form": "not-",
+    "id": "90143813"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "SRAG",
+    "id": "1984886035",
+    "path": [
+     [
+      "e",
+      "1069336479"
+     ],
+     [
+      "d",
+      "1984886035"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "NOT",
+    "id": "4015891999",
+    "path": [
+     [
+      "e",
+      "90143813"
+     ],
+     [
+      "d",
+      "4015891999"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "272543995",
+  "lang": "q",
+  "form": "hrisya-",
+  "gloss": "to snow (impersonal)",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-272543995.html",
+  "outside": "rejected",
+  "under": "539367371",
+  "verb_class": "ya-formative",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "hris-",
+     "id": "1914961899"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "SRITH",
+    "id": "3622696555",
+    "path": [
+     [
+      "d",
+      "3622696555"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "296718535",
+  "lang": "q",
+  "form": "Ilthániel",
+  "gloss": "*Starkindler",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-296718535.html",
+  "outside": "rejected",
+  "elements": [
+   {
+    "lang": "p",
+    "form": "ñgillē",
+    "id": "3383674751",
+    "from_ref": true
+   },
+   {
+    "lang": "p",
+    "form": "THAN",
+    "id": "1467866161",
+    "from_ref": true
+   },
+   {
+    "lang": "q",
+    "form": "-iel",
+    "id": "1576586721",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "Gilthoniel",
+     "id": "3593337669"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "(Ñ)GIL",
+    "id": "3538555311",
+    "path": [
+     [
+      "e",
+      "3383674751"
+     ],
+     [
+      "d",
+      "3538555311"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "THAN",
+    "id": "1467866161",
+    "path": [
+     [
+      "e",
+      "1467866161"
+     ]
+    ],
+    "part": 1
+   },
+   {
+    "lang": "mp",
+    "form": "YEL¹",
+    "id": "2314642815",
+    "path": [
+     [
+      "e",
+      "1576586721"
+     ],
+     [
+      "c",
+      "1975653575"
+     ],
+     [
+      "d",
+      "1697752271"
+     ],
+     [
+      "d",
+      "2314642815"
+     ]
+    ],
+    "part": 2,
+    "via": "combine"
+   }
+  ]
+ },
+ {
+  "id": "2930222175",
+  "lang": "q",
+  "form": "immë²",
+  "gloss": "ourselves (emphatic dual)",
+  "speech": "pron",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2930222175.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "1348679333",
+  "lang": "q",
+  "form": "Istarnië",
+  "gloss": "",
+  "speech": "fem-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1348679333.html",
+  "outside": "rejected",
+  "under": "3794725413"
+ },
+ {
+  "id": "1737550351",
+  "lang": "q",
+  "form": "kai",
+  "gloss": "*in front of place",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1737550351.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "KHYĀ",
+    "id": "1020484977",
+    "path": [
+     [
+      "d",
+      "1020484977"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2627887317",
+  "lang": "q",
+  "form": "leluya",
+  "gloss": "thick (of a single thing)",
+  "speech": "adj",
+  "mark": "-?",
+  "url": "https://eldamo.org/content/words/word-2627887317.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "tiuka",
+     "id": "2763554645"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "DEL³",
+    "id": "2269559637",
+    "path": [
+     [
+      "d",
+      "2835157045"
+     ],
+     [
+      "d",
+      "2269559637"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "899919561",
+  "lang": "q",
+  "form": "lelya-³",
+  "gloss": "?thick, thicken & congeal",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-899919561.html",
+  "outside": "rejected",
+  "under": "1023496633",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "nelya-",
+     "id": "3937597077"
+    }
+   ],
+   "see": [
+    {
+     "lang": "q",
+     "form": "nelya-",
+     "id": "1023496633"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "DEL³",
+    "id": "2269559637",
+    "path": [
+     [
+      "s",
+      "1023496633"
+     ],
+     [
+      "d",
+      "834057401"
+     ],
+     [
+      "d",
+      "2269559637"
+     ]
+    ],
+    "via": "see"
+   }
+  ]
+ },
+ {
+  "id": "4164591181",
+  "lang": "q",
+  "form": "loxa",
+  "gloss": "brown of hair",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4164591181.html",
+  "outside": "rejected",
+  "under": "2239233521",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nolya",
+     "id": "296052181"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3690795455",
+  "lang": "q",
+  "form": "miriéla",
+  "gloss": "?sparkling",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3690795455.html",
+  "outside": "rejected",
+  "links": {
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "míriel",
+     "id": "1877589877"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MIR",
+    "id": "2181260743",
+    "path": [
+     [
+      "k",
+      "1877589877"
+     ],
+     [
+      "e",
+      "2253224797"
+     ],
+     [
+      "e",
+      "2996860573"
+     ],
+     [
+      "d",
+      "1605423079"
+     ],
+     [
+      "d",
+      "2181260743"
+     ]
+    ],
+    "via": "cognate"
+   }
+  ]
+ },
+ {
+  "id": "587824257",
+  "lang": "q",
+  "form": "nanquer-",
+  "gloss": "*to turn back",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-587824257.html",
+  "outside": "rejected",
+  "under": "2259103075",
+  "verb_class": "basic-verb",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "nan-",
+    "id": "800769433"
+   },
+   {
+    "lang": "q",
+    "form": "quer-",
+    "id": "2748402405"
+   }
+  ],
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "nanquer-",
+     "id": "2259103075"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "(N)DAN",
+    "id": "1752002957",
+    "path": [
+     [
+      "e",
+      "800769433"
+     ],
+     [
+      "d",
+      "1752002957"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "800769433"
+      ],
+      [
+       "d",
+       "1324579865"
+      ],
+      [
+       "d",
+       "1752002957"
+      ]
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "KWER",
+    "id": "1553034811",
+    "path": [
+     [
+      "e",
+      "2748402405"
+     ],
+     [
+      "d",
+      "1553034811"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1416389913",
+  "lang": "q",
+  "form": "nattir-",
+  "gloss": "to look back",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1416389913.html",
+  "outside": "rejected",
+  "verb_class": "basic-verb",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "nan-",
+    "id": "800769433"
+   },
+   {
+    "lang": "q",
+    "form": "tir-",
+    "id": "2692213205"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "(N)DAN",
+    "id": "1752002957",
+    "path": [
+     [
+      "e",
+      "800769433"
+     ],
+     [
+      "d",
+      "1752002957"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "800769433"
+      ],
+      [
+       "d",
+       "1324579865"
+      ],
+      [
+       "d",
+       "1752002957"
+      ]
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "TIR",
+    "id": "2413986257",
+    "path": [
+     [
+      "e",
+      "2692213205"
+     ],
+     [
+      "d",
+      "2413986257"
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "1023496633",
+  "lang": "q",
+  "form": "nelya-",
+  "gloss": "to thicken, congeal",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1023496633.html",
+  "outside": "rejected",
+  "under": "3937597077",
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "nelya-",
+     "id": "3937597077"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "DEL³",
+    "id": "2269559637",
+    "path": [
+     [
+      "d",
+      "834057401"
+     ],
+     [
+      "d",
+      "2269559637"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1106432529",
+  "lang": "q",
+  "form": "nem-¹",
+  "gloss": "to judge",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1106432529.html",
+  "outside": "rejected",
+  "under": "505024365",
+  "verb_class": "basic-verb",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "nam-",
+     "id": "2608222935"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3872678491",
+  "lang": "q",
+  "form": "ollë",
+  "gloss": "*other one",
+  "speech": "adj",
+  "mark": "-#",
+  "url": "https://eldamo.org/content/words/word-3872678491.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "1290212783",
+  "lang": "q",
+  "form": "pai",
+  "gloss": "at a prior time",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1290212783.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "PHĀ/APHA",
+    "id": "1416998975",
+    "path": [
+     [
+      "d",
+      "1416998975"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1432768697",
+  "lang": "q",
+  "form": "pan",
+  "gloss": "*since",
+  "speech": "conj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1432768697.html",
+  "outside": "rejected",
+  "under": "1689280935",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "pá",
+    "id": "485094237",
+    "from_ref": true
+   }
+  ],
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "pan",
+     "id": "1689280935"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "PĀ/APA",
+    "id": "1348443835",
+    "path": [
+     [
+      "e",
+      "485094237"
+     ],
+     [
+      "d",
+      "1348443835"
+     ]
+    ],
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "221418079",
+  "lang": "q",
+  "form": "rondo²",
+  "gloss": "staff (of hardwood)",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-221418079.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "3513297911",
+  "lang": "q",
+  "form": "rusca¹",
+  "gloss": "red-brown",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3513297911.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "RUS",
+    "id": "2060588219",
+    "path": [
+     [
+      "d",
+      "2060588219"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2807206115",
+  "lang": "q",
+  "form": "sinar",
+  "gloss": "today",
+  "speech": "n adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2807206115.html",
+  "outside": "rejected",
+  "under": "522554449",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "sina",
+    "id": "2249532397"
+   },
+   {
+    "lang": "q",
+    "form": "árë",
+    "id": "2181143763"
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "síra",
+     "id": "3439912609"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "SI¹",
+    "id": "3377957087",
+    "path": [
+     [
+      "e",
+      "2249532397"
+     ],
+     [
+      "e",
+      "3501461407"
+     ],
+     [
+      "d",
+      "3377957087"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "AS¹",
+    "id": "3862446353",
+    "path": [
+     [
+      "e",
+      "2181143763"
+     ],
+     [
+      "d",
+      "3862446353"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "2181143763"
+      ],
+      [
+       "d",
+       "833132283"
+      ],
+      [
+       "d",
+       "3862446353"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "144658429",
+  "lang": "q",
+  "form": "sánë",
+  "gloss": "pine",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-144658429.html",
+  "outside": "rejected",
+  "under": "2799652449",
+  "stems": [
+   "sáni-"
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "nq",
+     "form": "sono",
+     "id": "2799652449"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "thôn",
+     "id": "3440531627"
+    }
+   ]
+  }
+ },
+ {
+  "id": "4230435027",
+  "lang": "q",
+  "form": "sérë",
+  "gloss": "*peace",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4230435027.html",
+  "outside": "rejected",
+  "under": "1883328375",
+  "links": {
+   "combine": [
+    {
+     "lang": "nq",
+     "form": "sérë",
+     "id": "1883328375"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "p",
+    "form": "SED",
+    "id": "2004855551"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "SED",
+    "id": "2004855551",
+    "path": [
+     [
+      "d",
+      "2004855551"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2118028407",
+  "lang": "q",
+  "form": "ten-",
+  "gloss": "to arrive, come to",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2118028407.html",
+  "outside": "rejected",
+  "under": "4001571311",
+  "verb_class": "basic-verb",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "anya-",
+     "id": "4001571311"
+    },
+    {
+     "lang": "q",
+     "form": "tenta-",
+     "id": "246715839"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "TEN",
+    "id": "482541777",
+    "path": [
+     [
+      "d",
+      "482541777"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "843292309",
+  "lang": "q",
+  "form": "terfantië",
+  "gloss": "*temptation",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-843292309.html",
+  "outside": "rejected",
+  "under": "883070533",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "ter",
+    "id": "429361725"
+   },
+   {
+    "lang": "q",
+    "form": "fanta-",
+    "id": "2634126105"
+   },
+   {
+    "lang": "q",
+    "form": "-ië²",
+    "id": "1633625561"
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "úsahtië",
+     "id": "897821827"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "TER",
+    "id": "4032560345",
+    "path": [
+     [
+      "e",
+      "429361725"
+     ],
+     [
+      "d",
+      "4032560345"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "p",
+    "form": "PHAN",
+    "id": "65736881",
+    "path": [
+     [
+      "e",
+      "2634126105"
+     ],
+     [
+      "d",
+      "65736881"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "2634126105"
+      ],
+      [
+       "d",
+       "3435598577"
+      ],
+      [
+       "d",
+       "65736881"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "p",
+    "form": "-iyē²",
+    "id": "1458686321",
+    "path": [
+     [
+      "e",
+      "1633625561"
+     ],
+     [
+      "d",
+      "1458686321"
+     ]
+    ],
+    "part": 2
+   }
+  ]
+ },
+ {
+  "id": "2423000051",
+  "lang": "q",
+  "form": "toltëa",
+  "gloss": "eighth",
+  "speech": "ordinal",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2423000051.html",
+  "outside": "rejected",
+  "under": "125810311",
+  "links": {
+   "see": [
+    {
+     "lang": "q",
+     "form": "toldëa",
+     "id": "125810311"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "TOLOD",
+    "id": "1356770137",
+    "path": [
+     [
+      "s",
+      "125810311"
+     ],
+     [
+      "e",
+      "3213776277"
+     ],
+     [
+      "d",
+      "1356770137"
+     ]
+    ],
+    "part": 0,
+    "via": "see"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "p",
+    "form": "-ya",
+    "id": "1995826529",
+    "path": [
+     [
+      "s",
+      "125810311"
+     ],
+     [
+      "e",
+      "2177048085"
+     ],
+     [
+      "d",
+      "1995826529"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "3778345407",
+  "lang": "q",
+  "form": "Turondo",
+  "gloss": "Lord of Stone",
+  "speech": "masc-name",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-3778345407.html",
+  "outside": "rejected",
+  "under": "2945487475",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "-tur",
+    "id": "2427731641"
+   },
+   {
+    "lang": "q",
+    "form": "ondo",
+    "id": "3686939787"
+   }
+  ],
+  "links": {
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "Turgon",
+     "id": "3977111127"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "TUR",
+    "id": "1853143869",
+    "path": [
+     [
+      "e",
+      "2427731641"
+     ],
+     [
+      "d",
+      "1853143869"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   },
+   {
+    "lang": "mp",
+    "form": "GONOD",
+    "id": "194883445",
+    "path": [
+     [
+      "e",
+      "3686939787"
+     ],
+     [
+      "d",
+      "2725691735"
+     ],
+     [
+      "d",
+      "2117067359"
+     ],
+     [
+      "d",
+      "194883445"
+     ]
+    ],
+    "more": [
+     [
+      [
+       "e",
+       "3686939787"
+      ],
+      [
+       "d",
+       "2117067359"
+      ],
+      [
+       "d",
+       "194883445"
+      ]
+     ]
+    ],
+    "part": 1,
+    "via": "element"
+   }
+  ]
+ },
+ {
+  "id": "2618394569",
+  "lang": "q",
+  "form": "ulcarindo",
+  "gloss": "*sinner",
+  "speech": "n",
+  "mark": "#-",
+  "url": "https://eldamo.org/content/words/word-2618394569.html",
+  "outside": "rejected",
+  "under": "3236775731",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "úcarindo",
+     "id": "1372498229"
+    }
+   ]
+  }
+ },
+ {
+  "id": "3733669219",
+  "lang": "q",
+  "form": "urtu",
+  "gloss": "death",
+  "speech": "n",
+  "mark": "-?",
+  "url": "https://eldamo.org/content/words/word-3733669219.html",
+  "outside": "rejected",
+  "under": "2536204047",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "mq",
+     "form": "nuru",
+     "id": "2536204047"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "gurth",
+     "id": "1295019719"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2727994185",
+  "lang": "q",
+  "form": "var",
+  "gloss": "*from, away to",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2727994185.html",
+  "outside": "rejected",
+  "under": "2495271581",
+  "elements": [
+   {
+    "lang": "q",
+    "form": "va",
+    "id": "2145570473"
+   },
+   {
+    "lang": "q",
+    "form": "-r²",
+    "id": "1683508415"
+   }
+  ],
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "öar",
+     "id": "2495271581"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "WĀ/AWA",
+    "id": "3617829545",
+    "path": [
+     [
+      "e",
+      "2145570473"
+     ],
+     [
+      "d",
+      "3617829545"
+     ]
+    ],
+    "part": 0,
+    "via": "element"
+   }
+  ],
+  "root_gaps": [
+   {
+    "lang": "p",
+    "form": "-da",
+    "id": "4051514777",
+    "path": [
+     [
+      "e",
+      "1683508415"
+     ],
+     [
+      "d",
+      "4051514777"
+     ]
+    ],
+    "part": 1
+   }
+  ]
+ },
+ {
+  "id": "4260309385",
+  "lang": "q",
+  "form": "vecca",
+  "gloss": "active",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4260309385.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "caraitë",
+     "id": "664277375"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "WEG",
+    "id": "1732547875",
+    "path": [
+     [
+      "d",
+      "1732547875"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "972715351",
+  "lang": "q",
+  "form": "velca",
+  "gloss": "large, great, big",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-972715351.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "höa",
+     "id": "2984391665"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "beleg",
+     "id": "3202359171"
+    }
+   ]
+  },
+  "parents": [
+   {
+    "lang": "p",
+    "form": "mbelek-",
+    "id": "2802925611"
+   }
+  ],
+  "roots": [
+   {
+    "lang": "p",
+    "form": "MBELEK",
+    "id": "1988701929",
+    "path": [
+     [
+      "d",
+      "2802925611"
+     ],
+     [
+      "d",
+      "1988701929"
+     ]
+    ]
+   }
+  ],
+  "proto_forms": [
+   "mbelek-"
+  ]
+ },
+ {
+  "id": "1337510721",
+  "lang": "q",
+  "form": "vorë",
+  "gloss": "*always",
+  "speech": "adv",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1337510721.html",
+  "outside": "rejected"
+ },
+ {
+  "id": "4095170953",
+  "lang": "q",
+  "form": "váya-",
+  "gloss": "to blow",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-4095170953.html",
+  "outside": "rejected",
+  "roots": [
+   {
+    "lang": "p",
+    "form": "WĀ",
+    "id": "856331853",
+    "path": [
+     [
+      "d",
+      "856331853"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1354167263",
+  "lang": "q",
+  "form": "wenya",
+  "gloss": "fair, beautiful",
+  "speech": "adj",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-1354167263.html",
+  "outside": "rejected",
+  "links": {
+   "deprecated": [
+    {
+     "lang": "q",
+     "form": "vanya",
+     "id": "1127545279"
+    },
+    {
+     "lang": "mq",
+     "form": "venya",
+     "id": "2522315435"
+    }
+   ],
+   "cognate": [
+    {
+     "lang": "s",
+     "form": "bain",
+     "id": "627780085"
+    }
+   ]
+  },
+  "roots": [
+   {
+    "lang": "p",
+    "form": "GWEN",
+    "id": "1769475899",
+    "path": [
+     [
+      "d",
+      "3254144809"
+     ],
+     [
+      "d",
+      "1769475899"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2350018975",
+  "lang": "q",
+  "form": "ócama-",
+  "gloss": "*to have mercy",
+  "speech": "vb",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2350018975.html",
+  "outside": "rejected",
+  "under": "223773401",
+  "verb_class": "a-verb"
+ },
+ {
+  "id": "2290859819",
+  "lang": "q",
+  "form": "óman",
+  "gloss": "vowel",
+  "speech": "n",
+  "mark": "-",
+  "url": "https://eldamo.org/content/words/word-2290859819.html",
+  "outside": "rejected",
+  "stems": [
+   "omand-"
+  ],
+  "roots": [
+   {
+    "lang": "mp",
+    "form": "OM",
+    "id": "954314373",
+    "path": [
+     [
+      "c",
+      "2483490777"
+     ],
+     [
+      "d",
+      "954314373"
+     ]
+    ],
+    "via": "combine"
+   }
+  ]
+ }
+]
