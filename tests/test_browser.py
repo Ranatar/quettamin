@@ -350,7 +350,7 @@ class Browser(unittest.TestCase):
         # graph, and the card repeats the entry; the notes follow the language switch
         page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#unexpected')
         page.wait_for_function("!document.getElementById('ux-view').hidden && document.querySelectorAll('#ux-out li.ux-row').length > 100")
-        for kind in ('shift', 'named', 'converge', 'homophone', 'check'):
+        for kind in ('shift', 'drift', 'named', 'converge', 'homophone', 'check'):
             page.select_option('#ux-kind', kind)
             page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 2")
         page.select_option('#ux-kind', '')
