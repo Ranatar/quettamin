@@ -297,6 +297,7 @@ ADAPT = [
      '        <label hidden><input type="checkbox" id="show-oth"> <span data-i18n="filter.other">'),
     ("    [t('legend.n.other'), d3.symbol(d3.symbolCircle, 120)(), css('--n-form'), css('--n-form'), '2 2', 0.55],\n", ''),
     ("localStorage.getItem('neo-roots-vocab')", "localStorage.getItem('quettamin-graph-vocab')"),
+    ("const UX_KEY = 'neo-roots-ux';", "const UX_KEY = 'quettamin-graph-ux';"),
     ("localStorage.setItem('neo-roots-vocab', vocab)", "localStorage.setItem('quettamin-graph-vocab', vocab)"),
     ("localStorage.setItem('neo-roots-order', colOrder)", "localStorage.setItem('quettamin-graph-order', colOrder)"),
     # exported files named after Quettamin
@@ -317,6 +318,7 @@ MESSAGES = {
     'tag.notListed': ('вне перечня Eldamo', "not in Eldamo's list"),
     'tag.noRootDerivatives': ('производных слов: {n}', 'words derived from it: {n}'),
     'card.quettamin': ('открыть в Quettamin', 'open in Quettamin'),
+    'ux.st.o': ('вне исследования (отвергнутые Толкином, ранненолдоринские)', 'outside the research (rejected by Tolkien, Early Noldorin)'),
     'filter.deprecated': ('заменённые слова (Eldamo советует вместо них другие)', 'deprecated words (Eldamo suggests others instead)'),
     'speech.place-name': ('топоним', 'place name'),
     'speech.masc-name': ('мужское имя', 'masculine name'),

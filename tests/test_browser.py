@@ -350,14 +350,40 @@ class Browser(unittest.TestCase):
         # graph, and the card repeats the entry; the notes follow the language switch
         page = self.page((ROOT / 'app' / 'graph.html').as_uri() + '#unexpected')
         page.wait_for_function("!document.getElementById('ux-view').hidden && document.querySelectorAll('#ux-out li.ux-row').length > 100")
-        for kind in ('shift', 'drift', 'named', 'converge', 'homophone', 'check'):
-            page.select_option('#ux-kind', kind)
-            page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 2")
-        page.select_option('#ux-kind', '')
-        page.select_option('#ux-conc', '0')
+        count = lambda: int(page.inner_text('#ux-out p.more').split(':')[1])
+        total = count()
+        kinds = ('shift', 'drift', 'named', 'converge', 'homophone', 'check')
+        for kind in kinds:
+            # one section alone: the others unticked
+            for k in kinds:
+                page.set_checked(f'#ux-kinds input[value={k}]', k == kind)
+            self.assertGreater(count(), 2, kind)
+        for k in kinds:
+            page.check(f'#ux-kinds input[value={k}]')
+        self.assertEqual(count(), total)
+        # the deprecated words and names alone, then the list without deprecated words
+        page.uncheck('#ux-sts input[value=plain]')
+        self.assertGreater(count(), 0)
+        page.check('#ux-sts input[value=plain]')
+        page.uncheck('#ux-sts input[value=d]')
+        self.assertLess(count(), total)
+        page.check('#ux-sts input[value=d]')
+        for c in ('1', '2', '3'):
+            page.uncheck(f'#ux-concs input[value="{c}"]')
         page.select_option('#ux-order', 'conc')
         page.wait_for_function("document.querySelectorAll('#ux-out h3').length === 1")
-        page.select_option('#ux-conc', '')
+        early = count()
+        # the choice of the checkboxes is kept
+        page.reload()
+        page.wait_for_function("document.querySelectorAll('#ux-out li.ux-row').length > 2")
+        self.assertEqual(count(), early)
+        for c in ('1', '2', '3'):
+            page.check(f'#ux-concs input[value="{c}"]')
+        # a language switched off
+        page.click('#ux-langs-box summary')
+        page.uncheck('#ux-langs input[data-ux-branch=primitive]')
+        self.assertLess(count(), total)
+        page.check('#ux-langs input[data-ux-branch=primitive]')
         page.select_option('#ux-order', 'kind')
         page.fill('#ux-q', 'laman')
         page.click('#ux-out li.ux-row button[data-node]:has-text("laman")')
