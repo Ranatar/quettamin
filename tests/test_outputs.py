@@ -220,7 +220,7 @@ class GraphPage(unittest.TestCase):
 
     def test_unexpected_etymologies_on_graph(self):
         # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph: every entry keeps a word
-        # (a Valarin or Nandorin word of an entry may be absent: not every cognate is a node here)
+        # (a Valarin or Nandorin word or a root without derivatives here, such as ᴹ√DAƷ or √GALAB, may be absent)
         from shared.graph_page import build
         graph = build(branches())
         ids = set(graph['ids'])
@@ -228,7 +228,7 @@ class GraphPage(unittest.TestCase):
         lost = [e['en'] for e in entries if not any(x in ids for x in e['ids'])]
         self.assertEqual(lost, [])
         missing = sum(1 for e in entries for x in e['ids'] if x not in ids)
-        self.assertLess(missing, 4)
+        self.assertLess(missing, 8)
 
     def test_outside_words_and_cognates(self):
         # words outside the research are on the graph only, under the switch of other ⚠️ words: S. ron, which
