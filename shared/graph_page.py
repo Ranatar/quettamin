@@ -70,7 +70,10 @@ def build(branches: dict) -> dict:
     from .lexicon import words
     W = words()
     lexicons = {b: d['lexicon'] for b, d in branches.items()}
-    roots = root_index.build(lexicons)
+    # the roots Tolkien rejected (mark '-', kept among the words outside the research) are roots of the
+    # graph too, as in neo-roots: ᴹ√DAƷ filed under √DAY, √GALAB with its words, shown with their ⚠️
+    roots = root_index.build({b: lex + [e for e in branches[b].get('outside') or [] if e.get('speech') == 'root']
+                              for b, lex in lexicons.items()})
     nodes, edges = {}, {}
     entries = {}
     # the words outside the research (rejected by Tolkien, Early Noldorin) after the branch's own:

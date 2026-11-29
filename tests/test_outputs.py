@@ -219,16 +219,16 @@ class GraphPage(unittest.TestCase):
         self.assertIn('TUP', {f for f, _ in roots('quenya', 'q', 'Utumno')})
 
     def test_unexpected_etymologies_on_graph(self):
-        # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph: every entry keeps a word
-        # (a Valarin or Nandorin word or a root without derivatives here, such as ᴹ√DAƷ or √GALAB, may be absent)
+        # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph whole: every page of every
+        # entry is a node (the roots Tolkien rejected, ᴹ√DAƷ, √GALAB, are roots of the graph)
         from shared.graph_page import build
         graph = build(branches())
         ids = set(graph['ids'])
         entries = graph['unexpected']['entries']
         lost = [e['en'] for e in entries if not any(x in ids for x in e['ids'])]
         self.assertEqual(lost, [])
-        missing = sum(1 for e in entries for x in e['ids'] if x not in ids)
-        self.assertLess(missing, 8)
+        missing = sorted({x for e in entries for x in e['ids'] if x not in ids})
+        self.assertEqual(missing, [])
 
     def test_outside_words_and_cognates(self):
         # words outside the research are on the graph only, under the switch of other ⚠️ words: S. ron, which
