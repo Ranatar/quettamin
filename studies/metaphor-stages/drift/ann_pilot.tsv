@@ -1,0 +1,60 @@
+D0001	same	0	AV	AV	-	3
+D0002	same	0	PA	PA	-	3
+D0003	same	0	MT	MT	-	3
+D0004	mtn	1	PW	PW	y	2	солнце → его огонь
+D0005	same	0	SP	SP	-	3
+D0006	gen	1	DF	DF	y	2	дом → укреплённое поселение
+D0008	spec	0	SP	SP	-	3
+D0010	mtn	1	LJ	PA	y	2	закон — то, что связывает
+D0011	repl	-	PA	BP	-	3
+D0013	mtn	1	SO	SO	y	2	народ → земля, где он живёт
+D0014	mtn	1	MO	SR	y	2	раскинуться в стороны → в стороне
+D0015	repl	-	MK	MK	-	3
+D0016	repl	-	MK	MK	-	3
+D0017	same	0	PA	PA	-	3
+D0018	mph	1	SR	TM	y	3	там → затем: пространство во время
+D0019	same	0	PW	PW	-	3
+D0020	same	0	AN	AN	-	3
+D0021	spec	0	PA	PA	-	3
+D0022	repl	-	MK	MK	-	3
+D0024	same	0	DF	DF	-	3
+D0027	same	0	MK	MK	-	3
+D0028	mtn	2	SO	EM	n	1	служить → заботиться, быть преданным
+D0029	same	0	BP	BP	-	3
+D0030	gen	1	GR	GR	y	2	«она» → указательное «то»
+D0032	same	0	PW	PW	-	3
+D0033	ref	0	RB	RB	-	3
+D0034	mtn	2	WH	PA	n	1	острие → вонзённое, стоящее твёрдо
+D0036	gen	1	PW	QN	y	2	мироздание → всё целиком
+D0038	mph	2	AN	AN	n	2	змея → рыба: скользкое длинное
+D0039	e	-	-	-	-	3
+D0040	same	0	DF	DF	-	3
+D0041	spec	0	MT	MT	-	3
+D0044	mtn	1	FD	FD	y	2	печь → месить: соседние шаги хлеба
+D0045	ref	0	MK	MK	-	3
+D0046	mph	1	SP	EM	y	3	острый → жестокий, страшный
+D0047	ref	0	MK	MK	-	3
+D0048	mtn	2	EM	SO	n	1	ценить → оберегать
+D0049	repl	-	EM	PT	-	2
+D0050	same	0	SO	SO	-	3
+D0052	same	0	GR	GR	-	3
+D0054	same	0	GR	GR	-	3
+D0055	spec	0	PA	PA	-	2
+D0057	repl	-	PW	PW	-	3
+D0058	same	0	EM	EM	-	3
+D0059	same	0	QN	QN	-	3
+D0060	mtn	1	SR	SR	y	2	место → дорога к нему
+D0061	same	0	EM	EM	-	3
+D0064	repl	-	MK	MK	-	3
+D0065	same	0	GR	GR	-	3
+D0066	same	0	TM	TM	-	3
+D0067	spec	0	AV	AV	-	3
+D0068	mtn	1	PW	PW	y	2	солнце → его огонь
+D0070	same	0	MK	MK	-	3
+D0071	same	0	MO	MO	-	3
+D0073	same	0	PW	PW	-	2
+D0074	same	0	SR	SR	-	3
+D0076	same	0	TM	TM	-	3
+D0077	gen	0	BP	BP	-	3
+D0078	same	0	DF	DF	-	3
+D0080	mtn	1	SR	MO	y	2	путь → идти вереницей

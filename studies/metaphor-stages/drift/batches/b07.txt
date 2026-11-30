@@ -1,0 +1,99 @@
+D1449 [слово] раньше «tame beast» → позже «animal»
+D0803 [слово] раньше «rosy, pink» → позже «red»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D0023 [слово] раньше «to sow» → позже «to sow»
+D1173 [корень] раньше «*broad» → позже «lie flat, be flat»
+D1833 [слово] раньше «24 hours, day» → позже «a time, occasion»
+D0239 [слово] раньше «dread» → позже «terror, great fear»
+D1469 [корень] раньше «again, back» → позже «two»
+D0141 [слово] раньше «outside, near borders of, near, hard by, beside» → позже «out, out of»
+D1281 [слово] раньше «to jump» → позже «to leap»
+D1863 [слово] раньше «pure, clean, (originally) bright» → позже «clear»
+D0728 [слово] раньше «forest, great wood» → позже «forest, wood»
+D1976 [корень] раньше «fence in» → позже «revolve on fixed point»
+D1356 [корень] раньше «*fierce» → позже «anger, rage, wrath»
+D1324 [корень] раньше «*wind» → позже «blow»
+D1013 [слово] раньше «to slay; to die» → позже «to hew with a sword»
+D1436 [слово] раньше «heavy blow» → позже «heavy stroke, heavy blow»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D1903 [имя: место] раньше «deadly nightshade» → позже «Deadly Nightshade»
+D0242 [корень] раньше «keep, guard‽» → позже «*harbour, bay»
+D0277 [корень] раньше «steepness, rising» → позже «rise, up, high»
+D0321 [слово] раньше «cloud» → позже «shade»
+D0416 [слово] раньше «to lack» → позже «not to have»
+D0568 [слово] раньше «the» → позже «the»
+D0551 [корень] раньше «white» → позже «cover, veil, cloak, conceal»
+D1021 [корень] раньше «cut, split» → позже «cleave»
+D0830 [слово] раньше «misdeed» → позже «doing wrong»
+D1395 [корень] раньше «wed» → позже «to mate, be mated, joined in marriage»
+D0765 [имя: прочее] раньше «Midyear (week)» → позже «double-middle»
+D0664 [слово] раньше «law; (properly) bond, convention, agreement» → позже «contract, compact, treaty»
+D0761 [корень] раньше «to strain through» → позже «round, (?rim)»
+D0988 [слово] раньше «blare of trumps» → позже «sound of horns»
+D0634 [слово] раньше «(small) bird» → позже «(small) bird»
+D1951 [слово] раньше «(animal’s) horn; steep mountain peak» → позже «cave, mine, underground dwelling»
+D0727 [слово] раньше «stench» → позже «odour»
+D1023 [слово] раньше «hand(s)» → позже «grasp»
+D0469 [слово] раньше «mighty, powerful» → позже «strong, burly»
+D0237 [слово] раньше «and» → позже «both ... and»
+D1267 [имя: место] раньше «Thirsty Sand» → позже «Gasping Dust»
+D0794 [имя: человек] раньше «Cræftfréa» → позже «The Maker, The Smith»
+D0966 [слово] раньше «goblin» → позже «Orc»
+D1339 [слово] раньше «swift» → позже «swift, rapid»
+D0451 [слово] раньше «morning» → позже «light»
+D1826 [слово] раньше «nightfall» → позже «large pool»
+D1817 [корень] раньше «*dark (weather)» → позже «*shadow»
+D0031 [слово] раньше «mother» → позже «mother»
+D1506 [имя: человек] раньше «Kindler, Star-maker» → позже «(Star) Kindler»
+D0209 [слово] раньше «loaf» → позже «round, globed»
+D1237 [слово] раньше «with, by» → позже «with»
+D1009 [имя: место] раньше «Land of the Gnomes» → позже «Country of the Noldor»
+D0504 [слово] раньше «to dive» → позже «to cast down (into a pit[?])»
+D0299 [слово] раньше «woman; †wife» → позже «wife»
+D0726 [слово] раньше «to know» → позже «to have knowledge»
+D0889 [слово] раньше «good (not evil), holy» → позже «beautiful, fair»
+D0952 [слово] раньше «watery, wet» → позже «water»
+D1645 [слово] раньше «eyelash» → позже «tip, point; [within compounds] finger, toe»
+D1985 [слово] раньше «that [anaphoric]» → позже «that [anaphoric]»
+D1663 [имя: место] раньше «Misty-gloom» → позже «Land of Mist»
+D0944 [слово] раньше «†to fail» → позже «to fade»
+D0207 [корень] раньше «smell» → позже «*smell, stench»
+D1384 [имя: человек] раньше «Nightingale» → позже «Daughter of Twilight»
+D1838 [имя: человек] раньше «King of Eagles» → позже «King of Eagles»
+D1882 [слово] раньше «region, place» → позже «place»
+D0827 [слово] раньше «to set, put in position, appoint» → позже «to defend, keep»
+D1818 [слово] раньше «to throw at, aim at» → позже «to hurl»
+D0419 [слово] раньше «base, foundation, root» → позже «basis»
+D0366 [слово] раньше «‽» → позже «as, like»
+D1672 [корень] раньше «*pass, path» → позже «*haven, harbour»
+D1342 [имя: место] раньше «Smooth Valley» → позже «Level Vale»
+D1041 [слово] раньше «noise» → позже «loud»
+D1271 [слово] раньше «from» → позже «from, of»
+D1219 [слово] раньше «to see» → позже «to appear, seem»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0757 [имя: человек] раньше «Shepherd of the Sky» → позже «Orion»
+D0928 [слово] раньше «in» → позже «in; ?as, like»
+D1699 [слово] раньше «open, wide, spreading» → позже «open»
+D0696 [корень] раньше «two» → позже «two»
+D1345 [слово] раньше «she» → позже «that»
+D0859 [слово] раньше «little woman» → позже «small [woman]»
+D0534 [корень] раньше «desirable, beautiful» → позже «desire, long for»
+D0420 [корень] раньше «lament» → позже «cause bitter grief or pain»
+D0593 [имя: человек] раньше «*Swift-impetuous» → позже «Hasty-riser»
+D0644 [слово] раньше «earth, soil» → позже «stone (small)»
+D1014 [корень] раньше «*good (moral)» → позже «holy spirit»
+D1914 [слово] раньше «to bereave» → позже «to deprive»
+D0800 [слово] раньше «it (abstract object)» → позже «it (inanimate)»
+D0295 [слово] раньше «relative pronoun» → позже «remote demonstrative»
+D1610 [корень] раньше «demon» → позже «terrible shapes and the fear they inspire»
+D1834 [слово] раньше «floor, ground» → позже «flat space, platform»
+D0623 [корень] раньше «root of indef[inite]» → позже «interrogative base»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D0558 [имя: место] раньше «Singing Stone» → позже «Rock of the Music of Water»
+D0817 [слово] раньше «to thrive» → позже «to plant, grow»
+D0842 [слово] раньше «sorcery» → позже «black arts, sorcery»
+D0916 [имя: прочее] раньше «Sun» → позже «Sun»
+D1314 [имя: человек] раньше «God-friend» → позже «Lover of the Valar»
+D1542 [корень] раньше «*search» → позже «?hurt, injury»
+D0777 [имя: человек] раньше «Hell» → позже «(Dread) Imprisoner»

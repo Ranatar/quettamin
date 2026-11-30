@@ -1,0 +1,101 @@
+D0744	mtn	1	SR	SR	y	2	ровный → раскинувшийся: planus → равнина
+D1502	mtn	2	BP	BP	n	2	жаждущий разевает рот
+D2013	gen	1	PW	PW	y	2	земля-почва → земля-материк
+D1774	mph	1	AV	AV	y	3	ясень → рябина: англ. mountain ash
+D0870	mtn	1	SR	PW	y	2	лежащее плоско → дно, земля
+D1723	same	0	AV	AV	-	3	
+D0911	same	0	AV	AV	-	2	
+D0294	same	0	SO	SO	-	3	
+D0120	mtn	1	SR	SR	n	2	клин, треугольник сужается к концу
+D1057	mtn	1	BP	PA	y	3	рука → хватать: орган и действие
+D1758	gen	0	MK	MK	-	3	
+D0498	same	0	PW	PW	-	3	
+D1981	gen	0	GR	GR	-	2	
+D0140	same	0	AV	AV	-	3	
+D1913	same	0	SP	SP	-	2	
+D0918	spec	0	PA	PA	-	2	
+D0720	repl	-	PW	QN	-	2	
+D0154	mtn	1	SP	SP	y	3	свежая зелень: лат. viridis
+D2008	mph	1	LM	LM	n	2	звон → звучный зов
+D1792	mtn	1	MT	EM	y	3	желать → желанный, милый
+D1346	same	0	BP	BP	-	3	
+D1058	same	0	BP	BP	-	2	
+D1503	same	0	SO	SO	-	3	
+D1071	gen	0	SP	SP	-	3	
+D0963	mtn	2	PA	PT	n	2	соединённое с собой — имеемое
+D1244	same	0	DF	DF	-	3	
+D1474	same	0	MO	MO	-	3	
+D0147	same	0	AV	AV	-	2	
+D0113	mph	1	PW	TM	y	2	туман → сумрак: мгла
+D1608	gen	0	GR	GR	-	3	
+D0227	mtn	1	QN	AV	n	2	тепло и обилие → рост, цветение
+D1487	same	0	PW	PW	-	3	
+D1144	same	0	TM	TM	-	3	
+D0597	mtn	1	LM	MK	y	2	песня → певец: действие и деятель
+D1280	mtn	1	PA	PA	y	3	стучать → сколачивать, строить
+D1854	same	0	QN	QN	-	3	
+D1363	same	0	PA	PA	-	3	
+D1174	same	0	PW	PW	-	3	
+D0627	same	0	GR	GR	-	3	
+D0638	same	0	DF	DF	-	2	
+D1157	repl	-	PA	BP	-	2	
+D0913	same	0	SO	SO	-	3	
+D1316	mtn	1	BP	PW	n	2	жажда → иссушающий песок пустыни
+D1866	repl	-	PW	PW	-	2	
+D0599	same	0	PA	PA	-	3	
+D1331	same	0	EM	EM	-	3	
+D1778	mph	1	PW	TM	y	2	дым, мгла → сумерки
+D0009	same	0	SP	SP	-	3	
+D0729	spec	0	LM	LM	-	3	
+D0334	repl	-	SP	SP	-	2	
+D1532	same	0	BP	BP	-	2	
+D0872	same	0	MK	MK	-	3	
+D1375	mtn	1	BP	SR	y	3	правая рука → правая сторона: dexter
+D1095	spec	0	BP	BP	-	3	
+D0503	same	0	SP	SP	-	2	
+D0341	mph	1	SP	SP	n	2	острое зрение → острый слух
+D0533	mtn	1	PA	PA	y	2	вязать в сноп → собирать
+D1204	same	0	QN	QN	-	3	
+D0442	same	0	SP	SP	-	2	
+D1094	same	0	SR	SR	-	2	
+D0620	spec	0	SO	SO	-	2	
+D0072	spec	0	QN	QN	-	3	
+D0853	mtn	2	AN	PW	n	3	паук → мрак через Унголиант
+D0658	e	-	-	-	-	3	
+D0314	gen	0	MK	MK	-	2	
+D0707	spec	0	SP	SP	-	2	
+D1251	same	0	PW	PW	-	2	
+D0682	same	0	QN	QN	-	3	
+D1559	mph	1	SR	BP	y	2	острие → клык, зуб: зубец
+D0302	same	0	DF	DF	-	3	
+D0832	same	0	SR	SR	-	3	
+D0121	spec	0	PA	PA	-	3	
+D1991	gen	0	MO	MO	-	2	
+D0205	gen	0	MO	MO	-	3	
+D1932	spec	0	WH	WH	-	2	
+D1392	mph	1	MO	SO	y	2	прочь → отказ: отвергать, от-казать
+D1782	repl	-	AN	SP	-	3	
+D1602	mtn	1	SO	WH	y	3	сила → одоление, победа
+D0315	mtn	1	FD	FD	y	3	соты → мёд: вместилище и содержимое
+D1216	spec	0	PW	PW	-	2	
+D1800	same	0	SP	SP	-	2	
+D1413	same	0	TM	TM	-	3	
+D0821	mtn	1	DF	DF	y	3	ограда → огороженное поле: англ. town
+D0849	mtn	1	SP	MO	y	2	стук ног → шаг: топ → топать
+D1924	same	0	MK	MK	-	2	
+D0233	mph	2	AN	SR	n	2	верблюд → ком: горб
+D0142	gen	0	PW	PW	-	2	
+D0874	same	0	SR	SR	-	3	
+D1343	mtn	1	EM	MO	y	2	вспугнуть → заставить разлететься
+D0189	mph	1	AV	AV	y	3	бук → берёза: светлая кора
+D1469	mtn	2	SR	QN	n	2	снова — второй раз — два
+D1823	same	0	GR	GR	-	3	
+D1644	mtn	2	PW	AN	n	2	утёс → орёл, его обитатель
+D0354	same	0	PA	PA	-	3	
+D1051	mtn	1	QN	SP	n	2	малый → хрупкий, слабый
+D0731	mtn	1	SR	SR	n	2	внутрь → в промежуток между
+D0637	same	0	MK	MK	-	3	
+D0249	spec	0	AV	AV	-	3	
+D0282	same	0	EM	EM	-	3	
+D1123	gen	1	GR	GR	y	2	«оно» → указательное «то»
+D0201	mtn	1	SR	PA	y	2	край, грань → разделять

@@ -1,0 +1,98 @@
+D0225 [слово] раньше «fire-dragon» → позже «fire-serpent, fire-drake»
+D1002 [корень] раньше «*babe» → позже «fold, bend, [ᴱ√] enfold»
+D0199 [слово] раньше «tree» → позже «(high isolated) tree»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D1493 [слово] раньше «place, spot» → позже «realm, region»
+D1769 [слово] раньше «alive» → позже «alive»
+D1746 [корень] раньше «honour, revere» → позже «*holy»
+D1625 [корень] раньше «cut» → позже «cleave»
+D1612 [слово] раньше «he; 3rd sg. masc. pronoun» → позже «he, she, it»
+D1565 [имя: место] раньше «Lofty Snowcap» → позже «High White Horn»
+D1124 [слово] раньше «mist, drizzle» → позже «dew»
+D0638 [имя: прочее] раньше «Gates of Mordor» → позже «Black Gate»
+D1814 [корень] раньше «yonder, over there» → позже «again, once more, go on doing; further, beyond»
+D1214 [корень] раньше «*know» → позже «mind, think, reflect, be aware»
+D1948 [слово] раньше «hero, dauntless man» → позже «strong, dauntless»
+D1004 [корень] раньше «bleat» → позже «tear»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D0421 [корень] раньше «*back, behind, after» → позже «before of place, ahead, in front»
+D1691 [слово] раньше «loveable, fair» → позже «loving, very affectionate»
+D1768 [корень] раньше «‽» → позже «(?outer) mouth»
+D0229 [имя: место] раньше «Eastern Sea» → позже «East»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D0333 [слово] раньше «overcast» → позже «shady»
+D1145 [слово] раньше «holy, worshipful» → позже «holy, sanctified»
+D2018 [слово] раньше «child [f.]» → позже «daughter»
+D0235 [слово] раньше «after, close behind (time and place)» → позже «?before»
+D0371 [корень] раньше «‽pull» → позже «line, direction»
+D0985 [слово] раньше «combination» → позже «combination»
+D1061 [слово] раньше «*noisily» → позже «roaring»
+D1575 [корень] раньше «point» → позже «three»
+D1696 [слово] раньше «down, low down» → позже «down, under»
+D0816 [корень] раньше «wool» → позже «*wool»
+D0662 [слово] раньше «vowel-lengthening» → позже «vowel lengthening»
+D0660 [имя: человек] раньше «*Silverfoot» → позже «Silver-footed»
+D1914 [слово] раньше «to bereave» → позже «to deprive»
+D0588 [имя: человек] раньше «Lake Foam» → позже «Star-spray»
+D0947 [слово] раньше «half» → позже «one half»
+D0594 [корень] раньше «*search, find» → позже «draw, bring»
+D1412 [слово] раньше «to drive, come» → позже «to speed, send»
+D0589 [имя: человек] раньше «hero, dauntless man» → позже «Steadfast, Strong»
+D1306 [слово] раньше «wild, fierce» → позже «quick, sudden»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D1508 [слово] раньше «into, to the inside» → позже «into»
+D1147 [слово] раньше «to happen (impers.)» → позже «to destine»
+D1971 [корень] раньше «*listen» → позже «listen»
+D1411 [слово] раньше «omnipotence; almighty» → позже «omnipotent»
+D0536 [корень] раньше «to be» → позже «be, exist»
+D1359 [слово] раньше «to chance» → позже «to destine»
+D1162 [слово] раньше «*palm (of hand)» → позже «palm of hand»
+D1354 [корень] раньше «*run (of animals), lope» → позже «horse»
+D1812 [слово] раньше «holder, stand» → позже «shaggy hair»
+D1619 [имя: народ] раньше «The Sickly» → позже «Men»
+D0026 [слово] раньше «dew» → позже «dew»
+D1321 [слово] раньше «lady» → позже «lady»
+D0968 [имя: прочее] раньше «Gnome-realm» → позже «country of the Noldor»
+D0834 [слово] раньше «vale» → позже «flat surface, plane, plain»
+D0882 [корень] раньше «beech» → позже «*rowan»
+D0342 [слово] раньше «can, to be able» → позже «to wield, control, govern»
+D0653 [корень] раньше «*water» → позже «water»
+D0476 [слово] раньше «thong, band» → позже «strap»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D1550 [слово] раньше «dell, deep vale» → позже «deep valley, wide ravine»
+D1582 [слово] раньше «*black-handed» → позже «black-handed»
+D0711 [слово] раньше «he, she, it [yet another]» → позже «other person»
+D0951 [слово] раньше «spider» → позже «gloom»
+D1843 [слово] раньше «lofty» → позже «high»
+D1127 [слово] раньше «far off, far away» → позже «afar»
+D0769 [слово] раньше «living (of plants)» → позже «?alive (of vegetable)»
+D0780 [имя: место] раньше «Haywood» → позже «Encircling Fence of Brandir»
+D0922 [слово] раньше «power» → позже «mastery, victory»
+D0208 [слово] раньше «we, us» → позже «us, we (exclusive)»
+D1365 [слово] раньше «daughter» → позже «child [f.]»
+D1785 [имя: прочее] раньше «Day of Completion, Oldyear’s Day» → позже «last day of the year»
+D0799 [слово] раньше «we (emphatic); 1st pl. exclusive pronoun» → позже «we (emphatic inclusive), *we (emphatic exclusive)»
+D2031 [корень] раньше «sleep» → позже «dream, vision, fantasy»
+D1925 [корень] раньше «stoop» → позже «shelter»
+D1223 [слово] раньше «path» → позже «(land-locked) haven»
+D1360 [слово] раньше «very, intensive» → позже «much (abundant), a great quantity»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D1578 [слово] раньше «human» → позже «mortal, dying»
+D0411 [слово] раньше «naked» → позже «naked (of persons)»
+D0197 [слово] раньше «*poem» → позже «tale»
+D1735 [слово] раньше «pale blue‽» → позже «*mineral»
+D0937 [корень] раньше «*hindmost» → позже «come at rear, end a line or series»
+D1669 [слово] раньше «too much» → позже «well»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D0540 [слово] раньше «*negative» → позже «no»
+D0158 [слово] раньше «square, quadrilateral» → позже «triangle»
+D1604 [слово] раньше «(single) hair» → позже «(single) hair, filament»
+D1577 [имя: прочее] раньше «woman; (fem.) mortal man» → позже «(Female) Mortal»
+D1165 [слово] раньше «magic» → позже «cunning»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D1837 [слово] раньше «mummy» → позже «mother (hypocoristic), *mommy»
+D0360 [слово] раньше «place, spot» → позже «way»
+D1808 [слово] раньше «cruel» → позже «fierce, ferocious»
+D1492 [слово] раньше «crying, weeping» → позже «whining, mewing»
+D0037 [слово] раньше «thigh» → позже «*thigh»
+D0373 [корень] раньше «*tower» → позже «lofty, high, height combined with strength/size/majesty»

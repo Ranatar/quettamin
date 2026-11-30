@@ -1,0 +1,98 @@
+D1773	same	0	MT	MT	-	2	
+D0652	mtn	1	PW	PW	n	2	шум прибоя → пена прибоя
+D0230	spec	0	AV	AV	-	3	
+D1852	mtn	1	FD	SP	y	3	мёд → его вкус, сладкий
+D1531	same	0	GR	GR	-	2	
+D1385	gen	1	GR	GR	y	3	«он» → указательное «то»
+D0674	same	0	SR	SR	-	2	
+D1517	spec	0	PA	PA	-	3	
+D0333	mtn	1	PW	PW	n	3	пасмурно → тенисто, следствие
+D1152	gen	0	PW	PW	-	3	
+D2018	spec	0	MK	MK	-	3	
+D1221	mph	1	PW	SR	n	2	русло → улица: проложенная полоса
+D1185	same	0	BP	BP	-	3	
+D1090	same	0	AN	AN	-	3	
+D0940	same	0	MK	MK	-	3	
+D1364	mtn	1	WH	WH	y	3	убивать → меч, орудие убийства
+D0116	repl	-	PW	QN	-	3	
+D0401	same	0	PT	PT	-	3	
+D1117	mtn	1	PW	PW	y	3	солнце → его огонь
+D1001	same	0	TM	TM	-	3	
+D1917	spec	0	MT	MT	-	2	
+D0425	same	0	MT	MT	-	3	
+D1278	repl	-	WH	SO	-	2	
+D0403	mtn	1	PA	SR	y	2	повтор → назад, как лат. re-
+D1749	same	0	AV	AV	-	3	
+D0665	same	0	QN	QN	-	3	
+D1407	mtn	2	GR	GR	n	2	подобие → сопутствие: «как» → «с»
+D1120	same	0	SO	SO	-	3	
+D1072	mtn	2	RB	EM	n	1	тёмные идолы → чёрный ужас от них
+D1266	gen	1	PW	DF	y	2	пещера → подземное жилище, раскоп
+D0559	mtn	1	SR	MO	y	2	наклонённый → шаткий, готовый упасть
+D1487	same	0	PW	PW	-	3	
+D0172	spec	0	LM	LM	-	3	
+D0303	spec	0	EM	EM	-	3	
+D1153	spec	0	QN	QN	-	3	
+D1876	spec	1	SP	BP	y	2	красивый → светловолосый, как англ. fair
+D0115	mtn	1	PA	MO	n	2	крутить → дёргать, резкое движение
+D1209	gen	1	GR	GR	y	3	«оно» → указательное «то»
+D0351	same	0	LM	LM	-	3	
+D0093	mtn	1	TM	SP	y	3	рассвет → свет, ср. рус. рассвет/свет
+D0673	mtn	1	PW	PW	y	2	ветерок → воздух, ср. лат. aura
+D1142	same	0	PW	PW	-	3	
+D1744	mtn	1	MT	MT	y	2	похожий → кажущийся, ср. лат. similis/simulo
+D0310	mtn	1	DF	PW	y	2	замок → холм под ним, ср. Burg/Berg
+D1384	mtn	2	AN	MK	n	3	соловей → дочь сумерек: поёт в сумерках
+D1990	gen	0	MO	MO	-	3	
+D1006	mtn	1	PA	PW	y	2	охранять → гавань-укрытие, ср. англ. harbour
+D1571	same	0	SP	SP	-	3	
+D0741	same	0	QN	QN	-	3	
+D0449	spec	0	PW	PW	-	3	
+D1595	gen	1	MK	AN	n	2	человек → живое существо вообще
+D1301	mph	1	AV	AV	y	2	бук → берёза, ср. φηγός «дуб»
+D0252	mtn	1	RB	RB	y	2	святой → чтить святое, лат. sacer/venerari
+D0431	gen	0	SO	SO	-	2	
+D1721	same	0	SP	SP	-	3	
+D0590	same	0	PA	PA	-	3	
+D1020	same	0	BP	BP	-	3	
+D1701	gen	1	RB	SO	y	2	супруга Манвэ → королева; ср. Caesar→кайзер
+D1516	spec	0	RB	RB	-	2	
+D0112	same	0	PW	PW	-	3	
+D0380	repl	-	PW	SO	-	2	
+D0936	same	0	LM	LM	-	3	
+D1702	mph	1	SP	EM	y	3	холод → озноб страха, ср. англ. chill
+D1361	mtn	1	GR	GR	n	2	принадлежность → назначение, генитив к дативу
+D0516	same	0	EM	EM	-	3	
+D1013	mtn	1	WH	WH	y	2	убить → рубить мечом; ср. англ. smite
+D0882	mph	1	AV	AV	y	2	бук → рябина: дерево на дерево
+D1717	same	0	PA	PA	-	2	
+D0926	gen	1	RB	MT	y	2	магия → умение; ср. англ. craft
+D0772	same	0	PW	PW	-	3	
+D0546	same	0	QN	QN	-	3	
+D1906	same	0	GR	GR	-	3	
+D1892	gen	1	LM	SP	y	2	шёпот → шорох вообще, ср. рус. шептать
+D2002	mtn	1	DF	DF	n	2	кольцевая ограда → круглый вал, курган
+D0949	gen	0	LM	LM	-	2	
+D0980	mtn	1	PA	SP	y	2	годный в дело → хороший, нем. taugen
+D0935	repl	-	AV	AV	-	2	
+D0178	same	0	DF	DF	-	3	
+D0831	mph	1	SO	EM	y	2	давка → гнёт, ср. англ. press/pressure
+D1111	spec	0	SR	SR	-	3	
+D1788	mph	1	SR	SP	n	2	крутой → острый: вершина как остриё
+D0091	spec	0	MK	MK	-	3	
+D0174	same	0	GR	GR	-	3	
+D0715	same	0	CA	CA	-	3	
+D0414	same	0	BP	BP	-	3	
+D0592	repl	-	SP	BP	-	3	
+D2010	mph	1	PW	PW	n	2	крайний воздух → внешний океан, оба объемлют
+D0763	mtn	1	SR	SO	y	2	широкий → округ, ср. англ. Broads
+D0224	gen	0	AN	AN	-	3	
+D0703	same	0	FD	FD	-	3	
+D0450	mph	1	LM	EM	n	2	лепет → смех: журчащий звук
+D0934	gen	0	DF	DF	-	3	
+D0307	mph	1	DF	BP	n	2	полка → ладонь: плоская опора
+D1735	repl	-	SP	PW	-	1	
+D1688	mtn	2	MO	MT	y	2	опереться → напор → воля, лат. niti
+D0479	mtn	1	GR	GR	y	2	of → by, ср. англ. «loved of all»
+D1759	mtn	2	PA	SR	n	2	пилить → насквозь, поперёк
+D0888	mtn	1	GR	SR	y	2	«и» → при, рядом, ср. рус. «с»

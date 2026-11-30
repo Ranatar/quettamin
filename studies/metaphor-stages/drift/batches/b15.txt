@@ -1,0 +1,99 @@
+D0522 [имя: человек] раньше «*Steadfast Star» → позже «Heir of Elu (Thingol)»
+D1658 [слово] раньше «dragon» → позже «reptile, snake, serpent, worm»
+D1295 [слово] раньше «crown» → позже «wreath, garland»
+D0811 [слово] раньше «lengthened, extended, prolonged» → позже «stretched, elongated»
+D0821 [слово] раньше «fence» → позже «fenced field»
+D1298 [слово] раньше «animal, beast; head of cattle or sheep» → позже «tame beast»
+D1341 [имя: прочее] раньше «Orion» → позже «Warrior of the Sky»
+D1446 [слово] раньше «near» → позже «hither, on this (the speaker’s) side of; †beyond [loose translation]»
+D0575 [слово] раньше «mummy» → позже «mother (hypocoristic), *mommy»
+D1457 [корень] раньше «to be» → позже «be, exist»
+D0668 [слово] раньше «lion» → позже «lion»
+D1836 [имя: место] раньше «Gladden Fields» → позже «Gladden Fields»
+D1549 [слово] раньше «many» → позже «frequent, numerous»
+D1968 [корень] раньше «divide in middle, halve» → позже «half»
+D1822 [корень] раньше «‽cry, bleat» → позже «whine»
+D1167 [слово] раньше «man» → позже «living creature»
+D0543 [имя: место] раньше «Gnomeland» → позже «Land of the Gnomes»
+D1769 [слово] раньше «alive» → позже «alive»
+D0604 [слово] раньше «demon» → позже «demon»
+D0887 [слово] раньше «snarl, snap, bark ill-temperedly» → позже «dog»
+D1850 [имя: место] раньше «Wetwang» → позже «Wetwang»
+D0661 [имя: народ] раньше «*Surf Singers» → позже «Sea-elves»
+D0503 [слово] раньше «noise» → позже «loud»
+D1264 [корень] раньше «small» → позже «first, foremost»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D0886 [корень] раньше «flat» → позже «bottom, ground»
+D0974 [слово] раньше «wolfhowl» → позже «wolvish howling»
+D1294 [имя: человек] раньше «Gold-tress, Goldlocks» → позже «Golden-hair»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D2030 [слово] раньше «child» → позже «heir»
+D0786 [слово] раньше «made» → позже «done»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D0524 [слово] раньше «tongue, speech» → позже «tongue»
+D0255 [слово] раньше «daughter» → позже «girl, maid»
+D1507 [имя: человек] раньше «Earth-smith, Earthbuilder» → позже «World-artificer»
+D1335 [корень] раньше «spread‽» → позже «grow, thrive»
+D0096 [имя: человек] раньше «*Servant of the Vala» → позже «*Servant of the Vala»
+D0263 [корень] раньше «*queen» → позже «height combined with strength/size/majesty»
+D1303 [корень] раньше «eagle» → позже «come swooping down»
+D0730 [слово] раньше «wide, broad» → позже «tall, high»
+D0097 [слово] раньше «daughter» → позже «girl, maid»
+D1877 [слово] раньше «deed of horror, angry or violent act, vengeance» → позже «wrath, anger»
+D1864 [слово] раньше «brilliant, bright, shining» → позже «radiant, glorious»
+D0108 [слово] раньше «to burn (intr.)» → позже «to blaze»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D0679 [слово] раньше «deep, profound, dark or hidden» → позже «lowlying, deep, low»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D1977 [имя: человек] раньше «God of Crafts» → позже «Aule»
+D1104 [слово] раньше «that» → позже «that»
+D0398 [слово] раньше «dale-sprite, fay of the woods; forest» → позже «dryad, spirit of woods (f.)»
+D0456 [корень] раньше «beam» → позже «wood, forest»
+D0723 [слово] раньше «Elf» → позже «one, somebody, anybody»
+D1908 [слово] раньше «tobacco» → позже «pipeweed»
+D1736 [слово] раньше «omnipotence; almighty» → позже «omnipotent»
+D0217 [слово] раньше «sweet» → позже «sweet»
+D1328 [корень] раньше «*red flower» → позже «bind, join»
+D0625 [слово] раньше «numbered» → позже «countable, limited in number (weight and measure); (colloquial) moderate in amount, some few, several»
+D0181 [слово] раньше «board» → позже «piece of shaped wood»
+D0290 [слово] раньше «beneath» → позже «down below, underneath»
+D0700 [слово] раньше «fear» → позже «dread, terror»
+D1427 [слово] раньше «man, warrior» → позже «living creature»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D1941 [корень] раньше «*slope» → позже «to slip or slide down, incline, slope, lean, tip, topple over»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D0438 [слово] раньше «tress» → позже «hair»
+D0525 [слово] раньше «level, smooth» → позже «open, free, cleared (of land)»
+D1193 [слово] раньше «(crowned) lady» → позже «queen»
+D1489 [имя: прочее] раньше «(pagan) goddess» → позже «holy one, angelic spirit (f.)»
+D1202 [корень] раньше «weep» → позже «tear»
+D0190 [корень] раньше «half» → позже «five»
+D1905 [слово] раньше «to dive» → позже «to cast down (into a pit[?])»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D1605 [слово] раньше «with (accompaniment)» → позже «with, by»
+D1782 [корень] раньше «*animal» → позже «*sound»
+D0415 [слово] раньше «snow» → позже «snowflake, ice-flake; petal (loose) of a white flower; frost-patterns»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D0636 [имя: человек] раньше «Melko» → позже «He who arises in Might»
+D0225 [слово] раньше «fire-dragon» → позже «fire-serpent, fire-drake»
+D0126 [слово] раньше «twilight» → позже «twilight, evendim»
+D1678 [слово] раньше «clean» → позже «clear»
+D2000 [слово] раньше «that (there)» → позже «that [anaphoric]»
+D0865 [слово] раньше «torment» → позже «torment»
+D1407 [слово] раньше «as, like» → позже «with»
+D1511 [корень] раньше «cover in; close; finish» → позже «*roof»
+D1880 [корень] раньше «*stalwart, steady, firm» → позже «strong»
+D1901 [слово] раньше «to write» → позже «to write»
+D1894 [слово] раньше «place, district» → позже «realm»
+D0205 [корень] раньше «precede, come forward, hence» → позже «walk, go, proceed, travel»
+D1143 [слово] раньше «to rap, tap (of feet)» → позже «to walk»
+D1789 [слово] раньше «pen» → позже «border, fringe, edge, limiting device»
+D1054 [слово] раньше «hot, raging; heat, rage» → позже «hot, red»
+D1521 [слово] раньше «spear, spike» → позже «spear»
+D0600 [слово] раньше «*lofty» → позже «wholesome»
+D2009 [слово] раньше «corpse» → позже «corpse, dead body»
+D0777 [имя: человек] раньше «Hell» → позже «(Dread) Imprisoner»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D1086 [корень] раньше «*spin» → позже «close eyes, blink, wink»
+D1720 [слово] раньше «circular; disc, rondure» → позже «circle»
+D1171 [слово] раньше «death agony» → позже «torment»

@@ -1,0 +1,96 @@
+D0783 [слово] раньше «of earthenware» → позже «of earth, earthen»
+D1249 [корень] раньше «in» → позже «in, inside»
+D0576 [слово] раньше «left handed» → позже «lefthanded»
+D1042 [слово] раньше «firstborn» → позже «star-folk, of the stars»
+D0222 [слово] раньше «to abide» → позже «to abide, be settled or fixed, dwell»
+D1371 [корень] раньше «jerk, sudden move, flirt» → позже «twist»
+D1957 [слово] раньше «clan, family, ‘house’» → позже «kindred, family»
+D1224 [корень] раньше «turn» → позже «revolve»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D1186 [слово] раньше «one, alone» → позже «one, alone»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D1234 [слово] раньше «little thing, mite» → позже «small fly»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D0835 [слово] раньше «fierce, harsh; awkward, difficult» → позже «tough, stiff»
+D1389 [имя: место] раньше «?White Beach» → позже «Green Sward»
+D1432 [слово] раньше «to mow, cleave» → позже «to hack through»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D0692 [слово] раньше «path» → позже «path, course, line, direction, way»
+D1950 [корень] раньше «yellow» → позже «gold»
+D2006 [имя: народ] раньше «Light-elves» → позже «Elves of the Light»
+D0236 [имя: место] раньше «Secret Place» → позже «Fenced Realm, Hidden Realm»
+D1687 [корень] раньше «*slender» → позже «*fine, delicate»
+D1272 [слово] раньше «far away, wide, distant, far off» → позже «*far»
+D0480 [слово] раньше «fine rain» → позже «drizzle»
+D0758 [слово] раньше «small» → позже «petty, little»
+D1538 [имя: место] раньше «Level Vale» → позже «Wide Valley, flat valley with steep sides»
+D1475 [слово] раньше «circle of trees» → позже «round enclosure»
+D1992 [корень] раньше «*heed, pay attention» → позже «light on, find, come by»
+D1859 [корень] раньше «face, front» → позже «turn towards (speaker)»
+D1763 [слово] раньше «quarter, one fourth» → позже «one fourth»
+D0489 [слово] раньше «refuser, one who does not go forth» → позже «refuser, recusant, one who refuses to act as advised or commanded»
+D1477 [слово] раньше «fang, tooth, tusk» → позже «tooth»
+D1922 [имя: человек] раньше «Shipbuilder» → позже «Shipwright»
+D1122 [слово] раньше «fog, mist» → позже «smoke»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D1302 [имя: человек] раньше «Strife-and-hatred» → позже «Voice of Goth»
+D1712 [слово] раньше «pool, lake» → позже «a large lake»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D1455 [слово] раньше «folk, kin, people» → позже «clan, family, ‘house’»
+D1897 [имя: прочее] раньше «little elf» → позже «a Teler»
+D0538 [слово] раньше «creature» → позже «child»
+D0855 [слово] раньше «living thing, (esp.) vegetable» → позже «plant»
+D0346 [слово] раньше «point, tip, peak» → позже «spike, horn»
+D1059 [слово] раньше «always, ever, continuously, {perpetual}» → позже «old (has long endured, been established, or been in use)»
+D2001 [имя: место] раньше «Dwarfmine, Dwarf-city» → позже «Hollowbold»
+D1751 [имя: прочее] раньше «Gates of Mordor» → позже «Black Gate»
+D1504 [корень] раньше «tassel» → позже «*tangle, shag, fringe»
+D1126 [слово] раньше «one (in a series); the first» → позже «one»
+D1690 [слово] раньше «cloud» → позже «shade»
+D0422 [слово] раньше «mumbling» → позже «to murmur, grumble, mumble»
+D1533 [корень] раньше «weave» → позже «stretch, extend; ‽twine»
+D1609 [слово] раньше «state of marriage» → позже «matrimony»
+D1263 [слово] раньше «at that (far distant) time, at last» → позже «in times when»
+D0312 [слово] раньше «to watch» → позже «to look (towards), watch (over), guard»
+D1713 [корень] раньше «*plain, valley» → позже «hollow (of structures or natural features more or less concave with rising sides)»
+D0007 [слово] раньше «*thing» → позже «thing»
+D1980 [слово] раньше «to wrap» → позже «to enfold»
+D0642 [слово] раньше «naked» → позже «naked»
+D1383 [корень] раньше «white» → позже «*snow; white»
+D0873 [слово] раньше «bed-room, bed-chamber» → позже «bedchamber»
+D1851 [слово] раньше «to count» → позже «to count»
+D0214 [корень] раньше «cleave, remain» → позже «sit (down)»
+D0526 [слово] раньше «sling» → позже «sling»
+D1524 [слово] раньше «and» → позже «and»
+D1555 [слово] раньше «I, me» → позже «me, I»
+D0672 [корень] раньше «demonstrative» → позже «that»
+D1344 [слово] раньше «broad» → позже «wide; shire»
+D0556 [слово] раньше «hall» → позже «chamber»
+D0515 [слово] раньше «inwards» → позже «in(wards)»
+D0962 [слово] раньше «horn» → позже «horn»
+D1952 [корень] раньше «*wealth» → позже «possess, own, keep (have in hand, use or with one)»
+D1976 [корень] раньше «fence in» → позже «revolve on fixed point»
+D1381 [корень] раньше «*magic» → позже «craft»
+D1828 [слово] раньше «secret, concealed» → позже «guarded, hidden»
+D0574 [корень] раньше «*shout» → позже «loud noise, horn blast»
+D1646 [слово] раньше «to go away» → позже «to depart, go away, disappear, be lost»
+D1106 [слово] раньше «mantle» → позже «cloak, mantle»
+D1434 [слово] раньше «*jagged hedge of spikes» → позже «jaws, rows of teeth»
+D0803 [слово] раньше «rosy, pink» → позже «red»
+D0152 [корень] раньше «*stone» → позже «score, incise; write»
+D1941 [корень] раньше «*slope» → позже «to slip or slide down, incline, slope, lean, tip, topple over»
+D0731 [слово] раньше «inwards, (?into)» → позже «between»
+D1726 [корень] раньше «three» → позже «3»
+D0427 [слово] раньше «omniscience» → позже «omniscient»
+D0569 [слово] раньше «island, remote land difficult to reach» → позже «*isle»
+D0689 [корень] раньше «fix, make fast; make» → позже «fasten, fix»
+D0733 [слово] раньше «hatred, loathing, fierce hate» → позже «shouting, confused noise; barbarous speech»
+D0025 [слово] раньше «small bird, sparrow» → позже «small bird»
+D0804 [слово] раньше «throng, tight mass, crowd» → позже «crowd, throng, press, pack; crowded, packed»
+D1497 [слово] раньше «one» → позже «one»
+D0213 [имя: человек] раньше «Hammerer of Copper» → позже «*High and Lofty»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D1103 [слово] раньше «wild beast» → позже «dog»
+D1883 [имя: прочее] раньше «Sun» → позже «Sun»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D1807 [имя: место] раньше «Dimrill-dale» → позже «Dimrill Dale»

@@ -1,0 +1,105 @@
+D1708	gen	0	PA	PA	-	2	
+D0473	spec	0	SO	SO	-	3	
+D0306	mtn	1	BP	BP	y	3	сон → сновидение в нём (рус. «сон»)
+D0466	mtn	1	PW	SP	n	2	облако → его белый цвет
+D1543	same	0	PA	PA	-	3	
+D0954	same	0	QN	QN	-	3	
+D0035	spec	0	PW	PW	-	3	
+D1408	repl	-	MK	MK	-	3	
+D1653	same	0	SO	SO	-	3	
+D1689	same	0	PW	PW	-	3	
+D0488	same	0	MK	MK	-	3	
+D1140	same	0	AN	AN	-	2	
+D1393	same	0	EM	EM	-	2	
+D1534	gen	0	PW	PW	-	3	
+D1159	same	0	SP	SP	-	3	
+D0579	same	0	RB	RB	-	3	
+D0889	mph	1	RB	SP	y	2	доброе → прекрасное (греч. kalos)
+D1907	gen	0	PW	PW	-	3	
+D1029	mtn	1	RB	PA	y	2	злой → испорченный злом (рус. «порча»)
+D1030	same	0	MK	MK	-	3	
+D1194	repl	-	PW	PW	-	2	
+D0460	mtn	1	BP	MT	y	3	имеющий руки → ловкий (англ. handy)
+D0993	gen	1	PA	MT	y	2	ремесло → сила, умение (нем. Kraft)
+D1783	same	0	PA	PA	-	3	
+D1283	same	0	SR	SR	-	3	
+D1193	spec	0	SO	SO	-	2	
+D1898	gen	0	PW	PW	-	3	
+D0320	same	0	MK	MK	-	3	
+D0481	mtn	1	PW	DF	n	2	пещера → её свод, кровля
+D0319	same	0	WH	WH	-	3	
+D0846	gen	0	PW	PW	-	3	
+D0866	gen	0	SP	SP	-	2	
+D0610	mph	1	SR	EM	y	2	из середины → от нутра (рус. «от души»)
+D1886	same	0	EM	EM	-	3	
+D0245	mph	2	SR	QN	n	1	граница → предел меры, довольно
+D0959	mph	1	PW	PW	n	2	пыль → песок: мелкие частицы
+D0427	same	0	MT	MT	-	3	
+D1671	same	0	BP	BP	-	3	
+D0085	same	0	GR	GR	-	3	
+D0075	same	0	GR	GR	-	3	
+D1916	spec	0	SP	SP	-	2	
+D1617	same	0	MK	MK	-	3	
+D1906	same	0	GR	GR	-	3	
+D1080	mtn	1	SR	SR	n	2	восточная гавань → путь на восток
+D0524	spec	0	BP	BP	-	3	
+D0031	same	0	MK	MK	-	3	
+D1588	same	0	LM	LM	-	3	
+D0508	mtn	2	FD	FD	n	2	соты → сочащийся из них сок
+D0166	same	0	TM	TM	-	3	
+D1650	same	0	GR	GR	-	3	
+D1135	same	0	TM	TM	-	3	
+D1123	gen	1	GR	GR	y	2	«оно» → указательное «то»
+D1488	mtn	2	TM	TM	n	1	старейший → старый, но вечно юный
+D1324	mtn	1	PW	MO	y	3	ветер → его дуновение (рус. веять/ветер)
+D1915	spec	0	MK	MK	-	3	
+D1829	spec	0	PA	PA	-	2	
+D0583	gen	0	LM	LM	-	3	
+D2004	e	-	-	-	-	3	
+D1664	mtn	1	QN	MT	n	2	мера способностей человека → ловкость рук
+D0932	mtn	1	PW	PW	n	2	пасмурь → тень от неё
+D1985	same	0	GR	GR	-	3	
+D1421	mph	1	QN	MT	y	1	чрезмерный → превосходный (лат. excellens)
+D0886	mtn	1	SR	PW	y	2	плоский → дно, земля (англ. flat 'равнина')
+D0881	same	0	EM	EM	-	3	
+D0386	same	0	PA	PA	-	3	
+D0927	ref	0	MK	MK	-	3	
+D0766	spec	0	GR	GR	-	3	
+D1958	same	0	PA	PA	-	3	
+D1461	gen	0	SP	SP	-	2	
+D0425	same	0	MT	MT	-	3	
+D0617	repl	-	MK	MK	-	3	
+D1781	mph	1	TM	SR	y	2	после во времени → позади (англ. after/aft)
+D0485	mtn	1	PW	PW	n	2	долина → луговая низина в ней
+D0717	spec	0	AV	SP	-	3	
+D0996	mph	1	TM	PW	y	2	сумерки → мгла, туман (рус. «мгла»)
+D1066	mtn	1	GR	GR	y	2	указательное → артикль (лат. ille → фр. le)
+D0520	repl	-	AN	PW	-	3	
+D0591	mtn	1	RB	RB	y	3	почитание → почитаемое, святое (лат. venerabilis)
+D0724	mph	2	QN	MT	n	1	слишком → вполне, хорошо
+D0434	repl	-	TM	PW	-	3	
+D1520	e	-	-	-	-	3	
+D0098	mtn	1	PW	PW	n	2	пена гребня → срываемые ветром брызги
+D1431	same	0	MK	MK	-	3	
+D1535	same	0	SR	SR	-	3	
+D1709	mph	1	SR	MT	y	3	кривой → трудный (англ. awkward ← awk)
+D2025	same	0	PW	PW	-	3	
+D0433	same	0	PW	PW	-	3	
+D0704	mph	1	DF	PW	y	2	дом → земля как дом людей (греч. oikoumene)
+D1060	gen	0	MO	MO	-	3	
+D0170	mtn	1	SR	EM	y	2	обособленный → одинокий (англ. lonely ← alone)
+D1546	gen	0	GR	GR	-	3	
+D0705	gen	0	GR	GR	-	3	
+D0210	same	0	BP	BP	-	3	
+D1995	repl	-	PW	PW	-	3	
+D1703	same	0	QN	QN	-	3	
+D1380	mtn	2	GR	GR	n	1	подобно чему-то → вместе с ним
+D0293	same	0	PW	PW	-	3	
+D0677	gen	0	SO	SO	-	2	
+D0793	spec	0	PW	PW	-	3	
+D0313	same	0	SR	SR	-	3	
+D0275	same	0	PA	PA	-	3	
+D1660	spec	0	QN	QN	-	3	
+D0953	same	0	EM	EM	-	3	
+D1775	same	0	MK	MK	-	3	
+D0787	same	0	TM	TM	-	3	

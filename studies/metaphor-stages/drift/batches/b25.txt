@@ -1,0 +1,105 @@
+D1708 [корень] раньше «screen, hide (from light), overshadow» → позже «cover, veil, cloak, conceal»
+D0473 [слово] раньше «trader» → позже «pedlar»
+D0306 [слово] раньше «slumber» → позже «dream»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D1543 [слово] раньше «craft» → позже «skill of the hand, technical skill and invention»
+D0954 [слово] раньше «?one» → позже «one»
+D0035 [слово] раньше «mist, fog» → позже «mist»
+D1408 [имя: человек] раньше «Snow-locks, Exceeding-cunning» → позже «High Virgin Noble»
+D1653 [слово] раньше «queen» → позже «queen»
+D1689 [имя: место] раньше «Rush-rain, Roar-rain» → позже «Roaring Spray»
+D0488 [имя: прочее] раньше «*Man (m.)» → позже «(Male) Mortal»
+D1140 [слово] раньше «to bark, bay (of dogs)» → позже «to howl»
+D1393 [слово] раньше «horrible, loathly» → позже «hateful, deadly, fell»
+D1534 [слово] раньше «stream» → позже «river»
+D1159 [слово] раньше «pallid» → позже «pale»
+D0579 [имя: прочее] раньше «God» → позже «Power, God»
+D0889 [слово] раньше «good (not evil), holy» → позже «beautiful, fair»
+D1907 [слово] раньше «lower air» → позже «air, sky»
+D1029 [слово] раньше «wicked» → позже «marred»
+D1030 [слово] раньше «girl» → позже «maiden»
+D1194 [имя: место] раньше «Seven Streams» → позже «Five Rivers»
+D0460 [слово] раньше «having hands» → позже «handy, skilled»
+D0993 [корень] раньше «craft» → позже «have power, strength, ability inherent physically or mentally; skill»
+D1783 [слово] раньше «silver» → позже «silver»
+D1283 [слово] раньше «*in» → позже «in, within»
+D1193 [слово] раньше «(crowned) lady» → позже «queen»
+D1898 [слово] раньше «flame» → позже «fire (as an element)»
+D0320 [имя: народ] раньше «Firstborn» → позже «First-born»
+D0481 [слово] раньше «cavern» → позже «roof, cave»
+D0319 [имя: прочее] раньше «Glorious Battle» → позже «Glorious Battle»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D0866 [слово] раньше «light of the golden tree Laurelin» → позже «sheen of gold»
+D0610 [слово] раньше «from the middle» → позже «sincerely, heartily»
+D1886 [слово] раньше «ferocity» → позже «fierceness»
+D0245 [слово] раньше «mark, boundary; shore» → позже «enough»
+D0959 [слово] раньше «dust» → позже «sand»
+D0427 [слово] раньше «omniscience» → позже «omniscient»
+D1671 [слово] раньше «sickness» → позже «sickness»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D0075 [слово] раньше «*those, whom (relative pronoun)» → позже «that, what (relative pronoun)»
+D1916 [слово] раньше «yellow» → позже «fallow, pale»
+D1617 [слово] раньше «begetter, parent (f.)» → позже «*mother»
+D1906 [слово] раньше «determinant vowel, vocalic determinant» → позже «determinant vowel, root-vowel»
+D1080 [имя: место] раньше «East-haven» → позже «Eastwards»
+D0524 [слово] раньше «tongue, speech» → позже «tongue»
+D0031 [слово] раньше «mother» → позже «mother»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D0508 [слово] раньше «honeycomb» → позже «juice»
+D0166 [слово] раньше «ending, end» → позже «ending, end»
+D1650 [слово] раньше «it is, yes» → позже «that is (so), yes»
+D1135 [слово] раньше «at no time» → позже «never»
+D1123 [слово] раньше «it» → позже «that»
+D1488 [имя: человек] раньше «Eldest» → позже «Old-young»
+D1324 [корень] раньше «*wind» → позже «blow»
+D1915 [слово] раньше «old man, sage» → позже «old man»
+D1829 [корень] раньше «twine, tie, bind» → позже «sew»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D2004 [корень] раньше «‽» → позже «to fall low[?], go down (below normal ground level), (esp.) to go down (sink, dive) into water»
+D1664 [слово] раньше «handful, share, just portion (in distribution), measure or capacity (of a person)» → позже «handiness»
+D0932 [корень] раньше «*dark (weather)» → позже «*shadow»
+D1985 [слово] раньше «that [anaphoric]» → позже «that [anaphoric]»
+D1421 [корень] раньше «*excessive» → позже «excellent, admirable, beautiful; make [art]; suitable, useful, proper, serviceable; right»
+D0886 [корень] раньше «flat» → позже «bottom, ground»
+D0881 [слово] раньше «lonely» → позже «lonely»
+D0386 [корень] раньше «cut, split» → позже «cleave»
+D0927 [имя: человек] раньше «Mortal Maiden» → позже «Idhril»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D1958 [слово] раньше «to fix» → позже «to make firm, confirm, establish»
+D1461 [корень] раньше «*bang, drum» → позже «of resonant sounds»
+D0425 [слово] раньше «history» → позже «historical account»
+D0617 [имя: человек] раньше «Trotter» → позже «Revered King, Kingly Valour»
+D1781 [слово] раньше «ahead, in front; after of time, tomorrow» → позже «behind»
+D0485 [слово] раньше «dale» → позже «wide grassland»
+D0717 [слово] раньше «juice, sap; energy, vitality; (aj.) fresh» → позже «fresh»
+D0996 [слово] раньше «dusk» → позже «mist, fog»
+D1066 [слово] раньше «the one that; the fact (that)» → позже «(stronger) the»
+D0520 [слово] раньше «(young) eagle» → позже «(open) sea; water»
+D0591 [слово] раньше «honour, reverence» → позже «*holy»
+D0724 [слово] раньше «too much» → позже «well»
+D0434 [корень] раньше «*dusk» → позже «*pool»
+D1520 [корень] раньше «‽» → позже «sit (down)»
+D0098 [слово] раньше «wave-crest, crest, foam» → позже «spindrift, flying spray»
+D1431 [имя: прочее] раньше «People of the Elves, Elf-folk» → позже «People of the Elves, Elven-folk»
+D1535 [слово] раньше «long» → позже «long»
+D1709 [корень] раньше «*crooked» → позже «awkward, awry; hard, (very) difficult»
+D2025 [имя: место] раньше «Hollin» → позже «Hollin»
+D0433 [слово] раньше «rock» → позже «stone, rock»
+D0704 [слово] раньше «house» → позже «home; earth»
+D1060 [слово] раньше «to run» → позже «to run (or leap, of animals or men)»
+D0170 [слово] раньше «isolated» → позже «single, alone, lonely»
+D1546 [слово] раньше «it» → позже «it, one, indefinite subject»
+D0705 [слово] раньше «he» → позже «he, she, it»
+D0210 [слово] раньше «tired» → позже «weary»
+D1995 [имя: место] раньше «Land of Shadow» → позже «*Echoing-land»
+D1703 [слово] раньше «one seventh» → позже «one seventh»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D0677 [имя: человек] раньше «Prince of Elves» → позже «Chief»
+D0793 [слово] раньше «surf, surge; wavebreak, coast» → позже «surf»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D0275 [слово] раньше «glassy substance» → позже «glass, crystal»
+D1660 [слово] раньше «1000; †flock» → позже «thousand»
+D0953 [слово] раньше «dread» → позже «terror, great fear»
+D1775 [имя: прочее] раньше «Long-beard» → позже «Longbeard»
+D0787 [слово] раньше «the next day» → позже «tomorrow»

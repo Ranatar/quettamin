@@ -1,0 +1,101 @@
+D0601	repl	-	TM	PW	-	3	
+D0588	mph	2	PW	PW	n	1	пена озера → брызги звёзд: россыпь
+D0643	same	0	PA	PA	-	3	
+D0107	same	0	PA	PA	-	3	
+D1215	mtn	1	SR	SR	y	2	простор → широкий; ср. рус. простор/просторный
+D1983	same	0	SR	SR	-	3	
+D0491	gen	0	GR	GR	-	2	
+D0296	same	0	AV	AV	-	3	
+D0629	same	0	GR	GR	-	3	
+D1320	same	0	GR	GR	-	3	
+D0975	mtn	1	MK	PA	y	2	охотники → охота: деятель → действие
+D0146	gen	0	TM	TM	-	2	
+D0590	same	0	PA	PA	-	3	
+D0148	mph	1	SP	SP	y	2	грубый на ощупь → жёсткий; рус. «жёсткий»
+D1205	same	0	SO	SO	-	3	
+D1322	mtn	1	BP	PA	n	2	ладонь, подошва → тереть, гладить ими
+D1780	same	0	GR	GR	-	3	
+D1920	repl	-	SR	BP	-	3	
+D0838	same	0	MK	MK	-	3	
+D2027	ref	0	RB	RB	-	2	
+D0177	mtn	1	EM	BP	y	2	плач → слёзы; ср. рус. «плакать» о слезах
+D0313	same	0	QN	QN	-	3	
+D1999	gen	0	GR	GR	-	2	
+D1871	same	0	QN	QN	-	3	
+D0322	mph	1	PW	PW	y	2	туман → дым; рус. «дымка» о тумане
+D2003	same	0	PW	PW	-	3	
+D1117	mtn	1	PW	PW	y	3	солнце → его огонь
+D0587	same	0	PA	PA	-	3	
+D1239	mph	1	SR	BP	y	3	кончик → нос; рус. «нос» корабля
+D2013	mtn	1	PW	SR	y	2	почва → земли, материк; рус. «земля»
+D1404	mtn	1	LM	LM	n	2	громкий крик → проклятие, выкрикнутое на кого
+D1630	same	0	SP	SP	-	3	
+D0805	spec	0	PA	PA	-	2	
+D0999	mtn	1	TM	PW	n	2	день → дневной зной, солнце
+D1443	repl	-	AV	PW	-	3	
+D0161	same	0	DF	DF	-	3	
+D1788	mph	1	SR	SP	y	2	крутой, торчащий → острый; рус. «острый пик»
+D0083	same	0	RB	RB	-	3	
+D0311	mph	1	QN	QN	y	2	могучий → огромный; англ. mighty
+D0687	mtn	1	MK	MK	y	2	девушка → дочь; рус. «дочка» о девочке
+D1993	gen	0	MO	MO	-	3	
+D0661	ref	0	MK	MK	-	2	
+D0192	same	0	PW	PW	-	3	
+D1506	same	0	MK	MK	-	3	
+D1564	same	0	PW	PW	-	2	
+D1566	mtn	1	TM	SP	y	3	ночь → её темнота; рус. «тьма ночная»
+D1809	same	0	PA	PA	-	3	
+D1387	mtn	1	PW	PW	y	3	верховье реки → её родник; рус. «исток»
+D1802	mtn	1	BP	BP	y	3	щека → челюсть; др.-англ. ceace «челюсть»
+D1155	same	0	MK	MK	-	3	
+D0550	same	0	DF	DF	-	3	
+D0868	spec	0	PW	PW	-	1	
+D0516	same	0	EM	EM	-	3	
+D2017	mph	1	GR	GR	y	2	«и» → «с»; рус. «отец с сыном»
+D1873	same	0	AV	AV	-	3	
+D1439	gen	0	AN	AN	-	3	
+D0276	mph	1	PW	PW	n	2	лунный свет → звёздный: серебристый ночной свет
+D0826	same	0	MK	MK	-	3	
+D1254	mtn	1	WH	PA	y	2	убить → рубить: орудие убийства; англ. hew down
+D1478	spec	0	SP	SP	-	2	
+D1959	spec	0	AV	AV	-	3	
+D1012	repl	-	PW	SP	-	2	
+D1390	same	0	PW	PW	-	2	
+D0361	ref	0	MK	MK	-	3	
+D1761	mph	1	SR	MT	y	3	вокруг → о предмете; англ. about
+D0801	same	0	PW	PW	-	3	
+D1616	same	0	LM	LM	-	3	
+D1946	same	0	BP	BP	-	3	
+D1161	gen	0	PA	PA	-	1	
+D1821	same	0	PA	PA	-	2	
+D0956	mtn	1	SP	EM	y	3	сумрак → уныние; рус. «мрачный», англ. gloomy
+D0635	same	0	AV	AV	-	3	
+D1634	e	-	-	-	-	3	
+D0200	same	0	SR	SR	-	2	
+D1399	repl	-	PW	MO	-	3	
+D1195	spec	0	PA	PA	-	2	
+D0413	mph	1	QN	QN	y	2	целый → полный: ничего не недостаёт
+D0905	mph	1	SR	GR	y	3	следующий → кроме того; англ. further → furthermore
+D0211	same	0	PW	PW	-	3	
+D0751	same	0	GR	GR	-	3	
+D1525	mtn	1	PW	PW	n	2	травяная равнина → долина, где она лежит
+D0511	same	0	DF	DF	-	3	
+D1376	repl	-	PA	QN	-	3	
+D0941	repl	-	EM	LM	-	2	
+D1033	same	0	AN	AN	-	3	
+D1366	same	0	PA	PA	-	3	
+D0042	same	0	SR	SR	-	3	
+D1820	same	0	LJ	LJ	-	3	
+D1286	mtn	1	PA	BP	y	2	вздуваться → горб: действие → результат; рус. «вздутие»
+D1426	same	0	BP	BP	-	3	
+D1592	gen	0	GR	GR	-	2	
+D0486	mtn	1	MT	MT	y	3	знать → мудрый; англ. wit/wise
+D1637	mtn	1	PW	PW	n	2	ужас → смерть, его причина
+D2002	mtn	1	DF	PW	y	2	круглая ограда → насыпь; рус. «вал»
+D1373	same	0	RB	RB	-	3	
+D1603	mph	1	CA	CA	y	2	корона → венок; лат. corona
+D0472	same	0	SO	SO	-	3	
+D0732	gen	0	SO	SO	-	3	
+D1262	mtn	1	PW	RB	y	2	мир → владычица земли; ср. Гея
+D1466	same	0	MK	MK	-	3	
+D0974	same	0	SP	SP	-	3	

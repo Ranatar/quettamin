@@ -1,0 +1,94 @@
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D1798 [слово] раньше «shade» → позже «shadow, dim light»
+D0858 [корень] раньше «*twist» → позже «jerk, sudden move, flirt»
+D1372 [слово] раньше «they; 3rd pl. fem. pronoun» → позже «personal 3rd pl.»
+D0623 [корень] раньше «root of indef[inite]» → позже «interrogative base»
+D1456 [слово] раньше «axe» → позже «axe»
+D0433 [слово] раньше «rock» → позже «stone, rock»
+D0291 [слово] раньше «rearward, back, rear, hinder; next, following; second» → позже «second»
+D1754 [слово] раньше «mount, hill» → позже «a great towering building (fort/city/castle), tower»
+D1674 [слово] раньше «*smell» → позже «odour»
+D0424 [корень] раньше «*chamber; arrange» → позже «*wood»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D1839 [имя: место] раньше «Dark Tower» → позже «Dark Tower»
+D1765 [корень] раньше «*gold» → позже «golden light»
+D0643 [слово] раньше «worn out» → позже «worn, old, decrepit (of things)»
+D0364 [имя: место] раньше «Elvenhome» → позже «Home of the Eglain»
+D0092 [имя: человек] раньше «*Silverfoot» → позже «Silver-footed»
+D1772 [слово] раньше «that, what (relative pronoun)» → позже «who, what, which, that (relative pronoun)»
+D0179 [слово] раньше «to be» → позже «to be»
+D0596 [имя: прочее] раньше «Book-tongue» → позже «Book-language»
+D1665 [слово] раньше «to chance» → позже «to doom»
+D1569 [слово] раньше «great gale» → позже «storm; blow»
+D1070 [слово] раньше «crooked, bent, bowed, humped» → позже «stunted, shortened, dwarf(ed)»
+D1607 [слово] раньше «butterflylike» → позже «like a butterfly»
+D0903 [слово] раньше «‽» → позже «to cross, pass over, go over; to surpass, excel»
+D0509 [корень] раньше «rend, tear» → позже «wound, gash»
+D0844 [слово] раньше «in the middle» → позже «sincerely, heartily»
+D0876 [имя: место] раньше «[Land of the] Vault of Heaven» → позже «Land of (the Shadow of) Dread, Loathly Land»
+D0605 [слово] раньше «*and» → позже «and»
+D1134 [имя: прочее] раньше «mid-summer’s day» → позже «Midyear (week)»
+D1025 [слово] раньше «golden» → позже «orange (coloured); of gold, golden»
+D0510 [слово] раньше «*woman» → позже «maiden»
+D1779 [слово] раньше «face» → позже «jaw»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D0337 [слово] раньше «ravening, rushing» → позже «swift, rapid»
+D1210 [слово] раньше «holy soul» → позже «departed spirit»
+D1635 [имя: человек] раньше «sharpsighted» → позже «sharp-ears»
+D1480 [слово] раньше «I, me» → позже «I, me»
+D0492 [слово] раньше «pearl» → позже «glass, crystal»
+D0764 [слово] раньше «one» → позже «one»
+D0573 [слово] раньше «1000; †flock» → позже «thousand»
+D2022 [слово] раньше «to raise» → позже «to heave»
+D0716 [слово] раньше «out of» → позже «out (of)»
+D1036 [имя: место] раньше «Street of the Lampwrights» → позже «Lampwrights’ Street»
+D0651 [слово] раньше «everlasting age» → позже «forever, everlastingly, eternally, in eternity»
+D1825 [слово] раньше «*world» → позже «home»
+D1716 [слово] раньше «cool» → позже «cold»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D0740 [слово] раньше «radiance» → позже «sunshine»
+D0554 [слово] раньше «edge, border-line» → позже «brink, brim»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D0246 [имя: место] раньше «Cottage of the Lost Play» → позже «House of Past (or Departed) Mirth»
+D1448 [слово] раньше «twilight» → позже «large pool»
+D0616 [имя: место] раньше «Heath of the Sky-roof» → позже «Land of (the Shadow of) Dread, Loathly Land»
+D1133 [слово] раньше «to glint» → позже «to spark, glitter»
+D1874 [слово] раньше «beach» → позже «(wave-beaten) shore, seashore, line of surf»
+D0136 [слово] раньше «in(wards)» → позже «between, among»
+D1108 [слово] раньше «in, within» → позже «in»
+D0607 [имя: прочее] раньше «Elfin» → позже «of the Elves, Elvish»
+D0939 [корень] раньше «*man, male» → позже «(manly) vigour»
+D0174 [слово] раньше «no, not» → позже «primitive negative interjection»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D0187 [имя: народ] раньше «People of (Dreadful) Hate» → позже «Orcs»
+D1591 [слово] раньше «both» → позже «two»
+D0518 [корень] раньше «slash, rip» → позже «cut, cleave»
+D1989 [слово] раньше «cave, tunnel» → позже «large excavation, delving, underground dwelling»
+D1077 [слово] раньше «star» → позже «star»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D0657 [слово] раньше «south» → позже «south»
+D0801 [слово] раньше «(blowing) foam, spindrift, froth, scud, spray; wave» → позже «foam, crest of wave, crest»
+D0961 [слово] раньше «*of that kind» → позже «of that sort»
+D0861 [слово] раньше «to slay, kill» → позже «to slay»
+D0613 [корень] раньше «join» → позже «join»
+D1824 [слово] раньше «little (of amount)» → позже «small, tiny, frail»
+D0267 [слово] раньше «bridegroom» → позже «man»
+D1338 [корень] раньше «bind, encircle‽» → позже «retain, keep, do not give away or release, keep hold of»
+D1577 [имя: прочее] раньше «woman; (fem.) mortal man» → позже «(Female) Mortal»
+D1801 [слово] раньше «bridegroom» → позже «man»
+D0564 [слово] раньше «joy, merriment» → позже «happiness»
+D0437 [корень] раньше «burn; be parched, yellow, warm» → позже «day»
+D0898 [слово] раньше «narrator, reciter, minstrel» → позже «speaker, reciter»
+D1529 [имя: прочее] раньше «Singing Gold» → позже «Hanging Flame»
+D0823 [слово] раньше «to say, tell» → позже «to speak»
+D0703 [слово] раньше «honey comb» → позже «honeycomb»
+D1677 [слово] раньше «of» → позже «of»
+D0309 [корень] раньше «know, understand» → позже «indicate, signify, show, represent, betoken, mark, to point at»
+D1551 [слово] раньше «down» → позже «down»
+D1238 [слово] раньше «?lofty» → позже «well-grown»
+D0792 [слово] раньше «glory» → позже «radiance, brilliance»
+D1039 [корень] раньше «*trade» → позже «exchange»
+D2031 [корень] раньше «sleep» → позже «dream, vision, fantasy»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D0297 [слово] раньше «ravine» → позже «cleft; cleft, cloven, separate»
+D0615 [имя: прочее] раньше «*Evil Demon» → позже «*Torment Demon»

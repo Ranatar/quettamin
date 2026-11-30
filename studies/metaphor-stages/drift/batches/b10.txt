@@ -1,0 +1,96 @@
+D0880 [слово] раньше «blot» → позже «fen, marsh»
+D1861 [слово] раньше «end» → позже «last»
+D0292 [слово] раньше «grasp» → позже «hand»
+D1529 [имя: прочее] раньше «Singing Gold» → позже «Hanging Flame»
+D1463 [имя: прочее] раньше «Tree of Gold» → позже «Tree of Gold»
+D1977 [имя: человек] раньше «God of Crafts» → позже «Aule»
+D0973 [слово] раньше «to, towards» → позже «to, towards, to a point near, alongside»
+D0125 [слово] раньше «excessive, strong» → позже «admirable, excellent, precious, splendid, sublime»
+D1522 [слово] раньше «play, game, sport» → позже «mirth»
+D1300 [имя: прочее] раньше «Elf; beach-fay» → позже «Elf»
+D1854 [слово] раньше «small» → позже «small»
+D0156 [корень] раньше «*rule» → позже «*lofty, noble»
+D0615 [имя: прочее] раньше «*Evil Demon» → позже «*Torment Demon»
+D1476 [слово] раньше «cleft» → позже «cleft, split»
+D1500 [слово] раньше «in» → позже «beneath (not touching), under»
+D1536 [слово] раньше «*to tread, travel» → позже «?to go»
+D1750 [слово] раньше «circular enclosure, great circular hedge» → позже «circular enclosure»
+D1024 [имя: народ] раньше «Green-elves» → позже «Danians»
+D1166 [слово] раньше «of» → позже «with, by; of»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D0130 [слово] раньше «the folk, the citizens» → позже «people (of one kind or origin)»
+D1777 [корень] раньше «snatch» → позже «seize, grab»
+D0891 [слово] раньше «?one» → позже «one»
+D1437 [слово] раньше «neighbour» → позже «*neighbor»
+D1632 [слово] раньше «to wed» → позже «to give in marriage (a) to (b), take as husband or wife (to oneself)»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0666 [слово] раньше «licking up (food or drink), gluttonous eating» → позже «licking up (food or drink)»
+D1645 [слово] раньше «eyelash» → позже «tip, point; [within compounds] finger, toe»
+D0864 [слово] раньше «green» → позже «fresh»
+D0355 [корень] раньше «*great» → позже «strong»
+D1319 [имя: человек] раньше «Strong One, Valiant» → позже «Valiant; Breaker up of the Hard/Tough»
+D1848 [корень] раньше «thick» → позже «fat, thick»
+D0094 [слово] раньше «Trees with Voices» → позже «?spirit tree»
+D0339 [слово] раньше «with» → позже «as, like, similar, after the manner [of]»
+D0879 [имя: прочее] раньше «Spring» → позже «Springdays»
+D0145 [корень] раньше «‽» → позже «*meal, flour»
+D0750 [слово] раньше «darkness, †night» → позже «black»
+D0795 [корень] раньше «become, be born» → позже «beget»
+D0655 [слово] раньше «tell, relate» → позже «recite»
+D0430 [слово] раньше «superior, eminent, lofty» → позже «tall»
+D1938 [слово] раньше «star» → позже «star»
+D0660 [имя: человек] раньше «*Silverfoot» → позже «Silver-footed»
+D1323 [слово] раньше «killed in battle» → позже «slain»
+D0641 [имя: место] раньше «Gore, Angle» → позже «Elven-point»
+D1731 [корень] раньше «from, away, from among, out of» → позже «from, coming from»
+D0756 [имя: человек] раньше «*Saviour of the Dani» → позже «lithe-and-lank»
+D0241 [имя: прочее] раньше «Goblin; Gnomish» → позже «Gnomish»
+D0206 [слово] раньше «kin, people» → позже «clan, family, ‘house’»
+D0097 [слово] раньше «daughter» → позже «girl, maid»
+D2011 [слово] раньше «Sun» → позже «day, morning»
+D1816 [слово] раньше «column, pillar» → позже «pillar»
+D0957 [имя: прочее] раньше «Singing Gold» → позже «Hanging Flame»
+D0128 [слово] раньше «mind, thought» → позже «idea»
+D0856 [слово] раньше «cleft, crack» → позже «slash, gash»
+D0306 [слово] раньше «slumber» → позже «dream»
+D0998 [корень] раньше «half» → позже «five»
+D1887 [корень] раньше «precious» → позже «*desire, ?thought»
+D1844 [имя: народ] раньше «Kindred of Inwë» → позже «People of Ingwë, Chieftains»
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D0204 [слово] раньше «leaf-fall, autumn; October» → позже «(late) autumn»
+D1156 [слово] раньше «continuous, enduring, repeated» → позже «faithful»
+D1966 [корень] раньше «stretch, extend» → позже «*long»
+D0332 [слово] раньше «woman» → позже «maiden»
+D0605 [слово] раньше «*and» → позже «and»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D0101 [слово] раньше «to face, look in a certain direction, oppose» → позже «to cross (to and fro)»
+D0260 [слово] раньше «dog» → позже «hound (or ?heart)»
+D1170 [корень] раньше «die» → позже «*death»
+D0900 [корень] раньше «*stick up» → позже «*stand up»
+D0561 [имя: человек] раньше «Halfwise» → позже «Samwise»
+D1930 [имя: прочее] раньше «snake» → позже «Forked Tongue»
+D1628 [имя: народ] раньше «Those That Lingered» → позже «Lingerers»
+D1893 [корень] раньше «*tiny» → позже «*little»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D0894 [слово] раньше «ablative element» → позже «(away) from; by agent [of]»
+D0477 [слово] раньше «moving» → позже «to shift, move, heave (of large and heavy things)»
+D1091 [слово] раньше «naked» → позже «naked»
+D1039 [корень] раньше «*trade» → позже «exchange»
+D0602 [слово] раньше «fire» → позже «flame»
+D1811 [слово] раньше «pool» → позже «lake»
+D1076 [слово] раньше «skilful» → позже «handy, skilled»
+D0963 [корень] раньше «unite, join» → позже «to have»
+D1363 [слово] раньше «weft» → позже «weft»
+D1973 [имя: место] раньше «Northbury» → позже «Norbury»
+D0555 [слово] раньше «†straight, upright, honest (aj.); esteem, regard, honour» → позже «straight, right»
+D0392 [слово] раньше «ox» → позже «bull»
+D1815 [слово] раньше «black» → позже «dark(ness); †night»
+D1954 [слово] раньше «world» → позже «home»
+D1756 [слово] раньше «pollen, yellow powder» → позже «dust, grit»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D0452 [корень] раньше «*small» → позже «*tiny»
+D1770 [слово] раньше «Stirringdays» → позже «*autumn-day»
+D1180 [слово] раньше «doomsman, judge» → позже «custody, safekeeping; prison, duress»
+D0496 [корень] раньше «small bird» → позже «finch»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D1949 [слово] раньше «fire» → позже «flame»

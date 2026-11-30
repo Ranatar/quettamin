@@ -1,0 +1,106 @@
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D0507 [корень] раньше «*point» → позже «spear, (sharp) point, thorn»
+D0932 [корень] раньше «*dark (weather)» → позже «*shadow»
+D1084 [слово] раньше «of (the)» → позже «with, by; of»
+D1998 [корень] раньше «spread‽» → позже «lie open; be extended, stretch, be situated (of an area)»
+D0649 [слово] раньше «deed» → позже «deed»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D1093 [слово] раньше «wood (material), *forest» → позже «forest, woodland»
+D0063 [имя: прочее] раньше «Unnumbered Tears» → позже «Unnumbered Tears»
+D0785 [имя: народ] раньше «Child of Gloom» → позже «Dark-elves»
+D1427 [слово] раньше «man, warrior» → позже «living creature»
+D1210 [слово] раньше «holy soul» → позже «departed spirit»
+D0184 [слово] раньше «gemmed» → позже «jewelled»
+D1340 [слово] раньше «round about, around» → позже «?fence»
+D1666 [слово] раньше «to enter (intr.)» → позже «to insert; to come in»
+D1401 [слово] раньше «if; do?» → позже «interrogative particle»
+D0626 [слово] раньше «bad» → позже «contemptible, mean»
+D0238 [слово] раньше «one» → позже «one, alone»
+D0702 [слово] раньше «knife; slash, slice» → позже «cleaver, sword»
+D0848 [слово] раньше «woof» → позже «weft»
+D1794 [слово] раньше «wood fay» → позже «woodpecker, knocker»
+D1213 [слово] раньше «alone, by oneself, singly, only; once» → позже «(in) solitude, separation, isolation»
+D0284 [имя: место] раньше «Northburg» → позже «Norbury»
+D0774 [слово] раньше «bark» → позже «skin, fell»
+D0832 [слово] раньше «*that place» → позже «there»
+D0896 [слово] раньше «folk» → позже «crowd, assembly»
+D1753 [слово] раньше «silvern» → позже «*of silver»
+D1149 [корень] раньше «*one» → позже «stand alone, stick out»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D0742 [слово] раньше «hedge, fence» → позже «fenced field»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D1958 [слово] раньше «to fix» → позже «to make firm, confirm, establish»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D0887 [слово] раньше «snarl, snap, bark ill-temperedly» → позже «dog»
+D1956 [корень] раньше «pile up» → позже «pile up»
+D0378 [имя: прочее] раньше «*Friday, Vala-day» → позже «*Friday, Vala-day»
+D0762 [слово] раньше «crooked» → позже «crooked»
+D1804 [имя: место] раньше «*Misty-gloom» → позже «Land of Mist»
+D0684 [имя: человек] раньше «Valon of the Seas» → позже «Pourer»
+D1050 [слово] раньше «the mouth (inside)» → позже «mouth (interior cavity behind the teeth containing the tongue)»
+D1103 [слово] раньше «wild beast» → позже «dog»
+D0650 [слово] раньше «fetters» → позже «chain, fetter»
+D0218 [слово] раньше «the» → позже «the»
+D0139 [имя: человек] раньше «*High Gold» → позже «*Son of Light»
+D1697 [слово] раньше «friendly, having love (for)» → позже «dear, beloved»
+D1638 [имя: человек] раньше «Smith» → позже «Cræftfréa»
+D1553 [слово] раньше «northern» → позже «northern»
+D0211 [слово] раньше «damp» → позже «wet»
+D1452 [слово] раньше «dust» → позже «sand»
+D1840 [слово] раньше «to heed» → позже «to find»
+D1259 [слово] раньше «ice» → позже «ice»
+D1147 [слово] раньше «to happen (impers.)» → позже «to destine»
+D0902 [имя: народ] раньше «People of Hate» → позже «Orcs»
+D0117 [слово] раньше «prince» → позже «lord, guardian»
+D0391 [слово] раньше «nineteen» → позже «*nineteen»
+D0182 [слово] раньше «green» → позже «green»
+D1524 [слово] раньше «and» → позже «and»
+D0334 [корень] раньше «*blue» → позже «fragile, thin»
+D1448 [слово] раньше «twilight» → позже «large pool»
+D1428 [слово] раньше «battle» → позже «battle»
+D1842 [слово] раньше «alone, only» → позже «isolated»
+D1554 [корень] раньше «*dream, vision» → позже «cover, screen, veil; white, (light white) shape; shape, vision»
+D0986 [слово] раньше «rule, power, permission» → позже «management»
+D1700 [имя: прочее] раньше «Teleri» → позже «Teler»
+D0531 [слово] раньше «Oh!» → позже «O, Oh»
+D1231 [слово] раньше «?to beget, make born» → позже «*to birth, give birth to»
+D0475 [слово] раньше «anguish, pain; evilness» → позже «torment»
+D1694 [слово] раньше «by that means» → позже «in that way»
+D0497 [корень] раньше «flash, glitter of metal» → позже «brownish red»
+D1972 [слово] раньше «aged, having lived long» → позже «*aged»
+D0522 [имя: человек] раньше «*Steadfast Star» → позже «Heir of Elu (Thingol)»
+D0847 [слово] раньше «and» → позже «both ... and»
+D0347 [слово] раньше «folk, people, †army» → позже «host, crowd; group plural»
+D0321 [слово] раньше «cloud» → позже «shade»
+D1558 [слово] раньше «morning» → позже «light»
+D1829 [корень] раньше «twine, tie, bind» → позже «sew»
+D1442 [слово] раньше «inwards, (?into)» → позже «between»
+D1512 [слово] раньше «stink, stench» → позже «stench»
+D0390 [корень] раньше «*dog» → позже «bark, bay»
+D1574 [слово] раньше «three» → позже «three»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D1639 [слово] раньше «pivot» → позже «fence of fixed stakes, a ‘pale’»
+D1235 [корень] раньше «dual» → позже «back, again, twice; two»
+D0965 [имя: человек] раньше «Hell» → позже «(Dread) Imprisoner»
+D1413 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D0970 [слово] раньше «the full arm, the extent of one’s arm, one’s reach; a measure = 2 feet» → позже «arm»
+D0614 [имя: прочее] раньше «Elf» → позже «Elf»
+D0440 [слово] раньше «tooth» → позже «tooth»
+D0678 [имя: место] раньше «Dire-castle» → позже «Fang Fort»
+D1885 [слово] раньше «slope, hillside, bank» → позже «crest, ridge»
+D0646 [слово] раньше «magical» → позже «wise»
+D0216 [слово] раньше «at; to, towards» → позже «to, towards; at»
+D0444 [слово] раньше «secret, dark; hoarded» → позже «secret»
+D0877 [слово] раньше «far, distant, remote» → позже «far»
+D1069 [имя: человек] раньше «Bride» → позже «Great Woman»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D1894 [слово] раньше «place, district» → позже «realm»
+D1637 [имя: место] раньше «Vale of Black Horror» → позже «Valley of Dreadful Death»
+D0376 [корень] раньше «*lurk; shadow» → позже «faint, dim»
+D1304 [слово] раньше «unutterable» → позже «unspeakable, impossible to say or put into words, unpronounceable»
+D1279 [корень] раньше «*dell» → позже «*plain, valley»
+D0441 [слово] раньше «biting, gnashing of teeth» → позже «woe»
+D0330 [слово] раньше «king(dom)» → позже «*kingdom»
+D0818 [слово] раньше «to go away» → позже «to refuse, deny, say nay»

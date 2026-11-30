@@ -1,0 +1,102 @@
+D1253 [слово] раньше «omniscience» → позже «omniscient»
+D1465 [корень] раньше «*pavement» → позже «close, shut»
+D0215 [слово] раньше «fierce, savage (of beasts)» → позже «wild, untamed»
+D0457 [слово] раньше «*fading» → позже «waning»
+D0458 [имя: место] раньше «Caves of Splendour» → позже «Glittering Cavern»
+D0650 [слово] раньше «fetters» → позже «chain, fetter»
+D0155 [имя: прочее] раньше «Eagle’s Pinion» → позже «Sea-wing»
+D0372 [слово] раньше «(bringable) worth bringing» → позже «*able to come»
+D1227 [слово] раньше «sand» → позже «ash»
+D0871 [слово] раньше «to lift, carry» → позже «to fetch»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D1561 [корень] раньше «great serpent, dragon» → позже «bend, loop»
+D0878 [слово] раньше «spark-dragon» → позже «*breath-dragon»
+D2027 [имя: человек] раньше «Rest» → позже «Estë»
+D1592 [слово] раньше «he, she, it» → позже «one, (neut[er]) it, a thing»
+D0654 [слово] раньше «a number» → позже «tale, number»
+D0374 [слово] раньше «passage, ford, crossing» → позже «ford»
+D1040 [корень] раньше «*call, shout» → позже «to cry»
+D0114 [имя: место] раньше «Deadly Nightshade» → позже «Forest of Night»
+D0854 [слово] раньше «to set, sink (of Sun or Moon)» → позже «to lower»
+D0547 [корень] раньше «grasp» → позже «hand»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D1370 [слово] раньше «haven» → позже «harbourage»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0474 [слово] раньше «everything» → позже «all [things]»
+D0851 [слово] раньше «tress» → позже «lock of hair»
+D0606 [корень] раньше «day» → позже «warmth»
+D0138 [корень] раньше «wander, stray» → позже «wander, stray, meander, go on an uncertain course, go aside from a course (commanded or self-chosen); err»
+D1294 [имя: человек] раньше «Gold-tress, Goldlocks» → позже «Golden-hair»
+D1256 [слово] раньше «to surround, fence in, pen in» → позже «to go round, revolve, return»
+D0893 [слово] раньше «to be» → позже «to be»
+D1351 [слово] раньше «wares» → позже «article (for exchange), ware, thing»
+D1266 [слово] раньше «cave, tunnel» → позже «large excavation, delving, underground dwelling»
+D1911 [слово] раньше «of» → позже «of»
+D0338 [корень] раньше «value» → позже «divide, apportion, mark off; space, place»
+D1443 [слово] раньше «water meadow; long grass» → позже «headland»
+D0447 [слово] раньше «up» → позже «up»
+D1875 [слово] раньше «clear» → позже «white»
+D0951 [слово] раньше «spider» → позже «gloom»
+D1003 [слово] раньше «might» → позже «force»
+D0195 [слово] раньше «second» → позже «second»
+D1394 [корень] раньше «violence, impetus, haste» → позже «deep, profound; warn, counsel; urge, impel, move»
+D1636 [слово] раньше «as, like, in manner of» → позже «with»
+D0605 [слово] раньше «*and» → позже «and»
+D1777 [корень] раньше «snatch» → позже «seize, grab»
+D0969 [корень] раньше «be» → позже «to be»
+D0795 [корень] раньше «become, be born» → позже «beget»
+D0891 [слово] раньше «?one» → позже «one»
+D1184 [слово] раньше «to growl (of dogs), grumble, carp» → позже «to murmur, grumble, mumble»
+D1409 [слово] раньше «overcast» → позже «shady»
+D1733 [слово] раньше «again; in return, in exchange; back» → позже «*against»
+D0993 [корень] раньше «craft» → позже «have power, strength, ability inherent physically or mentally; skill»
+D1435 [слово] раньше «snake, worm» → позже «fish»
+D0329 [слово] раньше «puddle, small pool» → позже «fen, marsh»
+D1656 [слово] раньше «to feed» → позже «to feed»
+D0428 [слово] раньше «grey, pale» → позже «grey»
+D0852 [слово] раньше «venom, poison» → позже «poison»
+D0349 [слово] раньше «to hurl, fling» → позже «through[?] down[?]»
+D0012 [слово] раньше «(a) stone» → позже «stone (as a material)»
+D1695 [имя: место] раньше «Hoarwell» → позже «Hoarwell»
+D1490 [корень] раньше «prince» → позже «to lead; lord»
+D0632 [слово] раньше «dale, vale» → позже «deep valley (under or among hills, with high sides)»
+D1160 [слово] раньше «to ravish» → позже «to handle, wield, use, manage, treat, deal with»
+D0462 [имя: место] раньше «*White Rain» → позже «Roaring Spray»
+D0637 [имя: прочее] раньше «*Man (f.)» → позже «(Female) Mortal»
+D0348 [имя: место] раньше «Elfland» → позже «Elvenhome»
+D0264 [слово] раньше «who, what, which» → позже «what»
+D1449 [слово] раньше «tame beast» → позже «animal»
+D1288 [слово] раньше «to give to drink, quench» → позже «to drain»
+D0234 [слово] раньше «to stop, halt» → позже «*to stop, halt»
+D1382 [слово] раньше «pen» → позже «pen»
+D1810 [слово] раньше «personal 3rd pl.» → позже «they»
+D1439 [слово] раньше «dragon» → позже «reptile, snake, serpent, worm»
+D1197 [корень] раньше «*increase, more» → позже «grow»
+D1741 [слово] раньше «corrupt, rotten» → позже «bad (of food), putrid»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D0989 [слово] раньше «ability, power» → позже «vast, mighty, overwhelming, awful, huge; high, sublime»
+D1206 [слово] раньше «too, *excessively» → позже «*but»
+D0343 [слово] раньше «sky; high» → позже «shadow (cast by an object or form), shade»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D0454 [слово] раньше «from» → позже «from»
+D0735 [имя: место] раньше «Blue River» → позже «Deep of Water»
+D0359 [слово] раньше «waning» → позже «to lessen, dwindle, wane»
+D0572 [имя: человек] раньше «Great Spider Who Enmeshes» → позже «Gloomweaver»
+D0056 [слово] раньше «child» → позже «child»
+D0514 [слово] раньше «up» → позже «up(wards)»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D1900 [корень] раньше «dare» → позже «cry aloud; (Q. only) command; lead, rule»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D1433 [корень] раньше «cut» → позже «slash, rip»
+D1406 [имя: место] раньше «Stone Pinnacle» → позже «Tindrock»
+D1362 [слово] раньше «(worth bringing) bringable, able to be brought» → позже «*able to come»
+D1740 [слово] раньше «to flow, sail» → позже «to float»
+D0781 [слово] раньше «far off, far away» → позже «afar»
+D0812 [слово] раньше «fog» → позже «reek; dusk, twilight»
+D0439 [корень] раньше «gape» → позже «emit (foul breath), *breath, puff of breath»
+D0143 [слово] раньше «(high) road, level way, street» → позже «lode, vein»
+D1747 [корень] раньше «die of natural causes» → позже «exhale, expire, breathe out»
+D0240 [слово] раньше «day» → позже «day, morning»
+D1569 [слово] раньше «great gale» → позже «storm; blow»
+D1115 [корень] раньше «hard» → позже «stone»
+D0133 [слово] раньше «of (the)» → позже «of»

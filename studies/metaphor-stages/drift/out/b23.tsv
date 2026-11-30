@@ -1,0 +1,98 @@
+D0225	same	0	AN	AN	-	3	
+D1002	mtn	2	MK	PA	n	1	младенца пеленают, обнимают — enfold
+D0199	spec	0	AV	AV	-	3	
+D0791	ref	0	RB	RB	-	2	
+D1493	gen	1	SR	SR	y	2	место → область, владение
+D1769	same	0	BP	BP	-	3	
+D1746	mtn	1	RB	RB	y	2	почитаемое → святое (греч. hagios)
+D1625	same	0	PA	PA	-	3	
+D1612	gen	0	GR	GR	-	3	
+D1565	same	0	PW	PW	-	2	
+D1124	mtn	1	PW	PW	n	2	морось, туман оседает росой
+D0638	ref	0	DF	DF	-	2	
+D1814	mph	1	SR	TM	y	2	там → снова, дальше: пространство во время
+D1214	gen	0	MT	MT	-	3	
+D1948	mtn	1	MK	EM	y	2	герой → его качество, стойкость
+D1004	repl	-	LM	PA	-	2	
+D0999	mtn	1	TM	PW	y	2	день → солнечный жар
+D0421	opp	2	SR	SR	n	2	сзади → спереди: смена точки отсчёта
+D1691	mtn	1	EM	EM	n	2	любимый → любящий: смена залога
+D1768	e	-	-	BP	-	3	
+D0229	mtn	1	PW	SR	n	2	море на востоке → сам восток
+D0314	gen	0	MK	MK	-	2	
+D0333	mtn	1	PW	PW	n	3	пасмурно → тенисто: следствие
+D1145	same	0	RB	RB	-	3	
+D2018	spec	0	MK	MK	-	3	
+D0235	opp	2	TM	TM	n	1	после → до: смена точки отсчёта
+D0371	mtn	1	PA	SR	y	2	тянуть → линия натяжения (лат. tractus)
+D0985	same	0	PA	PA	-	3	
+D1061	spec	0	SP	SP	-	3	
+D1575	repl	-	SR	QN	-	2	
+D1696	same	0	SR	SR	-	3	
+D0816	same	0	CA	CA	-	3	
+D0662	same	0	GR	GR	-	3	
+D0660	same	0	BP	BP	-	3	
+D1914	gen	0	PT	PT	-	3	
+D0588	mph	2	PW	PW	n	1	пена озера → брызги звёзд
+D0947	same	0	QN	QN	-	3	
+D0594	mtn	1	PA	MO	n	2	найти → достать, принести
+D1412	mtn	1	MO	MO	y	2	гнать → посылать (англ. drive away)
+D0589	mtn	1	MK	EM	y	2	герой → его качество, стойкость
+D1306	mph	1	EM	MO	y	2	яростный → резкий, внезапный (рус. резкий)
+D1396	same	0	BP	BP	-	3	
+D1508	same	0	SR	SR	-	3	
+D1147	mtn	1	RB	RB	y	2	случиться → быть суждённым (рус. суждено)
+D1971	same	0	SP	SP	-	3	
+D1411	same	0	RB	RB	-	3	
+D0536	same	0	GR	GR	-	3	
+D1359	mtn	1	RB	RB	y	2	случиться → быть суждённым (рус. суждено)
+D1162	same	0	BP	BP	-	3	
+D1354	mtn	1	MO	AN	y	2	скакать → скакун (англ. courser)
+D1812	repl	-	PA	BP	-	2	
+D1619	ref	0	MK	MK	-	3	
+D0026	same	0	PW	PW	-	3	
+D1321	same	0	MK	MK	-	3	
+D0968	same	0	SR	SR	-	3	
+D0834	mtn	1	PW	PW	n	2	долина → её ровное дно, равнина
+D0882	mph	1	AV	AV	y	2	дерево → другое дерево (греч. phēgós дуб ~ бук)
+D0342	mtn	1	MT	SO	y	2	мочь → владеть, править (нем. walten)
+D0653	same	0	PW	PW	-	3	
+D0476	same	0	CA	CA	-	3	
+D1460	spec	0	QN	QN	-	2	
+D1550	same	0	PW	PW	-	3	
+D1582	same	0	BP	BP	-	3	
+D0711	same	0	GR	GR	-	2	
+D0951	mtn	2	AN	SP	n	2	через Унголианту: паук → мрак
+D1843	same	0	SR	SR	-	3	
+D1127	same	0	SR	SR	-	3	
+D0769	same	0	AV	AV	-	3	
+D0780	mtn	1	DF	DF	n	2	огороженный лес → сама ограда
+D0922	mtn	1	SO	WH	y	2	сила → одоление, победа (рус. одолеть)
+D0208	spec	0	GR	GR	-	3	
+D1365	same	0	MK	MK	-	3	
+D1785	same	0	TM	TM	-	3	
+D0799	gen	0	GR	GR	-	2	
+D2031	mtn	1	BP	MT	y	3	сон → сновидение (рус. сон)
+D1925	mtn	2	MO	DF	n	2	пригнуться → укрыться под навесом
+D1223	repl	-	SR	PW	-	2	
+D1360	mtn	1	GR	QN	y	2	очень → много (лат. multum)
+D0590	same	0	PA	PA	-	3	
+D1578	mtn	1	MK	MK	y	2	человек → смертный (греч. brotos)
+D0411	spec	0	BP	BP	-	3	
+D0197	gen	0	LM	LM	-	2	
+D1735	mtn	2	SP	PW	n	1	голубой → голубой камень, минерал
+D0937	same	0	SR	SR	-	2	
+D1669	repl	-	QN	EM	-	1	
+D1560	spec	0	PW	PW	-	3	
+D0540	same	0	GR	GR	-	3	
+D0158	mph	1	SR	SR	n	2	четырёхугольник → треугольник: многоугольник
+D1604	gen	0	BP	BP	-	3	
+D1577	same	0	MK	MK	-	3	
+D1165	mph	1	RB	MT	y	2	колдовство → хитрость (англ. craft)
+D0248	same	0	SO	SO	-	3	
+D1837	same	0	MK	MK	-	3	
+D0360	mtn	1	SR	SR	y	2	место → дорога к нему
+D1808	same	0	EM	EM	-	3	
+D1492	spec	0	SP	SP	-	2	
+D0037	same	0	BP	BP	-	3	
+D0373	mtn	1	DF	SR	y	2	башня → высокий (англ. towering)

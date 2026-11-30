@@ -1,0 +1,102 @@
+D1309	same	0	PW	PW	-	3	
+D0539	same	0	QN	QN	-	2	
+D0379	mtn	1	TM	SR	y	3	восход → сторона восхода; лат. oriens
+D1270	spec	0	QN	QN	-	2	
+D1740	mtn	1	MO	MO	y	2	плыть → держаться на воде; рус. «плыть»
+D0545	mtn	1	SR	SR	n	2	нижние области → сокрытое в глубине
+D0934	same	0	DF	DF	-	3	
+D0598	mtn	1	BP	BP	y	3	горло → шея; нем. Hals
+D0760	gen	1	DF	SR	y	2	пол, основание → ровная площадь; англ. floor
+D0619	same	0	LM	LM	-	3	
+D1743	mph	1	TM	SR	y	3	после → позади; англ. after/aft
+D1759	repl	-	PA	SR	-	2	
+D0583	gen	1	LM	SP	y	3	шёпот → любой шелест; англ. whisper
+D1016	same	0	BP	BP	-	3	
+D0958	mtn	1	CA	SR	y	2	бахрома → кайма, край; англ. fringe
+D0621	repl	-	PW	MT	-	3	
+D1729	mtn	1	PW	PW	n	2	каменный островок → остроконечная скала
+D0131	mtn	1	SR	PT	y	3	полость → вмещать, держать; англ. hold
+D1008	same	0	MO	MO	-	2	
+D1162	same	0	BP	BP	-	3	
+D1498	same	0	GR	GR	-	3	
+D1573	same	0	MK	MK	-	2	
+D1083	mtn	1	MO	SR	y	3	идти → путь; рус. ход
+D1391	mtn	1	GR	SR	y	2	«и» ↔ «рядом, при»; рус. «с»
+D1150	same	0	PW	PW	-	3	
+D1961	ref	0	MK	MK	-	3	
+D1982	mtn	1	PA	AN	n	2	извиваться → извивающийся змей
+D0713	mtn	1	MO	SR	n	2	обходить кругом → ограда, предел
+D1771	gen	0	BP	BP	-	3	
+D0283	same	0	MO	MO	-	3	
+D1597	same	0	PW	PW	-	3	
+D0734	spec	1	SO	WH	y	2	народ → войско; др.-англ. folc
+D1918	repl	-	PA	SR	-	2	
+D1470	same	0	SR	SR	-	3	
+D0369	mtn	2	SP	SR	n	1	коснуться → цель, до которой тянутся
+D1422	ref	0	RB	RB	-	3	
+D1988	mph	1	GR	GR	y	2	указание в пространстве → отсылка; лат. ille
+D0114	mtn	1	AV	AV	n	1	ночная тень → лес, где царит ночь
+D0506	mph	1	BP	PA	n	2	коготь → крюк: загнутое, цепляющее
+D0652	mtn	1	PW	PW	n	2	прибой шумит → пенится
+D1795	spec	1	GR	GR	y	2	указательное → личное «оно»; лат. ille → il
+D0819	ref	0	PW	PW	-	2	
+D1581	same	0	PW	PW	-	3	
+D1615	same	0	TM	TM	-	3	
+D1151	mph	1	MT	PA	y	2	проницательный → ловкий; англ. clever
+D1762	mtn	1	MO	BP	n	2	кружиться в пируэте → на носках
+D0981	mtn	1	BP	SR	y	3	разевать → зияние, щель; англ. gape/gap
+D1473	mtn	1	PW	MO	n	2	дикий → бродячий, неосёдлый
+D1034	mtn	1	SP	SP	n	3	блёклый, тусклый → серый
+D0578	same	0	GR	GR	-	3	
+D0807	mtn	1	SR	SR	y	3	плоскость → широта; греч. platys
+D1179	same	0	SR	SR	-	3	
+D0789	same	0	PW	PW	-	3	
+D0287	mph	1	RB	MT	y	2	колдовство → хитрость; англ. cunning, craft
+D0995	mtn	1	DF	SR	n	2	ограда → вокруг
+D0191	repl	-	MK	MK	-	3	
+D1327	mtn	1	BP	BP	n	3	жир → плоть, тело
+D1124	mtn	1	PW	PW	n	2	туман, морось → оседающая роса
+D0647	same	0	MK	MK	-	3	
+D1388	spec	0	PW	PW	-	3	
+D0397	e	-	-	BP	-	3	
+D0486	mtn	1	MT	MT	y	3	знать → мудрый; англ. wit/wise
+D0100	mtn	2	MK	MK	n	2	Перворождённые → эльдар, народ звёзд
+D1445	spec	0	MO	MO	-	3	
+D0099	same	0	MK	MK	-	3	
+D1146	same	0	MK	MK	-	3	
+D0673	gen	1	PW	PW	y	2	ветерок → воздух; рус. дух/воздух
+D0106	spec	0	AN	AN	-	3	
+D0587	same	0	PA	PA	-	3	
+D1037	mtn	1	SR	BP	n	3	торчать → торчащее, рог
+D1928	same	0	PW	PW	-	2	
+D0392	same	0	AN	AN	-	2	
+D1043	repl	-	PT	BP	-	3	
+D0690	same	0	AN	AN	-	3	
+D1350	gen	0	GR	GR	-	2	
+D1128	mtn	1	SO	SO	n	1	свирепый царь → владыка-победитель
+D1047	gen	1	MK	MK	y	3	герой, воин → мужчина; рус. «муж»
+D0915	mtn	1	PA	PA	n	2	умелый в деле → занятый делом
+D0990	mtn	1	AV	AV	y	2	лес → дерево; англ. wood
+D1905	mtn	1	MO	MO	n	2	нырнуть → низвергнуть: каузатив
+D1075	mtn	1	GR	GR	y	1	«прошу» → согласие; рус. «пожалуй»
+D1884	ref	0	SR	PW	-	2	
+D0931	mtn	1	BP	PA	y	3	рука → управлять; англ. handle, manage
+D0157	same	0	SR	SR	-	3	
+D1503	same	0	SO	SO	-	3	
+D1628	same	0	MK	MK	-	3	
+D1337	same	0	BP	BP	-	3	
+D0251	same	0	AV	AV	-	3	
+D0389	ref	0	MK	MK	-	3	
+D0535	gen	0	PW	PW	-	3	
+D1182	same	0	PW	PW	-	3	
+D0944	same	0	SP	SP	-	2	
+D1805	same	0	PW	PW	-	3	
+D1159	same	0	SP	SP	-	3	
+D1563	mtn	1	SO	WH	y	2	владеть → овладеть, покорить; рус.
+D1827	gen	1	LJ	LJ	y	2	темница → содержание под охраной; англ. custody
+D1570	mph	2	SP	SP	n	1	плотный → тугой, звонкая натянутая струна
+D1109	mtn	1	PW	PW	n	2	вход в гавань → сама гавань
+D1984	mph	1	SP	MT	y	3	чуять → разумение; лат. sapere
+D1233	mtn	1	PW	PW	n	3	ручей → его исток
+D0289	gen	0	AN	AN	-	3	
+D0862	same	0	PW	PW	-	3	

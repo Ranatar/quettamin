@@ -1,0 +1,101 @@
+D1176	mph	3	PA	MO	n	1	свернуть кверху → подняться с места
+D0373	mtn	1	DF	SR	y	1	башня → высокое и могучее (франц. tour/altier)
+D1684	same	0	MK	MK	-	2	
+D1614	mtn	2	DF	MO	n	1	арка, мост → взбираться, цепляясь по изгибу
+D1045	same	0	AV	AV	-	3	
+D0122	same	0	QN	QN	-	3	
+D1318	mtn	2	PW	AN	n	2	мрак → паутина через Унголиант
+D1546	gen	0	GR	GR	-	3	
+D1647	mph	2	RB	MK	n	2	дух леса → обитатель гор: житель глуши
+D0581	mph	1	SR	PW	n	2	шар → холм: округлая выпуклость
+D1643	same	0	SR	SR	-	3	
+D0855	spec	0	AV	AV	-	3	
+D1544	mph	1	AV	AV	n	2	куст → дерево: соседний вид растения
+D1912	same	0	SR	SR	-	3	
+D0180	same	0	LM	LM	-	2	
+D0363	spec	0	GR	GR	-	2	
+D1160	gen	1	PA	PA	n	2	схватить, похитить → брать в руки, управлять
+D0153	mtn	1	PA	BP	y	2	опора → нога; ср. рус. «ножка» стола
+D0484	spec	0	QN	QN	-	3	
+D0400	same	0	PA	PA	-	3	
+D0404	gen	0	SP	SP	-	3	
+D1704	mtn	1	PW	SP	y	3	пылать → быть горячим; рус. «пылкий»
+D1657	same	0	PW	PW	-	3	
+D0796	same	0	RB	RB	-	3	
+D0085	same	0	GR	GR	-	3	
+D1895	same	0	AN	AN	-	3	
+D2026	mtn	1	FD	FD	n	2	мёд → соты, где он хранится
+D1221	mph	1	PW	DF	n	2	русло → улица: проток для движения
+D1255	same	0	PW	PW	-	3	
+D0356	same	0	SP	SP	-	3	
+D1074	spec	0	QN	QN	-	3	
+D1099	same	0	QN	QN	-	3	
+D0378	same	0	TM	TM	-	3	
+D1403	repl	-	PW	SO	-	2	
+D0338	mtn	2	PT	SR	n	1	ценить → отмерять доли по ценности
+D0766	spec	0	GR	GR	-	3	
+D0228	gen	0	LM	LM	-	3	
+D1552	same	0	MK	MK	-	3	
+D0331	same	0	PW	PW	-	3	
+D1297	same	0	SP	SP	-	3	
+D1622	same	0	TM	TM	-	3	
+D0670	mtn	1	AV	PA	y	3	семя → сеять; рус. семя/сеять
+D0686	mph	1	PW	PW	n	2	звезда → серебряная искра: малый блеск
+D0702	mph	1	PA	WH	y	2	нож → меч; др.-англ. seax
+D1075	mtn	2	LM	GR	n	1	просьба «пожалуйста» → согласие «да»
+D1854	same	0	QN	QN	-	3	
+D0843	same	0	SR	SR	-	3	
+D1007	mtn	1	PA	PA	y	2	камень-предмет → вещество; англ. a stone/stone
+D0465	mph	1	SR	SR	y	2	в → на, над; лат. in
+D0938	gen	0	GR	GR	-	3	
+D1639	mph	2	PA	DF	n	1	стержень-ось → вбитые колья ограды
+D1097	same	0	PW	PW	-	3	
+D1955	mtn	1	MO	SR	y	2	идти → далёкий; англ. fare/far
+D0624	same	0	MK	MK	-	3	
+D0611	same	0	PA	PA	-	3	
+D1102	mtn	1	SR	PA	n	2	полость → сверлить, рыть полость
+D1891	same	0	SR	SR	-	3	
+D0960	mph	1	PW	PW	n	2	туман → дым: похожая мгла
+D0888	mtn	1	GR	SR	n	2	соединение «и» → соседство «рядом»
+D1334	mtn	1	WH	PA	n	2	меч → ковать металл: изделие и ремесло
+D0513	same	0	GR	GR	-	3	
+D1148	mph	1	PA	BP	y	2	плотный → толстый; англ. thick
+D0666	spec	0	FD	FD	-	3	
+D0362	spec	0	MO	MO	-	3	
+D1005	mtn	1	QN	QN	y	2	один → одинокий; англ. alone
+D0487	mph	1	RB	RB	n	2	бог → ангельский дух: та же роль
+D0732	same	0	SO	SO	-	3	
+D0561	ref	0	MK	MK	-	2	
+D1073	mtn	1	SO	SO	n	2	добрый управитель → преданный дому
+D1571	same	0	SP	SP	-	3	
+D1835	mph	1	AV	BP	y	2	стебель → нога; рус. «ножка» гриба
+D0454	same	0	SR	SR	-	3	
+D0797	same	0	LM	LM	-	3	
+D1680	spec	0	SR	SR	-	2	
+D0943	ref	0	PW	PW	-	2	
+D0553	same	0	AV	AV	-	3	
+D0950	same	0	GR	GR	-	3	
+D1258	mtn	2	PA	SP	n	1	охота → рёв: шум погони
+D0471	mph	1	GR	GR	y	2	указательное → относительное; англ. that
+D1108	same	0	SR	SR	-	3	
+D1757	ref	0	MK	MK	-	3	
+D1910	spec	0	DF	DF	-	3	
+D1347	same	0	SO	SO	-	3	
+D1713	gen	1	PW	SR	n	2	долина → любая вогнутая впадина
+D1246	mtn	2	MO	SP	n	1	мчаться → реветь: шум стремительного бега
+D0095	spec	0	SO	SO	-	2	
+D0388	spec	0	WH	WH	-	2	
+D0327	mph	1	AV	WH	y	2	шип → острие; рус. «шип» колючки и оружия
+D0723	gen	1	MK	GR	y	2	эльф → кто-либо; ср. лат. homo → фр. on
+D0566	spec	0	SR	SR	-	3	
+D1939	mph	1	SP	LM	y	2	мягкий → благозвучный; англ. soft music
+D1468	mtn	1	PW	PW	n	2	клык льда → скрежещущий лёд
+D0270	same	0	EM	EM	-	3	
+D1974	same	0	TM	TM	-	3	
+D0822	mtn	1	PA	MO	n	2	крутить, скручивать → дёргать, рвануть
+D1662	same	0	RB	RB	-	3	
+D0274	mtn	1	PW	DF	n	2	пещера → подземное жильё, выработка
+D1755	mtn	1	PA	DF	y	3	вмещать → сосуд; рус. вместилище
+D0904	mtn	1	PW	TM	y	3	солнечный свет → день; лат. dies
+D1068	opp	1	PW	PW	n	3	чёрные горы → белые горы
+D1342	same	0	PW	PW	-	3	

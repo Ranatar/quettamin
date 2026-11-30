@@ -1,0 +1,106 @@
+D0925	ref	0	MK	MK	-	3	
+D0507	mtn	1	PA	WH	y	2	острие → копьё: часть за целое
+D0932	mtn	1	PW	PW	y	2	пасмурность → тень: состояние и следствие
+D1084	gen	1	GR	GR	y	2	родительное «of» → орудийное «by, with»
+D1998	mtn	1	MO	SR	y	2	раскинуться → лежать, располагаться
+D0649	same	0	PA	PA	-	3	
+D1083	mtn	1	MO	SR	y	3	идти → путь, по которому идут
+D1093	spec	0	AV	AV	-	3	
+D0063	same	0	EM	EM	-	3	
+D0785	same	0	MK	MK	-	2	
+D1427	gen	1	MK	AN	y	2	воин → существо; ср. англ. wight
+D1210	mtn	1	RB	RB	y	2	блаженная душа → душа усопшего
+D0184	same	0	PA	PA	-	3	
+D1340	mtn	1	SR	DF	n	2	вокруг → то, что окружает: ограда
+D1666	mtn	1	MO	MO	y	2	войти → ввести: каузатив
+D1401	same	0	GR	GR	-	2	
+D0626	spec	0	EM	EM	-	2	
+D0238	mtn	1	QN	QN	y	2	один → одинокий; англ. alone < all one
+D0702	mph	1	PA	WH	y	2	нож → меч; ср. древнеангл. seax
+D0848	same	0	PA	PA	-	3	
+D1794	mph	2	RB	AN	n	2	лесной дух-стукач → лесная птица-стукач
+D1213	same	0	QN	QN	-	2	
+D0284	same	0	DF	DF	-	3	
+D0774	mph	1	AV	BP	y	3	кора → кожа: внешний покров; англ. rind
+D0832	same	0	SR	SR	-	3	
+D0896	mtn	1	SO	SO	y	2	народ → сход, толпа; рус. «народ собрался»
+D1753	same	0	PA	PA	-	3	
+D1149	mtn	2	QN	SR	n	2	один → стоять особняком, выдаваться
+D0791	gen	0	RB	RB	-	2	
+D0742	mtn	1	DF	PW	y	3	ограда → огороженное поле; рус. огород
+D1146	same	0	MK	MK	-	3	
+D1958	mph	1	PA	LJ	y	2	укрепить → подтвердить; лат. confirmare
+D1278	mtn	2	CA	SO	y	1	крылатые шлемы → их носители, викинги
+D0887	mtn	1	SP	AN	y	3	рычать, брехать → собака; ср. «брехун»
+D1956	same	0	PA	PA	-	3	
+D0378	same	0	TM	TM	-	3	
+D0762	same	0	SR	SR	-	3	
+D1804	mtn	1	PW	PW	n	2	мгла → край, окутанный мглой
+D0684	ref	0	RB	RB	-	3	
+D1050	same	0	BP	BP	-	3	
+D1103	spec	1	AN	AN	y	2	зверь вообще → собака; ср. англ. deer
+D0650	same	0	PA	PA	-	3	
+D0218	same	0	GR	GR	-	3	
+D0139	repl	-	PW	MK	-	2	
+D1697	mtn	1	EM	EM	y	2	любящий → любимый; рус. «милый»
+D1638	gen	0	MK	MK	-	1	
+D1553	same	0	SR	SR	-	3	
+D0211	same	0	SP	SP	-	3	
+D1452	mph	1	PW	PW	n	2	пыль → песок: мелкие частицы
+D1840	mtn	1	MT	PA	n	2	заметить → найти, обнаружить
+D1259	same	0	PW	PW	-	3	
+D1147	mtn	1	PA	RB	n	2	случиться → быть суждённым, предназначить
+D0902	ref	0	MK	MK	-	3	
+D0117	mtn	1	SO	SO	y	2	правитель → хранитель; англ. warden, lord
+D0391	same	0	QN	QN	-	3	
+D0182	same	0	SP	SP	-	3	
+D1524	same	0	GR	GR	-	3	
+D0334	repl	-	SP	SP	-	2	
+D1448	repl	-	TM	PW	-	2	
+D1428	same	0	WH	WH	-	3	
+D1842	same	0	QN	QN	-	3	
+D1554	mph	2	MT	CA	n	1	видение → призрачная завеса, покров
+D0986	spec	0	SO	SO	-	2	
+D1700	same	0	MK	MK	-	3	
+D0531	same	0	GR	GR	-	3	
+D1231	same	0	BP	BP	-	2	
+D0475	spec	0	EM	EM	-	3	
+D1694	same	0	GR	GR	-	3	
+D0497	mtn	2	SP	SP	n	1	блеск металла → цвет меди
+D1972	same	0	TM	TM	-	3	
+D0522	repl	-	MK	MK	-	2	
+D0847	same	0	GR	GR	-	3	
+D0347	mtn	1	SO	GR	n	2	толпа → собирательное, групповое множественное
+D0321	mtn	1	PW	PW	y	3	облако → отбрасываемая им тень
+D1558	mtn	1	TM	SP	y	3	утро → свет; рус. «чуть свет»
+D1829	spec	0	PA	PA	-	2	
+D1442	mtn	1	SR	SR	y	2	внутрь → между; лат. inter < in
+D1512	spec	0	SP	SP	-	3	
+D0390	mtn	1	AN	SP	y	3	собака → её лай; ср. «гав»
+D1574	same	0	QN	QN	-	3	
+D1711	same	0	MT	MT	-	3	
+D1588	spec	0	LM	LM	-	3	
+D1639	mph	2	PA	DF	n	1	ось, вбитый стержень → частокол кольев
+D1235	mtn	1	GR	TM	y	2	двое → дважды, снова; рус. «вторить»
+D0965	mtn	1	RB	RB	y	2	ад → его тюремщик; ср. Аид
+D1413	same	0	TM	TM	-	3	
+D1662	same	0	RB	RB	-	3	
+D0970	spec	0	BP	BP	-	3	
+D0614	same	0	MK	MK	-	3	
+D0440	same	0	BP	BP	-	3	
+D0678	mph	2	EM	BP	n	1	грозный → клык: острое как страшное
+D1885	mtn	1	PW	PW	n	2	склон → гребень: соседние части холма
+D0646	mtn	1	RB	MT	y	3	волшебный → мудрый; англ. wizard < wise
+D0216	same	0	SR	SR	-	3	
+D0444	spec	0	MT	MT	-	3	
+D0877	spec	0	SR	SR	-	3	
+D1069	repl	-	MK	MK	-	1	
+D1560	spec	0	PW	PW	-	3	
+D1894	spec	0	SR	SR	-	2	
+D1637	same	0	PW	PW	-	2	
+D0376	mtn	1	SP	SP	y	2	тень → тусклый: состояние → свойство
+D1304	same	0	LM	LM	-	3	
+D1279	gen	0	PW	PW	-	2	
+D0441	mtn	1	BP	EM	y	3	скрежет зубовный → горе; библ. «плач и скрежет»
+D0330	spec	0	SO	SO	-	3	
+D0818	mph	1	MO	SO	y	2	уйти → отказаться; англ. decline, рус. «отступиться»

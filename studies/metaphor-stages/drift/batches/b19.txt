@@ -1,0 +1,101 @@
+D0744 [корень] раньше «*level, smooth» → позже «lie open; be extended, stretch, be situated (of an area)»
+D1502 [слово] раньше «thirsty» → позже «gape»
+D2013 [слово] раньше «soil, earth» → позже «soil, earth; Great Lands»
+D1774 [слово] раньше «ash-tree» → позже «rowan»
+D0870 [корень] раньше «lie flat, be flat» → позже «bottom, ground»
+D1723 [имя: человек] раньше «Green-leaf» → позже «Greenleaf»
+D0911 [слово] раньше «iris» → позже «golden water-flower»
+D0294 [слово] раньше «princess» → позже «princess»
+D0120 [корень] раньше «*gore, triangle» → позже «narrow»
+D1057 [слово] раньше «hand» → позже «grasp»
+D1758 [слово] раньше «daughter» → позже «child [f.]»
+D0498 [слово] раньше «declivity» → позже «slope, steep incline, hill side; sloping (down), steeply inclined»
+D1981 [корень] раньше «that» → позже «that, there, then; demonstrative»
+D0140 [слово] раньше «gold tree» → позже «gold tree, yellow tree»
+D1913 [корень] раньше «glitter» → позже «brilliant (light), brilliance»
+D0918 [слово] раньше «hook, claw» → позже «hook, crook»
+D0720 [корень] раньше «ether, the slender airs among the stars» → позже «all»
+D0154 [слово] раньше «fresh» → позже «green»
+D2008 [корень] раньше «ring, play» → позже «call, cry»
+D1792 [корень] раньше «wish, intend» → позже «desirable, beautiful»
+D1346 [слово] раньше «to breath[e]» → позже «to breathe»
+D1058 [корень] раньше «have strength» → позже «physically strong»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+D1071 [слово] раньше «ruddy, scarlet» → позже «red»
+D0963 [корень] раньше «unite, join» → позже «to have»
+D1244 [имя: место] раньше «Great Fortress, Great City» → позже «Mickleburg»
+D1474 [слово] раньше «ship» → позже «boat»
+D0147 [слово] раньше «sedge» → позже «reed»
+D0113 [корень] раньше «*fog, mist» → позже «*reek, smoke; dusk»
+D1608 [слово] раньше «*lo!» → позже «lo!, what a ..., what is more»
+D0227 [корень] раньше «warm; abound» → позже «flourish (green), grow»
+D1487 [корень] раньше «puff, blow» → позже «blow, cause an air movement»
+D1144 [слово] раньше «ending» → позже «conclusion, anything used to finish off a work or affair»
+D0597 [слово] раньше «air, tune» → позже «song, chant, singing; singer»
+D1280 [корень] раньше «knock» → позже «construct»
+D1854 [слово] раньше «small» → позже «small»
+D1363 [слово] раньше «weft» → позже «weft»
+D1174 [слово] раньше «sea» → позже «ocean»
+D0627 [слово] раньше «I» → позже «I»
+D0638 [имя: прочее] раньше «Gates of Mordor» → позже «Black Gate»
+D1157 [корень] раньше «hide, hoard, store up, lay up in secret» → позже «gape»
+D0913 [слово] раньше «wedding» → позже «wedding»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D1866 [имя: прочее] раньше «air» → позже «Starlight»
+D0599 [слово] раньше «to prepare» → позже «to make ready (promptly)»
+D1331 [слово] раньше «weeping» → позже «lamentation»
+D1778 [слово] раньше «reek» → позже «dusk»
+D0009 [слово] раньше «golden, like gold» → позже «golden»
+D0729 [слово] раньше «sound, voice, utterance» → позже «voice»
+D0334 [корень] раньше «*blue» → позже «fragile, thin»
+D1532 [слово] раньше «to give birth to; to cause» → позже «to beget, be begotten»
+D0872 [слово] раньше «sailor» → позже «(professional) mariner»
+D1375 [слово] раньше «righthanded» → позже «right hand, right side»
+D1095 [корень] раньше «*heart» → позже «heart (physical)»
+D0503 [слово] раньше «noise» → позже «loud»
+D0341 [имя: человек] раньше «sharpsighted» → позже «sharp-ears»
+D0533 [корень] раньше «bind» → позже «gather»
+D1204 [слово] раньше «small» → позже «petty, little»
+D0442 [слово] раньше «gloomy, sombre» → позже «black, dark; black of hair»
+D1094 [слово] раньше «*on» → позже «above»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D0853 [корень] раньше «*spider» → позже «*gloom»
+D0658 [корень] раньше «‽» → позже «express, cause to exude (by pressure)»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D0707 [слово] раньше «brilliance» → позже «sunlight, radiance of Laurelin»
+D1251 [слово] раньше «field acre» → позже «wide grassland»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D1559 [корень] раньше «*point, bend» → позже «sharp fang, spike, tooth»
+D0302 [слово] раньше «chair» → позже «seat»
+D0832 [слово] раньше «*that place» → позже «there»
+D0121 [слово] раньше «twine» → позже «fine thread, spider filament»
+D1991 [корень] раньше «come, be sent, approach» → позже «go, fare»
+D0205 [корень] раньше «precede, come forward, hence» → позже «walk, go, proceed, travel»
+D1932 [слово] раньше «swordsman, warrior; sword» → позже «spearman»
+D1392 [корень] раньше «away, go away» → позже «refuse, forbid, prohibit, say nay (in refusal or denial)»
+D1782 [корень] раньше «*animal» → позже «*sound»
+D1602 [слово] раньше «might, strength, power» → позже «mastery, victory»
+D0315 [слово] раньше «honeycomb» → позже «honey»
+D1216 [слово] раньше «storm» → позже «(noise of a) storm»
+D1800 [слово] раньше «darkness» → позже «black»
+D1413 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D0821 [слово] раньше «fence» → позже «fenced field»
+D0849 [корень] раньше «*rap, tap» → позже «*step, walk»
+D1924 [слово] раньше «girl» → позже «*virgin»
+D0233 [корень] раньше «*camel» → позже «lump»
+D0142 [корень] раньше «lake» → позже «sea»
+D0874 [корень] раньше «in» → позже «in, within, [ᴹ√] inside»
+D1343 [слово] раньше «to startle» → позже «to make spring, scatter»
+D0189 [слово] раньше «beech» → позже «silver birch»
+D1469 [корень] раньше «again, back» → позже «two»
+D1823 [слово] раньше «I; 1st sg. pronoun» → позже «I, me»
+D1644 [слово] раньше «pinnacle, high peak, crag» → позже «eagle»
+D0354 [слово] раньше «glass» → позже «glass»
+D1051 [слово] раньше «little» → позже «small, tiny, frail»
+D0731 [слово] раньше «inwards, (?into)» → позже «between»
+D0637 [имя: прочее] раньше «*Man (f.)» → позже «(Female) Mortal»
+D0249 [слово] раньше «sedge, reeds» → позже «reed»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D1123 [слово] раньше «it» → позже «that»
+D0201 [корень] раньше «edge» → позже «divide»

@@ -1,0 +1,90 @@
+D1979 [слово] раньше «him, her, it (yet another)» → позже «the other»
+D0956 [слово] раньше «twilight, shadow, vagueness» → позже «drear»
+D0584 [корень] раньше «*wine» → позже «oil»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D0424 [корень] раньше «*chamber; arrange» → позже «*wood»
+D1181 [слово] раньше «wild fire» → позже «sudden flame»
+D1633 [имя: народ] раньше «Lord of Cloud» → позже «Masters of Spirits»
+D1786 [слово] раньше «thou, thee» → позже «you (imperious/familiar)»
+D1909 [слово] раньше «fire» → позже «flame»
+D1640 [корень] раньше «sweetness» → позже «honey»
+D1606 [слово] раньше «close by» → позже «out, out of»
+D1163 [слово] раньше «to go» → позже «to aim at; to wish, mean, intend»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D1601 [слово] раньше «swift, agile» → позже «*hasty»
+D0603 [слово] раньше «secret, concealed, hidden» → позже «guarded, hidden»
+D0930 [имя: человек] раньше «He of the Wide Shoulders» → позже «Pointed Helm-crest»
+D1698 [слово] раньше «valiant, hardy, bold» → позже «stalwart, steady, firm»
+D0443 [корень] раньше «that (by you)» → позже «yonder, over there»
+D0162 [слово] раньше «fountain» → позже «spring, issue of water»
+D1472 [имя: место] раньше «desert N.E. of Valinor» → позже «Outside Aman, *Beside Aman»
+D0994 [слово] раньше «that» → позже «*that person»
+D1790 [слово] раньше «sailor» → позже «shipman, sailor»
+D0982 [имя: человек] раньше «Radiant Sun» → позже «Spirit of Fire»
+D0109 [имя: человек] раньше «Heavy Hand» → позже «Heavyhand»
+D0233 [корень] раньше «*camel» → позже «lump»
+D0976 [корень] раньше «stand alone, stick out» → позже «one, first of a series»
+D1454 [слово] раньше «soldier» → позже «warrior»
+D0417 [имя: человек] раньше «*West-star» → позже «Heir of Elu (Thingol)»
+D0410 [слово] раньше «ankle, wrist» → позже «link»
+D0753 [слово] раньше «to fix» → позже «to make firm, confirm, establish»
+D0377 [корень] раньше «pierce, boring» → позже «pierce»
+D0755 [имя: место] раньше «Wood Home» → позже «Encircling Fence of Brandir»
+D1092 [слово] раньше «to cleave» → позже «to hack through»
+D1545 [слово] раньше «Summer» → позже «summer»
+D1660 [слово] раньше «1000; †flock» → позже «thousand»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D1494 [слово] раньше «*from» → позже «from»
+D1325 [слово] раньше «into» → позже «in; ?as, like»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0880 [слово] раньше «blot» → позже «fen, marsh»
+D0341 [имя: человек] раньше «sharpsighted» → позже «sharp-ears»
+D0548 [слово] раньше «from» → позже «from, of»
+D0497 [корень] раньше «flash, glitter of metal» → позже «brownish red»
+D0906 [корень] раньше «*skin» → позже «*strip»
+D0143 [слово] раньше «(high) road, level way, street» → позже «lode, vein»
+D1308 [корень] раньше «to hammer» → позже «tap, knock»
+D1760 [слово] раньше «*serpent that guarded a treasure» → позже «spark-dragon»
+D0859 [слово] раньше «little woman» → позже «small [woman]»
+D1496 [корень] раньше «(manly) vigour» → позже «live, be active»
+D1386 [корень] раньше «go, fare, travel» → позже «go, proceed»
+D0511 [имя: место] раньше «Oxford» → позже «Oxford»
+D0699 [слово] раньше «disease, illness» → позже «sickness»
+D1854 [слово] раньше «small» → позже «small»
+D0183 [имя: человек] раньше «*Valor Star» → позже «Remembrance of Elu»
+D0912 [корень] раньше «*glory» → позже «radiance, splendour»
+D1417 [слово] раньше «*their (emphatic possessive neut.)» → позже «*their (emphatic possessive)»
+D1312 [слово] раньше «*moon-star» → позже «magical alloy that glows in moonlight»
+D0717 [слово] раньше «juice, sap; energy, vitality; (aj.) fresh» → позже «fresh»
+D0175 [слово] раньше «to, against, next, on (wall)» → позже «outside, beside»
+D0523 [слово] раньше «negative verb» → позже «no»
+D0358 [слово] раньше «life» → позже «Stirring»
+D2021 [имя: прочее] раньше «lofty, sublime» → позже «Varda»
+D1285 [слово] раньше «night, night-fall, late evening» → позже «night, dimness; dim, dark»
+D0955 [корень] раньше «whirl, twirl, twist» → позже «wind, weave»
+D0971 [слово] раньше «to go» → позже «to aim at; to wish, mean, intend»
+D1114 [слово] раньше «moonlight, silver light» → позже «starlight, *region of the stars»
+D1509 [слово] раньше «tired» → позже «weary»
+D0173 [корень] раньше «*island» → позже «*haven, harbour»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D0464 [слово] раньше «spike, horn» → позже «a fine sharp point»
+D1130 [слово] раньше «and; but» → позже «and»
+D1727 [имя: место] раньше «Carrock» → позже «Tindrock»
+D1031 [слово] раньше «bed-chamber» → позже «bedchamber»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D1348 [слово] раньше «a wild beast» → позже «lion»
+D0418 [слово] раньше «last» → позже «last, ultimate, final»
+D0405 [слово] раньше «to flourish, batten, grow fat» → позже «to swell, grow fat»
+D1541 [слово] раньше «to rub, fret» → позже «to rub»
+D0911 [слово] раньше «iris» → позже «golden water-flower»
+D1018 [имя: человек] раньше «Conqueror of Fate» → позже «Master of Fate, Conqueror of Fate»
+D1996 [слово] раньше «to fashion» → позже «to form»
+D1038 [имя: прочее] раньше «*Moon-pearl» → позже «Silmaril»
+D0595 [корень] раньше «go, proceed» → позже «meet, come up against; go (away)»
+D1636 [слово] раньше «as, like, in manner of» → позже «with»
+D0922 [слово] раньше «power» → позже «mastery, victory»
+D1745 [слово] раньше «wares» → позже «article (for exchange), ware, thing»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D1626 [слово] раньше «homestead» → позже «city, town with wall round, fort»
+D0910 [слово] раньше «right (hand)» → позже «north»
+D1749 [слово] раньше «poplar-tree» → позже «poplar-tree»

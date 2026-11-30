@@ -1,0 +1,99 @@
+D0100 [слово] раньше «firstborn, eldest» → позже «star-folk, of the stars»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D1705 [слово] раньше «corpse, body of one slain in battle» → позже «corpse»
+D1868 [слово] раньше «shrine, temple» → позже «holy place, fane, sanctuary»
+D0519 [слово] раньше «ox» → позже «goat»
+D0500 [имя: место] раньше «Tower of Ingwë» → позже «Lofty Tower of the Eldalië»
+D0892 [слово] раньше «rage» → позже «rage»
+D0816 [корень] раньше «wool» → позже «*wool»
+D1960 [слово] раньше «partitive; away from, from among» → позже «from»
+D0725 [слово] раньше «place» → позже «realm»
+D1228 [слово] раньше «grass» → позже «herb»
+D1879 [имя: прочее] раньше «Moon» → позже «Moon»
+D2014 [слово] раньше «to say, tell, mention» → позже «to say, speak, tell»
+D1175 [слово] раньше «of gold» → позже «golden»
+D1881 [слово] раньше «wares» → позже «goods»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D1379 [слово] раньше «fence» → позже «fenced field»
+D0167 [корень] раньше «fat, fat flesh» → позже «lump»
+D0740 [слово] раньше «radiance» → позже «sunshine»
+D1107 [корень] раньше «bind» → позже «duress, prison, doom, hell»
+D0788 [слово] раньше «dog» → позже «hound»
+D1222 [слово] раньше «steady, firm» → позже «stalwart, trusty»
+D0416 [слово] раньше «to lack» → позже «not to have»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D0907 [слово] раньше «Springdays» → позже «*spring-day»
+D0463 [слово] раньше «to(wards); until» → позже «to, towards»
+D0622 [слово] раньше «(av.) on, on top; (prep.) on, onto» → позже «above»
+D1424 [слово] раньше «to gleam, shine as a star» → позже «to glint»
+D0324 [корень] раньше «mingere, *to urinate» → позже «*wet»
+D0196 [слово] раньше «bark» → позже «skin, fell»
+D0243 [слово] раньше «phantom» → позже «radiance»
+D0775 [имя: прочее] раньше «Swanwing» → позже «Sea-wing»
+D1540 [слово] раньше «to, on» → позже «*on»
+D1904 [слово] раньше «to glitter (white)» → позже «to shine (frequentative)»
+D1422 [имя: человек] раньше «surname of Manwë (wind-god)» → позже «Lord of the Breath of Arda»
+D1376 [корень] раньше «knock» → позже «seven»
+D0897 [слово] раньше «quick, agile, nimble, light» → позже «*swift»
+D1937 [слово] раньше «long lay, narrative poem» → позже «tale»
+D0081 [корень] раньше «*separate» → позже «other»
+D2015 [имя: место] раньше «Elfinesse, Elfhome» → позже «Elvenhome»
+D1085 [слово] раньше «silver» → позже «silver»
+D2020 [корень] раньше «*ever, always» → позже «endure»
+D0323 [слово] раньше «mother» → позже «mother»
+D1693 [слово] раньше «thudder» → позже «clenched fist; blow with a fist»
+D1484 [слово] раньше «tuck» → позже «twitch, jerk, trick, sudden move»
+D1927 [слово] раньше «he» → позже «that»
+D1742 [имя: место] раньше «Green Isle» → позже «Green Isle»
+D0883 [слово] раньше «universe, world; Heaven» → позже «the whole, the all, allness»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D0295 [слово] раньше «relative pronoun» → позже «remote demonstrative»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D0942 [слово] раньше «that there (emphatic)» → позже «that yonder, then (fut.), next»
+D1547 [слово] раньше «from, of» → позже «from, of»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D1426 [имя: человек] раньше «Silver Feet» → позже «*Silverfoot»
+D1562 [корень] раньше «together» → позже «together»
+D1706 [слово] раньше «downwards» → позже «to the bottom»
+D1543 [слово] раньше «craft» → позже «skill of the hand, technical skill and invention»
+D0698 [слово] раньше «to grow [up]» → позже «to become»
+D0043 [слово] раньше «willow» → позже «willow-tree»
+D0710 [слово] раньше «to aim at; to wish, mean, intend» → позже «to go, proceed, move (generally); to come, arrive»
+D1265 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D0394 [слово] раньше «to isolate; to rob, deprive» → позже «to unite»
+D1137 [слово] раньше «seat» → позже «chair»
+D1598 [корень] раньше «cut, split» → позже «cleave»
+D1969 [корень] раньше «*darkness» → позже «breathe out»
+D0426 [слово] раньше «fine powder» → позже «dust»
+D1972 [слово] раньше «aged, having lived long» → позже «*aged»
+D1044 [слово] раньше «indefinite indeclinable relative particle» → позже «who, that»
+D0399 [имя: место] раньше «Shuddering Water» → позже «Shuddering Water»
+D1201 [имя: место] раньше «Silverhorn» → позже «Silvertine»
+D0478 [корень] раньше «out» → позже «out, forth»
+D1673 [слово] раньше «tell, relate» → позже «recite»
+D1236 [имя: место] раньше «Westermanton» → позже «Tower of the West»
+D1053 [корень] раньше «enfold» → позже «bind, make fast; restrain, deprive of liberty; retain, keep, detain»
+D1403 [имя: место] раньше «[Stones of] Denial» → позже «Pillars of the Kings»
+D0053 [корень] раньше «rule, govern, possess» → позже «possess»
+D0176 [слово] раньше «(great) stone, rock» → позже «rock, stone (as a material)»
+D0991 [слово] раньше «to kiss» → позже «to kiss»
+D1710 [корень] раньше «stretch, extend» → позже «*long»
+D0544 [слово] раньше «to be able to (used of capacity, ability)» → позже «can»
+D2007 [корень] раньше «*reek, smoke; dusk» → позже «dusk, evening»
+D0230 [слово] раньше «flower» → позже «*rose»
+D1495 [слово] раньше «well» → позже «well»
+D1243 [имя: место] раньше «?-town» → позже «Greenham»
+D1297 [слово] раньше «ring (tr. & intr.)» → позже «to sound (of bells)»
+D1599 [слово] раньше «shout, scream» → позже «shout»
+D0918 [слово] раньше «hook, claw» → позже «hook, crook»
+D1964 [слово] раньше «stone» → позже «rock, stone (as a material)»
+D1436 [слово] раньше «heavy blow» → позже «heavy stroke, heavy blow»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D0733 [слово] раньше «hatred, loathing, fierce hate» → позже «shouting, confused noise; barbarous speech»
+D0220 [слово] раньше «sailor» → позже «shipman, sailor»
+D0448 [корень] раньше «*slime, mud» → позже «magic, enchantment»
+D1537 [слово] раньше «awakening; liveliness» → позже «life, being alive»
+D0688 [слово] раньше «innumerable, countless, endless» → позже «unnumbered, without reckoning»
+D1247 [слово] раньше «first» → позже «top, highest point»
+D1730 [слово] раньше «sense» → позже «language (general term)»

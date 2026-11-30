@@ -1,0 +1,97 @@
+D1830 [слово] раньше «repose» → позже «*peace»
+D0384 [имя: место] раньше «(Dread) Imprisoner» → позже «Castle of Custody»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D0997 [слово] раньше «warrior» → позже «warrior»
+D0715 [слово] раньше «clothes» → позже «garment»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D1414 [слово] раньше «dale» → позже «wide grassland»
+D2016 [корень] раньше «cook, bake» → позже «knead»
+D1191 [слово] раньше «*by» → позже «by (hand of), of agent»
+D1714 [слово] раньше «hell» → позже «duress, prison»
+D1612 [слово] раньше «he; 3rd sg. masc. pronoun» → позже «he, she, it»
+D1292 [слово] раньше «loud sound, trumpet-sound» → позже «horn»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D0429 [слово] раньше «tress» → позже «(braided) hair»
+D1627 [слово] раньше «sad, lamentable» → позже «dreadful, horrible, unendurable»
+D1212 [корень] раньше «*drip, drop» → позже «*wine»
+D0318 [слово] раньше «black, dark» → позже «dark, black; darkness, night»
+D0383 [слово] раньше «wrong» → позже «crooked, bent, wrong»
+D0779 [корень] раньше «up(wards)» → позже «up»
+D1707 [слово] раньше «dire, grievous» → позже «dreadful, horrible, unendurable»
+D0833 [корень] раньше «?hurt, injury» → позже «draw, pull»
+D0151 [слово] раньше «fire» → позже «red flame; fiery red»
+D0357 [слово] раньше «elephant» → позже «elephant»
+D0722 [слово] раньше «pinnacle, tower» → позже «sharp point, peak»
+D0714 [слово] раньше «cave» → позже «(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]»
+D0087 [слово] раньше «green» → позже «fresh»
+D0542 [имя: место] раньше «West Vale, West-dales» → позже «Hither Shore»
+D0285 [слово] раньше «fierce, harsh, ill tempered; awkward, difficult» → позже «tough, stiff»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D1528 [корень] раньше «*burn» → позже «be hot»
+D0528 [слово] раньше «crown» → позже «crown»
+D0545 [имя: место] раньше «lower regions» → позже «Deep-hidden»
+D0537 [имя: человек] раньше «Thrower» → позже «Warrior»
+D1129 [имя: человек] раньше «Merry» → позже «Merry»
+D1368 [имя: прочее] раньше «Cherry-moon» → позже «White Tree of Valinor»
+D1337 [слово] раньше «ear» → позже «ear»
+D1526 [слово] раньше «*life» → позже «Stirring»
+D0352 [слово] раньше «handed» → позже «handy, skilled»
+D0493 [имя: прочее] раньше «Annals of Beleriand» → позже «Annals of Beleriand»
+D1326 [корень] раньше «oak» → позже «hard, tough, dried up, unyielding»
+D1499 [слово] раньше «*our (emphatic possessive exclusive)» → позже «*our (emphatic possessive exclusive)»
+D0365 [слово] раньше «dreadful» → позже «awful, fearful»
+D1332 [слово] раньше «rich, prosperous, abundant, blessed» → позже «fair, good»
+D1778 [слово] раньше «reek» → позже «dusk»
+D1096 [слово] раньше «to snatch, seize» → позже «to wave, brandish»
+D0468 [корень] раньше «knead; [ᴱ√] cook, bake» → позже «bake»
+D0945 [имя: место] раньше «Green-tine» → позже «Elven-point»
+D1552 [слово] раньше «virginity» → позже «maidenhood»
+D1656 [слово] раньше «to feed» → позже «to feed»
+D0381 [слово] раньше «hill, mount, steep slope» → позже «hill»
+D1116 [слово] раньше «tower» → позже «tower, isolated hill (especially a hill with a watchtower)»
+D1510 [корень] раньше «hindmost, tarrier» → позже «come at rear, end a line or series»
+D1766 [слово] раньше «tooth» → позже «fang; [sharp] rock»
+D0794 [имя: человек] раньше «Cræftfréa» → позже «The Maker, The Smith»
+D1776 [корень] раньше «*flame» → позже «mighty, powerful, strong; power as force or strength; great, large»
+D1252 [слово] раньше «in, inside» → позже «in, within»
+D1934 [слово] раньше «pit, grave» → позже «pit»
+D1459 [слово] раньше «to sink» → позже «to descend»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D1952 [корень] раньше «*wealth» → позже «possess, own, keep (have in hand, use or with one)»
+D0221 [слово] раньше «not to be, not to do» → позже «no»
+D0198 [имя: человек] раньше «Shouter, Screecher» → позже «King of Eagles»
+D0268 [слово] раньше «feud» → позже «war, battle»
+D0333 [слово] раньше «overcast» → позже «shady»
+D0923 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D0814 [слово] раньше «f. companion, comrade» → позже «[sworn] sister, associate [f.]»
+D0193 [слово] раньше «bad, worthless, useless» → позже «contemptible, mean»
+D0453 [слово] раньше «to lick» → позже «to lick»
+D0375 [имя: место] раньше «Gnomeland» → позже «Land of the Gnomes»
+D1519 [слово] раньше «knowledge, understanding; idea, notion, thought» → позже «writing»
+D0697 [слово] раньше «k-series» → позже «k-series»
+D0721 [слово] раньше «lampwright» → позже «lampwright»
+D1668 [имя: человек] раньше «Knife-fang» → позже «Red Maw, ?»
+D1486 [имя: прочее] раньше «member of the first of the three tribes of Eldar» → позже «Teleri»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D1406 [имя: место] раньше «Stone Pinnacle» → позже «Tindrock»
+D1791 [слово] раньше «there, yonder, far away; look yon(der); that; in that (future) case» → позже «then soon»
+D1879 [имя: прочее] раньше «Moon» → позже «Moon»
+D0402 [слово] раньше «cheek; jaw(s)» → позже «face»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D0104 [слово] раньше «stiff-necked, obstinate» → позже «proud»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D1596 [слово] раньше «sky» → позже «dome, high roof»
+D0530 [имя: место] раньше «Deep-pool» → позже «*Boundary Singer»
+D1806 [имя: место] раньше «Twilit City, Starlit City» → позже «?»
+D1325 [слово] раньше «into» → позже «in; ?as, like»
+D1289 [корень] раньше «fine, thin» → позже «*slender, slim»
+D1188 [корень] раньше «*soft, gentle» → позже «*dear»
+D1142 [слово] раньше «river» → позже «river, stream»
+D0405 [слово] раньше «to flourish, batten, grow fat» → позже «to swell, grow fat»
+D1105 [корень] раньше «tall» → позже «stand up (straight)»
+D1284 [имя: место] раньше «Horse-land» → позже «Riddermark»
+D0773 [корень] раньше «*cunning» → позже «nimbleness, skill»
+D1597 [имя: место] раньше «Valley of Smoothness» → позже «Level Vale»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D1282 [слово] раньше «thing» → позже «that matter»
+D0659 [корень] раньше «knead» → позже «bake»

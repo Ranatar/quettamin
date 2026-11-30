@@ -1,0 +1,108 @@
+D0163 [слово] раньше «root, foundation» → позже «base, root, root-word»
+D1483 [слово] раньше «neighbour» → позже «*neighbor»
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D1557 [слово] раньше «harping; repetition» → позже «music»
+D0265 [слово] раньше «womanl[y]» → позже «female»
+D1767 [слово] раньше «sunlight, radiance of Laurelin» → позже «gold (light or colour)»
+D1052 [слово] раньше «keen, sharp» → позже «keen, sharp, acute»
+D0908 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D0964 [слово] раньше «impersonal 3rd pl.; pronominal stem» → позже «that, then»
+D0462 [имя: место] раньше «*White Rain» → позже «Roaring Spray»
+D1067 [слово] раньше «to wish, desire, want» → позже «to hope»
+D1462 [корень] раньше «radiate, send out rays of light» → позже «spirit»
+D0159 [слово] раньше «soft» → позже «soft, pliant»
+D1327 [корень] раньше «fat» → позже «body, flesh»
+D0308 [имя: место] раньше «Hells of Iron» → позже «Iron Prison, Hells of Iron»
+D1931 [корень] раньше «*descend» → позже «sink (esp. in water)»
+D0102 [слово] раньше «fat, rich» → позже «fat, rich»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D0204 [слово] раньше «leaf-fall, autumn; October» → позже «(late) autumn»
+D1158 [имя: народ] раньше «Folk of Stone, Dwellers in Stone» → позже «People of Gondolin»
+D1655 [имя: место] раньше «Gnomeland» → позже «Land of the Gnomes»
+D1183 [имя: человек] раньше «*Queen» → позже «Varda»
+D0565 [слово] раньше «husband» → позже «husband»
+D1764 [имя: место] раньше «Red Valley» → позже «?Red Valley»
+D1272 [слово] раньше «far away, wide, distant, far off» → позже «*far»
+D1962 [слово] раньше «to harp» → позже «to play a harp»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D1132 [слово] раньше «*that place (mentioned)» → позже «there»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D0025 [слово] раньше «small bird, sparrow» → позже «small bird»
+D0577 [слово] раньше «to go, depart, disappear» → позже «to pass»
+D0482 [слово] раньше «arch, crescent» → позже «bow»
+D0304 [слово] раньше «ancestress, †mother» → позже «mother»
+D1303 [корень] раньше «eagle» → позже «come swooping down»
+D0203 [слово] раньше «twins» → позже «twin»
+D1269 [слово] раньше «foliage» → позже «ash, rowan»
+D0986 [слово] раньше «rule, power, permission» → позже «management»
+D1533 [корень] раньше «weave» → позже «stretch, extend; ‽twine»
+D0762 [слово] раньше «crooked» → позже «crooked»
+D1082 [слово] раньше «corpse, dead body» → позже «corpse»
+D1968 [корень] раньше «divide in middle, halve» → позже «half»
+D0353 [слово] раньше «daddy» → позже «father (hypocoristic)»
+D0549 [корень] раньше «in, into» → позже «in, inside»
+D1394 [корень] раньше «violence, impetus, haste» → позже «deep, profound; warn, counsel; urge, impel, move»
+D0411 [слово] раньше «naked» → позже «naked (of persons)»
+D0745 [слово] раньше «to gleam, glint» → позже «to shine»
+D1015 [слово] раньше «to value, prize» → позже «to long for, desire»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D1675 [слово] раньше «from; with» → позже «away»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D0728 [слово] раньше «forest, great wood» → позже «forest, wood»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D0811 [слово] раньше «lengthened, extended, prolonged» → позже «stretched, elongated»
+D0656 [слово] раньше «finish, conclusion» → позже «ending»
+D0164 [корень] раньше «chance» → позже «fate»
+D0863 [слово] раньше «sky» → позже «shadow (cast by an object or form), shade»
+D1584 [слово] раньше «scarlet» → позже «red»
+D2032 [слово] раньше «the» → позже «the»
+D0768 [корень] раньше «*conceal» → позже «surround, fence, ward, hedge in, secrete»
+D1042 [слово] раньше «firstborn» → позже «star-folk, of the stars»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D1447 [слово] раньше «stream» → позже «water, river»
+D1112 [имя: прочее] раньше «Power, God» → позже «Vala»
+D0368 [слово] раньше «end (fate), close» → позже «last»
+D0079 [имя: место] раньше «*Great City» → позже «Great Fortress, Great City»
+D0694 [слово] раньше «I» → позже «I, I myself; reflexive, self(same)»
+D0258 [слово] раньше «like fire» → позже «fiery»
+D1819 [слово] раньше «water, river» → позже «(large) river»
+D0350 [слово] раньше «foam» → позже «(crested) wave»
+D0254 [слово] раньше «muscular, powerful» → позже «strong, strong-bodied»
+D0644 [слово] раньше «earth, soil» → позже «stone (small)»
+D0843 [корень] раньше «out» → позже «out, forth»
+D0144 [слово] раньше «gnome» → позже «lore-master, sage»
+D1369 [слово] раньше «to cleave; *to sail» → позже «to cut»
+D0814 [слово] раньше «f. companion, comrade» → позже «[sworn] sister, associate [f.]»
+D1482 [корень] раньше «*dawn» → позже «rise, up, high»
+D1153 [слово] раньше «the whole, all the (with article); full» → позже «full»
+D0824 [слово] раньше «long lay» → позже «tale»
+D0829 [слово] раньше «to be» → позже «to be»
+D1841 [слово] раньше «crystal» → позже «silver, shining white»
+D1844 [имя: народ] раньше «Kindred of Inwë» → позже «People of Ingwë, Chieftains»
+D2005 [слово] раньше «ankle, wrist» → позже «link»
+D1093 [слово] раньше «wood (material), *forest» → позже «forest, woodland»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D0269 [слово] раньше «cry of pain or woe» → позже «hail»
+D0895 [корень] раньше «Elf» → позже «spoken, articulate»
+D1189 [корень] раньше «*blow» → позже «gape»
+D1026 [слово] раньше «back, rear» → позже «back»
+D0194 [слово] раньше «of bone» → позже «bony»
+D0198 [имя: человек] раньше «Shouter, Screecher» → позже «King of Eagles»
+D1329 [имя: прочее] раньше «Green of Leaf» → позже «Green of Leaf»
+D0890 [имя: прочее] раньше «July, *After-summer» → позже «July»
+D1854 [слово] раньше «small» → позже «small»
+D0869 [корень] раньше «possess» → позже «*greed, lust»
+D0468 [корень] раньше «knead; [ᴱ√] cook, bake» → позже «bake»
+D0984 [слово] раньше «pile» → позже «hump, lump»
+D1114 [слово] раньше «moonlight, silver light» → позже «starlight, *region of the stars»
+D0640 [слово] раньше «many» → позже «crowd, host»
+D1466 [имя: прочее] раньше «*Man (m.)» → позже «(Male) Mortal»
+D0581 [слово] раньше «globe, ball» → позже «mound»
+D1169 [корень] раньше «hurt, grieve» → позже «lament»
+D1220 [корень] раньше «*appearance» → позже «swift, rushing»
+D2025 [имя: место] раньше «Hollin» → позже «Hollin»
+D0259 [слово] раньше «and, too, besides» → позже «and»
+D1849 [слово] раньше «Talking Trees» → позже «?spirit tree»
+D1398 [слово] раньше «life» → позже «year»
+D1830 [слово] раньше «repose» → позже «*peace»
+D0708 [имя: человек] раньше «Manwe» → позже «surname of Manwë (wind-god)»

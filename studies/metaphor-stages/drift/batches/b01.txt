@@ -1,0 +1,99 @@
+D1062 [слово] раньше «cap» → позже «hat»
+D1919 [слово] раньше «life» → позже «Stirring»
+D1732 [слово] раньше «throne» → позже «throne»
+D0305 [корень] раньше «*smell, stench» → позже «evil mist, fog, darkness; blow, cause an air movement»
+D1653 [слово] раньше «queen» → позже «queen»
+D0817 [слово] раньше «to thrive» → позже «to plant, grow»
+D1178 [слово] раньше «in» → позже «in; ?as, like»
+D0967 [слово] раньше «as» → позже «as, like»
+D0160 [имя: прочее] раньше «*Fairgleam» → позже «Divine Radiance»
+D0984 [слово] раньше «pile» → позже «hump, lump»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D1865 [слово] раньше «little thing, mite» → позже «small fly»
+D0136 [слово] раньше «in(wards)» → позже «between, among»
+D0617 [имя: человек] раньше «Trotter» → позже «Revered King, Kingly Valour»
+D1932 [слово] раньше «swordsman, warrior; sword» → позже «spearman»
+D1936 [слово] раньше «*all times» → позже «*always»
+D0806 [корень] раньше «swallow» → позже «cross, pass over, go beyond»
+D0316 [слово] раньше «neighbour (fem.)» → позже «*neighbor»
+D1793 [слово] раньше «hell; abyss» → позже «prison, *duress»
+D1209 [слово] раньше «it» → позже «that»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D0857 [слово] раньше «black» → позже «gloomy, sombre»
+D1878 [слово] раньше «hatred» → позже «shouting, confused noise; barbarous speech»
+D0978 [корень] раньше «*tower» → позже «stand alone, stick out»
+D1229 [имя: прочее] раньше «Gnome» → позже «one of the wise folk, Gnome»
+D0268 [слово] раньше «feud» → позже «war, battle»
+D0031 [слово] раньше «mother» → позже «mother»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D1539 [корень] раньше «*life (esp. plants)» → позже «warm; abound»
+D1937 [слово] раньше «long lay, narrative poem» → позже «tale»
+D0630 [слово] раньше «womanl[y]» → позже «female»
+D0124 [корень] раньше «at, by» → позже «touch; after, behind of place»
+D1446 [слово] раньше «near» → позже «hither, on this (the speaker’s) side of; †beyond [loose translation]»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D1649 [слово] раньше «crescent moon» → позже «bow»
+D1890 [слово] раньше «cloud» → позже «sky; white»
+D1832 [слово] раньше «straight» → позже «straight, right»
+D0839 [корень] раньше «silver» → позже «silver»
+D1055 [корень] раньше «no, not» → позже «denial of fact, privation, negative element»
+D1318 [слово] раньше «gloom» → позже «spider’s web»
+D1276 [корень] раньше «suspect, guess, have an inkling of» → позже «think, form idea, imagine»
+D1596 [слово] раньше «sky» → позже «dome, high roof»
+D1600 [слово] раньше «*to run» → позже «to run (of men and animals using legs)»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D0919 [слово] раньше «star» → позже «silver glint; Valinorian imagines [images of real stars]»
+D1030 [слово] раньше «girl» → позже «maiden»
+D0340 [слово] раньше «the» → позже «the»
+D1377 [имя: прочее] раньше «Elfin» → позже «of the Elves, Elvish»
+D0111 [слово] раньше «silver» → позже «silver»
+D0281 [корень] раньше «*hook» → позже «bend (tr.)»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D0387 [слово] раньше «temple» → позже «holy place, fane, sanctuary»
+D0140 [слово] раньше «gold tree» → позже «gold tree, yellow tree»
+D1312 [слово] раньше «*moon-star» → позже «magical alloy that glows in moonlight»
+D1935 [слово] раньше «many» → позже «frequent, numerous»
+D1000 [слово] раньше «to sail, fly, float» → позже «to fly»
+D1862 [корень] раньше «(properly) bite at» → позже «tear, rend (tr. and intr.)»
+D1846 [слово] раньше «floret» → позже «single flower»
+D0525 [слово] раньше «level, smooth» → позже «open, free, cleared (of land)»
+D1362 [слово] раньше «(worth bringing) bringable, able to be brought» → позже «*able to come»
+D0729 [слово] раньше «sound, voice, utterance» → позже «voice»
+D0331 [имя: прочее] раньше «Sun» → позже «Sun»
+D0784 [слово] раньше «nodding plume» → позже «a reed-like plant»
+D1261 [имя: человек] раньше «Werewolf» → позже «*Blue (Were)wolf»
+D1956 [корень] раньше «pile up» → позже «pile up»
+D1739 [слово] раньше «to slay, slaughter» → позже «to handle, wield; to deal with, treat; to stroke, feel; to wield a weapon, fight»
+D1349 [слово] раньше «to plough» → позже «to cleave»
+D0675 [слово] раньше «shouting, confused noise; barbarous speech» → позже «din, uproar, the confused yelling and bellowing of beasts»
+D0134 [слово] раньше «?with, into» → позже «in»
+D0407 [слово] раньше «horde, host» → позже «crowd, assembly»
+D0933 [корень] раньше «negative stems» → позже «not, expressing privation»
+D1587 [слово] раньше «pallid, grey, wan» → позже «grey»
+D1858 [слово] раньше «life» → позже «Stirring»
+D1048 [слово] раньше «fiend» → позже «demon»
+D1467 [слово] раньше «pale, wan, yellowish, sickly» → позже «yellow»
+D1681 [слово] раньше «dry land» → позже «sheet»
+D0570 [корень] раньше «look (see or seem)» → позже «face»
+D1430 [слово] раньше «writing, grammar» → позже «letter»
+D0127 [имя: прочее] раньше «fairy» → позже «Star-folk, Elf»
+D0261 [слово] раньше «friend» → позже «friend»
+D0256 [корень] раньше «am strong» → позже «power, control, mastery, victory»
+D0105 [имя: прочее] раньше «Fairgleam» → позже «Divine Radiance»
+D0436 [слово] раньше «daddy» → позже «father (hypocoristic)»
+D0705 [слово] раньше «he» → позже «he, she, it»
+D1451 [слово] раньше «level, smooth; fair, equitable» → позже «flat (and wide); open, cleared»
+D1386 [корень] раньше «go, fare, travel» → позже «go, proceed»
+D1035 [слово] раньше «everlasting age» → позже «forever, everlastingly, eternally, in eternity»
+D0271 [слово] раньше «slope, downslope, declivity» → позже «steep incline, hill side»
+D0130 [слово] раньше «the folk, the citizens» → позже «people (of one kind or origin)»
+D0123 [имя: место] раньше «Men of the North» → позже «Northmen, Northland»
+D1881 [слово] раньше «wares» → позже «goods»
+D0683 [слово] раньше «only, but, still» → позже «one, alone»
+D0219 [слово] раньше «hero, warrior» → позже «man, adult male; agental suffix»
+D0286 [слово] раньше «water-mead, watered plain» → позже «(wide) valley, vale»
+D0412 [имя: прочее] раньше «Death-goddess, Nienna» → позже «Night»
+D1277 [слово] раньше «like a sailor» → позже «(professional) mariner»
+D2024 [слово] раньше «*before» → позже «yester-, *after»
+D1667 [слово] раньше «sun» → позже «fire»

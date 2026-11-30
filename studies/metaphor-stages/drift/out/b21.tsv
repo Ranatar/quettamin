@@ -1,0 +1,99 @@
+D0100	repl	-	MK	MK	-	3	
+D1278	repl	-	WH	MK	-	2	
+D1705	gen	0	BP	BP	-	3	
+D1868	same	0	RB	RB	-	3	
+D0519	mph	1	AN	AN	n	2	рогатый домашний скот: бык → коза
+D0500	mtn	1	DF	DF	n	2	башня Ингве → башня его народа
+D0892	same	0	EM	EM	-	3	
+D0816	same	0	CA	CA	-	3	
+D1960	spec	0	SR	SR	-	3	
+D0725	spec	1	SR	SO	y	2	место → владение, страна; англ. land
+D1228	gen	0	AV	AV	-	2	
+D1879	same	0	PW	PW	-	3	
+D2014	same	0	LM	LM	-	3	
+D1175	same	0	PA	PA	-	3	
+D1881	same	0	PT	PT	-	3	
+D1146	same	0	MK	MK	-	3	
+D1379	mtn	1	DF	DF	y	3	ограда → огороженное место; англ. town, yard
+D0167	mph	1	BP	PA	n	2	жирное мясо → бесформенный ком
+D0740	spec	0	SP	SP	-	2	
+D1107	mtn	1	PA	LJ	y	3	связывать → неволя, темница; лат. vinculum
+D0788	same	0	AN	AN	-	3	
+D1222	mph	1	SP	SO	y	3	твёрдый → надёжный; англ. steadfast
+D0416	same	0	PT	PT	-	3	
+D0620	spec	0	SO	SO	-	2	
+D0907	same	0	TM	TM	-	3	
+D0463	spec	0	SR	SR	-	3	
+D0622	same	0	SR	SR	-	2	
+D1424	same	0	SP	SP	-	3	
+D0324	mtn	1	BP	SP	y	2	мочиться → мокрый; рус. моча — мокнуть
+D0196	mph	1	AV	BP	y	3	кора → кожа: покров; рус. кора — кожа
+D0243	mph	2	RB	SP	n	1	призрак → сияние: бледный светящийся облик
+D0775	mtn	2	AN	PW	n	1	лебедь → море, где он плывёт
+D1540	spec	0	SR	SR	-	3	
+D1904	same	0	SP	SP	-	3	
+D1422	ref	0	RB	RB	-	3	
+D1376	repl	-	PA	QN	-	3	
+D0897	same	0	MO	MO	-	3	
+D1937	gen	0	LM	LM	-	3	
+D0081	mtn	1	PA	GR	y	3	отдельный → другой; рус. особый — иной
+D2015	same	0	DF	DF	-	3	
+D1085	same	0	PA	PA	-	3	
+D2020	mtn	1	TM	TM	y	3	всегда → длиться; лат. durare
+D0323	same	0	MK	MK	-	3	
+D1693	mtn	1	SP	BP	n	2	глухой удар → кулак, что его наносит
+D1484	mph	1	MO	MT	y	2	резкое движение → уловка; англ. dodge
+D1927	gen	1	GR	GR	y	3	«он» → указательное «то»
+D1742	same	0	PW	PW	-	3	
+D0883	gen	1	PW	QN	y	3	мироздание → всё целиком
+D1702	mph	1	SP	EM	y	2	холод → дрожь отвращения; англ. chill
+D0295	mtn	1	GR	GR	y	2	относительное → указательное; англ. that, нем. der
+D0748	mtn	1	GR	GR	y	2	сослагательное → желательное; англ. would that
+D0942	mph	1	SR	TM	y	3	там → затем: пространство во время
+D1547	same	0	SR	SR	-	3	
+D0934	gen	0	DF	DF	-	3	
+D1426	same	0	BP	BP	-	3	
+D1562	same	0	SR	SR	-	3	
+D1706	spec	0	SR	SR	-	3	
+D1543	spec	0	PA	PA	-	3	
+D0698	gen	1	BP	GR	y	3	расти → становиться; англ. grow cold
+D0043	same	0	AV	AV	-	3	
+D0710	mtn	1	MT	MO	y	2	направляться к цели → идти; лат. tendere
+D1265	spec	0	SO	SO	-	2	
+D0389	same	0	MK	MK	-	2	
+D0394	opp	2	SO	SO	y	2	разъединять → соединять; англ. cleave
+D1137	spec	0	DF	DF	-	3	
+D1598	same	0	PA	PA	-	3	
+D1969	repl	-	PW	BP	-	3	
+D0426	same	0	PA	PA	-	3	
+D1972	same	0	TM	TM	-	3	
+D1044	spec	0	GR	GR	-	3	
+D0399	same	0	PW	PW	-	3	
+D1201	same	0	PW	PW	-	3	
+D0478	same	0	SR	SR	-	3	
+D1673	spec	0	LM	LM	-	3	
+D1236	mtn	1	DF	DF	n	1	западное селение → западная башня
+D1053	mtn	1	PA	LJ	y	2	обвить → связать, удержать; англ. hold
+D1403	repl	-	PW	SO	-	3	
+D0053	spec	0	PT	PT	-	3	
+D0176	same	0	PW	PW	-	3	
+D0991	same	0	SO	SO	-	3	
+D1710	mtn	1	MO	SR	y	3	протянуть → протяжённый; рус. длить — длинный
+D0544	same	0	GR	GR	-	3	
+D2007	spec	0	TM	TM	-	3	
+D0230	spec	0	AV	AV	-	3	
+D1495	same	0	PW	PW	-	2	
+D1243	same	0	DF	DF	-	1	
+D1297	same	0	SP	SP	-	3	
+D1599	spec	0	LM	LM	-	3	
+D0918	same	0	PA	PA	-	3	
+D1964	same	0	PW	PW	-	3	
+D1436	same	0	PA	PA	-	3	
+D0682	same	0	QN	QN	-	3	
+D0733	mtn	2	EM	LM	n	1	ненависть → злобный крик, чужая брань
+D0220	same	0	MK	MK	-	3	
+D0448	repl	-	PW	RB	-	3	
+D1537	gen	0	BP	BP	-	2	
+D0688	same	0	QN	QN	-	3	
+D1247	mph	1	QN	SR	y	2	первый по счёту → верхний; англ. top
+D1730	mtn	2	MT	LM	n	1	смысл → язык, что его выражает

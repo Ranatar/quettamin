@@ -1,0 +1,101 @@
+D1589 [слово] раньше «mockery» → позже «sport, play»
+D1661 [имя: человек] раньше «Elf-maid» → позже «Elfsheen, Elven-fair»
+D0237 [слово] раньше «and» → позже «both ... and»
+D1132 [слово] раньше «*that place (mentioned)» → позже «there»
+D1743 [слово] раньше «after» → позже «behind, at back of place»
+D1679 [слово] раньше «mountain» → позже «mountain»
+D1367 [имя: прочее] раньше «Singing Cluster» → позже «Song of Gold»
+D1617 [слово] раньше «begetter, parent (f.)» → позже «*mother»
+D0012 [слово] раньше «(a) stone» → позже «stone (as a material)»
+D1651 [имя: место] раньше «New Sirion» → позже «Great River»
+D0983 [слово] раньше «trade» → позже «commerce»
+D1940 [корень] раньше «smile» → позже «*precious»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D0676 [корень] раньше «*honey» → позже «‽ooze, drip»
+D1493 [слово] раньше «place, spot» → позже «realm, region»
+D1853 [слово] раньше «thou, thee» → позже «you (imperious/familiar)»
+D1305 [слово] раньше «home» → позже «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home»
+D1423 [корень] раньше «*pool» → позже «fen, marsh»
+D1273 [корень] раньше «?» → позже «*talk, speech»
+D1485 [слово] раньше «very, exceedingly» → позже «very»
+D1845 [слово] раньше «to drive» → позже «to speed, send»
+D0335 [слово] раньше «today» → позже «*this day, today»
+D1198 [слово] раньше «maidenhood» → позже «virginity»
+D0529 [слово] раньше «*to gather» → позже «to collect»
+D1419 [имя: прочее] раньше «Sun» → позже «Sun»
+D1441 [слово] раньше «to speak, talk» → позже «to say, tell, mention»
+D1902 [слово] раньше «broad» → позже «wide; shire»
+D0810 [корень] раньше «*support, prop» → позже «*support, prop; steady, firm»
+D0385 [имя: человек] раньше «Trotter» → позже «Strider»
+D1240 [слово] раньше «weeping» → позже «tear»
+D0089 [слово] раньше «shadow» → позже «shade»
+D0812 [слово] раньше «fog» → позже «reek; dusk, twilight»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D1860 [слово] раньше «strong, burly» → позже «big»
+D1718 [имя: место] раньше «Irongarth» → позже «Isengard»
+D0586 [слово] раньше «court, paved floor» → позже «courtyard»
+D0359 [слово] раньше «waning» → позже «to lessen, dwindle, wane»
+D0901 [слово] раньше «or» → позже «or»
+D1872 [имя: место] раньше «Hills of the Hunters» → позже «*Forest of the Hunting»
+D1728 [слово] раньше «winter» → позже «winter»
+D1231 [слово] раньше «?to beget, make born» → позже «*to birth, give birth to»
+D1620 [слово] раньше «human» → позже «mortal; human»
+D0734 [слово] раньше «people» → позже «manhood; man-power, troop of able bodied men, host, regiment»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D0409 [слово] раньше «he (emphatic); 3rd sg. masc. pronoun» → позже «he, *she, it (emphatic)»
+D0752 [слово] раньше «about; ?from» → позже «?fence»
+D1494 [слово] раньше «*from» → позже «from»
+D0570 [корень] раньше «look (see or seem)» → позже «face»
+D0718 [имя: прочее] раньше «Long Serpent» → позже «Castle of the Sea»
+D0695 [слово] раньше «ray of sun» → позже «dead (by natural cause)»
+D1722 [слово] раньше «swift» → позже «rushing, impetuous»
+D1813 [имя: человек] раньше «Silver Feet» → позже «Silverfoot»
+D0407 [слово] раньше «horde, host» → позже «crowd, assembly»
+D0086 [корень] раньше «flow» → позже «*water»
+D0105 [имя: прочее] раньше «Fairgleam» → позже «Divine Radiance»
+D0860 [корень] раньше «*youth, offspring» → позже «follow»
+D1352 [корень] раньше «*support» → позже «*root (especially as edible)»
+D0612 [слово] раньше «sun-rise» → позже «uprising, sunrise, Orient»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D0862 [слово] раньше «wave (as it breaks), foamcrest» → позже «(crested) wave»
+D0868 [слово] раньше «woodland, *land» → позже «water-mead, watered plain»
+D1211 [слово] раньше «down, at the bottom» → позже «to the bottom»
+D1697 [слово] раньше «friendly, having love (for)» → позже «dear, beloved»
+D1017 [имя: прочее] раньше «thrall-noldoli» → позже «Language of enslaved Noldor»
+D0188 [слово] раньше «pinion, great wing (of an eagle)» → позже «winged»
+D0326 [слово] раньше «lissom, lithe» → позже «slender»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D0244 [имя: прочее] раньше «Telerian» → позже «of the Teleri»
+D1207 [слово] раньше «utterable» → позже «speakable, pronounceable, *able to be said»
+D0494 [слово] раньше «steady, firm» → позже «stalwart, trusty»
+D0336 [слово] раньше «jaw» → позже «mouth»
+D0349 [слово] раньше «to hurl, fling» → позже «through[?] down[?]»
+D1205 [слово] раньше «throne» → позже «throne»
+D1118 [слово] раньше «?limestone, -rock» → позже «stake, spike»
+D1166 [слово] раньше «of» → позже «with, by; of»
+D1737 [слово] раньше «war, strife» → позже «enmity, enemy»
+D1015 [слово] раньше «to value, prize» → позже «to long for, desire»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D1052 [слово] раньше «keen, sharp» → позже «keen, sharp, acute»
+D1989 [слово] раньше «cave, tunnel» → позже «large excavation, delving, underground dwelling»
+D0345 [слово] раньше «spring» → позже «spring»
+D1690 [слово] раньше «cloud» → позже «shade»
+D1719 [слово] раньше «to dwell, live» → позже «to abide»
+D1870 [слово] раньше «dog» → позже «hound»
+D0325 [слово] раньше «sun-rise» → позже «sunrise»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D0746 [слово] раньше «stench, stink» → позже «odour»
+D1353 [имя: прочее] раньше «Moon» → позже «Moon»
+D1507 [имя: человек] раньше «Earth-smith, Earthbuilder» → позже «World-artificer»
+D1011 [слово] раньше «island, isle» → позже «island»
+D0631 [корень] раньше «hunt, pursue» → позже «hunt»
+D0232 [корень] раньше «cleave, remain» → позже «sit (down)»
+D1673 [слово] раньше «tell, relate» → позже «recite»
+D0667 [слово] раньше «stream» → позже «river»
+D1654 [слово] раньше «the» → позже «the»
+D0959 [слово] раньше «dust» → позже «sand»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D1572 [слово] раньше «sight» → позже «listening, hearing»
+D0691 [слово] раньше «descendant» → позже «grandchild, descendant»
+D1708 [корень] раньше «screen, hide (from light), overshadow» → позже «cover, veil, cloak, conceal»

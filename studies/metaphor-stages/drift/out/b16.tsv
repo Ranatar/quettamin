@@ -1,0 +1,102 @@
+D1253	same	0	MT	MT	-	3	
+D1465	mtn	2	DF	PA	n	1	плотно сомкнутые плиты → сомкнуть, закрыть
+D0215	same	0	AN	AN	-	2	
+D0457	same	0	PW	PW	-	3	
+D0458	same	0	PW	PW	-	3	
+D0650	same	0	PA	PA	-	3	
+D0155	mph	1	AN	PW	n	1	крыло орла → крыло моря: корабль
+D0372	mtn	1	MO	MO	n	2	приносимое → приходящее: каузатив и некаузатив
+D1227	mph	1	PW	PW	n	2	песок → пепел: мелкая сыпучая масса
+D0871	spec	0	MO	MO	-	2	
+D1588	same	0	LM	LM	-	3	
+D1561	mph	1	AN	SR	y	2	змей → извив, петля (ср. serpentine)
+D0878	mtn	1	AN	AN	n	1	искры дракона — из его дыхания
+D2027	ref	0	RB	RB	-	2	
+D1592	gen	1	GR	GR	n	2	местоимение «оно» → нечто, вещь
+D0654	mtn	1	QN	LM	y	2	счёт → рассказ (нем. zählen/erzählen, tell/tale)
+D0374	spec	0	SR	SR	-	3	
+D1040	same	0	LM	LM	-	3	
+D0114	mtn	1	AV	AV	n	1	ночная тень → лес, дающий её
+D0854	gen	0	MO	MO	-	2	
+D0547	mtn	1	PA	BP	y	2	хватать → рука, орган хватания (рус. горсть)
+D0713	mtn	1	MO	SR	y	2	обходить кругом → ограда, предел (рус. округа)
+D1370	same	0	SR	SR	-	3	
+D0450	mtn	1	LM	EM	n	2	лепет → смех: соседние звуки
+D0474	same	0	QN	QN	-	3	
+D0851	same	0	BP	BP	-	3	
+D0606	mtn	1	TM	SP	n	2	день → солнечное тепло дня
+D0138	mph	1	MO	MT	y	3	блуждать → ошибаться (лат. errare)
+D1294	same	0	BP	BP	-	3	
+D1256	mtn	1	PA	MO	y	2	окружать → обходить кругом (рус. обходить)
+D0893	same	0	GR	GR	-	3	
+D1351	gen	0	PT	PT	-	2	
+D1266	mtn	1	PW	DF	y	2	пещера → жилище в ней (ср. пещерный дом)
+D1911	same	0	GR	GR	-	3	
+D0338	repl	-	PT	SR	-	1	
+D1443	repl	-	AV	PW	-	2	
+D0447	same	0	SR	SR	-	3	
+D1875	mtn	1	SP	SP	y	2	светлый → белый (греч. argos)
+D0951	mtn	2	AN	PW	n	3	паук → мрак через Унголиант
+D1003	same	0	PA	PA	-	3	
+D0195	same	0	QN	QN	-	3	
+D1394	repl	-	MO	SR	-	1	
+D1636	mtn	1	GR	GR	n	1	подобие → сопровождение
+D0605	same	0	GR	GR	-	3	
+D1777	same	0	PA	PA	-	3	
+D0969	same	0	GR	GR	-	3	
+D0795	mtn	1	BP	BP	y	2	родиться → родить (греч. gignomai/gennao)
+D0891	same	0	QN	QN	-	3	
+D1184	same	0	LM	LM	-	3	
+D1409	mtn	1	PW	PW	n	2	пасмурно → потому тенисто
+D1733	mtn	1	SR	SR	y	2	назад, в ответ → против (англ. again/against)
+D0993	gen	1	PA	MT	y	2	умение → сила, способность (нем. Kraft)
+D1435	mph	2	AN	AN	n	3	змея → рыба: скользкое длинное
+D0329	gen	0	PW	PW	-	2	
+D1656	same	0	FD	FD	-	3	
+D0428	spec	0	SP	SP	-	3	
+D0852	same	0	PA	PA	-	3	
+D0349	mtn	1	MO	SR	n	1	швырнуть → вниз, направление броска
+D0012	mtn	1	PW	PA	y	2	камень → материал (англ. stone)
+D1695	same	0	PW	PW	-	3	
+D1490	mtn	1	SO	SO	y	2	князь → вести (лат. princeps, англ. leader)
+D0632	spec	0	PW	PW	-	3	
+D1160	gen	1	PA	PA	n	1	схватить силой → брать в руки, орудовать
+D0462	mtn	1	PW	PW	n	1	белая морось → ревущие брызги водопада
+D0637	same	0	MK	MK	-	3	
+D0348	same	0	SR	SR	-	3	
+D0264	spec	0	GR	GR	-	3	
+D1449	gen	0	AN	AN	-	3	
+D1288	mtn	1	FD	FD	n	1	поить → осушать: две стороны питья
+D0234	same	0	MO	MO	-	3	
+D1382	same	0	PA	PA	-	2	
+D1810	same	0	GR	GR	-	3	
+D1439	gen	0	AN	AN	-	3	
+D1197	same	0	QN	QN	-	2	
+D1741	spec	0	FD	FD	-	2	
+D0293	spec	0	PW	PW	-	3	
+D0989	mph	1	PA	QN	y	2	сила → громадность (англ. mighty)
+D1206	mtn	2	GR	GR	n	1	избыток → ограничение, противопоставление
+D0343	repl	-	PW	PW	-	2	
+D0748	mtn	1	GR	GR	y	2	сослагательное → желательное (рус. бы → если бы)
+D0454	same	0	GR	GR	-	3	
+D0735	mtn	1	PW	PW	n	1	синева воды — от её глубины
+D0359	same	0	QN	QN	-	3	
+D0572	mtn	2	AN	PW	n	2	паук → мрак через Унголиант
+D0056	same	0	MK	MK	-	3	
+D0514	same	0	SR	SR	-	3	
+D1083	mtn	1	MO	SR	y	2	идти → путь (рус. ход)
+D1900	repl	-	EM	LM	-	1	
+D1622	same	0	TM	TM	-	3	
+D1433	spec	0	PA	PA	-	3	
+D1406	same	0	PW	PW	-	2	
+D1362	mtn	1	MO	MO	n	2	приносимое → приходящее: каузатив и некаузатив
+D1740	mtn	1	MO	MO	y	1	плыть → держаться на воде (рус. плыть)
+D0781	same	0	SR	SR	-	3	
+D0812	mph	1	PW	TM	y	2	туман → сумерки: мгла (рус. мгла)
+D0439	mtn	1	BP	BP	n	2	разинуть рот → выдохнуть
+D0143	mph	1	SR	PW	y	3	путь → рудная жила (англ. lode от «путь»)
+D1747	mtn	1	BP	BP	y	2	умереть → испустить дух (лат. expirare)
+D0240	mtn	1	TM	TM	y	2	день → утро, его начало (нем. Morgen)
+D1569	gen	0	PW	PW	-	2	
+D1115	mtn	1	SP	PW	n	2	твёрдый → камень, носитель твёрдости
+D0133	same	0	GR	GR	-	3	

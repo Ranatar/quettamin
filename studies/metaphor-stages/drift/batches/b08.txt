@@ -1,0 +1,95 @@
+D1978 [имя: прочее] раньше «Gnomish» → позже «of the Noldo; the Noldor language»
+D1063 [слово] раньше «soft, pliant, yielding» → позже «mud»
+D1358 [корень] раньше «*smell» → позже «sense, wisdom»
+D0459 [корень] раньше «negative stems» → позже «not, expressing privation»
+D1867 [корень] раньше «twinkle» → позже «metal»
+D1192 [слово] раньше «pinnacle, tower» → позже «sharp point, peak»
+D0091 [слово] раньше «woman, female» → позже «maiden»
+D0118 [имя: место] раньше «Black Glass» → позже «Black Glass»
+D1724 [слово] раньше «chamber, room» → позже «hall»
+D0502 [слово] раньше «to rain» → позже «to rain»
+D0825 [слово] раньше «to walk» → позже «to trample»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D1642 [слово] раньше «grief, sorrow» → позже «tear, weeping»
+D0579 [имя: прочее] раньше «God» → позже «Power, God»
+D1572 [слово] раньше «sight» → позже «listening, hearing»
+D0149 [имя: место] раньше «Silvertine» → позже «Silvertine»
+D1087 [слово] раньше «food» → позже «eaten»
+D1659 [корень] раньше «ice» → позже «ice»
+D1797 [имя: человек] раньше «Enchantress» → позже «Daughter of Flowers»
+D0778 [слово] раньше «to possess» → позже «to hold, have»
+D0135 [слово] раньше «crystal» → позже «silver, shining white»
+D0031 [слово] раньше «mother» → позже «mother»
+D1799 [слово] раньше «here» → позже «now»
+D0653 [корень] раньше «*water» → позже «water»
+D1357 [слово] раньше «tendril, vine» → позже «spider»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D0226 [слово] раньше «pine-tree» → позже «pine»
+D0467 [слово] раньше «snow» → позже «cold»
+D1538 [имя: место] раньше «Level Vale» → позже «Wide Valley, flat valley with steep sides»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D1164 [слово] раньше «feeling, sensation; notion» → позже «lore, knowledge»
+D0113 [корень] раньше «*fog, mist» → позже «*reek, smoke; dusk»
+D1464 [слово] раньше «o!, ha!» → позже «Oh!»
+D0680 [корень] раньше «enfold» → позже «*babe»
+D0187 [имя: народ] раньше «People of (Dreadful) Hate» → позже «Orcs»
+D1975 [слово] раньше «snowdrop» → позже «snowdrop»
+D0527 [слово] раньше «white» → позже «white»
+D1942 [слово] раньше «to make less, decrease, spoil, alter for worse» → позже «to lessen, dwindle, wane»
+D1997 [слово] раньше «king» → позже «king (of a whole tribe)»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0501 [слово] раньше «night, dead of night» → позже «night, gloom, darkness»
+D1000 [слово] раньше «to sail, fly, float» → позже «to fly»
+D0924 [слово] раньше «pivot» → позже «fence of fixed stakes, a ‘pale’»
+D0317 [имя: человек] раньше «Rest» → позже «Repose»
+D0483 [имя: человек] раньше «Plain-wise» → позже «Fullwise»
+D1414 [слово] раньше «dale» → позже «wide grassland»
+D1217 [слово] раньше «book» → позже «stroke (of pen or brush), accent [´]»
+D1815 [слово] раньше «black» → позже «dark(ness); †night»
+D0813 [корень] раньше «to be» → позже «be, exist»
+D1986 [слово] раньше «snake» → позже «dragon»
+D0250 [слово] раньше «to slay» → позже «to hew with a sword»
+D0802 [слово] раньше «that» → позже «who, what, which, that (relative pronoun)»
+D1296 [корень] раньше «this by me» → позже «this, here, now»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D0445 [слово] раньше «first» → позже «first»
+D1420 [слово] раньше «cleft, crack» → позже «slash, gash»
+D0609 [слово] раньше «agonizing» → позже «painful»
+D0499 [имя: человек] раньше «Goblet Smith» → позже «Radiant Sun»
+D0782 [корень] раньше «bind, join» → позже «fit, suit, be agreeable, agree»
+D1998 [корень] раньше «spread‽» → позже «lie open; be extended, stretch, be situated (of an area)»
+D1248 [корень] раньше «*speak» → позже «say»
+D0875 [слово] раньше «one half» → позже «one half»
+D0852 [слово] раньше «venom, poison» → позже «poison»
+D0972 [слово] раньше «*far» → позже «far, very far away»
+D1081 [слово] раньше «row» → позже «line»
+D1415 [слово] раньше «up» → позже «up»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D0185 [слово] раньше «*many-flowered» → позже «having many flowers»
+D1310 [слово] раньше «remoter possibility, might» → позже «*may it be»
+D1400 [имя: человек] раньше «*Grey-wise» → позже «Greycloak, Greymantle»
+D0808 [слово] раньше «small» → позже «little»
+D0948 [слово] раньше «willow-tree» → позже «willow (tree)»
+D0774 [слово] раньше «bark» → позже «skin, fell»
+D1088 [слово] раньше «little (of amount)» → позже «small, tiny, frail»
+D0103 [имя: место] раньше «Outside Valinor» → позже «Shadows»
+D1934 [слово] раньше «pit, grave» → позже «pit»
+D0280 [слово] раньше «*all times» → позже «*always»
+D1947 [корень] раньше «*dawn» → позже «rise, up, high»
+D0262 [слово] раньше «from» → позже «from»
+D0069 [корень] раньше «sit» → позже «sit (down)»
+D1523 [слово] раньше «to debate, dispute» → позже «to quarrel»
+D0505 [имя: человек] раньше «Smith of the World» → позже «Earth-smith, Earthbuilder»
+D1250 [слово] раньше «heaving» → позже «to heave»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D1676 [слово] раньше «dawn, Sunrise, East» → позже «rising»
+D1257 [слово] раньше «to go in search of, look for, fetch» → позже «to find»
+D1967 [имя: прочее] раньше «little elf» → позже «a Teler»
+D1530 [слово] раньше «to stoop, sink» → позже «to set, sink (of Sun or Moon)»
+D0968 [имя: прочее] раньше «Gnome-realm» → позже «country of the Noldor»
+D0461 [слово] раньше «to send for, fetch, summon, send hither» → позже «to send (from point of view of receiver)»
+D0120 [корень] раньше «*gore, triangle» → позже «narrow»
+D1232 [слово] раньше «garment» → позже «clothing»
+D0171 [корень] раньше «*holy» → позже «blessed; treat with awe/reverence»
+D0270 [имя: человек] раньше «Lamentation» → позже «Sorrowful, Mourning»
