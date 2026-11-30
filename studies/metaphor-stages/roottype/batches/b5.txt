@@ -1,0 +1,155 @@
+R0170 «at, by»
+R1041 «do, make»
+R0264 «bore, tunnel»
+R0174 «cut, split»
+R1030 «edge»
+R0586 «half»
+R0423 «(manly) vigour»
+R0089 «all; something»
+R0292 «*lurk; shadow»
+R0162 «female»
+R0335 «*slope»
+R0060 «scatter, sow»
+R0609 «spread, extend sideways; wide places»
+R0940 «negative stems»
+R1056 «learn; arrange, [ᴹ√] compose, put together»
+R0748 «make, fashion»
+R0956 «fix, make fast; make»
+R0396 «bind»
+R0249 «*one»
+R0494 «wide (open)»
+R0701 «*drip, drop»
+R0667 «*play»
+R0801 «long; far»
+R1046 «think, form idea, imagine»
+R0556 «*glory»
+R0183 «compose, put together, arrange»
+R0440 «stoop»
+R0258 «cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly»
+R0452 «remain alone»
+R1003 «honey»
+R0208 «pile up»
+R0414 «*open, extend»
+R0784 «go, fare, travel»
+R0370 «gentle»
+R0584 «loose, let loose, release»
+R0293 «shear through, cleave (through)»
+R0107 «bind, make fast; restrain, deprive of liberty; retain, keep, detain»
+R0236 «*pass, path»
+R0548 «high»
+R0528 «(?road), way»
+R0775 «excellent, admirable, beautiful; make [art]; suitable, useful, proper, serviceable; right»
+R0374 «son»
+R0750 «cold»
+R0155 «*cunning»
+R0100 «base, root, foundation; floor, ground»
+R0826 «‽»
+R0628 «*base»
+R0329 «*strip»
+R0153 «*stand up»
+R0653 «same, alike»
+R0099 «oppress, crush, press»
+R0177 «lo, behold; star»
+R1052 «*bow (for shooting)»
+R0489 «*wool»
+R0308 «hindmost, tarrier»
+R0418 «go down, sink, set (of Sun, etc.)»
+R0543 «burn; be parched, yellow, warm»
+R0448 «seem, appear»
+R1018 «great serpent, dragon»
+R0151 «dwell, stay, rest, abide»
+R0147 «press together, squeeze, wring, clench; clenched hand, fist»
+R0303 «stretch, extend; ‽twine»
+R0253 «in, within, [ᴹ√] inside»
+R0356 «flow (down or away), run (of water or rivers), go away»
+R0565 «*know»
+R0809 «*door»
+R0286 «rich, fat»
+R0429 «plough through»
+R0963 «up(wards); rise (up), go high, mount»
+R0428 «sweetness»
+R0288 «*entwine, thread; spider»
+R0679 «gold»
+R0042 «*wealth»
+R0056 «*intensive, excessive»
+R0649 «*enfold»
+R0822 «leaf»
+R0572 «four»
+R0886 «repeat»
+R0053 «freeze»
+R0627 «wool»
+R0697 «no, not; negative; not to be»
+R0367 «go, proceed»
+R0879 «?reed»
+R0504 «*ever, always»
+R0977 «*step, walk»
+R0561 «*babe»
+R0455 «shine»
+R0219 «narrow»
+R0661 «*nose»
+R0411 «that (deictic particle); [ᴱ√] here it is, root of relatives»
+R0816 «woman»
+R0473 «raise; lift up or extend upwards»
+R0044 «cut»
+R1080 «hard, tough, dried up, unyielding»
+R0598 «*lip, mouth»
+R0858 «smell (intr.)»
+R0756 «love, feeling of special concern with, care for, or interest in things»
+R0921 «*fire, kindle»
+R0285 «*roof»
+R0407 «*spring, sprout»
+R0823 «air, breath, exhale, puff»
+R0409 «feel sexual desire»
+R0549 «*be alive, flourish»
+R0068 «lie, rest; dwell»
+R0818 «fair, beautiful; (probably originally) fresh, fair, unblemished (especially of beauty of youth)»
+R0984 «to love (as a friend or equal), be devoted to»
+R0976 «that (by you)»
+R0120 «*female»
+R0631 «roof, cave»
+R0997 «haul, drag»
+R0195 «*harbour, bay»
+R0792 «up»
+R1053 «*chamber; arrange»
+R0365 «*wild»
+R0926 «*tower»
+R1073 «craft»
+R0843 «day»
+R0617 «*slender, slim»
+R0848 «base of eye-words»
+R0934 «stiff»
+R0862 «fashion»
+R1024 «holy spirit»
+R0602 «place, set, fix in place (especially of wood)»
+R0408 «remain firm»
+R1039 «faint, dim»
+R0215 «laugh»
+R0378 «Elf»
+R0294 «brownish red»
+R0157 «cave»
+R0150 «make a written mark, sign, write»
+R0515 «stand up (straight)»
+R0500 «*slay»
+R0397 «enfold»
+R0550 «root of indef[inite]»
+R0739 «loose, unbind, let, permit»
+R0907 «*across, beyond»
+R0841 «lick, move the tongue»
+R0728 «grey»
+R0180 «bow»
+R1007 «turn»
+R0522 «perish, die, decay, fade»
+R0432 «hump»
+R0778 «beyond, further than; outside; beside, alongside»
+R0511 «bow, bend down; stoop, sink»
+R0608 «flow, run; ooze, trickle»
+R0245 «*point (of spear)»
+R0680 «*reap»
+R0844 «*bow»
+R0436 «shine (white); silver glint; white or silver light»
+R0092 «flat»
+R0386 «hold, contains (esp. of liquids)»
+R0810 «*listen»
+R0716 «*float»
+R0202 «slay»
+R0276 «watch, guard»

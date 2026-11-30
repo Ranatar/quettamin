@@ -1,0 +1,42 @@
+# Эталоны схемы R
+
+- `R0001 «*dream»` — **act**, mix n
+- `R0002 «maiden, girl, virgin; woman»` — **thing**, mix n
+- `R0003 «to be»` — **rel**, mix n
+- `R0004 «*sticky»` — **qual**, mix n
+- `R0005 «dwarf»` — **thing**, mix n
+- `R0006 «come to life, awake»` — **act**, mix n
+- `R0007 «rule, govern, possess»` — **act**, mix n
+- `R0008 «to, towards; at side of, alongside, besides; moreover, in addition, plus»` — **rel**, mix n
+- `R0009 «spindrift, spray»` — **thing**, mix n
+- `R0010 «line, direction»` — **thing**, mix n
+- `R0011 «write or draw (signs or letters), make a mark»` — **act**, mix n
+- `R0012 «mother»` — **thing**, mix n
+- `R0013 «pierce»` — **act**, mix n
+- `R0014 «heart (physical organ)»` — **thing**, mix n
+- `R0015 «sea»` — **thing**, mix n
+- `R0016 «bow, [ᴱ√] bend»` — **act**, mix n
+- `R0017 «*drink»` — **act**, mix n
+- `R0018 «cook, bake»` — **act**, mix n
+- `R0019 «water»` — **thing**, mix n
+- `R0020 «precious; esteem, value»` — **qual**, mix y
+- `R0021 «ever, eternal»` — **rel**, mix y
+- `R0022 «*lick up»` — **act**, mix n
+- `R0023 «eat»` — **act**, mix n
+- `R0024 «to batter, thud, beat»` — **act**, mix n
+- `R0025 «breathe out»` — **act**, mix n
+- `R0026 «this, here, now»` — **rel**, mix n
+- `R0027 «sickly»` — **qual**, mix n
+- `R0028 «ring»` — **thing**, mix n
+- `R0029 «leap»` — **act**, mix n
+- `R0030 «tell, relate»` — **act**, mix n
+- `R0031 «*sweet»` — **qual**, mix n
+- `R0032 «glitter»` — **act**, mix n
+- `R0033 «magic, enchantment»` — **abst**, mix n
+- `R0034 «to slip or slide down, incline, slope, lean, tip, topple over»` — **act**, mix n
+- `R0035 «*magic»` — **abst**, mix n
+- `R0036 «*rap, tap»` — **act**, mix n
+- `R0037 «gape»` — **act**, mix n
+- `R0038 «*life (esp. plants)»` — **abst**, mix n
+- `R0039 «fetch, bear, bring; move, come; (originally) uphold, support, bear, carry»` — **act**, mix n
+- `R0040 «*babble»` — **act**, mix n

@@ -1,0 +1,157 @@
+R0882 «that»
+R0381 «gap»
+R0735 «crush, pound»
+R0058 «refuse, forbid, prohibit, say nay (in refusal or denial)»
+R0257 «*cover»
+R0773 «*flow»
+R0123 «*gloom»
+R0302 «centre, middle; three»
+R0398 «*camel»
+R0327 «come to an end, cease, run out»
+R0634 «look (see or seem)»
+R0572 «four»
+R0141 «taste, select, choose»
+R0840 «fat, thick»
+R0076 «*Star-Folk, Elf»
+R1048 «wound, gash»
+R0597 «*red flower»
+R0910 «lake»
+R0609 «spread, extend sideways; wide places»
+R0576 «to seem»
+R0118 «back (again); retreat, go back, give way (as one advances), revert»
+R0762 «hurt, grieve»
+R0513 «*large fly»
+R0486 «become, be born»
+R0475 «honour, revere»
+R0846 «wide, broad, extended»
+R0239 «labour, be afflicted»
+R0875 «*see»
+R0068 «lie, rest; dwell»
+R0352 «height combined with strength/size/majesty»
+R0272 «entrance, gate»
+R0403 «great»
+R0050 «*foam, splash»
+R0592 «walk, go, proceed, travel»
+R0088 «again, once more, go on doing; further, beyond»
+R0468 «hold, contain, retain, possess, have in hand»
+R0819 «to, on»
+R0642 «hollow»
+R0589 «open, spread out, show»
+R0402 «ether, the slender airs among the stars»
+R0912 «*tangle, shag, fringe»
+R0264 «bore, tunnel»
+R0480 «many»
+R0621 «snake»
+R1064 «drink»
+R0992 «*blessed»
+R0158 «fit, suit, be agreeable, agree»
+R0208 «pile up»
+R0140 «watch (over), look at, observe, gaze at»
+R1081 «lie down»
+R0422 «?hurt, injury»
+R0581 «*leaf»
+R0124 «grasp»
+R0234 «taste»
+R0325 «spoken, articulate»
+R0571 «*way»
+R0874 «blaze (red)»
+R0309 «*haven, harbour»
+R0464 «divide, apportion, mark off; space, place»
+R0218 «*snow; white»
+R0084 «*fresh, green»
+R0467 «welcome, be kind to»
+R0900 «nimbleness, skill»
+R0835 «ever, continual, unceasing»
+R0930 «*talk, speech»
+R0323 «(young) woman, female person; sister; fresh, lively, merry»
+R0694 «*keen, sharp»
+R0964 «come, approach, move towards (point of speaker)»
+R1024 «holy spirit»
+R1017 «*bitter, poison»
+R0350 «*fierce»
+R0949 «death; to die»
+R0876 «desirable, beautiful»
+R0849 «spear, (sharp) point, thorn»
+R0619 «follow (behind)»
+R0573 «eagle»
+R1000 «shine (white or pale)»
+R0733 «climb (as a tree by clinging[?])»
+R0971 «pile up; *break»
+R1016 «stick up or out, stand up (out and above neighboring things), raise the head»
+R0255 «*branch»
+R0233 «be round, roll»
+R0293 «shear through, cleave (through)»
+R0780 «horn»
+R0090 «rend, tear»
+R0461 «*path»
+R0101 «enfold, wind about»
+R0552 «wander, stray»
+R1033 «*small, less»
+R0172 «*good (moral)»
+R0126 «*gore, triangle»
+R0834 «pour, flow»
+R0518 «wood, forest»
+R0542 «soil, earth»
+R0700 «ring, sing, give out a sweet sound»
+R0655 «beat; smelt, forge»
+R0791 «cut, cleave»
+R0357 «door»
+R0372 «love (as friend)»
+R0869 «heaven, sky»
+R0163 «pierce, boring»
+R0207 «*woman»
+R0960 «*point, bend»
+R0375 «*honey»
+R0109 «*tip, hair»
+R0641 «(properly) bite at»
+R0313 «to hammer»
+R0852 «*grass, mow»
+R0727 «stand alone, stick out»
+R0972 «*shoe»
+R0319 «round, about»
+R0601 «ice»
+R0307 «peel»
+R0146 «cleave, remain»
+R0888 «slope, slant down»
+R0975 «turn round and round, send to and fro; weave»
+R0788 «unite, join»
+R0981 «knead; [ᴱ√] cook, bake»
+R0607 «*long»
+R0268 «know»
+R0799 «not, expressing privation»
+R0761 «*support, prop»
+R0902 «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region»
+R0316 «*interrogative base»
+R0426 «bend, bow»
+R0696 «*soft, gentle»
+R0832 «by, beside, near»
+R0329 «*strip»
+R0749 «spread‽»
+R0535 «smell»
+R0243 «first, foremost»
+R0495 «point»
+R0078 «desire (for marriage and bodily union)»
+R0181 «*border»
+R0048 «tall»
+R0211 «*man»
+R0430 «adult male, man; bridegroom»
+R0474 «*many»
+R0111 «out, forth»
+R0731 «seize»
+R0092 «flat»
+R0614 «(?outer) mouth»
+R0939 «support»
+R0839 «fence in»
+R1031 «*golden-red»
+R0959 «‽cry, bleat»
+R0987 «gather»
+R0966 «hand»
+R1072 «join»
+R0487 «*arrow»
+R0768 «*wood»
+R0738 «drink, gulp, quaff, drain»
+R0789 «sit (down)»
+R0148 «greet, welcome»
+R0117 «pluck»
+R0450 «*plain»
+R0755 «value»

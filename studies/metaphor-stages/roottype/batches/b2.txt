@@ -1,0 +1,162 @@
+R0424 «*scatter»
+R0198 «gather, collect, reap»
+R0168 «turn towards (speaker)»
+R0988 «blow; noise of wind, echoic representation of sound of wind»
+R0785 «*dusk»
+R0719 «to lead; lord»
+R0774 «*little»
+R0346 «roof in, put the crown on a building»
+R0621 «snake»
+R0815 «prince»
+R0161 «*call, shout»
+R0903 «clever, skillful; neat, fine, delicate; skill, dexterity»
+R0451 «*trade»
+R0606 «fade, die away, grow faint»
+R0901 «*blow»
+R0937 «settle, dwell; establish, fix, decide, determine, make a decision»
+R0882 «that»
+R0965 «beam»
+R1051 «arrange, set in order»
+R0400 «new, fresh, young»
+R0204 «giant»
+R1063 «rushing»
+R0193 «*shade»
+R0731 «seize»
+R1041 «do, make»
+R0883 «snatch»
+R0951 «mingere, *to urinate»
+R0390 «tap, knock»
+R0776 «use, handle»
+R0056 «*intensive, excessive»
+R0757 «‽swell (with idea of hollowness)»
+R0544 «*law, bond»
+R0173 «lie»
+R0706 «*hillside, slope»
+R0957 «*hair»
+R0236 «*pass, path»
+R0873 «make, build, construct»
+R0629 «precede (forward)»
+R0492 «stone»
+R0435 «*black, dark»
+R0569 «adhere»
+R0622 «*pavement»
+R0611 «*change»
+R0857 «divide»
+R0326 «flatness»
+R0137 «*one of the wise folk, Gnome»
+R0186 «back, return»
+R0741 «*fill; full»
+R0075 «one, only, be alone, deprived»
+R0970 «warmth»
+R0591 «*queen»
+R0923 «dwarf, stunted»
+R0571 «*way»
+R0982 «*sick»
+R0473 «raise; lift up or extend upwards»
+R0689 «*animal»
+R0509 «handle, manage, control, wield; serve, be of use»
+R0067 «*water»
+R0256 «wed»
+R0182 «shine golden»
+R0707 «eight»
+R0979 «revolve on fixed point»
+R0446 «score, incise; write»
+R0308 «hindmost, tarrier»
+R0929 «distil, drip»
+R0405 «*pool»
+R0996 «white»
+R0683 «*run (of animals), lope»
+R0241 «away, forth; out»
+R0143 «adhere, stick, cleave [to]»
+R0369 «yawn, gape»
+R0456 «scatter‽»
+R0078 «desire (for marriage and bodily union)»
+R0375 «*honey»
+R0948 «small»
+R1029 «demon»
+R0686 «to know»
+R0278 «ruddy, red»
+R0732 «count, reckon»
+R0531 «tooth»
+R0570 «spread, extend sideways»
+R0700 «ring, sing, give out a sweet sound»
+R0488 «*crown»
+R0377 «*death»
+R0277 «*fine, delicate»
+R0175 «be alive, flourish»
+R1008 «star, starry sky»
+R1062 «pack tight, press»
+R0825 «*freeze»
+R0339 «lie flat, be flat»
+R0765 «snow, whiteness»
+R0990 «eye; look at, see, observe, direct gaze»
+R0354 «hurl, fling»
+R0506 «*fringe»
+R0720 «*dawn»
+R0914 «*small»
+R0083 «wood»
+R0646 «hard»
+R0594 «*willow»
+R0817 «*juice»
+R0125 «fire»
+R0387 «*increase, more»
+R0547 «noise of wind»
+R0089 «all; something»
+R0493 «draw, bring»
+R0174 «cut, split»
+R0698 «follow»
+R0232 «*foam»
+R0847 «point, horn»
+R0717 «lick up, *sip»
+R0048 «tall»
+R0138 «shape, cut out, scoop»
+R0685 «*rowan»
+R0330 «force, press(ure), thrust; will»
+R0411 «that (deictic particle); [ᴱ√] here it is, root of relatives»
+R0987 «gather»
+R0425 «hunt, pursue»
+R1028 «blessed; treat with awe/reverence»
+R0899 «cave; delve underground, dig, excavate, tunnel, [ᴹ√] bore; [ᴱ√] hollow»
+R0878 «pool»
+R0793 «deep, profound; warn, counsel; urge, impel, move»
+R0593 «complete, full, whole, all, every»
+R0986 «face, front»
+R0043 «sleep; dream»
+R0610 «link, join»
+R0324 «knowledge, wisdom, lore»
+R0366 «wind, weave»
+R0393 «*finger»
+R0192 «iron»
+R0169 «possess, own, keep (have in hand, use or with one)»
+R1034 «grow»
+R0353 «flow, flow away (downhill), run (of water or rivers), run away especially downwards or at end»
+R0980 «*across»
+R0373 «*depart, travel»
+R0771 «bind, join»
+R0890 «*mother»
+R0291 «*skin»
+R1065 «far, distant, remote»
+R0051 «*hindmost»
+R0068 «lie, rest; dwell»
+R0476 «to slip (down), collapse, fall in ruin; slipping, sliding, falling down; ground (bottom)»
+R0415 «seize, grab»
+R0551 «*goblin»
+R0103 «down, under, below; sink, descend, go down»
+R0149 «*negative»
+R0508 «this by us»
+R0740 «interrogative base»
+R0850 «howl»
+R0433 «*dog»
+R0328 «come, be sent, approach»
+R1079 «sleep»
+R0945 «evil mist, fog, darkness; blow, cause an air movement»
+R0199 «?»
+R0209 «round, (?rim)»
+R0382 «maiden, daughter, [orig.] female of any kind or age»
+R0978 «oil»
+R0230 «go up»
+R1044 «strip»
+R0130 «good (morally), blessed, holy, unmarred, free from evil»
+R0974 «(also of) snow, ice»
+R0211 «*man»
+R1043 «this by me»

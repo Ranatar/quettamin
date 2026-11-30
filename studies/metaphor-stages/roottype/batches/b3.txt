@@ -1,0 +1,155 @@
+R0679 «gold»
+R0863 «count»
+R0399 «from, coming from»
+R0133 «many; large people»
+R0640 «have power, strength, ability inherent physically or mentally; skill»
+R0185 «to finish, close, end, complete»
+R0479 «fine, thin»
+R0070 «warm; abound»
+R0657 «flame, fire»
+R0339 «lie flat, be flat»
+R0184 «smell, stink, reek (intr.)»
+R0416 «strong»
+R0421 «*seize»
+R0825 «*freeze»
+R1072 «join»
+R0816 «woman»
+R0212 «*foam, wave»
+R0872 «round»
+R0538 «*head»
+R0685 «*rowan»
+R0708 «*excessive»
+R0993 «beat, hew»
+R0246 «*stone»
+R0108 «beget, give birth to; be born»
+R0523 «*young»
+R0764 «grow (like plants), flourish, be healthy, be vigorous, bloom»
+R0860 «sparkle, emit slender (silver pale) beams»
+R0779 «*highest, top»
+R0964 «come, approach, move towards (point of speaker)»
+R0616 «down, under; go down, sink»
+R0672 «sparkle, spark»
+R1047 «*down, under»
+R0626 «*strong»
+R0555 «six»
+R0918 «come swooping down»
+R0459 «this here by me»
+R0220 «precede, come forward, hence»
+R0407 «*spring, sprout»
+R0364 «golden light»
+R0295 «from, away, from among, out of»
+R0897 «cover, veil, cloak, conceal»
+R0439 «both»
+R0312 «shine (white or silver)»
+R0453 «*hunt»
+R0851 «*giant»
+R0145 «lie (down)»
+R0548 «high»
+R0345 «*rush, run, chase»
+R1076 «sing»
+R0254 «*hiss»
+R0518 «wood, forest»
+R0242 «choose, select»
+R0811 «*rule»
+R0376 «ever, everlasting»
+R0711 «*smell»
+R0319 «round, about»
+R0734 «compress»
+R0129 «*conceal»
+R0899 «cave; delve underground, dig, excavate, tunnel, [ᴹ√] bore; [ᴱ√] hollow»
+R0059 «tassel»
+R0676 «flat of hand or sole of foot»
+R0778 «beyond, further than; outside; beside, alongside»
+R0783 «*heart»
+R0969 «sprout, bud»
+R0515 «stand up (straight)»
+R0928 «two, both»
+R0808 «to fall low[?], go down (below normal ground level), (esp.) to go down (sink, dive) into water»
+R0374 «son»
+R0557 «run as of wheels, roll along»
+R0599 «*darkness»
+R0270 «endure»
+R0358 «play (on stringed instrument)»
+R0363 «elm-tree»
+R0500 «*slay»
+R0777 «*island»
+R0853 «*flower»
+R0898 «cover in; close; finish»
+R0769 «touch, feel»
+R0084 «*fresh, green»
+R0466 «horse»
+R0820 «finch»
+R0827 «brilliant (light), brilliance»
+R0082 «know, understand»
+R0121 «go, proceed; purpose, aim (at), intend; [rejected] place, spot»
+R0610 «link, join»
+R0880 «surround, fence, ward, hedge in, secrete»
+R0508 «this by us»
+R0658 «shape, make»
+R0266 «dwell, inhabit»
+R0533 «rub, grind, smooth, polish»
+R0855 «tear»
+R0341 «black, dark, darkness»
+R0134 «(come to an) end, cease, run out»
+R0300 «oak»
+R0564 «lie open; be extended, stretch, be situated (of an area)»
+R0425 «hunt, pursue»
+R0722 «*join»
+R0673 «*wet»
+R0545 «*circle»
+R0954 «*revolve»
+R0478 «have life»
+R0563 «friendship»
+R0322 «flow»
+R0656 «can, have physical power and ability; large, big (strong); pound up, break up small, reduce to powder»
+R0671 «indicate, signify, show, represent, betoken, mark, to point at»
+R0790 «hiss»
+R0691 «beside, outside»
+R0546 «yellow»
+R0245 «*point (of spear)»
+R0574 «*open»
+R0936 «keep, guard‽»
+R0393 «*finger»
+R0458 «*labour»
+R0637 «*plain, valley»
+R0695 «draw, pull»
+R0058 «refuse, forbid, prohibit, say nay (in refusal or denial)»
+R0659 «foam»
+R0633 «swift»
+R0362 «suffer torment»
+R1054 «hollow (of structures or natural features more or less concave with rising sides)»
+R0759 «*east»
+R0357 «door»
+R0066 «*tip»
+R0690 «ring, play»
+R0927 «twine, tie, bind»
+R1075 «head»
+R0069 «one of the wise folk, Gnome»
+R0864 «*slime, mud»
+R0919 «anything that caused fear or horror»
+R0438 «*grow»
+R0454 «‽pull»
+R0096 «three»
+R0062 «*speak»
+R0441 «ringing»
+R1009 «flash, glitter of metal»
+R0885 «*feather; arrow»
+R0420 «*snow, white»
+R0228 «beginning»
+R1007 «turn»
+R0544 «*law, bond»
+R0721 «*be radiant»
+R0097 «fill; full»
+R0336 «dominate, master, conquer; power [over others], mastery (legitimate or illegitimate), control (of other wills); strong, mighty in power»
+R0444 «high, lofty; noble»
+R0915 «dwell, live»
+R1050 «son, young man, [orig.] male creature of any kind or age»
+R0903 «clever, skillful; neat, fine, delicate; skill, dexterity»
+R0406 «run, go smoothly, ride, spin»
+R0514 «*seed»
+R0766 «construct»
+R0238 «shadow»
+R0224 «touch; after, behind of place»
+R0909 «direction; point (toward); end (in sense of point aimed at)»
+R0997 «haul, drag»
+R0240 «be, exist»

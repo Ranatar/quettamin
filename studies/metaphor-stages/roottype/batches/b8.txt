@@ -1,0 +1,157 @@
+R0189 «fasten, fix»
+R0160 «glass»
+R0539 «*flame»
+R0127 «*surf»
+R0128 «branch»
+R0881 «*fog, mist»
+R0681 «3»
+R0106 «back, backwards; return»
+R0958 «unite many as one»
+R0684 «heap up»
+R0120 «*female»
+R0931 «radiance, splendour»
+R0558 «shade»
+R0192 «iron»
+R0932 «*growl, grumble»
+R0729 «*back, behind, after»
+R0151 «dwell, stay, rest, abide»
+R0470 «clutching hand, fist»
+R0135 «die of natural causes»
+R0990 «eye; look at, see, observe, direct gaze»
+R0985 «*clean»
+R1057 «forward»
+R0566 «breath; die, expire»
+R0554 «uplift, erect, lift from ground, (make) stand up»
+R0526 «*air»
+R1063 «rushing»
+R0663 «arch over, roof in»
+R0925 «watch; guard; observe»
+R0969 «sprout, bud»
+R1077 «across, beyond»
+R0187 «before of place, ahead, in front»
+R0593 «complete, full, whole, all, every»
+R0920 «half; *five»
+R0496 «*gather»
+R0426 «bend, bow»
+R0183 «compose, put together, arrange»
+R0298 «to find a way»
+R0751 «spit»
+R0798 «*shine (pale)»
+R0744 «sprout, spring»
+R0915 «dwell, live»
+R0347 «male (person), man»
+R0950 «steepness, rising»
+R0283 «fine thread, filament; hair»
+R0163 «pierce, boring»
+R1013 «whine»
+R0484 «together»
+R0830 «*descend»
+R0963 «up(wards); rise (up), go high, mount»
+R0063 «*fine rain, dew»
+R0392 «*star-folk»
+R0845 «scorn»
+R0620 «am strong»
+R0196 «fall down»
+R0630 «*smell, stench»
+R0269 «exchange»
+R0928 «two, both»
+R1021 «blow, move with audible sound (of air)»
+R0271 «hide, hoard, store up, lay up in secret»
+R0188 «dig, excavate»
+R0734 «compress»
+R0587 «weep»
+R0639 «beget»
+R0152 «non-resonant sounds»
+R0360 «thick»
+R0608 «flow, run; ooze, trickle»
+R0447 «ease, comfort, heal; be helpful; be willing to assist (in any work, etc.), agree, consent»
+R0451 «*trade»
+R0229 «*sound»
+R0725 «short»
+R0410 «five»
+R0472 «*saw»
+R0666 «cover up, hide away, lay in store»
+R0497 «blow, cause an air movement»
+R0349 «be radiant»
+R0055 «flourish (green), grow»
+R0287 «depart, go away, disappear, vanish»
+R0042 «*wealth»
+R0164 «*under»
+R0052 «light; shine, be bright»
+R0875 «*see»
+R0105 «be hot»
+R0112 «ten»
+R0670 «hang»
+R0568 «fence, border, edge; bound, limit; go round, encircle»
+R0866 «awkward, awry; hard, (very) difficult»
+R0762 «hurt, grieve»
+R1074 «mighty, powerful, strong; power as force or strength; great, large»
+R0217 «listen»
+R0662 «*twist»
+R0443 «mist, fog»
+R0471 «*steady, firm»
+R0176 «cry»
+R0250 «sink (esp. in water)»
+R1049 «*shadow»
+R0361 «*sharp»
+R0719 «to lead; lord»
+R0244 «*root (especially as edible)»
+R0512 «*support, prop; steady, firm»
+R0699 «hunt»
+R1078 «crush, squeeze, pulp»
+R0301 «*idea, invention, devise»
+R1012 «sharp fang, spike, tooth»
+R0296 «*plume»
+R0516 «father»
+R0114 «*appearance»
+R0098 «cause bitter grief or pain»
+R0786 «leap, spring»
+R0485 «horn (of animals)»
+R0559 «to savour, taste»
+R0284 «*maiden; woman»
+R0079 «climb»
+R0281 «*reek, smoke; dusk»
+R0933 «sense, wisdom»
+R0605 «*dwarf»
+R0267 «knead»
+R0651 «*heed, pay attention»
+R0521 «*power»
+R0082 «know, understand»
+R0804 «think out, devise, contrive»
+R0854 «live, have life»
+R0221 «wreathe, twine, wind about; wreath, garland, crown»
+R1060 «heart (physical)»
+R0073 «sword; fight (with a sword), cleave»
+R0941 «*hook»
+R0989 «lament»
+R0066 «*tip»
+R0401 «to mate, be mated, joined in marriage»
+R0975 «turn round and round, send to and fro; weave»
+R1011 «*growl, grumble, mumble»
+R0510 «feel fear and disgust; abhor»
+R0282 «*hideous, deformed»
+R0917 «rest»
+R0580 «say»
+R0513 «*large fly»
+R0624 «smell sweet»
+R0122 «blow»
+R0525 «astray, wandering, unsettled»
+R0351 «dare»
+R1019 «kiss»
+R0149 «*negative»
+R0968 «hew, slay»
+R0906 «yonder, over there»
+R0726 «cry aloud; (Q. only) command; lead, rule»
+R0419 «no, not»
+R1061 «live, be active»
+R0049 «shine silver»
+R0613 «shelter»
+R0908 «beech»
+R0724 «fold, bend, [ᴱ√] enfold»
+R0342 «*sharp fang, spike, tooth»
+R0723 «other»
+R0767 «see, perceive, note»
+R0636 «sing, warble»
+R0703 «run»
+R0943 «hurl, cast, send through air, loose from hand»
+R1023 «love»
