@@ -1,0 +1,49 @@
+step	kind	early_lang	early_form	early_gloss	late_lang	late_form	late_gloss	rel	dist	src	tgt	par	motive	late_page_id
+EM	word	eq	tolu-	to roll up, furl	mq	tolu-	to stand up, get up, leave one’s seat	mph	3	PA	MO	n	свернуть кверху → подняться с места	2537475819
+EL	name	eq	aldea	tree-shadowed	q	Aldëa	*Tuesday, Tree-day (Númenórean)	mtn	2	AV	TM	n	лесистый → день Дерева через Белое Древо	4158418399
+EL	word	g	ach	too, *excessively	s	ach²	*but	mtn	2	GR	GR	n	избыток → ограничение, противопоставление	2091206437
+EL	word	en	athra-	to face, look in a certain direction, oppose	s	athra-¹	to cross (to and fro)	mtn	2	SR	MO	n	стоять напротив → переходить на ту сторону	2801522269
+EL	word	g	avin	into	s	be	in; ?as, like	mph	2	SR	GR	n	в → как: место в образ	1296856217
+EL	word	g	bi	in	s	be	in; ?as, like	mph	2	SR	GR	n	внутри → в качестве, подобно	1296856217
+EL	word	g	ed	close by	s	ed¹	out, out of	mtn	2	SR	SR	n	рядом, снаружи → вне	3169907981
+EL	word	g	er(e)tha-	to isolate; to rob, deprive	s	ertha-	to unite	opp	2	SO	SO	y	разъединять → соединять; англ. cleave	117181755
+EL	word	eq	oroman	wood-spirit	q	oroman	mountain dweller	mph	2	RB	MK	n	дух леса → обитатель гор: житель глуши	813828803
+EL	word	en	tha-	to make, cause to be	s	tho-	*will be	mtn	2	PA	GR	n	заставить быть → станет, будет	2539317313
+EM	name	g	Ailwing	Lake Foam	n	Elwing	Star-spray	mph	2	PW	PW	n	пена озера → брызги звёзд: россыпь	1020489969
+EM	name	eq	Alqaráme	Swanwing	mq	Earráme	Sea-wing	mtn	2	AN	PW	n	лебедь → море, где он плывёт	2367927647
+EM	name	g	Elwing	Lake Foam	n	Elwing	Star-spray	mph	2	PW	PW	n	пена озера → брызги звёзд: мерцающие капли	1020489969
+EM	name	en	Glingol	Singing Gold	n	Glingal	Hanging Flame	mph	2	PW	PW	n	поющее золото → висящее пламя: блеск	3426206997
+EM	name	g	Hirilorn	Queen of Trees	ilk	Hirilorn	*Tree of the Lady	mtn	2	SO	AV	n	царица деревьев → дерево царицы	1848813675
+EM	name	g	Nan Dumgorthin	Land of the Dark Idols	ilk	Nan Dungorthin	Vale of Black Horror	mtn	2	RB	EM	n	тёмные идолы → чёрный ужас от них	1737280037
+EM	root	ep	LAWA	*life (esp. plants)	mp	LAW	warm; abound	mtn	2	AV	PW	n	рост растений требует тепла, даёт обилие	1516242319
+EM	root	ep	ULU²	*negative	mp	ULUG	*hideous, deformed	mtn	2	GR	SP	n	отрицание → негодный, уродливый	284427251
+EM	root	ep	VENE	shape, cut out, scoop	mp	BEN	corner (from inside), angle from inside	mtn	2	PA	SR	n	выдолбить → внутренний угол, выемка	2041809317
+EM	word	g	farn	mark, boundary; shore	n	farn	enough	mph	2	SR	QN	n	граница → предел меры, довольно	1175638055
+EM	word	g	gartha-	to admire, have affection or respect for	n	gartha-	to defend, keep	mtn	2	EM	SO	n	ценить → оберегать	902719883
+EM	word	en	gartha-	to set, put in position, appoint	n	gartha-	to defend, keep	mtn	2	PA	WH	n	поставить, назначить → стеречь поставленное	902719883
+EM	word	en	heb	about; ?from	n	hebel	?fence	mtn	2	SR	DF	n	вокруг → ограда вокруг	41952357
+EM	word	g	laug	(of plants) alive, having sap, green, vigorous	n	lhaug	warm	mtn	2	AV	SP	n	живое, полное соков → тёплое	2623939961
+EM	word	eq	lingo	snake	mq	lingwe	fish	mph	2	AN	AN	n	змея → рыба: скользкое длинное	4293989811
+EM	word	eq	loa	life	mq	loa	year	mtn	2	TM	TM	n	срок жизни → годовой срок	2264576425
+EM	word	g	ob	after, close behind (time and place)	n	eb	?before	opp	2	TM	TM	n	после → до: смена точки отсчёта	561080031
+EM	word	eq	soron²	pinnacle, high peak, crag	mq	soron	eagle	mtn	2	PW	AN	n	вершина → орёл, гнездящийся на ней	2175909599
+EM	word	eq	tekka	book	mq	tekko	stroke (of pen or brush), accent [´]	mtn	2	LM	LM	n	книга → письменный штрих: часть написанного	3502421423
+EM	word	eq	ungwe	spider	mq	ungwe	gloom	mtn	2	AN	SP	n	паук → мрак (Унголиант)	1603822359
+EM	word	eq	ve	as, like	mq	ve	with	mtn	2	GR	GR	n	подобие → сопутствие: «как» → «с»	2528452447
+ML	name	mq	Arvalin	Outside Valinor	q	Avathar	Shadows	mtn	2	SR	SP	n	вне Валинора → тьма: мост — Свет Древ	3715859017
+ML	name	n	Erion	Eldest	s	Iarwain	Old-young	mtn	2	TM	TM	n	старейший → вечно старый и юный (Бомбадил)	4055739037
+ML	name	n	Gorgos	Dire-castle	s	Carchost	Fang Fort	mph	2	EM	BP	n	грозный → клык: острое как страшное	914046723
+ML	name	n	Iaur	Eldest	s	Iarwain	Old-young	mtn	2	TM	TM	n	старейший → старый, но вечно юный	4055739037
+ML	root	mp	SYAD¹	shear through, cleave (through)	p	SYAD	compress	mtn	2	PA	PA	n	резать ножницами → сжимать лезвиями	3970706861
+ML	word	mp	(N)DI	in	p	ndī	beneath, not touching, under	mph	2	SR	SR	n	внутри → под: соседние положения	1791652041
+ML	word	mp	ednōno	firstborn	p	eledā	star-folk, of the stars	mtn	2	MK	MK	n	мост: эльфы — перворождённые и звёздный народ	1234785859
+ML	word	mp	edēlā	firstborn, eldest	p	eledā	star-folk, of the stars	mtn	2	MK	MK	n	перворождённые → народ звёзд: одни и те же эльфы	1234785859
+ML	word	mq	farne	foliage	q	farnë	ash, rowan	mtn	2	AV	AV	n	листва → дерево с приметной листвой	479841379
+ML	word	n	feleg	(animal’s) horn; steep mountain peak	s	feleg	cave, mine, underground dwelling	mtn	2	PW	DF	n	горный пик → пещера в горе	2114664387
+ML	word	mq	lesta-	to leave	q	lenna-	to come	opp	2	MO	MO	n	движение от места → к месту	296644287
+ML	word	mp	peltakse	pivot	p	peltakse	fence of fixed stakes, a ‘pale’	mtn	2	PA	DF	n	вбитый стержень → ограда из кольев	4047702777
+ML	word	mq	peltas	pivot	q	peltas	fence of fixed stakes, a ‘pale’	mph	2	PA	DF	n	стержень-ось → вбитые колья ограды	874080201
+ML	word	mq	ungwe	gloom	q	ungwë	spider’s web	mtn	2	PW	AN	n	мрак → паутина через Унголиант	3049069583
+ML	word	mp	ñgolodō	gnome	p	ñgolodō	lore-master, sage	mtn	2	MK	MT	n	гномы-нолдор — знатоки преданий	2395762935
+ML	name	n	Eredvyrn	Black Mountains	s	Ered Nimrais	White Mountains	opp	1	PW	PW	n	чёрные горы → белые горы	3815000329
+ML	word	mq	Koirear	Stirringdays	q	yáviérë	*autumn-day	opp	1	TM	TM	n	весна → осень: пора перемен	794710155
