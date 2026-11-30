@@ -1,0 +1,100 @@
+NXM8G [имя: народ] «Men» ⟵ «Men» + «sickly»
+4D1G2 [имя: место] «Hill of Slain» ⟵ «hill» + «slain»
+XYI63 [deri] «island, (high steep-sided) isle» ⟵ √ «stick up or out, stand up (out and above neighboring things), raise the head»  | гнездо: «thumb»; «big toe; stump, stub; thumb»; «island, (steep) isle»; «protuberance contrived to serve a purpose, knob, short rounded handle»; «sticker-up»
+PUYVI [deri] «foam, crest of wave, crest» ⟵ √ «*foam»  | гнездо: «spindrift, flying spray»; «spindrift, flying spray»
+G6AO0 [deri] «weight (abst.)» ⟵ √ «support»  | гнездо: «to carry, bring; to weigh (intr.)»; «to lade, burden, load charge; to enjoin; to oppress, weigh down»; «weight, measure»; «heavy»; «scales»; «foot; bottom, lowest part»; «burden»
+KKUEA [comp] «life-year» ⟵ «*live, have life» + «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region»
+R6AG1 [comp] «to find out, bring out by examining or eyeing[?]» ⟵ «to search, examine (in order to find something)» + «*out»
+2SVLA [имя: место] «Lonely Mountain» ⟵ «isolated» + «mountain»
+2VMPN [deri] «shoe» ⟵ √ «*shoe»  | гнездо: «shoe»
+M25P4 [comp] «rescue, saving» ⟵ «rescue, saving» + «gerund suffix, -ing» + «to rescue, save»
+FX8SB [comp] «*to somewhere» ⟵ «to, towards; allative suffix» + «*to somewhere» + «some, a, a certain»
+P97L0 [comp] «of iron» ⟵ «iron» + «adjective suffix; passive participle»
+3HV88 [имя: место] «*Bare Hill» ⟵ «head, hill» + «bare, naked; smooth, shaven»
+2K7DG [deri] «bound» ⟵ √ «tie, bind»  | гнездо: «bound, obliged»; «to tie»; «bond, knot»; «to tie»; «bond»
+W95OE [deri] «lip» ⟵ √ «edge»  | гнездо: «edge, rim»; «lip»; «rim, brink, edge»
+1OX4T [deri] «cut» ⟵ √ «slash, rip»  | гнездо: «cut»; «to cut»; «cut»; «ravine»; «to cut»; «to rend, rip»
+I3WNH [имя: место] «Tower of Sorcery» ⟵ «tower» + «sorcery»
+12Z83 [deri] «scarlet» ⟵ √ «*red»  | гнездо: «rosy, pink»; «gore, blood (especially fresh blood)»
+Y7CJA [deri] «lamb» ⟵ √ «*lamb»  | гнездо: «lamb»
+ONA3P [comp] «well (happily) said» ⟵ «well, happily» + «to say, speak, tell»
+F2OVY [deri] «to whiten, cleanse» ⟵ √ «white»  | гнездо: «to shine white»; «white»; «fine snow»; «snow»; «snowflake»; «rain, rainy weather»; «pallid»
+2SK8F [deri] «straight line, road» ⟵ √ «line, direction»  | гнездо: «row, series, line»; «straight»; «line, row»
+R4C0C [deri] «bold» ⟵ √ «dare»  | гнездо: «chief»; «valour»; «bold; wise»; «valour»
+39E13 [deri] «meal, meal time» ⟵ √ «eat»  | гнездо: «cheek; jaw(s)»; «jaw»; «jaw»; «to eat»; «good to eat, nice»; «food»; «the mouth (inside)»
+XBGSB [deri] «sloping, slanting, leaning» ⟵ √ «*slope»  | гнездо: «slade, hillside»; «shaky, wobbling, tottering; sloping, slanting»; «to make slope, incline (tr.), decline, shake at foundations, make totter»; «slanting»; «hillside, slope»; «leaning, tottering»
+HNLY3 [deri] «bridge, joining, isthmus» ⟵ √ «join»  | гнездо: «bridge»; «yoke»; «across»; «yoke»; «bridge»
+0PR1M [deri] «clean, tidy, neat» ⟵ √ «*clean»  | гнездо: «clean, pure»; «?cleanliness»
+540XX [comp] «gold coin» ⟵ «verbal noun, infinitive, gerund» + «gold»
+55UP7 [comp] «language (general term)» ⟵ «abstract noun, adverb» + «sign, token, indication; writing»
+Z6AVS [имя: человек] «Star-dome» ⟵ «(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]» + «vaulted roof or chamber; cave; †heavens» + «star»
+APEEW [comp] «famished» ⟵ «adjectival suffix» + «famine»
+JU5KF [comp] «sufficient» ⟵ «noun suffix» + «enough»
+BW0PY [deri] «like iron» ⟵ √ «to hammer»  | гнездо: «great hammer»; «of iron»; «iron»
+F8NK0 [deri] «no, not» ⟵ √ «no, not; negative; not to be»  | гнездо: «welcome, hail»; «good (or blessed) thing, blessing, piece of good fortune»; «to cause to prosper, bless (a work), help one»; «to cause to prosper, bless (a work), help one»
+ZKJST [deri] «to stand» ⟵ √ «stand»  | гнездо: «lofty, tall, high»
+FATC3 [deri] «to insert» ⟵ √ «in»  | гнездо: «between, among»; «among»; «in»; «between»; «between»; «valley»; «in»
+RX1HZ [comp] «insight» ⟵ «sight» + «through»
+9L10R [deri] «sour» ⟵ √ «*bitter»  | гнездо: «bitter»; «grief»; «bitter»; «to make urine»; «urine»
+AQ25P [имя: человек] «Greenleaf» ⟵ «leaf» + «green»
+9BKZP [deri] «steep» ⟵ √ «sharp, pointed»  | гнездо: «sharp»; «sharp, pointed, piercing»
+YYS8R [comp] «heir» ⟵ «keep, hold, possess; maintain, defend» + «son, young man, [orig.] male creature of any kind or age»
+PSX8Y [deri] «fruit» ⟵ √ «fruit»  | гнездо: «Fruit-giver»
+O2KFX [deri] «to curse» ⟵ √ «curse»  | гнездо: «cursed, accursed»
+ILW9B [comp] «combination» ⟵ «place, set, fix in place (especially of wood)» + «unite, join»
+T3IYY [comp] «how old, how long lasting» ⟵ «day» + «interrogative particle»
+1V486 [имя: человек] «Keen-sight» ⟵ «look, glance, flash of the eye» + «keen, sharp, piercing»
+1DDP0 [deri] «mother» ⟵ √ «*mother»  | гнездо: «mother»; «mother»
+9C6V6 [deri] «glove» ⟵ √ «grasp»  | гнездо: «hand»; «hold, grip, power, possession»; «handy, skilled (with hands)»; «hand»; «mighty, power[ful], doughty; good, excellent, useful (of things)»; «good»; «good»
+ZTK9K [deri] «in» ⟵ √ «in»  | гнездо: «between, among»; «among»; «between»; «to insert»; «between»; «valley»; «in»
+KSECY [имя: человек] «?yellow radiance» ⟵ «gold» + «radiance, glittering reflection; light, fire, brightness, shining; bliss»
+1FZZX [deri] «dead» ⟵ √ «exhale, expire, breathe out»  | гнездо: «to die, fade, †expire, breathe forth»; «to fade, *die»
+MKN4U [deri] «swan» ⟵ √ «rushing»  | гнездо: «swan»
+Q11UL [deri] «to wed» ⟵ √ «wed»  | гнездо: «husband»; «man»; «wife»; «husband and wife, married pair»; «husband»; «matrimony»; «man, male, †husband»
+G8TVX [имя: человек] «South-victor, South-slayer» ⟵ «-victor, -slayer» + «south»
+9W1Q7 [deri] «lion» ⟵ √ «*hunt»  | гнездо: «fierce, savage (of beasts)»; «prey, booty»; «prey, booty»; «hunting, preying, the hunt»; «to chase, hunt, pursue; to extirpate, exterminate; to steal»; «she-lion»; «lion»
+ICYAT [deri] «a plank, board, shelf» ⟵ √ «*saw»  | гнездо: «table»; «to saw (up)»
+PIIXK [comp] «molar» ⟵ «the (inside of the) mouth» + «tooth»
+1YXBJ [comp] «(daddy) long-legs» ⟵ «long» + «limb»
+P6JNO [comp] «*kingdom» ⟵ «abstract noun, adverb» + «(masculine) agent» + «to master, conquer, dominate, win»
+QR3XH [имя: человек] «*Ship Lord» ⟵ «(sharp-prowed) ship; swift gliding» + «lord, master»
+AWS1E [имя: человек] «Nessa» ⟵ «Nessa» + «bride»
+U0G53 [имя: человек] «Fantur of Dreams» ⟵ «Tu??il» + «*dream» + «dream»
+R1T7U [имя: человек] «Eagle of the Sky» ⟵ «star» + «eagle»
+0MYTC [deri] «region» ⟵ √ «keep, hold, possess; maintain, defend»  | гнездо: «region, realm, particular land or region»
+50AU8 [deri] «white, radiant» ⟵ √ «radiate, send out rays of light»  | гнездо: «to emit light»; «radiance»
+E5C8O [deri] «gap, gully; low/narrow tract between high walls» ⟵ √ «in»  | гнездо: «between, among»; «among»; «in»; «between»; «to insert»; «between»; «valley»
+5C33T [deri] «crowd, host» ⟵ √ «abound; large number»  | гнездо: «frequent, numerous»; «frequent, numerous»; «crowd, host»
+3V8DT [comp] «right-hand [side]» ⟵ «hand» + «right-hand, north»
+MCGEJ [deri] «hair» ⟵ √ «*curl of hair»  | гнездо: «ringlet»; «ringlet»
+UF0OY [comp] «able to make, handy, crafty, craftsmanlike, skilled» ⟵ «handy, skilled» + «(verbal) adjective ending» + «to do, make, build»
+Y3Y0C [deri] «ago, in the past» ⟵ √ «be, exist»  | гнездо: «to be, exist»; «thing [that exists]»
+G6U5A [comp] «*ten times» ⟵ «-times» + «ten»
+PTAOZ [deri] «milch cow» ⟵ √ «a head of cattle»
+EFUOR [deri] «savour, smack, odour» ⟵ √ «to savour, taste»  | гнездо: «savour, flavour»; «to taste; (impersonal) to taste of, reminds one of»
+SGQKB [deri] «the heavens, firmament, sky» ⟵ √ «heavens, firmament»  | гнездо: «the heavens, firmament, region of the stars»
+9OPTE [deri] «hump» ⟵ √ «hump»  | гнездо: «hump, lump»
+433R8 [comp] «bloodthirstiness» ⟵ «slaughter, battle» + «hunger»
+673WQ [deri] «an aeon» ⟵ √ «*ever, always»  | гнездо: «ever, always»; «age, great period»; «steadfast»; «firm»; «steadfast, firm»; «perpetually»; «always, ever, continuously, {perpetual}»
+TCYJC [имя: прочее] «Day of Manwe, first day of the Valian week» ⟵ «outside, beside» + «day»
+GLE4K [deri] «face» ⟵ √ «*gaze»  | гнездо: «glance, gaze»; «to look at»; «face»
+96EAY [имя: прочее] «Walls of Eä» ⟵ «Creation, the (Material) Universe, Cosmos, World; it is, let it be» + «wall»
+7C2CR [deri] «to reach, arrive at, go to» ⟵ √ «to, towards; at side of, alongside, besides; moreover, in addition, plus»  | гнездо: «drunk»
+VG67H [deri] «dragon» ⟵ √ «great serpent, dragon»  | гнездо: «dragon»; «dragon»
+RSNFI [имя: человек] «Elfstone» ⟵ «Elf» + «jewel, precious thing, treasure»
+0INBZ [deri] «hate» ⟵ √ «*hate, dislike»  | гнездо: «to hate, dislike»; «hatred, dislike»; «Prince of Cats»; «hated»; «resentment, ill feeling, bitterness»
+ATY29 [deri] «corpse» ⟵ √ «lie, rest; dwell»  | гнездо: «to wed»; «‘living beside’, wedded life»; «bride, wife»; «to lie»; «to lie quiet»; «to place, lie down»; «couch, bed»
+A4C6C [deri] «statute» ⟵ √ «judge»  | гнездо: «to judge»; «judgment or desire»; «judge»
+9TCE8 [имя: прочее] «February» ⟵ «(lunar) month» + «thawing, slushy»
+XD24X [comp] «*to few places» ⟵ «to, towards; allative suffix» + «*to few places»
+P36G6 [имя: прочее] «Far Wanderer» ⟵ «far (and wide), afar, distant» + «wander, stray, meander, go on an uncertain course, go aside from a course (commanded or self-chosen); err»
+OP71T [deri] «long trailing plant» ⟵ √ «*long trailing plant»  | гнездо: «seaweed»
+TWY3P [deri] «earthenware; earthen jar» ⟵ √ «turn»  | гнездо: «earthenware»; «to turn»; «jar»
+EV78L [comp] «advent, arrival» ⟵ «collective suffix» + «verbal noun suffix» + «to come»
+7CIB6 [comp] «warrior» ⟵ «masculine suffix» + «war, strife»
+E83XA [comp] «comforting, consoling, easing» ⟵ «-able, possible» + «to strengthen; to corroborate, confirm; to comfort, console»
+3DBZJ [имя: место] «Twilit City, Starlit City» ⟵ «revolve on fixed point» + «sparkle, emit slender (silver pale) beams» + «walled house or village, town» + «(starry) twilight, dusk, early night (without moon)»
+DUC13 [deri] «mist» ⟵ √ «mist»  | гнездо: «mist»
+1OPZR [имя: место] «Wilderland» ⟵ «wilderness; wild beast, large beast» + «-region, -land»
+T0R06 [deri] «spear» ⟵ √ «*point»  | гнездо: «sword»; «swordsman, warrior; sword»; «swordsman»; «thorn»; «thorn, †spear»; «spear»; «sword»
+L4AZ4 [deri] «lord» ⟵ √ «*good (moral)»

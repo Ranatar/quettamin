@@ -1,0 +1,100 @@
+48VLN [имя: место] «River under Veil, River under Shade» ⟵ «(large) river» + «cast shadow, shade; screen, hiding, veil»
+0E2JL [deri] «evening» ⟵ √ «*grey»  | гнездо: «grey»; «grey, pale»; «to fade»; «evening»; «grey, pale»
+B8TLA [deri] «gleam of the sun; *gleaming» ⟵ √ «spirit»  | гнездо: «*ray of light, flame»; «spirit (disembodied), phantom; †radiance»; «(indwelling or incarnate) spirit, soul»; «incarnate spirit»; «spirit (in general)»
+9ZMNY [deri] «cavern» ⟵ √ «*cave»  | гнездо: «fence»; «prison, dungeon»
+9XWTJ [deri] «to slip (down), collapse, fall in ruin» ⟵ √ «to slip (down), collapse, fall in ruin; slipping, sliding, falling down; ground (bottom)»  | гнездо: «Downfall(en)»; «collapse, downfall»; «tottering, unsteady»; «to slip, slide down, collapse, fall»
+QHORB [deri] «long epic tale, story, legend» ⟵ √ «tell, relate»  | гнездо: «to relate, recite»; «history, account»; «tale»
+629BY [имя: человек] «Woman of Secret Shadow» ⟵ «feminine suffix» + «shadow, dim light» + «secret, hidden»
+JPIVP [имя: прочее] «People of the Jewel Smiths» ⟵ «people; region» + «jewel, precious thing, treasure» + «the» + «jewel smith»
+GB2WO [comp] «union, joining; wedding» ⟵ «abstract noun» + «joined, connected»
+6O3WQ [deri] «to seem, appear» ⟵ √ «seem, appear»
+PQ336 [comp] «ignorant» ⟵ «ignorance» + «ignorant» + «active participle»
+6P518 [deri] «water-mead, watered plain» ⟵ √ «*plain, valley»  | гнездо: «field, valley»; «pasture»; «pasture»; «wide grassland»
+INAE3 [имя: место] «Silent Hill» ⟵ «silence; silent, quiet» + «hill, mountain with steep sides; lump, clump, mass»
+SH5HR [deri] «horrible darkness, black mist» ⟵ √ «evil mist, fog, darkness; blow, cause an air movement»
+DAI69 [deri] «soft, pliant» ⟵ √ «knead; [ᴱ√] cook, bake»  | гнездо: «soft, pliant»; «soft, pliant»
+4G934 [deri] «to spit» ⟵ √ «spit»
+YYCC4 [deri] «*to lay (something down)» ⟵ √ «lie»  | гнездо: «to lie (down)»; «to lie (down)»
+H6TLL [deri] «*to go, travel» ⟵ √ «go, proceed»  | гнездо: «to come»; «to go free»; «leaving, departure»
+H832V [имя: человек] «The Noldo» ⟵ √ «*one of the wise folk, Gnome»  | гнездо: «one of the wise folk, Gnome»; «one of the wise folk, Noldo»; «lore-master, sage»; «Noldo»
+GYBN8 [имя: человек] «Starwatcher» ⟵ «star; (bright) spark, silver glint, twinkle of light» + «to look (towards), watch (over), guard»
+TJLAS [comp] «once, in past» ⟵ «behind, back (before of time)» + «time, the course of time; (properly) lapse»
+R71B7 [deri] «dream» ⟵ √ «dream, vision»
+ZV8T7 [comp] «historical» ⟵ «adjectival suffix» + «history»
+9QGAJ [deri] «rend, jab» ⟵ √ «rend, tear»
+I71OC [имя: человек] «*Silver Fire» ⟵ «fire (as an element)» + «silver»
+D5I73 [deri] «*hasty» ⟵ √ «swift, agile»  | гнездо: «hasty»
+YJAVG [deri] «to sow» ⟵ √ «scatter, sow»  | гнездо: «to sow»
+S1I5U [имя: место] «Stoneait» ⟵ «stone as a material» + «island, isle»
+PEW78 [comp] «[little] father; thumb» ⟵ «father» + «diminutive/singular ending»
+3X5ME [имя: место] «Long Cape» ⟵ «long» + «cape, shore»
+DDW2V [deri] «free (of things)» ⟵ √ «free»  | гнездо: «free (of persons)»; «to be free to do»
+40WUA [deri] «birch» ⟵ √ «*gleam»  | гнездо: «gleaming»; «Moon; Rose»; «ray of moonlight»; «to gleam, glint»; «glint (of white)»; «Jupiter»; «gleaming, silver»
+WGBGZ [deri] «grey, pale or silvery grey» ⟵ √ «*grey»  | гнездо: «Grey-elf»; «grey, pale or silvery grey»; «*Sinda, Grey-Elf»
+28LL6 [deri] «knee» ⟵ √ «curve, bend»  | гнездо: «snake»; «knee»
+BBQ6C [deri] «bond, troth, compact, oath» ⟵ √ «bind»  | гнездо: «bond»; «bond, troth, compact, oath»; «bond»; «to bind»; «bond, friendship»
+UYHS6 [deri] «queen» ⟵ √ «am strong»  | гнездо: «king»; «to kindle»; «can, to be able»; «strong»; «might, strength, power»; «haughty»; «wood (as material), (orig.) firewood»
+YMNF0 [deri] «silver, shining white» ⟵ √ «shine silver»  | гнездо: «silver light, starlight»; «moonlight, light of Silpion, †silver»; «silver, shining white»; «light of Silpion, †silver»; «light of Silpion, †silver»
+BNIM2 [deri] «to catch» ⟵ √ «*catch»  | гнездо: «claw, catch, hook»
+RF858 [deri] «hasp, clasp» ⟵ √ «fix, make fast; make»  | гнездо: «firm, stiff, solid»; «to fix, construct, make»; «pin, brooch»; «pin»; «holder, socket, hasp, clasp, staple»; «construction, building»; «to fasten»
+NF96A [имя: место] «*Elf-land» ⟵ «Elf» + «land»
+ED3X4 [имя: место] «Beleriand» ⟵ «-land» + «one of the wise folk, Gnome»
+47KYU [имя: место] «Silent Street» ⟵ «silence; silent, quiet» + «street» + «silent»
+SDE5V [comp] «people of the neighborhood, population» ⟵ «noun suffix» + «inhabitant»
+QVD6Y [comp] «family, birth, heredity» ⟵ «together, in one; with» + «birthday; nature»
+NA14L [deri] «to die» ⟵ √ «die»  | гнездо: «to die»; «death»; «dead»
+72VFU [deri] «star» ⟵ √ «star, starry sky»  | гнездо: «star»; «star-ray, beam, flashing of [?starry] light»; «star»; «star»
+YHKAJ [deri] «flat of the hand» ⟵ √ «wide, broad, extended»  | гнездо: «far (and wide), afar, distant»; «wide, broad»; «flat of the hand»; «to feel with the hand, stroke»; «prohibition, refusal»; «afar, abroad, far and wide»; «palm, flat of the hand»
+SH7VH [comp] «large foamy wave» ⟵ «foam, splash» + «augmentative suffix»
+ZHC67 [deri] «wolfhowl» ⟵ √ «howl»  | гнездо: «werewolf»; «wolfhowl»; «werewolf»; «to howl»
+7WSMR [comp] «*for many reasons» ⟵ «-reason» + «many»
+Z5NRS [deri] «singer» ⟵ √ «sing»  | гнездо: «*poem»; «sound, voice, utterance»; «to sound (intr.)»; «music»; «to sound (tr.), strike or ring bell, play an instrument»
+T0AR8 [имя: место] «Land of Willows» ⟵ «vale, valley» + «of willow(s)»
+W864R [deri] «kiss» ⟵ √ «kiss»
+M090A [имя: прочее] «Silmaril» ⟵ «universe, world» + «jewel, precious thing, treasure»
+Z9T0V [deri] «headland» ⟵ √ «give to feed; feed, pasture; graze»
+69H0P [deri] «glare, blaze, splendour» ⟵ √ «shine golden»  | гнездо: «light, daytime (sunlight), 12 hours»; «day»; «brilliance, clarity»; «ray of light»; «flash»; «bright, light»; «light»
+GVYP0 [имя: место] «Middle-earth» ⟵ «centre, middle, core» + «home, dwelling, house, habitation; earth»
+2IFAR [deri] «to hurl, fling» ⟵ √ «hurl, fling»  | гнездо: «headlong movement»; «facing, opposite, over against; (c. allative) against, instead of, in return for, for, as»; «to throw at, aim at»; «throw, cast; turn or move in games»
+MBC3N [deri] «goods, property, wealth, money» ⟵ √ «burn; be parched, yellow, warm»  | гнездо: «sunlight, sunshine, gold light, warmth»; «wealth»; «warm»; «rich»; «(high) summer»; «ray of sunlight, sunbeam»; «sunshine, warmth; noontide»
+72GJX [comp] «from no place» ⟵ «none, nothing» + «place»
+NL258 [comp] «[bread] loaf» ⟵ «loaf» + «bread»
+50GWM [deri] «wind» ⟵ √ «blow»  | гнездо: «wind»
+AZJU0 [comp] «hound» ⟵ «large hound» + «dog»
+OH3NC [имя: человек] «Noble Noldo» ⟵ «one of the wise folk, Gnome» + «noble, high»
+PYPZ1 [deri] «fist, closed hand» ⟵ √ «press together, squeeze, wring, clench; clenched hand, fist»  | гнездо: «fist, closed hand»; «fist»
+8T2HP [deri] «tree» ⟵ √ «tree»  | гнездо: «tree»; «tree»
+I9VFK [deri] «to pour, flow» ⟵ √ «pour, flow»  | гнездо: «flood»; «pouring, flooding, flowing»; «torrent, mountain-stream»
+9I7W1 [имя: место] «House of Ransom» ⟵ «house, dwelling, home» + «next, further, again; then in that (past) time» + «house, dwelling, home» + «ransom» + «of the»
+884CZ [deri] «handiness» ⟵ √ «handle, manage, control, wield; serve, be of use»  | гнездо: «to build»; «hand»
+8HLZY [имя: место] «Mound of the First Sorrow» ⟵ «it» + «mound (especially grave), burial mound» + «to lament, weep, wail for, make moan for» + «first, foremost»
+WQIGT [имя: прочее] «Singing Cluster» ⟵ «melody, air, tune, musical voice» + «blossom (of flowers), (flower) cluster, bunch»
+ALX6G [comp] «glen» ⟵ «lie open; be extended, stretch, be situated (of an area)» + «dell, deep vale, ravine, glen»
+XL19L [deri] «comb» ⟵ √ «*comb»  | гнездо: «to comb, card wool, tease»
+A04IE [deri] «fairy» ⟵ √ «small»  | гнездо: «Kindred of Inwë»; «Faëry»; «Fäery»; «tiny»; «little»; «small»; «less»
+RIP0P [deri] «to lie (down)» ⟵ √ «lie»  | гнездо: «to lie (down)»; «*to lay (something down)»
+GIKEJ [имя: место] «Hill of Hearing» ⟵ «ears (of one person)» + «hill, mountain with steep sides; lump, clump, mass» + «ear»
+U45Z1 [deri] «hunt, hunting» ⟵ √ «chase»  | гнездо: «hunt, hunting»; «to pursue»; «‘chaser’, hound of chase, *hunting dog»; «chaser, hound of chase»
+LUI47 [deri] «portent, omen» ⟵ √ «*omen, ominous»  | гнездо: «monster»
+SWTN7 [имя: место] «Haywood» ⟵ «slope, hill side, ascent» + «forest, wooded land»
+7UXGE [имя: прочее] «Daughter of the Dark» ⟵ «*black, dark» + «maid, girl, maiden»
+R2CN0 [deri] «rain; spindrift, spray, foam» ⟵ √ «spindrift, spray»  | гнездо: «rain; foam»
+4HICP [deri] «nay, no» ⟵ √ «interjection of displeasure/dissent»
+GGK7E [comp] «hunting» ⟵ «abstract noun» + «to hunt»
+O4K7I [comp] «monstrous» ⟵ «adjective suffix» + «monster»
+BOQ9J [comp] «of insight, *perceptive» ⟵ «adjective suffix» + «insight»
+7UPIO [deri] «wine, drink of the Valar» ⟵ √ «*wine»
+80VK7 [имя: место] «Outer Isle» ⟵ «*isle» + «*outer»
+LCFKM [deri] «mother» ⟵ √ «go up»  | гнездо: «more»; «hilly»; «up»; «hill, mountain with steep sides; lump, clump, mass»
+BG173 [comp] «*hither» ⟵ «to, towards; allative suffix» + «*hither»
+BXLOJ [deri] «wing; arm» ⟵ √ «stretch forward»  | гнездо: «to stretch out, reach»; «arm»; «arm»; «The Sea»; «extent, reach; region, sphere, district; scope»; «to reach at, reach for; to reach, extend (intr.)»; «arm, strength»
+QH53W [deri] «woman (of any kindred: elf, human or dwarf)» ⟵ √ «(full grown) woman»  | гнездо: «womanly»; «lady»
+0PPKD [имя: место] «Hill of Slain» ⟵ «slain» + «grave, tomb; (piled) mound, heap» + «with, by; of»
+X0QTQ [deri] «like (as av.); as, like» ⟵ √ «as»  | гнездо: «as, like»; «like»
+6NXIS [deri] «great, large» ⟵ √ «*great»  | гнездо: «great, large, huge»; «mighty, great»
+JUDQT [comp] «tall» ⟵ «exalted, high» + «above»
+7TSFP [имя: прочее] «Elf-race» ⟵ «Elf» + «people, folk»
+A0BMJ [comp] «agonizing» ⟵ «adjectival suffix» + «anguish»
+NB45K [comp] «(red) poppy» ⟵ «sleep, slumber» + «flower»
+MTOS0 [comp] «ever, at any time» ⟵ «degree» + «time» + «any, any at all (in the world/existence); anything»
+K7U70 [comp] «to the very degree» ⟵ «degree» + «that [anaphoric]»

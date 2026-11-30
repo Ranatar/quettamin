@@ -1,0 +1,154 @@
+JPTSR [comp] «half» ⟵ «adjectival suffix» + «five»
+    чтение 1: 2 gen QN→QN par=n «половина — пять из десяти пальцев»
+JSK5U [comp] «pine-needle» ⟵ «pine, stone pine» + «thrice»
+    чтение 1: 2 feat QN→AV par=n «хвоинки сосны растут пучками по три»
+JRED1 [deri] «feast, festival» ⟵ √ «wish (for), want, desire»  | гнездо: «to wish, desire, want»; «feast, festival»; «festive, gay, joyous»
+    чтение 1: 2 mtn EM→SO par=n «праздник — исполнение желанного»
+J7724 [comp] «brown wanderer, gipsy» ⟵ «nomand, wanderer» + «seat»
+    чтение 1: 0 id MO→MK par=- «» || чтение 2: 1 feat MO→MK par=y «цыган — тот, кто странствует»
+JIXHX [deri] «?lofty» ⟵ √ «spread‽»  | гнездо: «?to grow»; «tree, branch»; «shoulder(s), back»; «elm (tree)»; «wide, broad»; «beyond, after; before»; «wing»
+    чтение 1: 2 mph-s SR→SR par=n «раскидистый, как крона, — значит высокий»
+JVFIK [deri] «safe, secure» ⟵ √ «*soft, gentle»  | гнездо: «soft, gentle»; «tarn»; «safe, secure»; «soft, gentle»; «tarn»; «softness, tenderness, gentleness»
+    чтение 1: 2 mph-q SP→SO par=n «мягкое, кроткое — значит безопасное»
+JJL39 [имя: прочее] «Glimmering Rain» ⟵ «fine rain, dew» + «moonlight, light of Silpion, †silver»
+    чтение 1: 1 img PW→PW par=y «мерцающий дождь — серебряный, лунный дождь» || чтение 2: 0 id PW→PW par=- «»
+JUM22 [deri] «beyond, after; before» ⟵ √ «spread‽»  | гнездо: «?to grow»; «tree, branch»; «shoulder(s), back»; «elm (tree)»; «?lofty»; «wide, broad»; «wing»
+    чтение 1: 1 mph-s BP→SR par=y «за спиной → по ту сторону, после» || чтение 2: 2 mph-s BP→SR par=y «спина, позади — за, после; ср. англ. back»
+JIB19 [имя: прочее] «Wand of Death» ⟵ «branch» + «death» + «*death»
+    чтение 1: 0 id AV→WH par=- «» || чтение 2: 1 img AV→WH par=y «оружие — ветвь смерти»
+JZPDR [deri] «prohibition, refusal» ⟵ √ «wide, broad, extended»  | гнездо: «far (and wide), afar, distant»; «wide, broad»; «flat of the hand»; «to feel with the hand, stroke»; «prohibition, refusal»; «afar, abroad, far and wide»; «palm, flat of the hand»
+    чтение 1: 2 mtn BP→LJ par=n «запрет — поднятая ладонь, жест «стой»» || чтение 2: 2 mtn BP→LJ par=n «запрет — поднятая ладонь, жест отказа»
+JZHAV [deri] «bone» ⟵ √ «*heart»  | гнездо: «heart»; «heart»
+    чтение 1: 2 mph-s BP→BP par=n «кость — твёрдая сердцевина тела» || чтение 2: 2 mph-s BP→BP par=n «кость — твёрдая сердцевина тела»
+JHEFN [comp] «glory» ⟵ «?» + «glare, blaze, splendour»
+    чтение 1: 1 mph-q SP→SO par=y «блеск — слава (лат. clarus)» || чтение 2: 0 id SP→SO par=- «»
+JY5AH [comp] «a teazle» ⟵ «to tease wool, comb out» + «flower»
+    чтение 1: 1 mtn PA→AV par=y «ворсянка — цветок для чесания шерсти, ср. teasel» || чтение 2: 0 id PA→AV par=- «»
+JAQ2N [deri] «good» ⟵ √ «grasp»  | гнездо: «hand»; «hold, grip, power, possession»; «handy, skilled (with hands)»; «hand»; «glove»; «mighty, power[ful], doughty; good, excellent, useful (of things)»; «good»
+    чтение 1: 2 mph-q PA→SP par=n «хватка → сила → годный, хороший»
+J4ILK [deri] «night, dead of night» ⟵ √ «*darkness»  | гнездо: «Night»; «deep shadow, nightshade»
+    чтение 1: 0 id PW→TM par=- «» || чтение 2: 1 feat SP→TM par=y «ночь — тьма»
+JV9DK [deri] «jewel, gem, precious thing, treasure; precious» ⟵ √ «precious; esteem, value»  | гнездо: «very beautiful»; «very valuable, very precious, very lovely (of work of art only)»; «precious, valuable»; «beautiful, lovely (of works of art only)»
+    чтение 1: 1 feat MT→PT par=y «камень назван ценностью (драгоценность)» || чтение 2: 0 id PT→PT par=- «»
+JVFKT [deri] «hole» ⟵ √ «‽»  | гнездо: «to dive»
+    чтение 1: e id -→SR par=- «» || чтение 2: 1 mtn MO→SR par=n «дыра — куда ныряют»
+JEMYR [deri] «sward, grass» ⟵ √ «bare, nude»  | гнездо: «meadow, grassland»
+    чтение 1: 2 feat SP→AV par=n «дёрн — голое, безлесное место»
+J2LHY [deri] «(physical) matter» ⟵ √ «one, single, only, alone»  | гнездо: «one, alone»; «singularity»; «The One, God»; «day (period from sunset to sunset)»; «single»; «only»; «lonely»
+    чтение 1: 3 mph-q QN→PW par=n «вещество — единое, нераздельное»
+J0M5A [имя: народ] «Incarnate[s]» ⟵ «settle, dwell; establish, fix, decide, determine, make a decision» + «body, bodily form, flesh; physical matter»
+    чтение 1: 1 feat BP→MK par=y «воплощённые — обитающие в теле, ср. incarnatus» || чтение 2: 0 id BP→MK par=- «»
+J2603 [имя: место] «Middle-earth» ⟵ √ «dwell, inhabit»  | гнездо: «home»; «Earth, World»; «to abide»; «home, dwelling, house, habitation; earth»; «home»; «homewards»; «at home»
+    чтение 1: 1 mtn DF→PW par=y «мир — обитаемое жилище, ср. ойкумена» || чтение 2: 0 id DF→SR par=- «»
+JJ991 [deri] «cairn» ⟵ √ «support»  | гнездо: «to carry, bring; to weigh (intr.)»; «to lade, burden, load charge; to enjoin; to oppress, weigh down»; «weight, measure»; «heavy»; «weight (abst.)»; «scales»; «foot; bottom, lowest part»
+    чтение 1: 2 feat PA→DF par=n «каирн — груда тяжёлых камней»
+JSUEU [deri] «well» ⟵ √ «build»  | гнездо: «to build; to beat»
+    чтение 1: 0 id PA→DF par=- «» || чтение 2: 1 spec PA→DF par=n «колодец — выстроенное сооружение»
+JZ85K [comp] «falling, fading, setting» ⟵ «adjectival suffix» + «sinking, falling, setting of heavenly bodies»
+    чтение 1: 0 id MO→MO par=- «» || чтение 2: 1 mph-f MO→SP par=y «угасание — как закат светил»
+J0U3N [comp] «hummock» ⟵ «stiff» + «together»
+    чтение 1: 2 img SP→PW par=n «кочка — твёрдое, сбитое вместе» || чтение 2: 2 img SP→PW par=n «бугор — твёрдое, сбитое вместе»
+J5CGC [comp] «crown» ⟵ «head» + «noble, high, royal»
+    чтение 1: 0 id BP→CA par=- «» || чтение 2: 1 mtn BP→CA par=y «корона — царственное на голове»
+JC2E8 [deri] «naked» ⟵ √ «screen, hide (from light), overshadow»  | гнездо: «shade, screen»; «veiled, hidden, shadowed, shady»; «to veil, conceal, screen from light»; «screen, hiding, roof of leaves»; «veiled, hidden, shadowed, shady»; «to screen»; «naked»
+    чтение 1: 2 neg PA→CA par=n «нагой — лишённый покрова»
+J3V0P [deri] «inner or lower air» ⟵ √ «fly, float in air»  | гнездо: «air, lower air»; «butterfly»; «to fly»; «air (as a substance)»; «butterfly»
+    чтение 1: 1 mtn MO→PW par=n «воздух — среда, где летают» || чтение 2: 0 id PW→PW par=- «»
+JB98R [comp] «sorcery» ⟵ «dark» + «magic»
+    чтение 1: 1 img SP→RB par=y «колдовство — тёмная, то есть злая, магия» || чтение 2: 0 id RB→RB par=- «»
+J0MVO [deri] «index finger» ⟵ √ «point out, indicate»  | гнездо: «index finger»; «index finger»
+    чтение 1: 0 id MT→BP par=- «» || чтение 2: 1 feat PA→BP par=y «палец, которым указывают, лат. index»
+JQO9I [deri] «wood (material)» ⟵ √ «spread‽»  | гнездо: «?to grow»; «tree, branch»; «shoulder(s), back»; «elm (tree)»; «?lofty»; «wide, broad»; «beyond, after; before»
+    чтение 1: 0 id AV→PA par=- «» || чтение 2: 1 mtn AV→PA par=y «материал по дереву, ср. рус. дерево»
+JI6U0 [имя: человек] «Elwe» ⟵ √ «sky»  | гнездо: «sky»; «(pale) blue»; «sky»; «(pale) blue»; «sky»; «(pale) blue»
+    чтение 1: 2 img PW→MK par=n «человек назван по небу»
+JTVQQ [имя: место] «Ruddyhorn» ⟵ «great, large» + «red»
+    чтение 1: e id QN→PW par=- «» || чтение 2: 1 feat SP→PW par=y «гора названа по красному цвету»
+JN7MW [deri] «greasy, fat» ⟵ √ «lump»
+    чтение 1: 2 mph-s SR→FD par=n «жирный — комковатый, плотный»
+JNI7I [deri] «sunlight, sunshine, gold light, warmth» ⟵ √ «burn; be parched, yellow, warm»  | гнездо: «wealth»; «warm»; «goods, property, wealth, money»; «rich»; «(high) summer»; «ray of sunlight, sunbeam»; «sunshine, warmth; noontide»
+    чтение 1: 1 feat SP→PW par=y «солнечный свет — жаркое, жёлтое» || чтение 2: 0 id SP→PW par=- «»
+JRMAD [deri] «day (period from sunset to sunset)» ⟵ √ «one, single, only, alone»  | гнездо: «one, alone»; «singularity»; «(physical) matter»; «The One, God»; «single»; «only»; «lonely»
+    чтение 1: 2 spec QN→TM par=n «сутки — единица, один круг солнца»
+JNZ3U [deri] «tear, weeping» ⟵ √ «*nose»  | гнездо: «tear»
+    чтение 1: 2 mtn BP→BP par=n «слеза — то, что течёт из носа»
+JKNAT [deri] «Gondorian hardwood» ⟵ √ «pick up/out (with the fingers); finger»  | гнездо: «finger»; «to pick (up/out); to finger, feel with the fingertips»; «finger»; «to pick (up/out)»; «finger»; «to pick (up/out); to finger, feel with the fingertips»
+    чтение 1: 3 mtn BP→AV par=n «твёрдое дерево — связь с пальцем неясна»
+JXN3N [deri] «(funeral) mound, grave; heap, piled mound» ⟵ √ «store, hoard»  | гнездо: «hoard, store; funeral mound»; «hoard, store»
+    чтение 1: 1 mtn PT→RB par=n «могильный курган — хранилище, клад» || чтение 2: 2 mtn PT→RB par=n «могильный курган — хранилище мёртвых и сокровищ»
+JCX4A [имя: человек] «(Star) Kindler» ⟵ «sparkle, spark» + «to spark, glitter» + «to kindle, cause to spark» + «feminine agent»
+    чтение 1: 0 id PW→RB par=- «» || чтение 2: 1 feat PW→MK par=y «Возжигательница звёзд — по делу; ср. эпитеты-деятели»
+JODKM [deri] «dawn, Sunrise, East» ⟵ √ «*sow»  | гнездо: «sun-rise»; «seed, grain»; «gates of the Sun»; «to sow»; «East, rising (of the sun)»
+    чтение 1: 0 id PA→TM par=- «» || чтение 2: 2 mph-f PA→TM par=n «заря — посев света»
+JMXLA [deri] «ice» ⟵ √ «ring, sound hollow»  | гнездо: «a hollow ring»
+    чтение 1: 2 feat SP→PW par=n «лёд — звенящий гулко под ударом»
+JMYX1 [comp] «half» ⟵ «adjectival suffix» + «five»
+    чтение 1: 2 mtn QN→QN par=n «пять пальцев — половина десяти»
+JJD08 [имя: человек] «Fui» ⟵ √ «*growl, grumble»  | гнездо: «growl, complaint»; «to growl (of dogs), grumble, carp»; «growl»; «to bewail, lament, complain of»; «plaint, lament, a complaint»; «to growl, grumble»
+    чтение 1: 1 feat LM→MK par=y «Валиэ названа по своему плачу» || чтение 2: e id LM→RB par=- «»
+JNV9A [deri] «fair» ⟵ √ «sing, make a musical sound»  | гнездо: «*to sing, make music»; «singing, song, musical sound»; «musical sound»; «song, chant, singing; singer»
+    чтение 1: 2 mph-q LM→SP par=n «прекрасный — звучащий как песня»
+JI3S4 [deri] «joy, triumph, (?victory)» ⟵ √ «*cry of joy or triumph»  | гнездо: «call, shout, cry of triumph»
+    чтение 1: 1 mtn LM→EM par=y «ликование по крику, ср. лат. jubilare» || чтение 2: 0 id LM→EM par=- «»
+JM9N1 [deri] «judgment or desire» ⟵ √ «judge»  | гнездо: «to judge»; «statute»; «judge»
+    чтение 1: 1 mtn LJ→EM par=y «желание — принятое решение (ср. греч. βουλή)» || чтение 2: 2 mtn LJ→EM par=n «желание — суждение о желаемом»
+J69C6 [deri] «a wet wind (SW)» ⟵ √ «*damp, wet»  | гнездо: «wetness, damp»; «damp (of weather)»; «drizzle, damp, moisture»; «wet»; «damp, wet»; «rain»
+    чтение 1: 1 feat SP→PW par=y «ветер по влажности (ср. греч. Нот)» || чтение 2: 0 id PW→PW par=- «»
+JR375 [deri] «earth, soil» ⟵ √ «hollow»  | гнездо: «hollow»; «tube, hollow cylinder»; «pipe, tube»; «cave»; «cave, hollow, grot»; «cave, grot»; «hollow»
+    чтение 1: 2 mtn SR→PW par=n «земля — то, где выкапывают пустоты» || чтение 2: 3 mtn SR→PW par=n «земля — то, что в полостях?»
+JPN5I [имя: место] «Elfinesse» ⟵ «elf» + «elf, fairy»
+    чтение 1: 1 mtn MK→SR par=y «страна названа по народу (Русь)» || чтение 2: 0 id MK→SR par=- «»
+JI743 [deri] «vowel; (orig.) lacking» ⟵ √ «lack, be without, have not»  | гнездо: «without, not having»; «not to have»; «lacking, inadequate»; «to have not, *to lack»; «without, lacking, -less»
+    чтение 1: 2 mph-f PT→LM par=n «гласная — «недостающий», неполный знак»
+JOK3K [comp] «daffodil» ⟵ «laughter» + «yellow»
+    чтение 1: 2 img EM→AV par=n «нарцисс — смеющаяся желтизна» || чтение 2: 2 img EM→AV par=n «нарцисс — жёлтый смех»
+JQ2C2 [comp] «fountain» ⟵ «*wing» + «flow, run; ooze, trickle»
+    чтение 1: 2 img AN→PW par=n «фонтан — крылатый поток»
+JKGZW [deri] «handful, share, just portion (in distribution), measure or capacity (of a person)» ⟵ √ «hand»  | гнездо: «handy, skilled»
+    чтение 1: 2 mph-f BP→QN par=n «горсть → доля → мера способностей человека» || чтение 2: 1 mph-f BP→QN par=y «горсть → доля → мера человека; ср. «по силам»»
+J8QTA [deri] «†straight, upright, honest (aj.); esteem, regard, honour» ⟵ √ «‽pull»  | гнездо: «to go»; «attractive; importunate»; «straight»; «straight»; «to attract (physical and figurative)»; «line, direction, route, road, path»; «?attractive»
+    чтение 1: 2 mph-f MO→SO par=n «притягивающий к себе → почитание»
+J286W [имя: прочее] «January» ⟵ «young, *new» + «fire»
+    чтение 1: 2 img PW→TM par=n «январь — новый огонь года»
+J22FI [comp] «telepathy» ⟵ «far (and wide), afar, distant» + «bridge»
+    чтение 1: 1 img DF→MT par=n «телепатия — мост через даль» || чтение 2: 2 img SR→MT par=n «телепатия — мост вдаль между умами»
+JDO6J [имя: прочее] «Song of Gold, Singing Gold» ⟵ «gold (light or colour)» + «singing, song, musical sound»
+    чтение 1: 2 img LM→AV par=n «дерево света — поющее золото»
+JJGKC [deri] «pig» ⟵ √ «have strength»  | гнездо: «physical strength; might»; «strength (physical)»; «power, might, authority»
+    чтение 1: 2 feat QN→AN par=n «свинья (вепрь) — сильный зверь»
+JIMU4 [comp] «elder tree; elderberry» ⟵ «berry» + «woman, female»
+    чтение 1: 2 img MK→AV par=n «бузина — женская ягода»
+JP4JJ [deri] «floor» ⟵ √ «flatness»  | гнездо: «Wide World»; «sward, green, lawn»; «plane surface, plain, the flat»; «shelf»; «to stray, wander»; «to make wander»; «a plain»
+    чтение 1: 0 id SR→DF par=- «» || чтение 2: 1 feat SR→DF par=y «пол — плоская поверхность»
+JM8AA [comp] «[sidereal] year» ⟵ «round» + «Sun»
+    чтение 1: 0 id PW→TM par=- «» || чтение 2: 1 img PW→TM par=y «год — круг солнца; ср. лат. annus»
+JA22H [deri] «feast, festival» ⟵ √ «wish (for), want, desire»  | гнездо: «to wish, desire, want»; «festive, gay, joyous»; «feast, festival»
+    чтение 1: 2 mtn EM→SO par=n «праздник — исполнение желаемого»
+J8MFY [deri] «(white) blossom, flower» ⟵ √ «sleep»  | гнездо: «slumber»; «asleep»; «dream»; «dream»; «to dream»
+    чтение 1: 3 mph-q MT→AV par=n «цветок — сон, грёза»
+J6K3A [имя: место] «*Royal Bright City» ⟵ «bright, luminous» + «fortress, stronghold, strong place» + «high»
+    чтение 1: 0 id SR→SR par=- «» || чтение 2: 1 mph-q SR→DF par=y «высокий → царственный, о городе»
+JXMJL [имя: место] «Starwards» ⟵ «to, toward, into, against, -ward» + «(all) stars; ?silver»
+    чтение 1: 0 id SR→SR par=- «» || чтение 2: 1 feat PW→SR par=n «место, обращённое к звёздам»
+J8J20 [comp] «pearl» ⟵ «grind» + «noun suffix»
+    чтение 1: 2 feat PA→PA par=n «жемчуг — словно отшлифованная крупинка»
+J2P8F [deri] «red (?heat), smouldering heat» ⟵ √ «smoulder»  | гнездо: «to smoulder»; «ember, smouldering wood»; «brand»; «brand»; «embers»; «embers»
+    чтение 1: 0 id PW→PW par=- «» || чтение 2: 1 mtn PW→SP par=n «красный — цвет тлеющего жара»
+J574Y [comp] «unfolding, opening, revealing» ⟵ «abstract noun» + «to arrange, order, settle; to set, put, place; to write a book»
+    чтение 1: 2 mph-f PA→MT par=n «раскрыть — разложить по порядку» || чтение 2: 2 mph-s PA→MT par=y «раскрытие — выкладывание, ср. лат. exponere»
+J0P2P [deri] «foam, crest of wave, crest» ⟵ √ «*foam»  | гнездо: «spindrift, flying spray»; «spindrift, flying spray»
+    чтение 1: 0 id PW→PW par=- «» || чтение 2: 1 mtn PW→SR par=n «гребень — белая пена волны»
+JCTBH [deri] «rabbit» ⟵ √ «horse»
+    чтение 1: 2 mph-s AN→AN par=n «кролик — малый скакун, как конь»
+JUV2Z [deri] «beech (tree)» ⟵ √ «point»  | гнездо: «tooth»; «needle»; «cornered»; «corner (from outside)»; «point, end, tip, jutting end»; «beech»
+    чтение 1: 2 feat SR→AV par=n «бук — по острым орешкам или почкам»
+JTJPX [comp] «right hand, right side» ⟵ «hand» + «north»
+    чтение 1: 2 mtn SR→BP par=y «лицом на запад север справа, ср. иврит» || чтение 2: 1 mtn SR→SR par=y «лицом на запад север справа; ирл. deas»
+JTOAM [deri] «impetus, speed, haste, rash courage» ⟵ √ «steepness, rising»  | гнездо: «on; above, upon»; «heather»; «impetus, speed, haste, rash courage»; «summit, crest, hilltop»; «top»; «hill»; «steep; hill»
+    чтение 1: 2 mph-s SR→EM par=y «крутизна → стремительность; ср. англ. headlong»
+JDW7X [deri] «yawning» ⟵ √ «*call, shout»  | гнездо: «shout»; «shout»; «shout, call; name, nickname»; «to call, shout to»
+    чтение 1: 2 mtn LM→BP par=n «зевота — рот, раскрытый как в крике»
+JOK25 [deri] «state, condition» ⟵ √ «*together»
+    чтение 1: 2 mph-s SR→MT par=n «состояние — то, как сложено вместе»
+JVXNG [deri] «berry» ⟵ √ «drop, fall»  | гнездо: «fall, bump, drop»; «to fall down, drop»
+    чтение 1: 2 mph-s MO→AV par=n «ягода — капля, падающая с куста» || чтение 2: 1 mph-s MO→AV par=n «ягода — капля»

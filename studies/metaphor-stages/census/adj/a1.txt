@@ -1,0 +1,160 @@
+JDJES [deri] «tight, thick, dense, tough, hard» ⟵ √ «pack tight, press»  | гнездо: «throng, tight mass, crowd»; «to pack tight, compress, press; to gather»; «a crowd, crush, herd»
+    чтение 1: 0 id PA→SP par=- «» || чтение 2: 1 mtn PA→SP par=n «сжатое становится плотным и твёрдым»
+J4E5H [имя: человек] «?Forger Smith» ⟵ «strike; cut, hew with a sharp edge; kill, slay; forge metal» + «smith, builder, wright, artificer»
+    чтение 1: 0 id PA→MK par=- «» || чтение 2: 1 feat PA→MK par=y «человек по ремеслу; ср. фамилию Кузнецов»
+J94J0 [deri] «taut, tight; resonant (of strings)» ⟵ √ «*muscle»  | гнездо: «muscle, sinew; vigour, physical strength»; «taut, tight; resonant (of strings)»; «taut, tight; resonant (of strings)»; «muscle, sinew; vigour, physical strength»; «muscle, sinew; vigour, physical strength»
+    чтение 1: 2 mtn BP→LM par=n «струна из жилы — тугая и звонкая»
+JJVJG [имя: человек] «noble member of the Thindrim» ⟵ «noble» + «grey»
+    чтение 1: 1 feat SP→MK par=y «синдар названы серыми по признаку» || чтение 2: 0 id SO→MK par=- «»
+JOIVC [имя: место] «The Gore» ⟵ √ «kindle»  | гнездо: «to kindle»; «to kindle»
+    чтение 1: 3 mph-s PW→SR par=n «клин земли — словно язык пламени»
+JRLHH [deri] «safe, secure» ⟵ √ «*soft, gentle»  | гнездо: «soft, gentle»; «tarn»; «safe, secure»; «soft, gentle»; «tarn»; «softness, tenderness, gentleness»
+    чтение 1: 2 mph-q SP→SO par=n «мягкий, кроткий — не грозящий, безопасный»
+JEJUB [имя: человек] «Hammerer of Copper» ⟵ «hammer» + «metal»
+    чтение 1: 0 id PA→MK par=- «» || чтение 2: 1 feat PA→MK par=y «человек назван по кузнечному ремеслу»
+JFNEB [comp] «*temptation» ⟵ «gerund suffix, -ing» + «to veil, cloak, mantle» + «through»
+    чтение 1: 2 img CA→RB par=n «искушение — окутывание покровом насквозь»
+JPIH7 [deri] «to send» ⟵ √ «out»  | гнездо: «iron, steel»; «outside»; «to go»; «outside, near borders of, near, hard by, beside»
+    чтение 1: 1 spec SR→MO par=y «послать — заставить выйти наружу» || чтение 2: 0 id SR→MO par=- «»
+J24PA [deri] «(silver) spark» ⟵ √ «twinkle»  | гнездо: «to gleam, shine as a star»; «to sparkle, etc.»; «star»
+    чтение 1: 0 id SP→PW par=- «» || чтение 2: 1 feat SP→PW par=y «искра — то, что мерцает»
+JTKPL [имя: человек] «Ælfwine» ⟵ «Star-folk, Elf» + «friend»
+    чтение 1: 1 feat MK→MK par=y «человек по дружбе с эльфами; др.-англ. Ælfwine» || чтение 2: 0 id MK→MK par=- «»
+J1HM2 [comp] «snappy, ill-tempered» ⟵ «adjectival suffix» + «spiteful remark, snap of a dog»
+    чтение 1: 1 mph-q AN→EM par=y «сварливый — огрызающийся, как пёс, ср. snappish» || чтение 2: 0 id LM→EM par=- «»
+JQA0M [имя: место] «Elf-river» ⟵ «Star-Folk, Elves» + «Star-folk, Elf»
+    чтение 1: e id MK→PW par=- «» || чтение 2: 0 id MK→PW par=- «»
+JDRXD [имя: человек] «Elrond» ⟵ «star» + «vaulted or arched roof, vaulted hall»
+    чтение 1: 2 img PW→MK par=n «человек назван звёздным сводом»
+JZRRE [имя: народ] «middle-days» ⟵ «centre, middle» + «day (period from sunset to sunset)»
+    чтение 1: 2 mtn TM→MK par=n «народ назван по своей эпохе»
+JWE7Y [deri] «money» ⟵ √ «arrange»  | гнездо: «definite, planned, concerted, deliberate, prepense, meant»; «arrangement, grouping; book»; «board»; «series, course, plan, arrangement»; «to plan, arrange, intend, mean»; «to put»; «arrangement, settlement; place, spot»
+    чтение 1: 2 mtn SO→PT par=y «деньги — средство расчёта (ср. греч. nomisma)»
+JK4CH [comp] «unbroken, without break or cleavage, united, continuous; masked» ⟵ «privative prefix, without, -less» + «cleft, divided, split, cloven, forked, bifurcated; cleft, break, breach» + «privative prefix, without, -less»
+    чтение 1: 3 mph-s SR→CA par=n «в маске — лицо без разрыва»
+JSQRS [comp] «monster» ⟵ «he; 3rd sg. masc. pronoun» + «un-» + «proper, right, as it should be, fair»
+    чтение 1: 2 neg SP→RB par=n «чудовище — не-прекрасный»
+J642R [deri] «a snarl, ugly grin» ⟵ √ «dwarf»  | гнездо: «dwarf»; «to abash, to make ashamed»; «dwarf»; «of or belonging to the dwarves»; «dwarf»; «ill-tempered, sour, grumbling»
+    чтение 1: 2 mtn MK→BP par=n «оскал — по типичному носителю, гному»
+JYSUM [deri] «dear, beloved» ⟵ √ «esteem»  | гнездо: «esteem; estimate, computation»
+    чтение 1: 0 id EM→EM par=- «» || чтение 2: 1 mph-q MT→EM par=y «ценимый → дорогой, ср. англ. dear»
+JX2G5 [comp] «palatal series» ⟵ «silver» + «series»
+    чтение 1: 2 mtn PW→LM par=n «ряд назван по букве «серебро»»
+JCWW7 [deri] «rain» ⟵ √ «wet»  | гнездо: «rainbow»; «to rain»; «wet»; «wet, moist, damp»; «rain»
+    чтение 1: 0 id PW→PW par=- «» || чтение 2: 1 feat SP→PW par=n «дождь — мокрое»
+J8IGJ [deri] «one, only, alone, a single» ⟵ √ «remain alone»  | гнездо: «beyond the abode of the Mánir»; «only, but, still»; «to remain»; «solitary, deserted»; «outward»; «one»
+    чтение 1: 0 id QN→QN par=- «» || чтение 2: 1 gen QN→QN par=y «одинокий → один, ср. англ. alone/one»
+JYU99 [deri] «shoe, slipper» ⟵ √ «*rap, tap»  | гнездо: «to rap, tap (of feet)»
+    чтение 1: 2 feat SP→CA par=n «башмак — то, что стучит при ходьбе»
+JCNP2 [deri] «to go round, encircle» ⟵ √ «fade, die away, grow faint»  | гнездо: «to fade»; «*to fade, wane»
+    чтение 1: 3 mph-s SP→MO par=n «угасать — уходить, огибая по кругу»
+J9368 [deri] «light-substance; liquid light, *photons» ⟵ √ «glide, slip, slide, drip»  | гнездо: «wax»
+    чтение 1: 2 mph-f MO→PW par=n «свет — текучее, капающее вещество»
+JO8T6 [имя: прочее] «After-born» ⟵ «born» + «after [of time]»
+    чтение 1: 0 id TM→MK par=- «» || чтение 2: 1 feat TM→MK par=y «люди — рождённые позже; ср. рус. потомки»
+J5ZDJ [имя: народ] «Maidens of Yavanna» ⟵ «friend (f.)» + «Giver of Fruits»
+    чтение 1: 0 id SO→MK par=- «» || чтение 2: 1 feat RB→MK par=y «народ назван по служению богине»
+JO0ZF [comp] «feeling, sentiment» ⟵ «abstract noun» + «sense of touch, sense, sensation, feeling»
+    чтение 1: 1 mph-q SP→EM par=y «чувство души — от осязания» || чтение 2: 0 id SP→EM par=- «»
+JFM54 [comp] «*sound-taste» ⟵ «*taste» + «sound»
+    чтение 1: 0 id SP→SP par=- «» || чтение 2: 2 img SP→LM par=n «чувство звука — как вкус»
+JC62M [имя: человек] «Light Mando» ⟵ «shine» + «holy spirit» + «light» + «doomsman, judge» + «(Dread) Imprisoner»
+    чтение 1: 0 id RB→RB par=- «» || чтение 2: 1 img RB→MK par=n «человек назван светлым Мандосом»
+JK8I7 [deri] «warm, cosy» ⟵ √ «gold»  | гнездо: «gold»; «gold»
+    чтение 1: 2 mph-q PA→SP par=n «золотое сияние → тепло, уют»
+J5J3A [deri] «oath, pledge, solemn promise» ⟵ √ «duress, prison, doom, hell»
+    чтение 1: 2 mtn LJ→LJ par=y «клятва призывает рок на себя, ср. клясть»
+JTKX2 [имя: прочее] «Monday» ⟵ √ «slumber»  | гнездо: «slumber, sleep»; «to slumber, sleep»; «dream, vision»; «*to slumber, sleep»; «a nightmare, vision of the night»; «to dream»
+    чтение 1: 2 mtn BP→TM par=n «день назван по сну»
+JI6ZZ [deri] «bread (collective)» ⟵ √ «heap up, pile up»  | гнездо: «pile, (artificial) mound»; «a loaf or cake of bread»; «pile, (artificial) mound, heap»
+    чтение 1: 2 mph-s PA→FD par=n «хлеб — то, что сложено горкой»
+JKQJR [comp] «former; yesterday; tomorrow» ⟵ «adjectival suffix» + «before (of time); at back (of place)»
+    чтение 1: 2 mph-s SR→TM par=n «завтра позади: будущее мыслится за спиной» || чтение 2: 2 mph-s SR→TM par=n «позади — и вчера, и завтра»
+JFUFE [имя: прочее] «firstborn, eldest» ⟵ √ «*star-folk»
+    чтение 1: 2 mtn PW→MK par=n «перворождённые — звёздный народ, эльфы»
+JIF0Y [имя: прочее] «Moon» ⟵ √ «go down, sink, set (of Sun, etc.)»  | гнездо: «sunset»; «night»; «to set, sink (of Sun or Moon)»; «to come down, descend»; «down, under, beneath»; «down, low down»; «west»
+    чтение 1: 2 feat MO→PW par=n «луна — заходящее светило»
+JVM0P [comp] «dew» ⟵ «star» + «juice»
+    чтение 1: 2 img PW→PW par=n «роса — сок звёзд»
+JVAVR [deri] «tomorrow» ⟵ √ «that (by you)»  | гнездо: «that by you; thereupon»; «look (at what you have)!»
+    чтение 1: 2 mph-s GR→TM par=n «завтра — тот, следующий день»
+JG71K [deri] «metal» ⟵ √ «pale blue‽»  | гнездо: «mineral, gem, metal»; «pale (bluish) green»
+    чтение 1: 2 feat SP→PA par=n «металл — по бледно-синему отливу»
+JT52Y [deri] «?hawk or haste» ⟵ √ «?hawk»
+    чтение 1: 2 mph-f AN→MO par=n «поспешность — стремительность ястреба»
+JPVXJ [deri] «rabbit» ⟵ √ «horse»  | гнездо: «horse»
+    чтение 1: 3 mph-s AN→AN par=n «кролик — подобие малой лошади»
+JSBW4 [deri] «moth» ⟵ √ «crush, squeeze, pulp»  | гнездо: «tender, soft, kind, gentle»; «to crush, squeeze»; «soft, yielding, tender (of meat, substances, etc.)»; «tender»; «street, road»; «to devour»; «to chew»
+    чтение 1: 1 feat FD→AN par=y «моль — изъедающая, ср. моль/молоть» || чтение 2: 2 feat PA→AN par=y «моль — грызущая, ср. моль и молоть»
+J9I1P [deri] «thought, notion, idea» ⟵ √ «indicate, signify, show, represent, betoken, mark, to point at»  | гнездо: «to indicate»
+    чтение 1: 2 mtn LM→MT par=n «мысль — то, что знак обозначает»
+JTDIE [deri] «willow» ⟵ √ «*fringe»  | гнездо: «fringe»; «border, fringe»; «willow»
+    чтение 1: 2 mph-s SR→AV par=n «ива — бахрома свисающих ветвей»
+JF40O [comp] «Spanish [chestnut]» ⟵ «chestnut» + «taper fingered, light fingered, long fingered»
+    чтение 1: 2 mph-s BP→AV par=n «каштан — длиннопалый, по форме листьев»
+JHI3T [comp] «without chief» ⟵ «mountain» + «privative prefix, without, -less»
+    чтение 1: 2 mph-s SR→SO par=n «вождь — вершина над людьми»
+J8IZY [deri] «lyre» ⟵ √ «*squeak»  | гнездо: «to speak high, squeak»; «squeaking»
+    чтение 1: 2 feat LM→LM par=n «лира — то, что звенит, пищит»
+JDCXR [deri] «before; than [comparison]» ⟵ √ «*open, extend»  | гнездо: «moor, heath, open space»; «‽»; «level, smooth»; «space, room, place»; «level, smooth; fair, equitable»
+    чтение 1: 3 mph-s SR→GR par=n ««перед» — открытое пространство впереди»
+J59AT [deri] «cross; crossing» ⟵ √ «*across»  | гнездо: «door»; «to cross, go athwart, cross rivers»; «across, athwart»; «passage, ford, crossing»; «cross, crucifix»; «passage, ford»; «gate»
+    чтение 1: 0 id SR→SR par=- «» || чтение 2: 1 feat SR→RB par=y «крест — перекрестье линий; ср. англ. cross»
+JLGMI [deri] «*stronghold» ⟵ √ «*strong»  | гнездо: «strong, powerful (in body)»; «chief»; «great stake»
+    чтение 1: 0 id SP→WH par=- «» || чтение 2: 1 feat PA→WH par=y «крепость — сильное место, англ. stronghold»
+JWYFG [comp] «likely to come, probable (of future events)» ⟵ «handy, skilled» + «(verbal) adjective ending» + «to come»
+    чтение 1: 0 id MO→TM par=- «» || чтение 2: 1 mph-f MT→TM par=y «способный прийти — вероятный, ср. англ. apt»
+JL5YJ [comp] «recklessness; carelessness; security» ⟵ «inwards, interior, inside, heart» + «not to be, not to do»
+    чтение 1: 2 img BP→EM par=y «беспечность — без сердца (ср. лат. securus)»
+JCY8T [имя: человек] «Fruit-giver» ⟵ «fruit» + «gift» + «fruit»
+    чтение 1: 0 id AV→RB par=- «» || чтение 2: 1 feat AV→MK par=y «имя по делу: даритель плодов»
+JJGV7 [comp] «dragonfly» ⟵ «one of a tribe of the orcs, a goblin» + «fly»
+    чтение 1: 2 img MK→AN par=n «стрекоза — муха-гоблин»
+J95IJ [имя: человек] «*Moon-fist» ⟵ «Moon» + «fist, closed hand»
+    чтение 1: 2 img PW→MK par=n «человек назван лунным кулаком»
+J8JTZ [comp] «monster» ⟵ «*beauty» + «The Beautiful; Fair Folk» + «not, un-, in-»
+    чтение 1: 2 neg SP→RB par=n «чудовище — не-прекрасный»
+JIXY6 [deri] «drear» ⟵ √ «*secret»
+    чтение 1: 2 mph-q MT→EM par=n «сокрытое — тёмное, отсюда унылое»
+JPD9E [deri] «wide» ⟵ √ «bottom, ground»  | гнездо: «wide, broad»
+    чтение 1: 2 mph-s SR→SR par=n «широкий — простёртый, как земля»
+JC5Y6 [имя: человек] «Renewer» ⟵ «agental suffix» + «to renew, heal»
+    чтение 1: 0 id PA→MK par=- «» || чтение 2: 1 feat PA→MK par=y «человек назван по делу — обновитель»
+J5LGP [deri] «headland» ⟵ √ «give to feed; feed, pasture; graze»
+    чтение 1: 2 mtn PA→PW par=n «мыс — место выпаса скота» || чтение 2: 2 mtn PA→PW par=n «мыс — место выпаса скота»
+JB7DP [comp] «dawn» ⟵ «up, upwards, towards head of, above» + «slope, hill side, ascent»
+    чтение 1: 2 img SR→TM par=n «рассвет — подъём вверх по склону»
+J2VHQ [имя: народ] «Days of Gloaming» ⟵ «day (24 hours)» + «shady, shadowy, gloomy; gloom(iness)»
+    чтение 1: 2 mtn TM→MK par=n «народ назван по эпохе сумерек»
+JRSDS [comp] «grammar; collection of writing» ⟵ «writing» + «close grouping»
+    чтение 1: 1 mtn LM→GR par=y «грамматика — по письменам (ср. γραμματική)» || чтение 2: 0 id LM→LM par=- «»
+JE15G [comp] «*temptation» ⟵ «fence, border, edge; bound, limit; go round, encircle» + «abstract noun, adverb» + «through»
+    чтение 1: 2 img SR→RB par=n «искушение — зов за ограду»
+JWJKL [deri] «slender» ⟵ √ «pierce»  | гнездо: «through»; «through»
+    чтение 1: 2 mph-s PA→SR par=n «тонкий — пронзающий, как игла» || чтение 2: 2 mph-s PA→SR par=n «тонкий — словно пронзающее острие»
+J2Y9P [comp] «light of the house, indwelling spirit» ⟵ «light, bright, sunny» + «house; outhouse, shed, hut, booth; building used for a dwelling or other purposes; †body»
+    чтение 1: 2 img PW→RB par=n «дух — свет в доме-теле»
+J0UMB [deri] «mother» ⟵ √ «go up»  | гнездо: «more»; «hilly»; «up»; «hill, mountain with steep sides; lump, clump, mass»
+    чтение 1: 3 mph-s SR→MK par=n «мать — возвышающаяся над детьми»
+J15QZ [deri] «jar» ⟵ √ «turn»  | гнездо: «earthenware; earthen jar»; «earthenware»; «to turn»
+    чтение 1: 0 id PA→DF par=- «» || чтение 2: 1 mtn MO→DF par=n «кувшин — вращаемый на гончарном круге»
+J8UJK [deri] «warrior, champion, hero; man; †sword, †shepherd» ⟵ √ «‽cry, bleat»  | гнездо: «gull, seamew»; «sheep»; «shepherd»; «shepherd»; «crying, weeping»; «to cry»; «sheep»
+    чтение 1: 2 mph-f SO→WH par=y «пастух народа → воин, ср. гомеровское ποιμὴν λαῶν» || чтение 2: 2 mph-f MK→WH par=y «пастырь народа — воитель, ср. ποιμὴν λαῶν»
+J5KBZ [comp] «original» ⟵ «adjective suffix» + «causation»
+    чтение 1: 1 mtn MT→TM par=y «изначальный — относящийся к причине; ср. лат. origo» || чтение 2: 0 id MT→MT par=- «»
+JKDBQ [deri] «flower» ⟵ √ «elm»
+    чтение 1: 2 mtn AV→AV par=n «цветок — от цветения вяза»
+JO4QF [deri] «bold; wise» ⟵ √ «dare»  | гнездо: «chief»; «valour»; «bold»; «valour»
+    чтение 1: 2 mph-q EM→MT par=n «мудрость — дерзание мысли»
+J2CXU [comp] «torrent» ⟵ «abstract ending» + «steep, falling steeply (of river)»
+    чтение 1: 1 feat SR→PW par=y «поток — круто падающая вода» || чтение 2: 0 id PW→PW par=- «»
+JYHY1 [deri] «to devour, destroy» ⟵ √ «pierce, boring»  | гнездо: «through»; «*to pierce»; «worm»; «waste, ruin, destruction»
+    чтение 1: 2 mph-f PA→FD par=n «пожирать — прогрызать насквозь, как червь»
+JMPYX [имя: место] «Singing Stone» ⟵ «stone, rock» + «singing»
+    чтение 1: 0 id PW→PW par=- «» || чтение 2: 1 img LM→PW par=n «камень, звенящий словно поющий»
+JWY7S [deri] «to dislike, to not like» ⟵ √ «‽groan, moan»
+    чтение 1: 2 mtn LM→EM par=n «неприязнь — стон при нелюбимом»
+JCD13 [deri] «need» ⟵ √ «compel, force, subject, oppress»  | гнездо: «need»; «to compel»; «tyrannous, cruel, oppressive»; «to oppress»; «must (impersonal)»
+    чтение 1: 0 id SO→MT par=- «» || чтение 2: 1 mtn SO→MT par=y «нужда — принуждение, ср. англ. need»
+J3NQS [deri] «helm» ⟵ √ «*stick up»  | гнездо: «hill (with a flat top), hill top; town on a hill»; «centre»; «island, isle»; «knob, lump»; «isle (with high steep coast)»
+    чтение 1: 2 feat SR→WH par=n «шлем — торчащее над головой» || чтение 2: 2 mph-s SR→CA par=n «шлем — выступ, бугор над головой»

@@ -1,0 +1,99 @@
+AZVKK [deri] «to rend, break asunder» ⟵ √ «break asunder»  | гнездо: «to break asunder»
+A2XBS [имя: прочее] «Arcturus» ⟵ «sparkle» + «*black, dark» + «dark, black»
+JJCRP [deri] «crumb» ⟵ √ «*little»  | гнездо: «little, a (little) bit; diminutive»; «piece, bit (of indeterminate size)»; «bit, small piece»; «little (in quantity)»; «little (of amount)»; «little»; «crumb»
+S31FJ [имя: человек] «Golden» ⟵ «gold» + «adjective or agental suffix»
+6BJ19 [deri] «to choke, drown (trans.)» ⟵ √ «*choke, suffocate, drown»  | гнездо: «mist»; «choking smog, smoke»; «to choke, suffocate, (esp.) drown»; «drowned, choked, speechless»
+O9JFR [имя: место] «Tower of Ingwë» ⟵ «(isolated) tower» + «Prince of Elves»
+I0A4Z [comp] «making, manufacture, construction» ⟵ «general action verbal suffix» + «to do, make, build»
+XEHWM [deri] «swan» ⟵ √ «rushing»  | гнездо: «swan»
+3EZV5 [имя: народ] «Sindar» ⟵ «collective or group plural» + «grey»
+OOEWF [deri] «craft» ⟵ √ «craft»  | гнездо: «cunning, wily»; «left hand»; «cunning»
+MRIA9 [deri] «call» ⟵ √ «call, cry»  | гнездо: «to cry»
+3FNXF [deri] «baked, dark brown» ⟵ √ «*bake»  | гнездо: «to bake»; «oven»; «blazing hot»; «a sear, mark of a burn»; «sunburnt, swart, dark-brown»; «fierce, violent»; «to scorch»
+FTOW2 [comp] «husband» ⟵ «lord» + «state of marriage»
+G3K1V [comp] «*tripping lightly» ⟵ «beautiful (of sound), sweet, melodious; soft, gentle, light» + «to run (or leap, of animals or men)»
+9M1IE [comp] «sifted, winnowed» ⟵ «adjectival suffix» + «to sift, sort out, winnow»
+XIE7C [comp] «final end, the very last» ⟵ «end, butt, bottom» + «end»
+W1SK6 [deri] «to lament, weep, wail for, make moan for» ⟵ √ «weep»  | гнездо: «tear»; «weeping»; «grief»; «tear»
+L23PZ [имя: прочее] «Void» ⟵ √ «yawn, gape»  | гнездо: «hole, perforation, opening, mouth»; «hole, gap»; «void»
+Y51RD [comp] «hunger (great), famine» ⟵ «abstract noun» + «hungry»
+G9ZE2 [comp] «autumn, harvest [time or act]» ⟵ «fruit» + «abstract noun, adverb»
+4WFIV [имя: место] «Dark Oppression» ⟵ «dark (with evil implications), gloomy, hellish» + «oppression, pressure»
+5IGXD [deri] «to feed» ⟵ √ «give to feed; feed, pasture; graze»  | гнездо: «field spirit, fay of the meads»; «food, feed, fodder»; «(green) fodder, herb, grass»; «to graze, pasture, give to feed, feed»; «(act of) feeding»; «water meadow; long grass»; «to put to grass, graze, pasture, feed»
+RS3ZV [deri] «to master, defeat, have victory over» ⟵ √ «dominate, master, conquer; power [over others], mastery (legitimate or illegitimate), control (of other wills); strong, mighty in power»  | гнездо: «(very) mighty, masterful; vast, of unmeasured might or size»; «to master, conquer, dominate, win»; «big, great»; «*might, mastery»; «lord»; «*to strengthen»; «master»
+XBV5Z [имя: народ] «Free-noldoli» ⟵ «Gnome» + «free»
+D5UPX [comp] «on the ground» ⟵ «adjective suffix» + «on the ground»
+9D200 [имя: место] «Langstrand» ⟵ «long» + «beach, shore»
+QVNC0 [deri] «home» ⟵ √ «dwell, inhabit»  | гнездо: «Earth, World»; «to abide»; «home, dwelling, house, habitation; earth»; «home»; «homewards»; «at home»; «Earth»
+LIZEF [имя: человек] «Nightingale» ⟵ «sparkle, emit slender (silver pale) beams» + «child [f.]» + «(starry) twilight, starlit dusk»
+980XI [comp] «to make sit, set» ⟵ «cause» + «to sit»
+0U0CK [comp] «two-handed» ⟵ «double, second time» + «handy, skillful; having a hand, handed; shapely»
+ECRAJ [deri] «to appear, seem» ⟵ √ «look (see or seem)»  | гнездо: «look, face, expression, countenance»
+0GSHE [имя: место] «Elf-river» ⟵ «Star-Folk, Elves» + «Star-folk, Elf»
+DVU92 [deri] «sickness» ⟵ √ «*sick»  | гнездо: «sickness»; «sickness»
+S45E4 [deri] «judgment or desire» ⟵ √ «judge»  | гнездо: «to judge»; «statute»; «judge»
+HECDP [deri] «inwards» ⟵ √ «in, into»  | гнездо: «in, inside»; «*in»
+5HUFE [deri] «fate, doom» ⟵ √ «fate»  | гнездо: «destiny»; «to destine»; «fated, fey; fate»; «fate, doom»; «doomed, *fated»; «to doom»
+O39DH [deri] «son» ⟵ √ «son»  | гнездо: «(big) boy, son»
+ZJ7BR [deri] «to possess, have, keep» ⟵ √ «possess»  | гнездо: «rich»; «lord, sir»; «wealth»; «rich, powerful»; «lord»
+AB79A [deri] «arm» ⟵ √ «stretch forward»  | гнездо: «to stretch out, reach»; «wing; arm»; «arm»; «The Sea»; «extent, reach; region, sphere, district; scope»; «to reach at, reach for; to reach, extend (intr.)»; «arm, strength»
+U8JTE [deri] «to emit; to issue» ⟵ √ «under»  | гнездо: «dale, dell»; «beneath»; «the under»; «outside»; «out of, forth, from»; «lowlying»
+QTZ6Y [deri] «authority, rule; strength» ⟵ √ «am strong»  | гнездо: «king»; «to kindle»; «can, to be able»; «strong»; «might, strength, power»; «haughty»; «wood (as material), (orig.) firewood»
+QMDSB [deri] «to roll up, furl» ⟵ √ «*roll (up)»  | гнездо: «breakers, waves, surf»; «to roll»; «sea-marge»
+EBXWY [имя: человек] «*Noble Iron» ⟵ «iron» + «high, noble, exalted, lofty»
+LMLP7 [имя: место] «Southern Gondor» ⟵ «Stone-land» + «southern, south»
+X7CLB [deri] «spearman» ⟵ √ «spear, (sharp) point, thorn»  | гнездо: «to stab»; «spine, thorn, point»; «spear point»; «spear-point»; «spine, *spiny quill or bristle»; «thorn»
+ASRWV [deri] «change» ⟵ √ «change, alter(nate), shift»  | гнездо: «to change [self], alternate»; «to change [something]»; «change»
+NKJXC [comp] «outer, outermost» ⟵ «remain alone» + «outward»
+K471N [deri] «fog» ⟵ √ «mist, fog»  | гнездо: «grey»; «fog»; «fog»; «foggy, obscure, vague»
+OJ839 [deri] «land» ⟵ √ «dwell, stay, rest, abide»  | гнездо: «land, country, region where certain people live; clan, race, folk, kindred»; «land, dwelling-place, region where certain people live»; «to dwell, stay»
+RIA0B [deri] «steeple» ⟵ √ «lofty, high, height combined with strength/size/majesty»  | гнездо: «tower, great towering building»
+0VMH4 [deri] «judgment» ⟵ √ «judge»  | гнездо: «to decide»; «distinction»
+7HO26 [deri] «to roof» ⟵ √ «cover, roof»  | гнездо: «roof»; «to cover»; «to cover, roof over»
+EMNTL [comp] «stone monument; stone-cairn» ⟵ «abstract noun» + «stone, rock»
+LI1H9 [comp] «mid-year (Númenórean calendar)» ⟵ «centre, middle» + «(seasonal) year»
+8AYZ2 [deri] «arrow» ⟵ √ «*feather; arrow»  | гнездо: «feather; arrow»; «arrow»; «arrow, dart»; «arrow»
+LGS7N [имя: место] «*Long Cave» ⟵ «long» + «large excavation, delving, underground dwelling»
+UMD81 [deri] «shaped stone, flag [stone]» ⟵ √ «?crush, pound»  | гнездо: «street, (made or stone) road»
+PE5HG [имя: человек] «*World-jewel» ⟵ «The World» + «jewel, gem, precious thing, treasure; precious»
+7605B [comp] «south» ⟵ «left-hand, south» + «way»
+WNZ7M [deri] «to tear» ⟵ √ «burst asunder»
+17NBQ [deri] «night, dimness, twilight, dusk, darkness» ⟵ √ «dark»  | гнездо: «blind»; «blind»; «night, dimness; dim, dark»
+A4Y3M [deri] «to stand» ⟵ √ «stand»  | гнездо: «lofty, tall, high»
+GQ1H2 [comp] «leaf fall, autumn» ⟵ «leaf» + «to scatter, blow about»
+64RK3 [deri] «*to lay (something down)» ⟵ √ «lie»  | гнездо: «to lie (down)»; «to lie (down)»
+ZLPPI [comp] «to encircle; to circle, go round» ⟵ «circle» + «verbal suffix»
+T0SQR [deri] «fairy» ⟵ √ «small»  | гнездо: «Kindred of Inwë»; «Faëry»; «Fäery»; «tiny»; «little»; «small»; «less»
+HC52O [deri] «high» ⟵ √ «*high»  | гнездо: «high»; «high»; «sky; high»; «high, noble, lofty, sublime, divine»; «height, summit; height, loftiness, sublimity»; «summit»
+DWQWA [deri] «army, band, troop» ⟵ √ «*gather»  | гнездо: «folk, people, tribe»; «dwelling, hamlet»; «*to gather»; «walled tower»; «tribe»; «horde, host»; «to gather, collect»
+8FVMF [deri] «slumbrous, drowsy» ⟵ √ «doze, slumber»  | гнездо: «to slumber»; «King of Dreams»; «dream»; «to sleep deep, dream (tr.)»; «to put to sleep, send to sleep»; «slumber, sleep»; «slumber»
+DMHW6 [имя: место] «Land of Willows» ⟵ «willow» + «woodland, *land»
+FTGHB [deri] «to be silent» ⟵ √ «silence»
+DZ28F [comp] «hero, warrior» ⟵ «masculine suffix» + «heroism, valour»
+LACJ8 [deri] «double» ⟵ √ «two, double, bi-, di-; back, re-; across, over, lying from side to side»
+7JHRD [имя: место] «Elvenhome» ⟵ «Elf» + «home, dwelling, house, habitation; earth»
+S337K [deri] «each; all, every» ⟵ √ «all, every»  | гнездо: «everywhere»; «everything»
+IK4QR [имя: человек] «Steadfast(ness), Faithful» ⟵ «person, being, individual» + «ancient name suffix (usually but not always masculine)» + «endure»
+UDXUB [comp] «road, path, way» ⟵ «agental suffix» + «to walk»
+IN6T3 [имя: место] «Long Wall» ⟵ «long» + «wall»
+WMI7E [comp] «vowel-sign» ⟵ «voice, resonance of the vocal chords, vowel» + «(written) letter; sign, token, indicator»
+J90CP [deri] «hook» ⟵ √ «catch»  | гнездо: «claw, fist»
+UAIL7 [имя: место] «*Forest (of) Black Night» ⟵ «night, dimness, twilight, dusk, darkness» + «black, dark; black of hair» + «forest, (great) wood»
+EY27G [deri] «to shape» ⟵ √ «shape, make»  | гнездо: «wright, maker»; «shape, frame; shaped»; «shapely»; «shaped, formed»; «outline»
+QKL17 [deri] «lore, knowledge» ⟵ √ «*know»  | гнездо: «to know, learn»; «knowledge»; «to have knowledge»
+GR9E3 [deri] «lying in bed, bedridden, sickness» ⟵ √ «lie (down)»  | гнездо: «to lie»; «lying in bed, bedridden; sickness»; «bed»; «flat isle on a river»; «lair, resting-place»
+JV9H5 [deri] «poison, poisonous substance» ⟵ √ «*poison»  | гнездо: «venom, poison, poisonousness»; «to poison, envenom, fill with poison»; «venom, poison(ousness)»; «poison(ous substance)»
+J3ZLO [deri] «inhabited, tilled» ⟵ √ «‽»  | гнездо: «dwelling, village, hamlet»; «steadfastness, faith, trustiness»; «rest, stillness, remaining, steadfastness»; «peace»; «stiff, solid»; «weary»; «unmoved, steadfast»
+6LGUL [deri] «night» ⟵ √ «*darkness»  | гнездо: «dark, murk, fog; night, evening»
+L54IL [deri] «both» ⟵ √ «dual»  | гнездо: «*double, both»
+HXD2T [deri] «smoke» ⟵ √ «*smoke, smoulder»  | гнездо: «wood smoke»; «to smoulder»
+SCKMX [deri] «a fire, an artificial fire» ⟵ √ «consume by fire»  | гнездо: «to burn»; «to set fire to»; «boil»; «hearth»; «blaze, flame»
+D4QCU [deri] «gone forth, away» ⟵ √ «*depart, travel»  | гнездо: «way, path»; «away, hence, forth»; «staff»; «gone, on the road, past, over, lost»; «road»; «way, path»; «way, road, journey»
+AWJU9 [comp] «forester» ⟵ «agental suffix» + «forest, wood»
+HSJTP [deri] «dew» ⟵ √ «*cold»  | гнездо: «cold, damp, chilly»; «rime, frost; cold»; «dew»; «coolness, cool; a sudden breeze or cold breath»; «cool, cold»
+475OU [comp] «Wizard» ⟵ «know» + «agental suffix»
+QC80Q [deri] «wall» ⟵ √ «*wall»  | гнездо: «wall»
+SE1GB [deri] «to let slip, lose, mislay, forget; (intr.) to be lost» ⟵ √ «*flow of time»  | гнездо: «time, the course of time; (properly) lapse»; «*lost»; «quick, agile, nimble, light»; «to go, depart, be over, finish, end, die»; «bygone, ended»; «to cease speaking, become silent»
+9NDFQ [deri] «northern» ⟵ √ «right-hand»  | гнездо: «right or north»; «right [hand], dexter»; «right or north»; «north»; «right (hand)»
+XR2S1 [deri] «(of plants) alive, having sap, green, vigorous» ⟵ √ «*life (esp. plants)»  | гнездо: «vegetable, plant (species)»; «living thing, (esp.) vegetable»; «life, mode of life»; «to lead a life, gain a living»; «to refresh; to revive (intr.)»; «juice, sap; energy, vitality; (aj.) fresh»; «a plant, herb»
+2RT7L [deri] «gulf, gap» ⟵ √ «*separate»  | гнездо: «gulf, gap»; «other»; «different»; «or»; «strangeness, estrangement»; «yet, however»; «to separate, sever, divide; to depart, leave»
