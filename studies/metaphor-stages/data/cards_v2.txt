@@ -1,0 +1,540 @@
+C001 [comp] «not to be said, that must not be said» ⟵ «will not, do not» + «speakable, pronounceable, *able to be said» + «negation (refusing or forbidden)»
+C002 [имя: место] «Glittering Torrent» ⟵ «glass, crystal» + «come swooping down»
+C003 [deri] «to return» ⟵ √ «*circle»  | гнездо: «around, all around»; «disc, orb, circle»; «orb of Moon»; «round, circular; revolving, returning, recurrent»; «year, circle»; «ring, disc»; «twist, wrench, turn»
+C004 [имя: человек] «Iron-handed» ⟵ «iron» + «handy, skillful; having a hand, handed; shapely»
+C005 [deri] «fern» ⟵ √ «fine, thin»  | гнездо: «fern»; «thin, lean»; «fine hair, line»; «seaweed»
+C006 [deri] «to quench» ⟵ √ «flow (strongly), flood, drench, inundate, pour»
+C007 [comp] «leap» ⟵ «gerund» + «to leap»
+C008 [comp] «evil-doing» ⟵ «to do, make» + «evil-»
+C009 [deri] «shaped stone, flag [stone]» ⟵ √ «?crush, pound»  | гнездо: «street, (made or stone) road»
+C010 [comp] «learned, educated» ⟵ «noun suffix» + «a letter, mark, sign»
+C011 [deri] «ill» ⟵ √ «*disease»  | гнездо: «to ail»; «disease»; «pestilence»
+C012 [deri] «gathering, assembly, assemblage, collection» ⟵ √ «gather, collect»  | гнездо: «to collect»; «to gather, assemble»; «to come together, meet; to gather, assemble»; «to bring together, make meet»
+C013 [deri] «song» ⟵ √ «sing, warble»  | гнездо: «to sing»; «to sing»; «tale»
+C014 [comp] «descent» ⟵ «abstract noun» + «to beget, create»
+C015 [deri] «to cut, shape» ⟵ √ «shape, cut out, scoop»  | гнездо: «small boat, vessel, dish»; «shape, cut»; «shape, cut, fashion, shapeliness»; «small boat»
+C016 [deri] «to be silent» ⟵ √ «silence»
+C017 [имя: место] «?Remote Lands» ⟵ «-land, country» + «remote»
+C018 [deri] «lofty, tall, high» ⟵ √ «stand»  | гнездо: «to stand»
+C019 [deri] «dusk, mist, haze; bleared» ⟵ √ «*mist, dimness»  | гнездо: «to fade»; «dim, fading»
+C020 [comp] «*like nothing» ⟵ «*like nothing» + «like, as» + «none, nothing»
+C021 [comp] «western» ⟵ «adjectival suffix» + «sunset, (orig.) going down; west; evening»
+C022 [comp] «at another time, at some other time» ⟵ «time» + «other, different (of larger numbers)»
+C023 [comp] «*of stone» ⟵ «adjective suffix» + «rock, stone (as a material)»
+C024 [comp] «landless» ⟵ «oak» + «privative prefix, without, -less»
+C025 [deri] «hard» ⟵ √ «steadfast»  | гнездо: «steadfast»
+C026 [deri] «gong» ⟵ √ «*bang, drum»  | гнездо: «small drum»; «to bang»; «cymbal, tambourine»
+C027 [deri] «heaven, the uttermost region beyond the world» ⟵ √ «ether, the slender airs among the stars»  | гнездо: «ether»; «sky, heavens»; «Ilúvatar, God»; «sky»
+C028 [deri] «voice» ⟵ √ «cry»  | гнездо: «to shout»; «shout»; «voice»; «to shout»
+C029 [deri] «throne» ⟵ √ «sit»  | гнездо: «seat»; «to sit down»; «to sit»; «to set, settle»; «lofty»; «seat»
+C030 [deri] «queen» ⟵ √ «high, lofty; noble»  | гнездо: «high; king or queen (in compounds)»; «lofty, high»; «height, summit of high mountain»
+C031 [deri] «short stabbing sword» ⟵ √ «sharp point»  | гнездо: «urchin, hedgehog»
+C032 [deri] «black, dark; night» ⟵ √ «black, dark, darkness»  | гнездо: «dark, black; darkness, night»; «black, dark; black of hair»; «dark(ness); †night»
+C033 [deri] «cleaver» ⟵ √ «cleave»
+C034 [comp] «shingle» ⟵ «grouped, together» + «shingle, piles of stones»
+C035 [deri] «cleft; cleft, cloven, separate» ⟵ √ «cut, cleave»  | гнездо: «*to cut»; «*cut»
+C036 [deri] «silver» ⟵ √ «silver»  | гнездо: «silver»; «silver»
+C037 [имя: место] «Dark Oppression» ⟵ «dark (with evil implications), gloomy, hellish» + «oppression, pressure»
+C038 [deri] «gentle, kind; soft» ⟵ √ «gentle»  | гнездо: «fluff, down, soft stuff»; «to soothe»; «to run or flow smoothly»
+C039 [comp] «(evening) twilight» ⟵ «twilight, evendim» + «re-»
+C040 [comp] «hither» ⟵ «motion to or towards a point» + «this, here»
+C041 [deri] «to know» ⟵ √ «*know»  | гнездо: «wise»; «to know»; «knowledge, lore»; «knowledge, wisdom»; «feeling, sensation; notion»; «to know, be aware, perceive, feel»
+C042 [deri] «to dwell» ⟵ √ «dwell»  | гнездо: «village»; «dwelling, hall»; «strong place, fort; walled town, city»; «to dwell»
+C043 [comp] «cousinship» ⟵ «cousin» + «*kinship, kin, kindred, clan»
+C044 [deri] «free (of things)» ⟵ √ «free»  | гнездо: «free (of persons)»; «to be free to do»
+C045 [deri] «dusk, gloom, darkness; shadow, cloud» ⟵ √ «*lurk; shadow»  | гнездо: «to hide, lurk»; «secret»; «shade, shadow»; «gloom, shade»
+C046 [deri] «to rise» ⟵ √ «rise, up, high»  | гнездо: «rising»; «(high isolated) tree»; «to raise, lift»; «above»; «tree»
+C047 [comp] «appetite» ⟵ «abstract noun» + «to like»
+C048 [имя: человек] «?Steadfast-flame» ⟵ «steadfast; trusty man, faithful vassal» + «(leaping) flame»
+C049 [deri] «smooth, glossy» ⟵ √ «*level, smooth»  | гнездо: «to smooth out; stroke»; «a level, a flat; fair dealing»; «(high) road, level way, street»
+C050 [deri] «to grow [up]» ⟵ √ «grow»  | гнездо: «to become»
+C051 [comp] «*that place (mentioned)» ⟵ «place» + «that [anaphoric]»
+C052 [имя: прочее] «Moon» ⟵ √ «wander, stray»  | гнездо: «straying, wandering»; «to stray, *wander»; «wanderer, pilgrim»; «Moon»; «errant»; «to stray, wander»
+C053 [comp] «to cause interest, interest (oneself)» ⟵ «enquire of, question, examine something» + «verbal suffix»
+C054 [deri] «like iron» ⟵ √ «to hammer»  | гнездо: «great hammer»; «of iron»; «iron»
+C055 [имя: прочее] «*Torment Demon» ⟵ «torment» + «demon»
+C056 [comp] «flat surface, level, plane» ⟵ «abstract noun» + «smooth, level»
+C057 [comp] «bubble; merboy» ⟵ «abstract noun» + «bubble; bladder; blister»
+C058 [comp] «without light» ⟵ «negative prefix attached to adjectives» + «bright, light»
+C059 [deri] «glittering light» ⟵ √ «glitter»  | гнездо: «brilliance»; «glittering»
+C060 [имя: прочее] «Longbeard» ⟵ «long» + «beard»
+C061 [deri] «water, stream; flowing, wet» ⟵ √ «flow, water; clear, transparent»  | гнездо: «wet»; «(clear) pool»; «pellucid»; «clarity, transparence, limpidity»; «liquid»; «wet»; «dripping wet»
+C062 [имя: прочее] «male god» ⟵ «noun suffix» + «one of the gods»
+C063 [deri] «green sward, glade» ⟵ √ «*smooth»  | гнездо: «smooth, slippery»; «a sward, glade»; «smooth, slippery»; «smooth place; slide»; «slippery, peril(o)us»
+C064 [deri] «strangeness, estrangement» ⟵ √ «*separate»  | гнездо: «gulf, gap»; «other»; «different»; «or»; «yet, however»; «to separate, sever, divide; to depart, leave»; «split, crack; division, quarrel»
+C065 [comp] «merry song» ⟵ «abstract noun» + «to sing (gaily)»
+C066 [comp] «k-series» ⟵ «light, lamp» + «row, series, line»
+C067 [deri] «outside» ⟵ √ «under»  | гнездо: «dale, dell»; «beneath»; «the under»; «out of, forth, from»; «lowlying»; «to emit; to issue»
+C068 [comp] «when, whenever» ⟵ «that, what (relative pronoun)» + «always, at all times, ever»
+C069 [deri] «fresh and green, viridis, green (of leaves/herbiage)» ⟵ √ «*be alive, flourish»  | гнездо: «green»; «green»; «plant»; «summer»; «to praise, bless»; «summer»; «fresh»
+C070 [deri] «summit, head, top (only used of mountains etc.); (round) hill; crown of head» ⟵ √ «extended»  | гнездо: «to stick out»; «head»; «hill, knob, prominence»; «to excell, exceed»
+C071 [имя: человек] «Son of the Dark» ⟵ «*black, dark» + «son, male descendant, (great) grandson»
+C072 [comp] «*here (by us)» ⟵ «abstract ending» + «*here (by us)»
+C073 [comp] «*like that (mentioned)» ⟵ «*like that (mentioned)» + «like, as» + «that [anaphoric]»
+C074 [comp] «helmet» ⟵ «helmet» + «head» + «helmet, helm»
+C075 [deri] «she-goat» ⟵ √ «bleat»  | гнездо: «to lament»; «bleat, cry of goat or sheep»
+C076 [deri] «pebble» ⟵ √ «*babble»  | гнездо: «to chatter, babble»; «babbler»
+C077 [имя: человек] «Frodo» ⟵ «old» + «wise»
+C078 [имя: прочее] «Star of High Hope» ⟵ «noble, royal, high» + «star; (bright) spark, silver glint, twinkle of light»
+C079 [deri] «stiff, wooden» ⟵ √ «wood»  | гнездо: «great tree»; «wood (as material)»; «firm, strong, (?withstand)»; «wood as material»
+C080 [comp] «the second time» ⟵ «time» + «the other (of two); second [of two items]; or else»
+C081 [comp] «omnipotence; almighty» ⟵ «lordship» + «omni-»
+C082 [comp] «evil deed» ⟵ «evil-» + «to do, make»
+C083 [имя: прочее] «Unnumbered Tears» ⟵ «tear» + «countless»
+C084 [deri] «shepherd» ⟵ √ «‽cry, bleat»  | гнездо: «gull, seamew»; «sheep»; «shepherd»; «crying, weeping»; «to cry»; «sheep»; «the lowing of cattle, bellowing»
+C085 [deri] «until» ⟵ √ «go, proceed; purpose, aim (at), intend; [rejected] place, spot»  | гнездо: «place, spot»; «to aim at; to wish, mean, intend»; «to be making for, be on way to»; «region»; «will»; «*place»
+C086 [deri] «hand» ⟵ √ «take away, take hold of, grasp»  | гнездо: «hand-full, group of five (similar) things; hand (colloquial); closing or closed [hand] (facing down) for taking»; «hand»; «to take hold of, grasp»
+C087 [имя: прочее] «January» ⟵ «winter» + «*end»
+C088 [deri] «flood, high tide» ⟵ √ «flow (strongly), flood, drench, inundate, pour»  | гнездо: «flood, floodwater, flooded land; flood tide, high tide»; «to flood, inundate, drench»; «(large) river»; «to flood, inundate, drench»
+C089 [deri] «guest» ⟵ √ «welcome, be kind to»
+C090 [deri] «the full arm, the extent of one’s arm, one’s reach; a measure = 2 feet» ⟵ √ «stretch forward»  | гнездо: «to stretch out, reach»; «wing; arm»; «arm»; «arm»; «The Sea»; «extent, reach; region, sphere, district; scope»; «to reach at, reach for; to reach, extend (intr.)»
+C091 [deri] «rend, jab» ⟵ √ «rend, tear»
+C092 [deri] «(big) boy, son» ⟵ √ «son»  | гнездо: «son»
+C093 [deri] «*neighbor» ⟵ √ «settle, dwell; establish, fix, decide, determine, make a decision»  | гнездо: «The World, Earth»; «to abide, be settled or fixed, dwell»; «home, dwelling, habitation»; «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home»; «fate, doom, curse»; «world, the Earth»; «fate, doom»
+C094 [comp] «of all sizes» ⟵ «*amount, quantity» + «all, all the (with plurals), every; each, every»
+C095 [имя: прочее] «Grey-elf» ⟵ «*grey» + «Elf» + «grey»
+C096 [deri] «valley» ⟵ √ «in»  | гнездо: «between, among»; «among»; «in»; «between»; «to insert»; «between»; «in»
+C097 [deri] «welcome, hail» ⟵ √ «no, not; negative; not to be»  | гнездо: «good (or blessed) thing, blessing, piece of good fortune»; «to cause to prosper, bless (a work), help one»; «no, not»; «to cause to prosper, bless (a work), help one»
+C098 [имя: место] «Greenwood the Great» ⟵ «green; fresh, vigorous; †bright» + «wood, forest (of trees)» + «leaf»
+C099 [comp] «insight» ⟵ «sight» + «through»
+C100 [deri] «?rope, strap» ⟵ √ «bind»
+C101 [имя: место] «*Eagle Cleft Land» ⟵ «divide» + «cleft, pass between hills, gorge» + «eagle» + «land, dwelling-place, region where certain people live»
+C102 [имя: место] «Dead That Live Again» ⟵ «life, lifetime» + «dead (only of persons)»
+C103 [deri] «haven, harbour, small landlocked bay» ⟵ √ «*harbour, bay»  | гнездо: «haven, harbour, small landlocked bay»; «Haven»
+C104 [comp] «k-series» ⟵ «lamp, (device for shining) light» + «series»
+C105 [deri] «to pound, crush» ⟵ √ «crush, pound»  | гнездо: «pease»
+C106 [deri] «to plant, grow» ⟵ √ «grow (like plants), flourish, be healthy, be vigorous, bloom»  | гнездо: «to grow»
+C107 [имя: место] «South Haven» ⟵ «southern, south» + «(land-locked) haven»
+C108 [comp] «holly» ⟵ «sharp» + «[unglossed]»
+C109 [имя: прочее] «descendant of the Gnomes» ⟵ «-son» + «Gnome»
+C110 [deri] «crooked» ⟵ √ «crooked»  | гнездо: «perverse, obstinate, hard to deal with»; «crossbar»
+C111 [comp] «glorious, brilliant» ⟵ «adjective suffix» + «glory, brilliance, splendour, radiance»
+C112 [comp] «trusty follower, loyal companion» ⟵ «faithful, trust, loyal, rely, steadfast» + «agental suffix»
+C113 [имя: место] «Langstrand» ⟵ «long» + «beach, shore»
+C114 [deri] «moor, heath, open space» ⟵ √ «*open, extend»  | гнездо: «before; than [comparison]»; «‽»; «level, smooth»; «space, room, place»; «level, smooth; fair, equitable»
+C115 [deri] «wreath, garland» ⟵ √ «wreathe, twine, wind about; wreath, garland, crown»  | гнездо: «wreath, garland»; «garland»; «garlanded, crowned»; «wreath, garland»; «maiden crowned with a festive garland»
+C116 [deri] «to growl (of dogs), grumble, carp» ⟵ √ «*growl, grumble»  | гнездо: «growl, complaint»; «Fui»; «growl»; «to bewail, lament, complain of»; «plaint, lament, a complaint»; «to growl, grumble»
+C117 [имя: место] «Mound of the First Sorrow» ⟵ «it» + «mound (especially grave), burial mound» + «to lament, weep, wail for, make moan for» + «first, foremost»
+C118 [deri] «pit, grave» ⟵ √ «dig, excavate»  | гнездо: «spade»; «cave, hollow»; «to dig»; «hollow, dug-out, excavated»; «hole»
+C119 [deri] «little finger» ⟵ √ «small»  | гнездо: «white; chill, cold; pallid»; «to be chill, cold, freeze (of weather), snow»; «cold»; «snowflake, ice-flake; petal (loose) of a white flower; frost-patterns»; «little»; «frost; ice-flake or snow-flake»; «little finger»
+C120 [comp] «to make firm, fix, confirm» ⟵ «verb suffix (transitive), causative» + «firm, fixed, sure»
+C121 [deri] «bow» ⟵ √ «*bow»  | гнездо: «bow»; «to twang, thrum (of strings, harps, etc.)»
+C122 [comp] «*by many means» ⟵ «*by many means» + «instrumental» + «many»
+C123 [comp] «all the day» ⟵ «-day» + «all the, the whole (situation); everything, all»
+C124 [deri] «glove» ⟵ √ «grasp»  | гнездо: «hand»; «hold, grip, power, possession»; «handy, skilled (with hands)»; «hand»; «mighty, power[ful], doughty; good, excellent, useful (of things)»; «good»; «good»
+C125 [deri] «clean, pure» ⟵ √ «*clean»  | гнездо: «?cleanliness»; «clean, tidy, neat»
+C126 [deri] «to rule» ⟵ √ «to lead; lord»
+C127 [comp] «person, somebody (unnamed)» ⟵ «agental suffix» + «to be»
+C128 [deri] «cold» ⟵ √ «small»  | гнездо: «white; chill, cold; pallid»; «to be chill, cold, freeze (of weather), snow»; «snowflake, ice-flake; petal (loose) of a white flower; frost-patterns»; «little»; «frost; ice-flake or snow-flake»; «little finger»; «pale, pallid, white»
+C129 [comp] «hard to count» ⟵ «horror, dread, fear» + «-ful, having quality, adjective suffix; [as verbal suffix] possibility, suitability, *-able» + «hard, difficult» + «to count»
+C130 [comp] «original» ⟵ «adjectival» + «well, spring, source»
+C131 [deri] «lady» ⟵ √ «rule, govern, possess»  | гнездо: «lady»; «chief, principal»; «fortune»; «lord, master»; «household, troop»; «master, lord»
+C132 [comp] «warrior» ⟵ «agental suffix» + «war»
+C133 [comp] «everywhere about» ⟵ «everywhere» + «around, all around»
+C134 [comp] «(white) glittering, crystalline» ⟵ «crystal (white)» + «adjective suffix»
+C135 [deri] «commander, chief(tain), ruler, governor; †crier, herald» ⟵ √ «cry aloud; (Q. only) command; lead, rule»  | гнездо: «?»; «announcement, order»; «?to command»; «to cry out, shout, call»; «outcry, clamour»; «to cry aloud, call; to summon or name a person»; «herald»
+C136 [deri] «Petty dwarf» ⟵ √ «dwarf, stunted»  | гнездо: «stunted, shortened, dwarf(ed)»; «dwarf; dwarf(ed), stunted»
+C137 [comp] «darkness» ⟵ «dark» + «particularizing suffix»
+C138 [comp] «different, strange» ⟵ «noun suffix» + «other, else»
+C139 [comp] «*to few places» ⟵ «to, towards; allative suffix» + «*to few places»
+C140 [имя: прочее] «Warrior of the Sky» ⟵ «vault, dome (of heaven)» + «warrior»
+C141 [имя: прочее] «Three Kings» ⟵ «three» + «king (of a whole tribe)»
+C142 [deri] «always, ever, continuously, {perpetual}» ⟵ √ «*ever, always»  | гнездо: «an aeon»; «ever, always»; «age, great period»; «steadfast»; «firm»; «steadfast, firm»; «perpetually»
+C143 [comp] «enduring, patient, long suffering» ⟵ «adjective ending» + «burden»
+C144 [имя: прочее] «Fairgleam» ⟵ «*beauty» + «Moon; Rose»
+C145 [comp] «shield-fence, shield-wall» ⟵ «silver spark» + «fence, palisade of spikes or sharp stakes» + «shield»
+C146 [comp] «*six times» ⟵ «-times» + «six»
+C147 [comp] «hearing» ⟵ «abstract noun» + «to hear»
+C148 [deri] «loathing, hatred» ⟵ √ «*hate»  | гнездо: «to fight»
+C149 [deri] «to speak, talk (intransitive)» ⟵ √ «*talk, speech»  | гнездо: «speech»; «speech»
+C150 [имя: народ] «Trees with Voices» ⟵ «(high isolated) tree» + «voice»
+C151 [deri] «he» ⟵ √ «demonstrative stem»  | гнездо: «it»; «she»
+C152 [имя: человек] «Starfather» ⟵ «father» + «star»
+C153 [comp] «to move to a common point, meet» ⟵ «to go, proceed, move (generally); to come, arrive» + «together»
+C154 [deri] «belt, girdle» ⟵ √ «*belt, girdle»  | гнездо: «to gird, encircle»; «girdled, girt»
+C155 [deri] «mother» ⟵ √ «*mother»  | гнездо: «mother»; «mother»
+C156 [comp] «grammatical» ⟵ «adjective suffix» + «education, erudition; grammar»
+C157 [deri] «she-lion» ⟵ √ «*hunt»  | гнездо: «fierce, savage (of beasts)»; «lion»; «prey, booty»; «prey, booty»; «hunting, preying, the hunt»; «to chase, hunt, pursue; to extirpate, exterminate; to steal»; «lion»
+C158 [deri] «axe» ⟵ √ «shear through, cleave (through)»
+C159 [comp] «mistake in speech» ⟵ «mistaken, mistake in ...» + «to say, speak, tell»
+C160 [comp] «*from what place» ⟵ «interrogative particle» + «place»
+C161 [имя: место] «Nomad’s Green» ⟵ «nomand, wanderer» + «meadow, grassland» + «meadow, grassland»
+C162 [deri] «circular» ⟵ √ «*point, bend»  | гнездо: «fang, tooth, tusk»; «to snarl»; «jag, point, fang»; «circle»; «to bend»; «to bend»; «elbow»
+C163 [comp] «lament» ⟵ «to lament» + «gerund suffix, -ing»
+C164 [deri] «chief» ⟵ √ «*strong»  | гнездо: «strong, powerful (in body)»; «*stronghold»; «great stake»
+C165 [deri] «name» ⟵ √ «indicate, name»  | гнездо: «to call, *name»
+C166 [deri] «to open, unfold, spread» ⟵ √ «open, spread out, show»  | гнездо: «open, wide, spreading»; «wide open»
+C167 [deri] «black» ⟵ √ «dark (of colour)»  | гнездо: «black»; «swart, swarthy; shady, shadowy»
+C168 [comp] «exile» ⟵ «go, fare, travel» + «agental suffix» + «exiled»
+C169 [deri] «boot» ⟵ √ «*shoe»  | гнездо: «shoe»; «big shoe, clog, sabot»; «shoe»
+C170 [deri] «free, released» ⟵ √ «loose, unbind, let, permit»  | гнездо: «to release»
+C171 [deri] «to splash, sprinkle» ⟵ √ «wash»  | гнездо: «bath»; «to wash»; «clean»; «bath»; «wash, cleaning»
+C172 [deri] «(of plants) alive, having sap, green, vigorous» ⟵ √ «*life (esp. plants)»  | гнездо: «vegetable, plant (species)»; «living thing, (esp.) vegetable»; «life, mode of life»; «to lead a life, gain a living»; «to refresh; to revive (intr.)»; «juice, sap; energy, vitality; (aj.) fresh»; «a plant, herb»
+C173 [deri] «support, prop» ⟵ √ «*support, prop; steady, firm»  | гнездо: «firm, immovable, steadfast; strong»; «support, prop»; «stalwart, trusty»
+C174 [deri] «broom» ⟵ √ «broom»
+C175 [deri] «*to admire» ⟵ √ «*precious»  | гнездо: «jewel»; «jewel, precious thing, treasure»
+C176 [deri] «sward, green, lawn» ⟵ √ «flatness»  | гнездо: «Wide World»; «plane surface, plain, the flat»; «shelf»; «to stray, wander»; «to make wander»; «a plain»; «world»
+C177 [deri] «(physical) tongue; language» ⟵ √ «lick, move the tongue»  | гнездо: «(physical) tongue»; «language, tongue, dialect»; «gluttonous eating»; «to lick»; «gluttonous eating»; «physical tongue»; «language»
+C178 [имя: народ] «Bread-women» ⟵ «bread (collective)» + «woman (of any kindred: elf, human or dwarf)»
+C179 [deri] «hand» ⟵ √ «hold, contain, retain, possess, have in hand»  | гнездо: «(cupped) hand, hollow of the hand»; «to receive»; «(cupped) hand, holding hand; handful»
+C180 [deri] «spittle» ⟵ √ «*spit»  | гнездо: «spittle»
+C181 [имя: прочее] «Silmaril» ⟵ «universe, world» + «jewel, precious thing, treasure»
+C182 [deri] «town» ⟵ √ «wish, intend»  | гнездо: «the inhabited world»; «Men, Earth Dwellers»; «house»; «wish»; «wish»; «men, earth dwellers»; «the world»
+C183 [имя: прочее] «Child of God» ⟵ «child, patronymic» + «God (the Omnipotent)»
+C184 [deri] «to shake» ⟵ √ «*tremble»  | гнездо: «to tremble»; «small leaf»; «leaf (esp. of book)»; «to tremble, quiver»
+C185 [deri] «clearing in the forest» ⟵ √ «lie open; be extended, stretch, be situated (of an area)»  | гнездо: «to be extended, stretch; to be situated (of an area), lie (of lands or regions)»; «open, free, cleared (of land)»; «plain»; «open space, level»
+C186 [deri] «a wish, intention, resolve» ⟵ √ «wish, intend»  | гнездо: «the inhabited world»; «Men, Earth Dwellers»; «house»; «town»; «wish»; «wish»; «men, earth dwellers»
+C187 [deri] «flood, floodwater, flooded land; flood tide, high tide» ⟵ √ «flow (strongly), flood, drench, inundate, pour»  | гнездо: «to flood, inundate, drench»; «(large) river»; «flood, high tide»; «to flood, inundate, drench»
+C188 [имя: прочее] «Spring» ⟵ «noun suffix» + «spring»
+C189 [deri] «island, (steep) isle» ⟵ √ «stick up or out, stand up (out and above neighboring things), raise the head»  | гнездо: «thumb»; «big toe; stump, stub; thumb»; «protuberance contrived to serve a purpose, knob, short rounded handle»; «sticker-up»; «island, (high steep-sided) isle»
+C190 [comp] «music, song» ⟵ «abstract noun» + «melody, air, tune, musical voice»
+C191 [deri] «shadow, dim light» ⟵ √ «*shade»  | гнездо: «dim shape, spectral or vague apparition»; «dim shape, spectral or vague apparition»; «to overshadow, dim, veil, obscure»
+C192 [deri] «to look (out) for, watch for, await, expect» ⟵ √ «watch; guard; observe»  | гнездо: «spike»; «to watch; to keep, guard, preserve; to look at, gaze at, observe»; «tall tower, turret, minaret»; «(great or mighty) tower; city on a hill»; «town or city with walls and towers, burg»; «watch, vigil, ward»; «steadfast regard, stare»
+C193 [имя: прочее] «Gondolic» ⟵ «adjective suffix» + «Heart of Hidden Rock»
+C194 [comp] «melting, thawing, thaw» ⟵ «abstract noun» + «to melt, thaw»
+C195 [deri] «copper» ⟵ √ «brownish red»  | гнездо: «red-haired»; «copper»; «russet»; «red-haired, copper-coloured»
+C196 [deri] «thigh» ⟵ √ «*thigh»
+C197 [deri] «death» ⟵ √ «death; to die»  | гнездо: «dead; dead (person)»
+C198 [comp] «immortal» ⟵ «not, negative prefix» + «mortal»
+C199 [имя: прочее] «Son of Light» ⟵ «-son» + «(day)light; candle»
+C200 [имя: место] «Shadowy Mountains» ⟵ «-region, -land» + «shade» + «mountain»
+C201 [deri] «awkward, difficult, stiff» ⟵ √ «awkward, awry; hard, (very) difficult»  | гнездо: «awkward, difficult, stiff, hard»; «to thwart»
+C202 [имя: человек] «*Outlaw» ⟵ «bound by agreement; ally, friend» + «outlaw, outcast; one who changes his clan and goes to a new kinship»
+C203 [deri] «lonely» ⟵ √ «one, single, only, alone»  | гнездо: «one, alone»; «singularity»; «(physical) matter»; «The One, God»; «day (period from sunset to sunset)»; «single»; «only»
+C204 [имя: место] «Oxford» ⟵ «passage, ford, crossing» + «bull, ox»
+C205 [имя: место] «Argent Isle» ⟵ «flower» + «island»
+C206 [имя: прочее] «Jupiter» ⟵ √ «*gleam»  | гнездо: «birch»; «gleaming»; «Moon; Rose»; «ray of moonlight»; «to gleam, glint»; «glint (of white)»; «gleaming, silver»
+C207 [comp] «(con)similar, alike» ⟵ «together» + «seeming, apparent»
+C208 [deri] «head, skull» ⟵ √ «head»  | гнездо: «head, top, summit»; «head»; «of the head; head-, capital, chief»; «helmet»; «helmet»; «skull»; «helmet»
+C209 [comp] «*four times» ⟵ «-times» + «four»
+C210 [deri] «to peel» ⟵ √ «*peel»  | гнездо: «skin, bark; parchment; book, writings»; «parchment»; «bark; book»; «skin»; «to skin, peel, flay»; «peel, skin of fruit, fine bark (paper)»; «bark»
+C211 [deri] «great tree» ⟵ √ «beam»  | гнездо: «forest»; «(great) forest»; «dale-sprite, fay of the woods; forest»; «woodland»; «dense wood or forest»; «wood fay»; «forest, wooded land»
+C212 [deri] «neck» ⟵ √ «*neck»
+C213 [имя: прочее] «January» ⟵ «(lunar) month» + «*snowy»
+C214 [имя: человек] «*Birdwarden» ⟵ «*air» + «care for, guard, watch (over)» + «singer»
+C215 [comp] «numeral» ⟵ «number» + «name»
+C216 [deri] «to ring, resound» ⟵ √ «*resound»  | гнездо: «to strike, make ring»
+C217 [имя: человек] «*High Gold» ⟵ «gold (metal)» + «high; king or queen (in compounds)»
+C218 [deri] «pen» ⟵ √ «write or draw (signs or letters), make a mark»  | гнездо: «pen»; «mark (in writing), sign, diacritic»; «to write»; «stroke (of pen or brush), accent [´]»; «a letter»; «letter; writing, grammar»; «mark, stroke»
+C219 [deri] «spirit, shadow» ⟵ √ «from, coming from»  | гнездо: «from»
+C220 [comp] «white flower (similar to a snowdrop)» ⟵ «feminine suffix» + «pallor» + «point, spike, (sharp) horn, tine, ending»
+C221 [deri] «cleft, pass» ⟵ √ «cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly»  | гнездо: «to cut»; «(sharp-prowed) ship; swift gliding»; «ship»
+C222 [имя: место] «City of the Gods» ⟵ «Power, God» + «home, dwelling, house, habitation; earth»
+C223 [deri] «root» ⟵ √ «base, ground»  | гнездо: «base, root, root-word»
+C224 [deri] «warm» ⟵ √ «warm; abound»  | гнездо: «warm»; «to abound»; «year»
+C225 [deri] «captain» ⟵ √ «command»  | гнездо: «captain»
+C226 [deri] «hidden, concealed» ⟵ √ «*conceal»  | гнездо: «lie»; «lie»; «to conceal; to lie»
+C227 [имя: человек] «Green-foliage» ⟵ «foliage, collection of leaves» + «fresh and green, viridis, green (of leaves/herbiage)»
+C228 [deri] «lowlying, deep, low» ⟵ √ «to fall low[?], go down (below normal ground level), (esp.) to go down (sink, dive) into water»  | гнездо: «deep, lowlying»; «to cast down (into a pit[?])»; «deep valley (under or among hills, with high sides)»; «lowlying, deep, low»; «lowlying, deep, low»; «(deep) valley»
+C229 [deri] «centre» ⟵ √ «*centre; aim»  | гнездо: «to aim at»; «mark, aim, object»; «heart; centre»; «middle»; «centre»; «goal, intention»; «to aim at; to intend, mean»
+C230 [deri] «to tickle» ⟵ √ «*tickle»  | гнездо: «ticklish»
+C231 [deri] «sexual desire (for marriage and procreation)» ⟵ √ «desire (for marriage and bodily union)»
+C232 [comp] «outsider, stranger» ⟵ «agental suffix» + «out, out of»
+C233 [имя: прочее] «Goblin; Gnomish» ⟵ «adjective suffix» + «Gnome»
+C234 [имя: прочее] «Tongue of Gondolin» ⟵ «adjective suffix» + «Heart of Hidden Rock»
+C235 [deri] «beautiful, fair» ⟵ √ «beauty (due to lack of fault or blemish); fair, beautiful»  | гнездо: «Ever-young»; «fair»; «fair, beautiful, unmarred; fair-haired (yellow to golden)»; «fair, beautiful; good, wholesome, favorable; fair-haired»
+C236 [deri] «foam, spindrift, spray» ⟵ √ «*foam»  | гнездо: «to scatter, blow about»; «foam, spindrift»
+C237 [comp] «*any place» ⟵ «place» + «any, any at all (in the world/existence); anything»
+C238 [deri] «heart» ⟵ √ «*heart»  | гнездо: «heart»; «bone»
+C239 [comp] «thorn bush» ⟵ «thorn» + «hedge, fence»
+C240 [comp] «bystander; supporter» ⟵ «by-, beside, near» + «(masculine) agent» + «to stand»
+C241 [comp] «last year» ⟵ «there, over there; (of time) back, ago» + «formerly, ago, at that (distant) time, then (long ago)» + «year»
+C242 [deri] «*bellied» ⟵ √ «void»  | гнездо: «void»; «empty»; «empty, void»
+C243 [comp] «done, actual, real» ⟵ «adjectival suffix» + «deed, act, fact»
+C244 [comp] «folk moot» ⟵ «gathering, assembly» + «people, folk»
+C245 [deri] «light or heat of the sun» ⟵ √ «warmth»
+C246 [deri] «grey, pale or silvery grey» ⟵ √ «*grey»  | гнездо: «Grey-elf»; «grey, pale or silvery grey»; «*Sinda, Grey-Elf»
+C247 [имя: человек] «God of Sea» ⟵ √ «*sea»  | гнездо: «The Sea, Ocean»; «child of the sea, merchild»; «mermaid, merchild»; «the sea»; «the sea»
+C248 [deri] «death (abstract)» ⟵ √ «*death»  | гнездо: «death»; «death»; «dead (of elves)»
+C249 [deri] «rust» ⟵ √ «yellow»  | гнездо: «yellow bird, yellow hammer»; «yellow»; «pollen, yellow powder»; «gold (as metal)»; «fallow, pale»; «pollen, yellow powder»; «yellow»
+C250 [deri] «to mar» ⟵ √ «mar»  | гнездо: «marred»
+C251 [deri] «in front (of place), before; after (of time)» ⟵ √ «before of place, ahead, in front»
+C252 [deri] «to sup, lap up, suck» ⟵ √ «*lick up»  | гнездо: «to take a sup of, sample, sip»; «sip, taste»; «soup»; «to lick, sup, lick up, sup up; to sip, taste; to drink»; «bowl»; «bowl, basin»
+C253 [deri] «grey, pale or silvery grey» ⟵ √ «*grey»  | гнездо: «Grey-elf»; «*Sinda, Grey-Elf»; «grey, pale or silvery grey»
+C254 [deri] «to master, defeat, have victory over» ⟵ √ «dominate, master, conquer; power [over others], mastery (legitimate or illegitimate), control (of other wills); strong, mighty in power»  | гнездо: «(very) mighty, masterful; vast, of unmeasured might or size»; «to master, conquer, dominate, win»; «big, great»; «*might, mastery»; «lord»; «*to strengthen»; «master»
+C255 [deri] «grey» ⟵ √ «*mist, grey»  | гнездо: «white fog, wet mist»
+C256 [deri] «*prince» ⟵ √ «lord; to lead»  | гнездо: «lord, guardian»; «prince, chief, head»
+C257 [deri] «to receive» ⟵ √ «fit, suit, be agreeable, agree»
+C258 [comp] «brilliant, lucent» ⟵ «noun suffix» + «brilliance, clarity»
+C259 [deri] «wheel track, rut» ⟵ √ «run, go smoothly, ride, spin»  | гнездо: «to run on, run smoothly and hum»; «to run»; «cart»; «to run, roll»; «wheel»; «race, course, track»; «to send rolling, speed»
+C260 [имя: прочее] «?Far Watcher» ⟵ «*far away» + «to look (towards), watch (over), guard»
+C261 [имя: место] «Brandywine» ⟵ «heady, foam(y)» + «ale, beer»
+C262 [comp] «sole of foot» ⟵ «flat of hand or sole of foot» + «foot; bottom»
+C263 [deri] «light of Silpion, †silver» ⟵ √ «shine silver»  | гнездо: «silver light, starlight»; «silver, shining white»; «moonlight, light of Silpion, †silver»; «silver, shining white»; «light of Silpion, †silver»
+C264 [deri] «being» ⟵ √ «be, exist»  | гнездо: «existence, being, creature»; «so, yes (it is)»; «to be, exist»; «thing»; «to be»; «*thing»; «thing, affair, matter»
+C265 [deri] «time, the course of time; (properly) lapse» ⟵ √ «*flow of time»  | гнездо: «*lost»; «quick, agile, nimble, light»; «to go, depart, be over, finish, end, die»; «to let slip, lose, mislay, forget; (intr.) to be lost»; «bygone, ended»; «to cease speaking, become silent»
+C266 [deri] «tale, story» ⟵ √ «say»  | гнездо: «narrator»; «tongue, language, talk»; «tale, story, account, history»; «narrator, reciter, minstrel»; «to say, tell, mention»; «word»
+C267 [deri] «to flow, stream, float» ⟵ √ «*float»  | гнездо: «flood»; «ship, boat»; «to flow, float, sail»; «to swill, wash»; «flood; high tide; tide, motion of the sea»; «ship»
+C268 [comp] «further still beyond, far away beyond» ⟵ «more» + «beyond, across, athwart, over»
+C269 [deri] «fair, lovely» ⟵ √ «*beauty»  | гнездо: «Valar»; «well»; «god, one of the Valar»; «?beautiful»; «beautiful, fair; loveliness»
+C270 [имя: место] «*Hill of Amroth» ⟵ «Up-climber, High Climber» + «head, hill»
+C271 [comp] «ferocity, barbarity» ⟵ «*number suffix» + «ferocious wrath»
+C272 [deri] «bride, wife» ⟵ √ «lie, rest; dwell»  | гнездо: «to wed»; «‘living beside’, wedded life»; «to lie»; «to lie quiet»; «to place, lie down»; «couch, bed»; «dwelling, home»
+C273 [deri] «to throw at, aim at» ⟵ √ «hurl, fling»  | гнездо: «to hurl, fling»; «headlong movement»; «facing, opposite, over against; (c. allative) against, instead of, in return for, for, as»; «throw, cast; turn or move in games»
+C274 [deri] «(lunar) month» ⟵ √ «*time»  | гнездо: «24 hours, day»; «ago»; «period»; «time»; «to have time pass»; «year, period»; «occasion, time»
+C275 [deri] «down» ⟵ √ «fall down»  | гнездо: «fall»; «to fall»; «hole, pit»; «hole, pit; steep fall, abyss»
+C276 [deri] «device (method, trick), machine, engine» ⟵ √ «*idea, invention, devise»  | гнездо: «notion, plan, idea»
+C277 [имя: прочее] «Double Mirth» ⟵ «mirth» + «intensive»
+C278 [deri] «gull» ⟵ √ «whine»  | гнездо: «gull»; «gull»
+C279 [deri] «narrows, defile, pass, cut» ⟵ √ «narrow, thin»  | гнездо: «narrow»; «to confine, oppress»
+C280 [deri] «bridge» ⟵ √ «*through»  | гнездо: «over, passed, past»; «through»
+C281 [deri] «speech, talk» ⟵ √ «*speak»  | гнездо: «*tale»; «to speak, talk»; «having speech, able to talk, good at expression, glib»; «word»; «word»; «to say»; «to say, tell»
+C282 [deri] «sugar» ⟵ √ «sweetness»  | гнездо: «honey»; «sweet»; «grace, blessing»; «to bless»; «sweetness»; «honey»; «sweet»
+C283 [deri] «green» ⟵ √ «*be alive, flourish»  | гнездо: «green»; «plant»; «summer»; «to praise, bless»; «fresh and green, viridis, green (of leaves/herbiage)»; «summer»; «fresh»
+C284 [deri] «revered» ⟵ √ «dread, terror, fear, horror»  | гнездо: «horror, dread, fear»; «extreme horror, terror, haunting fear»
+C285 [deri] «hawthorn» ⟵ √ «*hedge, fence, enclosure»  | гнездо: «hedge, fence, enclosure; border, rim»; «hedge, fence»; «garden, enclosure»; «hedge, fence»
+C286 [deri] «garden, enclosure» ⟵ √ «*hedge, fence, enclosure»  | гнездо: «hawthorn»; «hedge, fence, enclosure; border, rim»; «hedge, fence»; «hedge, fence»
+C287 [имя: человек] «Revered King, Kingly Valour» ⟵ «beyond, further than» + «noble, royal, high» + «revered»
+C288 [deri] «rich, fat, glossy» ⟵ √ «rich, lush»
+C289 [deri] «to count» ⟵ √ «count»  | гнездо: «number»; «numbered»; «to reckon»; «number»; «a number»; «to number, count, reckon»; «total, amount»
+C290 [comp] «full to the brim, with mouth full» ⟵ «*lip, mouth» + «full, filled»
+C291 [deri] «good fortune, weal, wealth, *well-being» ⟵ √ «grow, thrive»  | гнездо: «to (make) grow»; «to grow»; «growth, plant»; «?increase, growth»
+C292 [deri] «to snow» ⟵ √ «snow»  | гнездо: «fall of snow»
+C293 [comp] «Elf-friend» ⟵ «Elf» + «*to love, desire»
+C294 [deri] «smith» ⟵ √ «fix, fasten, stick»  | гнездо: «to fix, fasten»; «nail»; «fastening, rivet»; «firm, fixed, fast; steady, (stead)fast»; «to fix, make firm, construct»; «smith»; «firm, steady, steadfast»
+C295 [comp] «a drinking-horn» ⟵ «noun suffix» + «to drink»
+C296 [comp] «lady» ⟵ «feminine agent» + «master, lord»
+C297 [deri] «head, top, summit» ⟵ √ «head»  | гнездо: «head»; «of the head; head-, capital, chief»; «helmet»; «helmet»; «skull»; «head, skull»; «helmet»
+C298 [имя: место] «Watchtower» ⟵ «watch, guard» + «tower»
+C299 [deri] «to curdle (intr.)» ⟵ √ «curdle»  | гнездо: «to turn sour (tr.)»; «sour (of milk)»
+C300 [comp] «without beauty» ⟵ «primitive negative interjection» + «fair» + «no, not, un-, in-; hard, difficult, bad, uneasy; hardly, with difficulty, ‘badly’»
+C301 [comp] «little finger» ⟵ «finger» + «diminutive/singular ending»
+C302 [comp] «dragon’s lair» ⟵ «dragon» + «dragon»
+C303 [deri] «total, amount» ⟵ √ «count»  | гнездо: «number»; «numbered»; «to reckon»; «number»; «a number»; «to number, count, reckon»; «to count»
+C304 [deri] «grace, blessing» ⟵ √ «sweetness»  | гнездо: «honey»; «sweet»; «to bless»; «sweetness»; «honey»; «sugar»; «sweet»
+C305 [deri] «ill-tempered, sour, grumbling» ⟵ √ «dwarf»  | гнездо: «dwarf»; «to abash, to make ashamed»; «dwarf»; «of or belonging to the dwarves»; «dwarf»; «a snarl, ugly grin»
+C306 [deri] «to reach at, reach for; to reach, extend (intr.)» ⟵ √ «stretch forward»  | гнездо: «to stretch out, reach»; «wing; arm»; «arm»; «arm»; «The Sea»; «extent, reach; region, sphere, district; scope»; «arm, strength»
+C307 [deri] «icicle» ⟵ √ «freeze»  | гнездо: «frost»; «frost»; «frost»
+C308 [имя: место] «Twilight Meres, Veiled Pool» ⟵ «secret, veiled» + «large pool»
+C309 [deri] «more» ⟵ √ «go up»  | гнездо: «hilly»; «mother»; «up»; «hill, mountain with steep sides; lump, clump, mass»
+C310 [comp] «tremor, earthquake» ⟵ «noun suffix» + «*tremble»
+C311 [comp] «eastern» ⟵ «east» + «adjective suffix»
+C312 [deri] «to find» ⟵ √ «light on, find»
+C313 [deri] «feast» ⟵ √ «*feast, festive»  | гнездо: «rose»
+C314 [имя: прочее] «*Day of Yavanna» ⟵ «Fruit-giver» + «day»
+C315 [deri] «to enfold» ⟵ √ «enfold»  | гнездо: «to enfold»; «envelope»; «envelope»; «Ulmo»
+C316 [deri] «bush, low-growing tree» ⟵ √ «*bush»  | гнездо: «bush»
+C317 [deri] «finger» ⟵ √ «finger»  | гнездо: «finger»
+C318 [comp] «*icicle» ⟵ «ice» + «drop» + «ice»
+C319 [deri] «forge» ⟵ √ «beat; smelt, forge»  | гнездо: «copper, bronze»; «copper»
+C320 [имя: прочее] «Holy Cherry of Valinor» ⟵ «berry, plum, cherry» + «God»
+C321 [deri] «(ripe) fruit (of apple type)» ⟵ √ «ripe, yellow»  | гнездо: «pulp»; «ripe, mature»; «to get ripe, come to ripeness, get ready, grow up, get mellow»; «ripe»; «ripe fruit»
+C322 [deri] «summer» ⟵ √ «*be alive, flourish»  | гнездо: «to praise; ?live»
+C323 [имя: прочее] «Sunday» ⟵ «Earth-lady, Mother Earth» + «day (24 hours)»
+C324 [comp] «*by all means» ⟵ «*by all means» + «instrumental» + «all, all the (with plurals), every; each, every»
+C325 [comp] «today, nowadays, this morning, this very day» ⟵ «-day» + «this»
+C326 [deri] «to jump» ⟵ √ «leap, spring»  | гнездо: «jump»; «to leap»; «to startle»; «to hop»; «Leaper»; «to jump, leap»; «to jump, leap»
+C327 [deri] «waste, ruin, destruction» ⟵ √ «pierce, boring»  | гнездо: «through»; «*to pierce»; «worm»; «to devour, destroy»
+C328 [deri] «noise of wind» ⟵ √ «air, breath, exhale, puff»  | гнездо: «great wind»; «nose, nostrils, snout»
+C329 [deri] «stopper» ⟵ √ «stop»  | гнездо: «to stop, block»
+C330 [deri] «to set fire to» ⟵ √ «consume by fire»  | гнездо: «a fire, an artificial fire»; «to burn»; «boil»; «hearth»; «blaze, flame»
+C331 [comp] «to drown, swallow, submerge» ⟵ «to lick» + «down, under»
+C332 [deri] «child of the sea, merchild» ⟵ √ «*sea»  | гнездо: «The Sea, Ocean»; «mermaid, merchild»; «God of Sea»; «the sea»; «the sea»
+C333 [comp] «golden water-flower» ⟵ «gold [light or colour]» + «wet, *watery»
+C334 [deri] «outwards» ⟵ √ «out»
+C335 [deri] «florescence, blooming» ⟵ √ «*flower»  | гнездо: «to sprout, bud, put forth leaves or flowers»; «blossom (of flowers), (flower) cluster, bunch»; «blossom, bloom»; «to bloom, blossom»; «to bloom, grow»
+C336 [deri] «unguent» ⟵ √ «salve, rub, oil»  | гнездо: «glossy»
+C337 [имя: место] «Lonely Isle» ⟵ «lonely» + «island»
+C338 [comp] «shipwright» ⟵ «wright, maker» + «ship, boat»
+C339 [имя: место] «Meres of Twilight» ⟵ «lake, pool» + «twilight, evendim» + «lake, pool»
+C340 [comp] «snake» ⟵ «cleft, divided, split, cloven, forked, bifurcated; cleft, break, breach» + «tongue»
+C341 [deri] «going-down, descent, down-fall; abyss, depth» ⟵ √ «*descend»  | гнездо: «going down, descending; abysmal, deep, profound»; «to fall, fail, go down, die down»
+C342 [deri] «cheek; jaw(s)» ⟵ √ «eat»  | гнездо: «jaw»; «jaw»; «meal, meal time»; «to eat»; «good to eat, nice»; «food»; «the mouth (inside)»
+C343 [deri] «gates of the Sun» ⟵ √ «*sow»  | гнездо: «sun-rise»; «dawn, Sunrise, East»; «seed, grain»; «to sow»; «East, rising (of the sun)»
+C344 [имя: место] «Rivendell» ⟵ «narrow» + «dell, deep vale, ravine, glen»
+C345 [deri] «small worm» ⟵ √ «pierce, boring»  | гнездо: «lissom, lithe»; «auger, borer, gimlet»
+C346 [deri] «*to strengthen» ⟵ √ «dominate, master, conquer; power [over others], mastery (legitimate or illegitimate), control (of other wills); strong, mighty in power»  | гнездо: «(very) mighty, masterful; vast, of unmeasured might or size»; «to master, conquer, dominate, win»; «big, great»; «*might, mastery»; «lord»; «to master, defeat, have victory over»; «master»
+C347 [deri] «horrible darkness, black mist» ⟵ √ «evil mist, fog, darkness; blow, cause an air movement»
+C348 [comp] «*to nowhere» ⟵ «to, towards; allative suffix» + «*to nowhere»
+C349 [имя: прочее] «lowest of all airs, hot air of the deep places» ⟵ «lower airs» + «flame, flash»
+C350 [имя: место] «Hells of Iron» ⟵ «iron, steel» + «hell; abyss»
+C351 [deri] «poison, poisonous substance» ⟵ √ «*poison»  | гнездо: «venom, poison, poisonousness»; «to poison, envenom, fill with poison»; «venom, poison(ousness)»; «poison(ous substance)»
+C352 [deri] «for, but, then, or; moreover, furthermore» ⟵ √ «addition, increase, plus»  | гнездо: «up(wards)»; «more»
+C353 [comp] «goldenness; like gold» ⟵ «golden (of hue)» + «abstract noun, adverb» + «gold (light or colour)»
+C354 [имя: место] «Lowest Air» ⟵ √ «*blow»  | гнездо: «lower airs»; «to puff, blow, pant»
+C355 [deri] «camel» ⟵ √ «hump»  | гнездо: «to hump up, look lumpy»; «lump, ball»; «hollow»; «to bend (tr).»
+C356 [comp] «*for about the same reason» ⟵ «-reason» + «the same, together, alike, closely associated, [of time] approach closely»
+C357 [deri] «big toe; stump, stub; thumb» ⟵ √ «stick up or out, stand up (out and above neighboring things), raise the head»  | гнездо: «thumb»; «island, (steep) isle»; «protuberance contrived to serve a purpose, knob, short rounded handle»; «sticker-up»; «island, (high steep-sided) isle»
+C358 [comp] «unknowable, secret» ⟵ «not, negative prefix» + «having knowledge, wise, learned»
+C359 [deri] «metal» ⟵ √ «metal»
+C360 [deri] «spear point» ⟵ √ «spear, (sharp) point, thorn»  | гнездо: «to stab»; «spearman»; «spine, thorn, point»; «spear-point»; «spine, *spiny quill or bristle»; «thorn»
+C361 [deri] «crying, weeping» ⟵ √ «‽cry, bleat»  | гнездо: «gull, seamew»; «sheep»; «shepherd»; «shepherd»; «to cry»; «sheep»; «the lowing of cattle, bellowing»
+C362 [comp] «glorious, brilliant» ⟵ «-ful, complete» + «glory, splendour, radiance, brilliance»
+C363 [deri] «plant, growing things with roots in the earth» ⟵ √ «branch»  | гнездо: «branch»
+C364 [deri] «escape, issue, outlet» ⟵ √ «get out, escape»  | гнездо: «oven»; «to burn (tr.)»; «to burn (intr.)»; «to escape, get out»; «to get away, escape»; «to leave, depart»; «escape, way out, exit»
+C365 [comp] «by that means» ⟵ «by that means» + «instrumental» + «that, it»
+C366 [comp] «foreign» ⟵ «adjective suffix» + «*separate»
+C367 [comp] «to abase, abash; to humble oneself» ⟵ «adjectival suffix» + «ground, level of Earth’s service [surface]»
+C368 [deri] «draught, draft, drawing (of fishes etc.)» ⟵ √ «*leap»  | гнездо: «rush»; «the sea (in storm)»; «to leap»; «drawing»; «to drag, draw, pull»; «to drag on ground (roughly)»
+C369 [comp] «triangle» ⟵ «three» + «point, horn» + «tri-» + «spike, horn»
+C370 [deri] «small flower» ⟵ √ «bud, blossom»  | гнездо: «burgeoning, efflorescence»; «bud»; «bud»
+C371 [deri] «mastery, victory» ⟵ √ «power, control, mastery, victory»  | гнездо: «mighty»; «to wield, control, govern»; «master, victor, lord»; «to strengthen»; «vast, mighty, overwhelming, awful, huge; high, sublime»; «to wield, control»; «mastery, victory»
+C372 [имя: человек] «the Moon» ⟵ √ «*gleam»  | гнездо: «birch»; «gleaming»; «Moon; Rose»; «ray of moonlight»; «to gleam, glint»; «glint (of white)»; «Jupiter»
+C373 [deri] «horn, curled horn» ⟵ √ «*curved horn»  | гнездо: «curved horn, trump»
+C374 [comp] «lampwright» ⟵ «lamp, (device for shining) light» + «smith, builder, wright, artificer»
+C375 [comp] «sterility» ⟵ «the opposite, the reversal» + «germ, foetus, embryon»
+C376 [deri] «fringe, border» ⟵ √ «*tangle, shag, fringe»  | гнездо: «tangled hair, shaggy lock»; «to tangle»; «shaggy hair»
+C377 [deri] «sense of touch, sense, sensation, feeling» ⟵ √ «touch, feel»  | гнездо: «finger»; «a feeler»; «to feel, touch»; «toe»
+C378 [deri] «to escape, get out» ⟵ √ «get out, escape»  | гнездо: «oven»; «to burn (tr.)»; «to burn (intr.)»; «escape, issue, outlet»; «to get away, escape»; «to leave, depart»; «escape, way out, exit»
+C379 [имя: человек] «Fullwise» ⟵ «full» + «wise»
+C380 [deri] «to utter, speak, talk» ⟵ √ «*talk, speech»  | гнездо: «a speech, speech, talk»; «oratory»
+C381 [comp] «fly snake, dragonfly» ⟵ «fly» + «small snake»
+C382 [deri] «ever» ⟵ √ «ever, continual, unceasing»  | гнездо: «everlasting, unceasing, without end, for ever»; «ever, everlastingly; an endless period»
+C383 [deri] «to show, indicate» ⟵ √ «indicate, show»
+C384 [comp] «light, bright, sunny» ⟵ «adjective suffix; passive participle» + «to shine»
+C385 [deri] «black arts, sorcery, (evil) knowledge» ⟵ √ «dark with sinister associations»  | гнездо: «black arts, sorcery»
+C386 [имя: место] «Level Vale» ⟵ «lie open; be extended, stretch, be situated (of an area)» + «flat (and wide); open, cleared» + «(deep) valley»
+C387 [deri] «full» ⟵ √ «*fill; full»  | гнездо: «full, whole, all»; «to fill, complete»; «the whole, all the (with article); full»; «to fill»
+C388 [имя: прочее] «Day of the Three, fifth day of the Valian week» ⟵ «three» + «three»
+C389 [comp] «fireside» ⟵ «adjective suffix» + «hearth»
+C390 [comp] «[sworn] sister, associate [f.]» ⟵ «sister» + «together»
+C391 [deri] «beneath» ⟵ √ «under»  | гнездо: «dale, dell»; «the under»; «outside»; «out of, forth, from»; «lowlying»; «to emit; to issue»
+C392 [comp] «*Gnomish woman» ⟵ «*female suffix» + «Gnome, wise one»
+C393 [deri] «to devour» ⟵ √ «crush, squeeze, pulp»  | гнездо: «tender, soft, kind, gentle»; «to crush, squeeze»; «soft, yielding, tender (of meat, substances, etc.)»; «tender»; «street, road»; «moth»; «to chew»
+C394 [comp] «farewell» ⟵ «good, proper» + «well, happily; goodness, good estate, being well, happiness» + «to, towards» + «to be»
+C395 [comp] «wife» ⟵ «lady» + «state of marriage»
+C396 [deri] «high, noble, exalted, lofty» ⟵ √ «good, excellent, noble»  | гнездо: «champion, eminent man, noble, lord, king»; «to excel, surpass»; «noble»; «noble, eminent; lofty, high, tall; excellent»
+C397 [comp] «in no way, by no method, nohow» ⟵ «like, in the same way/manner» + «none, nothing»
+C398 [comp] «inflorescence, mass of flowers (on one plant)» ⟵ «inflorescence, mass of flowers» + «together»
+C399 [deri] «everywhere» ⟵ √ «all, every»  | гнездо: «each; all, every»; «everything»
+C400 [comp] «cleft, crack» ⟵ «cut, split» + «cut, split»
+C401 [deri] «cleft, split» ⟵ √ «split, insert»  | гнездо: «cleft, split»
+C402 [deri] «scarlet» ⟵ √ «*red»  | гнездо: «rosy, pink»; «gore, blood (especially fresh blood)»
+C403 [comp] «beach» ⟵ «abstract noun» + «sand»
+C404 [deri] «water; river» ⟵ √ «flow»  | гнездо: «river, water»; «wet»; «yellow water lily»; «water, river»; «water, river, stream»; «pool»; «water, river»
+C405 [comp] «evil-doing» ⟵ «cruel, evil, vile; stinking, foul; bad, unhealthy, ill, wretched» + «-doing» + «very badly»
+C406 [имя: место] «Sunlending» ⟵ «Sun» + «-land, country»
+C407 [deri] «rivulet» ⟵ √ «flow, flow away (downhill), run (of water or rivers), run away especially downwards or at end»  | гнездо: «river»; «stream, flow»; «channel»; «to (begin to) flow, spring forth (of water)»; «to rain»; «stream, *brook, rill, runlet»; «spring, source»
+C408 [comp] «goodness» ⟵ «good, proper» + «abstract noun, adverb»
+C409 [comp] «to impregnate» ⟵ «adjectival suffix» + «pregnant»
+C410 [comp] «*ten times» ⟵ «-times» + «ten»
+C411 [deri] «bold» ⟵ √ «dare»  | гнездо: «chief»; «valour»; «bold; wise»; «valour»
+C412 [имя: прочее] «midsummer’s day» ⟵ «day (24 hours)» + «summer, midsummer»
+C413 [deri] «foam, white crest of waves» ⟵ √ «anger, rage, wrath»  | гнездо: «rage, anger»; «wrath, anger»
+C414 [deri] «queen» ⟵ √ «am strong»  | гнездо: «king»; «to kindle»; «can, to be able»; «strong»; «might, strength, power»; «haughty»; «wood (as material), (orig.) firewood»
+C415 [comp] «vocalic extension» ⟵ «extension» + «voice, resonance of the vocal chords, vowel»
+C416 [comp] «*a few times» ⟵ «time» + «few, little, not many, not much»
+C417 [deri] «change» ⟵ √ «change, alter(nate), shift»  | гнездо: «to change [self], alternate»; «to change [something]»; «change»
+C418 [deri] «friend, lover» ⟵ √ «love»  | гнездо: «friend, comrade»; «to love»; «loving, affectionate»; «dear, beloved»; «*friend (f.)»; «to love»; «dear, beloved»
+C419 [deri] «earthenware; earthen jar» ⟵ √ «turn»  | гнездо: «earthenware»; «to turn»; «jar»
+C420 [имя: место] «Twilit City, Starlit City» ⟵ «revolve on fixed point» + «sparkle, emit slender (silver pale) beams» + «walled house or village, town» + «(starry) twilight, dusk, early night (without moon)»
+C421 [deri] «?wind» ⟵ √ «blow (of wind), be disturbed»
+C422 [имя: прочее] «Golden Book» ⟵ «orange (coloured); of gold, golden» + «book»
+C423 [comp] «*hence (from us)» ⟵ «from; ablative element» + «*hence (from us)»
+C424 [deri] «*retrying, redoing, another attempt» ⟵ √ «can, have physical power and ability; large, big (strong); pound up, break up small, reduce to powder»  | гнездо: «can, to be (physically) able to»; «meal, grist»
+C425 [comp] «denial» ⟵ «to speak» + «un, bad-»
+C426 [имя: место] «Land of Shadow» ⟵ «land, country (inhabited), people of the land» + «shady, shadowy, gloomy; gloom(iness)»
+C427 [имя: прочее] «Walls of the World» ⟵ «universe, world» + «wall»
+C428 [deri] «fen, marsh» ⟵ √ «fen, marsh»  | гнездо: «fen, marsh»
+C429 [comp] «brother» ⟵ «masculine suffix» + «brother, sister, *sibling»
+C430 [deri] «yellow water lily» ⟵ √ «flow»  | гнездо: «river, water»; «wet»; «water, river»; «water, river, stream»; «water; river»; «pool»; «water, river»
+C431 [имя: место] «*Dream Pool» ⟵ «pool, mere, lake» + «dream»
+C432 [comp] «pimpernel, small golden star-shaped flower» ⟵ «Sun» + «star»
+C433 [deri] «judge» ⟵ √ «judge»  | гнездо: «to judge»; «judgment or desire»; «statute»
+C434 [deri] «woman (of any kindred: elf, human or dwarf)» ⟵ √ «smell sweet»  | гнездо: «*to smell sweetly»
+C435 [deri] «poplar» ⟵ √ «tall»  | гнездо: «tall»; «mast»; «to rear up, stick up»
+C436 [comp] «language of the hands» ⟵ «hand» + «reading; language (*signing)»
+C437 [deri] «sip, taste» ⟵ √ «*lick up»  | гнездо: «to take a sup of, sample, sip»; «soup»; «to lick, sup, lick up, sup up; to sip, taste; to drink»; «bowl»; «to sup, lap up, suck»; «bowl, basin»
+C438 [deri] «to see, behold, look» ⟵ √ «see, perceive, note»  | гнездо: «to watch (intensively), observe (for some time); to read»; «enquiry, *essay»; «to see, perceive, look»
+C439 [имя: прочее] «the Orbéd Moon» ⟵ «disc, orb, circle» + «ray of moonlight»
+C440 [имя: место] «White Mountains» ⟵ «white» + «White Horn» + «mountain»
+C441 [deri] «hail!» ⟵ √ «joy, be glad»
+C442 [deri] «green, (orig.) bright-coloured» ⟵ √ «shine»  | гнездо: «light»; «light»; «light, lamp»; «to (cause to) shine, light up, kindle (lamp etc.)»; «noble man, hero»; «to illuminate»; «light»
+C443 [comp] «determinant vowel, root-vowel» ⟵ «base, root, root-word» + «voice, resonance of the vocal chords, vowel»
+C444 [deri] «upward path, mountain side, (mountain) slope, alp» ⟵ √ «*rise»  | гнездо: «*to rise»; «to arise, rise, ascend»; «*to rise»; «rising, soaring, lofty»; «to arise»; «*to rise»
+C445 [deri] «slumber» ⟵ √ «sleep»  | гнездо: «asleep»; «(white) blossom, flower»; «dream»; «dream»; «to dream»
+C446 [comp] «tasselled» ⟵ «adjective suffix» + «tassle»
+C447 [deri] «to knock» ⟵ √ «knock»  | гнездо: «wailing, beating of breasts»
+C448 [deri] «wise» ⟵ √ «know, understand»  | гнездо: «wise»
+C449 [deri] «monster» ⟵ √ «*dream, vision»  | гнездо: «day-dream»; «vision, dream, hazy notion, imaginary idea»; «dream»; «Tu??il»; «to fall asleep, go dazed, swoon»; «swoon»
+C450 [deri] «silence; silent, quiet» ⟵ √ «silence»
+C451 [имя: место] «Lonely Mt.» ⟵ «head, hill» + «isolated»
+C452 [deri] «twine» ⟵ √ «unite many as one»
+C453 [deri] «to praise, bless» ⟵ √ «*be alive, flourish»  | гнездо: «green»; «green»; «plant»; «summer»; «fresh and green, viridis, green (of leaves/herbiage)»; «summer»; «fresh»
+C454 [deri] «to hump up, look lumpy» ⟵ √ «hump»  | гнездо: «lump, ball»; «camel»; «hollow»; «to bend (tr).»
+C455 [имя: человек] «Black Foe» ⟵ «*black, dark» + «enmity, enemy»
+C456 [deri] «to make red, redden» ⟵ √ «red»
+C457 [comp] «knowing, knowledge» ⟵ «abstract noun, adverb» + «to know»
+C458 [deri] «goblet» ⟵ √ «drink»  | гнездо: «goblet»
+C459 [comp] «sinking, falling, setting of heavenly bodies» ⟵ «abstract noun» + «going-down, descent, down-fall; abyss, depth»
+C460 [deri] «one lost or forsaken by friends, waif, outcast, outlaw» ⟵ √ «aside, apart, separate»  | гнездо: «be gone!, stand aside!»; «one lost or forsaken by friends, waif, outcast, outlaw (f.)»; «one lost or forsaken by friends, waif, outcast, outlaw (m.)»; «leaving aside, not counting, excluding, except»; «be off!»; «or»; «be gone!, stand aside!»
+C461 [deri] «to pour, flow» ⟵ √ «pour, flow»  | гнездо: «flood»; «pouring, flooding, flowing»; «torrent, mountain-stream»
+C462 [deri] «drop, gout» ⟵ √ «*drip, drop»  | гнездо: «tiny drop»; «drink of the fairies, fairy-drink, elfwine»; «a tiny (fay-)glass»; «to drip»; «sticky»; «small glass; small drop»; «drink of the fairies»
+C463 [deri] «to stand» ⟵ √ «stand»  | гнездо: «lofty, tall, high»
+C464 [deri] «many» ⟵ √ «*increase, more»  | гнездо: «much»; «very, much»; «much»; «more»; «more»; «to magnify, extol, praise»; «to increase, multiply»
+C465 [comp] «vengeance» ⟵ «vengeance» + «to avenge, do back, react, requite»
+C466 [deri] «front, face» ⟵ √ «face, front»  | гнездо: «face»; «forward; west»; «to face, go forward»
+C467 [deri] «to ring, twang» ⟵ √ «*twang (descriptive of plucked strings)»
+C468 [deri] «ripe fruit» ⟵ √ «ripe, yellow»  | гнездо: «pulp»; «ripe, mature»; «to get ripe, come to ripeness, get ready, grow up, get mellow»; «(ripe) fruit (of apple type)»; «ripe»
+C469 [deri] «bay, cove» ⟵ √ «keep, guard‽»  | гнездо: «harbour, haven, bay»; «haven»
+C470 [deri] «small, tiny, frail» ⟵ √ «*small, tiny, frail»  | гнездо: «small, tiny, frail»
+C471 [comp] «revenge» ⟵ «back, again; un- (= backwards)» + «deed of horror, angry or violent act, vengeance»
+C472 [comp] «red-breast[ed]» ⟵ «byrne, hauberk, cuirass» + «rosy, pink»
+C473 [deri] «nut» ⟵ √ «nut»  | гнездо: «nut»; «nutshell, husk»
+C474 [deri] «oven» ⟵ √ «get out, escape»  | гнездо: «to burn (tr.)»; «to burn (intr.)»; «to escape, get out»; «escape, issue, outlet»; «to get away, escape»; «to leave, depart»; «escape, way out, exit»
+C475 [comp] «equable» ⟵ «noun suffix» + «equal»
+C476 [comp] «bedridden, sick» ⟵ «adjective suffix» + «lying in bed, bedridden, sickness»
+C477 [имя: место] «Echoing Mountains» ⟵ «*noise, echo» + «echoing» + «mountain»
+C478 [deri] «waterfall» ⟵ √ «*waterfall»  | гнездо: «waterfall»; «water»
+C479 [deri] «food» ⟵ √ «eat»  | гнездо: «cheek; jaw(s)»; «jaw»; «jaw»; «meal, meal time»; «to eat»; «good to eat, nice»; «the mouth (inside)»
+C480 [comp] «*the same amount» ⟵ «*amount, quantity» + «the same (oneness, uniqueness), identical»
+C481 [имя: человек] «King of Eagles» ⟵ «*king, lord» + «eagle»
+C482 [имя: место] «Lampwrights’ Street» ⟵ «street» + «lampwright»
+C483 [deri] «to wed» ⟵ √ «lie, rest; dwell»  | гнездо: «‘living beside’, wedded life»; «bride, wife»; «to lie»; «to lie quiet»; «to place, lie down»; «couch, bed»; «dwelling, home»
+C484 [comp] «plume, spray, tassel» ⟵ «noun suffix» + «*shake»
+C485 [comp] «throne» ⟵ «abstract noun» + «seat»
+C486 [deri] «to heal» ⟵ √ «young»  | гнездо: «youth»; «*Young»; «Nessa»; «young»; «youth»
+C487 [comp] «outer, extreme, ultimate» ⟵ «adjectival suffix» + «extremity»
+C488 [deri] «orb of Moon» ⟵ √ «*circle»  | гнездо: «around, all around»; «disc, orb, circle»; «round, circular; revolving, returning, recurrent»; «year, circle»; «ring, disc»; «twist, wrench, turn»; «to return»
+C489 [comp] «king, prince» ⟵ «noun suffix» + «*rule» + «agental suffix»
+C490 [deri] «wailing, beating of breasts» ⟵ √ «knock»  | гнездо: «to knock»
+C491 [имя: человек] «Empty-handed» ⟵ «empty» + «hand»
+C492 [deri] «demon, powerful hostile and terrible creature» ⟵ √ «terrible shapes and the fear they inspire»  | гнездо: «demon, powerful hostile and terrible creature»
+C493 [comp] «horrible, abominable, loathsome» ⟵ «adjective suffix» + «horror»
+C494 [comp] «Lily of the Valley» ⟵ «diminutive» + «to hang, droop»
+C495 [comp] «seeming, apparent» ⟵ «adjectival suffix» + «as, like, similar, after the manner [of]»
+C496 [comp] «monster, corrupt or evil creature» ⟵ «beautiful one, fair one» + «no, not, un-, in-; hard, difficult, bad, uneasy; hardly, with difficulty, ‘badly’»
+C497 [deri] «edge, lip, brim» ⟵ √ «*border»  | гнездо: «border, shore»; «to border on, lie at edge, neighbour»; «outskirts»; «edge, border-line»; «stripe, line; border, fringe»; «striped, edged»
+C498 [имя: прочее] «*Poison of Sickness» ⟵ «venom, poison» + «sickness, nausea»
+C499 [deri] «carcanet, necklace» ⟵ √ «necklace»  | гнездо: «necklace»; «necklace, carcanet»
+C500 [deri] «fence, border, boundary» ⟵ √ «fence, enclose»  | гнездо: «enclosed»; «to enclose, set bounds to/about»
+C501 [имя: место] «lowest air» ⟵ «Lowest Air» + «(lower) air»
+C502 [comp] «*for many reasons» ⟵ «-reason» + «many»
+C503 [deri] «food (of men)» ⟵ √ «cook, bake»  | гнездо: «ready»; «bread»; «to bake, cook»; «soft, cooked, ripe»; «to cook»; «bread»; «bread»
+C504 [comp] «handling» ⟵ «abstract noun» + «to feel with the hand, handle; to appraise, tax, assess, assay; to try, test, essay, endeavour»
+C505 [deri] «mighty, great» ⟵ √ «*great»  | гнездо: «great, large»; «great, large, huge»
+C506 [имя: место] «North-region, Northmen» ⟵ «north» + «people; region»
+C507 [deri] «brother» ⟵ √ «brother»
+C508 [имя: человек] «High Virgin Noble» ⟵ «maiden» + «noble, eminent; lofty, high, tall; excellent»
+C509 [deri] «permission» ⟵ √ «give way, make room, permit, allow»  | гнездо: «to yield, allow, grant»
+C510 [deri] «semen» ⟵ √ «*seed»  | гнездо: «seed»; «grain of seed»
+C511 [comp] «to encircle; to circle, go round» ⟵ «circle» + «verbal suffix»
+C512 [deri] «†to fail» ⟵ √ «fade (away), die away, grow faint; wither»  | гнездо: «corpse»; «dying, fading»; «*fading»
+C513 [deri] «juice, sap; energy, vitality; (aj.) fresh» ⟵ √ «*life (esp. plants)»  | гнездо: «vegetable, plant (species)»; «living thing, (esp.) vegetable»; «life, mode of life»; «to lead a life, gain a living»; «to refresh; to revive (intr.)»; «(of plants) alive, having sap, green, vigorous»; «a plant, herb»
+C514 [comp] «*spring-day» ⟵ «day (period from sunset to sunset)» + «spring»
+C515 [comp] «odorous» ⟵ «noun suffix» + «odour»
+C516 [deri] «the hams, buttocks» ⟵ √ «*squat»  | гнездо: «to squat»; «the hams, buttocks»; «to sit, sit down»
+C517 [comp] «countless, *uncountable» ⟵ «-ful, having quality, adjective suffix; [as verbal suffix] possibility, suitability, *-able» + «to count» + «no, not, negative; impossible»
+C518 [deri] «bond» ⟵ √ «bind, encircle‽»  | гнездо: «cord»; «to bind»; «about; ?from»
+C519 [имя: место] «Valley of Saruman» ⟵ «a man of craft, wizard» + «wide grassland»
+C520 [deri] «spider’s web» ⟵ √ «spider»  | гнездо: «spider»
+C521 [имя: место] «Well of Sirion» ⟵ «source, spring, well» + «Great River»
+C522 [deri] «glory, brilliance, splendour, radiance» ⟵ √ «light; shine, be bright»  | гнездо: «glory, splendour, radiance, brilliance»; «to shine»; «lamp, (device for shining) light»; «to kindle»; «to shine»; «light, fire, brightness, shining»; «day(light)»
+C523 [comp] «(mortal) woman» ⟵ «feminine ending» + «Man (as a species)»
+C524 [deri] «heavy» ⟵ √ «be heavy»  | гнездо: «heavy»; «heavy; fraught»
+C525 [comp] «breadless» ⟵ «feed, food, nourishment; fodder» + «privative prefix, without, -less»
+C526 [comp] «at that (far distant) time, at last» ⟵ «time» + «remote demonstrative»
+C527 [имя: человек] «Eadwine» ⟵ «friend» + «rich, fat» + «bliss»
+C528 [deri] «hunting, preying, the hunt» ⟵ √ «*hunt»  | гнездо: «fierce, savage (of beasts)»; «lion»; «prey, booty»; «prey, booty»; «to chase, hunt, pursue; to extirpate, exterminate; to steal»; «she-lion»; «lion»
+C529 [deri] «deep vale, valley» ⟵ √ «to fall low[?], go down (below normal ground level), (esp.) to go down (sink, dive) into water»  | гнездо: «valley, vale»
+C530 [deri] «cave, hollow» ⟵ √ «dig, excavate»  | гнездо: «spade»; «to dig»; «hollow, dug-out, excavated»; «pit, grave»; «hole»
+C531 [deri] «fine snow» ⟵ √ «white»  | гнездо: «to shine white»; «white»; «to whiten, cleanse»; «snow»; «snowflake»; «rain, rainy weather»; «pallid»
+C532 [comp] «seldom, on few occasions» ⟵ «time» + «few, little, not many, not much»
+C533 [comp] «to refuse, forbid» ⟵ «away, forth; out» + «say» + «without» + «to say, tell, mention»
+C534 [comp] «kingsfisher» ⟵ «watch, guard» + «(small) fish» + «to watch»
+C535 [имя: человек] «Lord of Forests» ⟵ «Lord of Forests» + «forest, wood» + «forester»
+C536 [deri] «wing; arm» ⟵ √ «stretch forward»  | гнездо: «to stretch out, reach»; «arm»; «arm»; «The Sea»; «extent, reach; region, sphere, district; scope»; «to reach at, reach for; to reach, extend (intr.)»; «arm, strength»
+C537 [deri] «blue (colour), blueness, blue green» ⟵ √ «*blue»  | гнездо: «blue»; «blue»; «pale blue, blue green»; «blue stone, turquoise»
+C538 [comp] «tea» ⟵ «[unglossed]» + «drink, draught»
+C539 [deri] «rim, brink, edge» ⟵ √ «edge»  | гнездо: «edge, rim»; «lip»; «lip»
+C540 [deri] «out, out of» ⟵ √ «out, forth»  | гнездо: «out (of)»

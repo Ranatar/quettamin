@@ -1,0 +1,53 @@
+C024	e	id	-	-	-	
+C097	1	mtn	RB	LM	y	привет — пожелание блага
+C128	0	id	QN	SP	-	
+C100	0	id	PA	PA	-	
+C295	0	id	FD	FD	-	
+C029	0	id	MO	DF	-	
+C525	0	id	FD	FD	-	
+C468	0	id	AV	AV	-	
+C520	0	id	AN	AN	-	
+C297	0	id	BP	BP	-	
+C332	0	id	RB	RB	-	
+C349	0	id	PW	PW	-	
+C396	0	id	SO	SR	-	
+C135	0	id	LM	SO	-	
+C169	0	id	CA	CA	-	
+C307	0	id	PW	PW	-	
+C407	0	id	PW	PW	-	
+C318	0	id	PW	PW	-	
+C375	0	id	MK	MK	-	
+C084	0	id	LM	MK	-	
+C157	0	id	WH	AN	-	
+C247	0	id	RB	RB	-	
+C017	0	id	SR	SR	-	
+C005	1	feat	SP	AV	y	папоротник — тонкий
+C185	1	feat	SR	PW	y	поляна — место, лежащее открыто
+C096	1	feat	SR	PW	y	долина — то, что между холмами
+C340	2	feat	BP	AN	y	змея — раздвоенный язык
+C434	3	feat	SP	MK	n	женщина — благоуханная
+C127	2	feat	GR	MK	n	человек — тот, кто есть
+C060	1	feat	BP	MK	y	народ по длинным бородам
+C430	1	mtn	PW	AV	y	кувшинка названа по воде, где растёт
+C272	1	mtn	MO	MK	y	жена — та, что ложится рядом
+C219	3	mtn	SR	RB	n	дух — то, что исходит
+C460	1	mph-s	SR	SO	y	изгой — поставленный в сторону
+C251	2	mph-s	SR	TM	n	впереди → после: прошлое видится впереди
+C057	3	mph-s	PW	RB	n	водяной мальчик — пузырёк
+C030	1	mph-q	SR	SO	y	высокий → царственный
+C079	1	mph-q	PA	SP	y	деревянный → негнущийся
+C304	1	mph-q	SP	RB	y	благодать — сладость
+C413	2	mph-q	EM	PW	n	пена гребня — ярость волн
+C308	1	mph-q	MT	PW	y	сокрытый → сумеречный, о водах
+C067	1	gen	SR	SR	n	из «вон, наружу» в гнезде — снаружи
+C496	2	neg	SP	RB	n	чудовище — не-прекрасный
+C323	1	mtn	TM	TM	y	день назван по божеству
+C491	1	feat	BP	BP	y	человек по пустым рукам
+C305	2	mtn	MK	EM	n	качество по типичному носителю
+C276	1	mtn	MT	PA	y	машина — воплощённая выдумка
+C039	1	img	TM	TM	n	вечер — вторые сумерки дня
+C432	1	img	PW	AV	y	цветок-звёздочка — солнце-звезда
+C331	2	img	FD	PA	n	утонуть — быть слизнутым вниз
+C048	1	img	PW	MK	y	человек назван пламенем
+C071	1	img	PW	MK	y	родство с тьмой — о мрачном человеке
+C261	2	img	FD	PW	n	река — хмельной эль

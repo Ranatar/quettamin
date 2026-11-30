@@ -1,0 +1,100 @@
+C003	1	mph-s	SR	MO	y	2	вернуться — описать круг (ср. лат. revolvere)
+C010	1	mtn	LM	MT	y	2	учёный — знающий буквы (лат. litteratus)
+C034	0	id	PW	PW	-	3	
+C036	0	id	PW	PW	-	3	
+C040	0	id	SR	SR	-	3	
+C063	1	feat	SP	PW	y	2	лужайка — гладкое, ровное место
+C069	1	mtn	AV	SP	y	2	зелёный — цвет цветущего живого (англ. green ← grow)
+C074	0	id	CA	CA	-	3	
+C080	0	id	TM	TM	-	3	
+C082	0	id	PA	PA	-	3	
+C085	1	gen	MO	GR	y	2	до, пока — направление к цели (англ. till)
+C087	0	id	TM	TM	-	2	
+C088	0	id	PW	PW	-	3	
+C091	0	id	PA	PA	-	2	
+C104	1	mtn	PA	LM	y	2	серия названа по букве «лампа» (финик. алеф «бык»)
+C105	0	id	PA	PA	-	3	
+C106	0	id	AV	AV	-	3	
+C113	0	id	PW	PW	-	3	
+C119	1	feat	QN	BP	y	2	мизинец — самый малый палец (рус. мизинец)
+C125	0	id	SP	SP	-	3	
+C129	e	id	-	-	-	2	
+C133	0	id	SR	SR	-	3	
+C138	1	mph-q	QN	SP	y	2	чужой — иной, другой (лат. alienus ← alius)
+C155	0	id	MK	MK	-	3	
+C156	0	id	GR	GR	-	3	
+C160	0	id	SR	SR	-	3	
+C164	1	feat	SP	SO	y	2	вождь — сильнейший (ср. «сильные мира сего»)
+C167	0	id	SP	SP	-	3	
+C168	0	id	SO	SO	-	3	
+C170	0	id	PA	PA	-	3	
+C172	0	id	AV	AV	-	2	
+C174	0	id	DF	DF	-	3	
+C180	0	id	BP	BP	-	3	
+C189	1	feat	SR	PW	n	2	остров — то, что торчит из воды
+C193	0	id	SO	SO	-	2	
+C194	0	id	PW	PW	-	3	
+C202	0	id	SO	SO	-	1	
+C205	e	id	-	-	-	1	
+C209	0	id	QN	QN	-	3	
+C211	1	mtn	PA	AV	y	2	дерево названо по бревну (нем. Baum, англ. beam)
+C213	0	id	TM	TM	-	2	
+C224	0	id	SP	SP	-	3	
+C225	0	id	SO	SO	-	3	
+C231	0	id	EM	EM	-	3	
+C236	0	id	PW	PW	-	3	
+C240	1	mph-s	SR	SO	y	2	сторонник — стоящий рядом (англ. stand by)
+C241	0	id	TM	TM	-	3	
+C246	0	id	SP	SP	-	3	
+C250	0	id	PA	PA	-	3	
+C269	0	id	SP	SP	-	3	
+C274	0	id	TM	TM	-	3	
+C276	1	spec	MT	PA	y	2	машина — воплощённая выдумка (лат. ingenium → engine)
+C283	1	mtn	AV	SP	y	2	зелёный — цвет цветущего живого (англ. green ← grow)
+C285	1	mtn	DF	AV	y	2	боярышник — куст для живой изгороди (англ. hawthorn)
+C288	0	id	SP	SP	-	2	
+C305	1	mph-q	MK	EM	y	1	ворчливый — как гном (англ. churlish ← churl)
+C319	0	id	PA	PA	-	3	
+C323	1	mtn	RB	TM	y	1	день назван по божеству (Thursday ← Thor)
+C330	0	id	PW	PW	-	3	
+C336	0	id	PA	PA	-	3	
+C338	0	id	PA	PA	-	3	
+C342	1	feat	FD	BP	y	2	челюсть — то, чем едят (лат. mandibula)
+C343	1	mph-s	SR	SR	y	1	восход солнца — ворота, откуда оно выходит
+C346	0	id	SO	SP	-	2	
+C360	0	id	WH	WH	-	3	
+C362	0	id	SP	SP	-	3	
+C367	1	mph-s	SR	SO	y	3	смириться — опуститься к земле (лат. humilis ← humus)
+C395	0	id	MK	MK	-	3	
+C398	0	id	AV	AV	-	3	
+C403	1	mtn	PW	PW	y	2	пляж назван по песку (рус. «пески»)
+C409	0	id	BP	BP	-	3	
+C414	0	id	SO	SO	-	1	
+C415	0	id	GR	GR	-	3	
+C423	0	id	SR	SR	-	3	
+C426	1	feat	SP	SR	y	1	страна названа по мраку над ней
+C437	0	id	FD	FD	-	2	
+C440	0	id	PW	PW	-	3	
+C441	1	mtn	EM	LM	y	2	привет — пожелание радости (греч. χαῖρε)
+C442	1	spec	SP	SP	y	2	зелёный ← блестящий (рус. зелёный ← *ghel-)
+C446	0	id	CA	CA	-	3	
+C447	0	id	PA	PA	-	3	
+C449	2	mtn	MT	RB	y	1	чудовище — страшное видение (греч. φάντασμα)
+C457	0	id	MT	MT	-	3	
+C464	0	id	QN	QN	-	3	
+C475	1	mph-q	QN	EM	y	2	уравновешенный — ровный нравом (лат. aequanimus)
+C478	0	id	PW	PW	-	3	
+C480	0	id	QN	QN	-	3	
+C483	1	mtn	MO	SO	y	2	жениться — ложиться рядом, жить вместе
+C485	0	id	DF	DF	-	3	
+C490	1	mtn	PA	EM	y	2	плач — битьё в грудь (лат. plangere)
+C491	1	feat	BP	MK	y	2	человек по пустым рукам
+C493	0	id	EM	EM	-	3	
+C494	1	feat	MO	AV	y	3	ландыш — поникшие цветки-колокольчики
+C498	0	id	BP	BP	-	3	
+C508	0	id	SO	MK	-	2	
+C511	0	id	SR	MO	-	3	
+C514	0	id	TM	TM	-	3	
+C516	1	feat	MO	BP	y	3	ягодицы — то, на чём сидят (рус. седалище)
+C529	1	feat	MO	PW	y	2	долина — место, уходящее вниз (рус. низина)
+C534	1	feat	AN	AN	y	3	зимородок — птица, высматривающая рыбу

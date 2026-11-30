@@ -1,17 +1,20 @@
 import json, random
 from collections import Counter, defaultdict
+import sys
 from pathlib import Path
 DATA = Path(__file__).resolve().parent / 'data'
+ANN = sys.argv[1] if len(sys.argv) > 1 else 'ann_v2.tsv'
+SUFFIX = '' if ANN == 'ann.tsv' else '_' + ANN.split('_', 1)[1].split('.')[0]
 ROOT = Path(__file__).resolve().parents[2]
 S = {s['card']: s for s in json.load(open(DATA / 'sample.json'))}
-A = {l.split('\t')[0]: l.rstrip('\n').split('\t') for l in open(DATA / 'ann.tsv')}
+A = {l.split('\t')[0]: l.rstrip('\n').split('\t') for l in open(DATA / ANN)}
 N = dict(l.rstrip('\n').split('\t') for l in open(DATA / 'notes_cls.tsv'))
 U = json.load(open(ROOT / 'app' / 'graph_unexpected.json'))['entries']
 inU = {i for e in U for i in e['ids']}
 rows = []
 for k, a in A.items():
     s = S[k]
-    if a[1] == 'x': continue
+    if a[1] in ('x', 'e'): continue
     rows.append(dict(card=k, st=s['st'], cell=s['cell'], name=s['stratum'] == 'name', notes=s['notes'], kind=s['kind'],
                      leap=int(a[1]), mech=a[2], src=a[3], tgt=a[4], par=a[5], ncls=N.get(k, ''), lit=s['lit'], inU=s['id'] in inU))
 random.seed(11)
@@ -63,5 +66,5 @@ P('## попали ли сдвиги выборки в список неожид
 for st in 'EML':
     R = [r for r in SH if r['st'] == st]; R2 = [r for r in R if r['leap'] >= 2]
     P(st, 'сдвиги в списке', ci(R, pct(lambda r: r['inU'])), '| смелые в списке', ci(R2, pct(lambda r: r['inU'])))
-open(DATA / 'results.txt', 'w').write('\n'.join(out)); print('\n'.join(out))
-json.dump(rows, open(DATA / 'rows.json', 'w'), ensure_ascii=False)
+open(DATA / f'results{SUFFIX}.txt', 'w').write('\n'.join(out)); print('\n'.join(out))
+json.dump(rows, open(DATA / f'rows{SUFFIX}.json', 'w'), ensure_ascii=False)
