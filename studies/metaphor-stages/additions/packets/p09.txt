@@ -1,0 +1,147 @@
+=== K097 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: выдолбить → внутренний угол, выемка (ᴱ√VENE → ᴹ√BEN)
+[2041809317] ᴹ√BEN «corner (from inside), angle from inside» (root)
+  источники: Ety/BEN.001, EtyAC/BEN.008
+  заметка Eldamo (Пол Штрак): <p>A (Noldorin only?) root in <i>The Etymologies</i> of the 1930s glossed “corner (from inside), angle from inside” with only one derivative, N. <i><a l="n" v="bennas">bennas</a></i> “angle” (Ety/BEN). It might be a latter iteration of ᴱ√<i><a l="ep" v="VENE">VENE</a></i> “shape, cut out, scoop” from the <i>Qenya Lexicon</i> of the 1910s (originally glossed “small boat”) with derivatives like ᴱQ. <i><a l="eq" v="vene">vene</a></i>/G. <i><a l="g" v="bent">bent</a></i> “small boat” and ᴱQ. <i><a l="eq" v="venie">venie</a></i>/G. <i><a l="g" v="benn²">benn</a></i> “shape, cut” (QL/100-101; GL/22).</p>
+  [528179107] ᴱ√VENE «shape, cut out, scoop» (root)
+    источники: LT1A/Glorvent.033, QL/100.7901, QL/101.0101
+
+=== K098 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: вокруг → ограда вокруг (ᴱN. heb → N. hebel)
+[1978574935] S. ephel «outer fence, surrounding ring» (n)
+  источники: LotR/1114.2101, PE17/065.0310, PE17/087.2902, SA/pel.024
+  [236278459] N. ephel «outer fence» (n)
+    источники: WR/137.2604
+    [41952357] N. hebel «?fence» (n)
+      источники: WR/137.2602
+      заметка Eldamo (Пол Штрак): <p>An element of the (Noldorin) names of some mountain ranges in <i>Lord of the Rings</i> drafts from the 1940s. In the case of N. <i><a l="n" v="Hebel Dúath"/></i> “Mountains of Shadow”, it was later replaced by S. <i><a l="s" v="ephel"/></i> “outer fence, surrounding ring”, so perhaps has a similar meaning. It might be a remnant of G. <i><a l="g" v="heb"/></i> “round about, around” (GL/48), which appeared as an element in the name G. <i><a l="g" v="Heborodin"/></i> “Encircling Hills” (LT2/166).</p>
+      [2023566731] ᴱN. heb «about; ?from» (prep)
+        источники: MC/217.2303, PE13/147.4001
+        от: ᴱ✶ HEPE
+        [2332860641] G. heb «round about, around» (prep)
+          источники: GL/48.5801, LT2A/Heborodin.007
+
+=== K099 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: лебедь → море, где он плывёт (ᴱQ. Alqaráme → ᴹQ. Earráme)
+[4012715629] Q. Eärrámë «Sea-wing» (proper-name)
+  источники: LT2I/Eärrámë.001, S/245.0209, SA/ëar.006, SI/Eärrámë.001, WJI/Eärámë.001
+  элементы: Q. ëar, Q. ráma
+  заметка Eldamo (Пол Штрак): <p>The ship of <i><a l="ed" v="Tuor"/></i> and <i><a l="s" v="Idril"/></i> on which they sailed West to Valinor (S/245). Its name is a compound of <i><a l="q" v="ëar"/></i> “sea” and <i><a l="q" v="ráma"/></i> “wing”.</p> <p><b>Conceptual Development:</b> This name dates back to the earliest <i>Lost Tales</i>, where it first appeared as ᴱQ. <i><a l="eq" v="Alqaráme"/></i> “Swanwing”, revised to ᴱQ. <i><a l="eq" v="Earáme"/></i> with one “r”, translated “Eaglepinion” (LT2/254). The latter name was derived from ᴱQ. <i><a l="eq" v="ea(r)"/></i> “eagle” (GL/51), much like the contemporaneous name ᴱQ. <i><a l="eq" v="Earendel"/></i>.</p> <p>The name remained <i>Earáme</i> “Eagle’s Pinion” or “Eagle’s Wing” through <i>Silmarillion</i> drafts from the 1930s (SM/149, 308; LR/143), but was sometimes changed to ᴹQ. <i><a l="mq" v="Earráme"/></i> “Sea-wing” (SM/155). It also appeared as <i>Earrámë</i> “Sea-wing” in <i>The Etymologies</i> (Ety/AY, RAM), as well as in the versions of <i>The Silmarillion</i> after that point.</p>
+  [2367927647] ᴹQ. Earráme «Sea-wing» (proper-name)
+    источники: Ety/AY.043, Ety/RAM.007, SM/155.1403, SMI/Eärrámë.001, SMI/Eärámë.010
+    элементы: ᴹQ. ear, ᴹQ. ráma
+    [990188381] ᴱQ. Earáme «Eagle’s Pinion» (proper-name)
+      источники: GL/51.8403, LR/143.0104, LRI/Eärámë.001, LT2/254.3203, LT2/276.3702, LT2/276.3711, LT2A/Eärámë.001, LT2I/Eärámë.001, LT2I/Eärámë.006, LT2I/Eärámë.007, SM/149.1506, SM/155.1402 …
+      [3824053373] ᴱQ. Alqaráme «Swanwing» (proper-name)
+        источники: LT2/254.1411, LT2A/Alqarámë.001, LT2I/Alqaráme.001, LT2I/Alqarámë.001, SMI/Alqarámë.001, SMI/Eärámë.007
+        элементы: ᴱQ. alqa, ᴱQ. ráma
+
+=== K100 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: старейший → вечно старый и юный (Бомбадил) (N. Erion → S. Iarwain); разметка: mtn 2, мотив: старейший → старый, но вечно юный (N. Iaur → S. Iarwain)
+[4055739037] S. Iarwain «Old-young» (masc-name)
+  источники: LotR/1114.0208, RC/128.2112, SA/iaur.012
+  заметка Eldamo (Пол Штрак): <p>A title of Tom Bombadil (LotR/1114), translated “Old-young” in an unpublished letter from 1968 (RC/128). This name is a combination of <i><a l="s" v="iaur"/></i> “old” (SA/iant) and the lenited form of <i><a l="s" v="gwain¹"/></i> “young”.</p> <p><b>Conceptual Development:</b> In <i>Lord of the Rings</i> drafts from the 1940s, this name first appeared as N. <i><a l="n" v="Iaur"/></i> (the adjective <i><a l="n" v="iaur"/></i> “old” as a name) alongside N. <i><a l="n" v="Erion"/></i>, both translated “Eldest” (TI/125).</p>
+  [1594086739] N. Erion «Eldest» (masc-name)
+    источники: TI/125.3713, TI/158.1501, TII/Tom Bombadil.013
+    элементы: N. iaur
+    заметка Eldamo (Пол Штрак): <p>Earlier form of S. <i><a l="s" v="Iarwain"/></i> appearing in <i>Lord of the Rings</i> drafts from the 1940s, translated “Eldest” and appearing beside N. <i><a l="n" v="Iaur"/></i> (TI/125). It might be a superlative form of <i><a l="n" v="iaur"/></i> “old”; in the Early Noldorin Grammar, the similar suffix <i>-iant</i> was used for the <a l="g" v="comparison">superlative</a> (PE13/125). If the suffix <i>-ion</i> was a Noldorin superlative suffix, perhaps the initial [e] developed due to <a l="n" v="short [a], [o], [u] became [e], [œ], [y] preceding [i]">Noldorin <i>i</i>-affection</a>.</p>
+  [3274184533] N. Iaur «Eldest» (masc-name)
+    источники: TI/125.3705, TII/Tom Bombadil.016
+    элементы: N. iaur
+
+=== K101 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: вбитый стержень → ограда из кольев (ᴹ✶ peltakse → ✶ peltakse)
+[4047702777] ✶ peltakse «fence of fixed stakes, a ‘pale’» (n)
+  источники: PE17/065.0406
+  [2208159687] ᴹ✶ peltakse «pivot» (n)
+    источники: Ety/PEL.012, PE19/057.4610
+
+=== K102 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: паук → мрак (Унголиант) (ᴱQ. ungwe → ᴹQ. ungwe); разметка: mtn 2, мотив: мрак → паутина через Унголиант (ᴹQ. ungwe → Q. ungwë)
+[3049069583] Q. ungwë «spider’s web» (n)
+  источники: LotR/1122.4611, PE17/104.0609
+  от: ✶ UÑG
+  заметка Eldamo (Пол Штрак): <p>A word for “spider’s web” appearing in <i>The Lord of the Rings</i> Appendix E, the name of tengwa #8 [<span class="tengwar">x</span>] (LotR/1122).</p> <p><b>Conceptual Development:</b> In the <i>Qenya Lexicon</i> of the 1910s, ᴱQ. <i><a l="eq" v="ungwe">ungwe</a></i> was a word for “spider” under the early root ᴱ√<i><a l="ep" v="GUŊU">GUŊU</a></i> (QL/98). However, in <i>The Etymologies</i> of the 1930s, ᴹQ. <i><a l="mq" v="ungwe">ungwe</a></i> was glossed “gloom” under the root ᴹ√<i><a l="mp" v="UÑG">UÑG</a></i> (Ety/UÑG) in keeping with the 1930s translation of the name ᴹQ. <i><a l="mq" v="Ungoliante">Ungoliante</a></i> = “Gloomweaver” (LR/230) where the second element ᴹQ. <i><a l="mq" v="liante">liante</a></i> meant “spider” (Ety/SLIG). In notes on <i>The Feanorian Alphabet</i> from the 1940s <i>ungwe</i> was also glossed “(spider) gloom” (PE22/51). In Tolkien’s later writings he said √<i><a l="p" v="UÑG">ungu-</a></i> was again the basis for “spider words” (PE22/160), which explains the new translation in <i>The Lord of the Rings</i> appendices.</p>
+  [1603822359] ᴹQ. ungwe «gloom» (n)
+    источники: Ety/UÑG.004, EtyAC/UÑG.009, PE22/022.2003, PE22/051.0608
+    [927667163] ᴱQ. ungwe «spider» (n)
+      источники: GL/43.4504, LT1A/Ungwë Lianti.011, LT1I/Ungweliantë.007, PE16/145.3101, PME/104.0105-1, QL/098.3501
+
+=== K103 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: поющее золото → висящее пламя: блеск (ᴱN. Glingol → N. Glingal)
+[1382085877] S. Glingal «Hanging Flame» (proper-name)
+  источники: LBI/Glingal.001, MRI/Glingal.001, SI/Glingal.001, WJI/Glingal.001
+  элементы: N. gling-, ✶ KAL
+  заметка Eldamo (Пол Штрак): <p>A Sindarin name for Q. <i><a l="q" v="Laurelin"/></i> (S/126) translated “Hanging Flame” (LR/210). It is a combination of the verb [N.] <i><a l="n" v="gling-"/></i> “to hang” and the root √<a l="p" v="KAL"/> (Ety/LING, KAL).</p> <p><b>Conceptual Development:</b> In the earliest <i>Lost Tales</i> this name appeared as G. <i><a l="g" v="Glingol"/></i> “Singing Gold”, a more direct equivalent of ᴱQ. <i><a l="eq" v="Laurelin"/></i> (LT2/216). The form N. <i><a l="n" v="Glingal"/></i> appeared in late changes to the <i>Lays of Beleriand</i> from the 1920s (LB/80), and Tolkien revised its derivation and translation to the ones given above in <i>The Etymologies</i> from the 1930s (Ety/LING, KAL).</p>
+  [3426206997] N. Glingal «Hanging Flame» (proper-name)
+    источники: Ety/GLING.008, Ety/KAL.143, Ety/LING.012, EtyAC/GLING.017, EtyAC/KAL.172, EtyAC/KAL.199, EtyAC/LING.016, EtyAC/LING.042, LB/080.4111, LB/195.4302, LR/210.4001, LR/211.1803 …
+    [2016578909] ᴱN. Glingol «Singing Gold» (proper-name)
+      источники: LB/080.4102, LB/195.4308, LBI/Glingal.010, LRI/Glingal.013, SM/081.0209, SMI/Glingol.001
+      [535254837] G. Glingol «Singing Gold» (proper-name)
+        источники: LR/211.1811, LT1/022.1406, LT1A/Lindelos.171, LT1I/Glingol.001, LT1I/Laurelin.003, LT2/216.0301, LT2A/Glingol.001, LT2I/Glingol.001, PE13/103.1204, PE13/103.3501, PE15/08.1701, PE15/22.1107 …
+
+=== K104 — кандидат в раздел «смена значения»; разметка: opp 1, мотив: чёрные горы → белые горы (N. Eredvyrn → S. Ered Nimrais)
+[3815000329] S. Ered Nimrais «White Mountains, (lit.) White-horns Mountains» (place-name)
+  источники: LotR/0258.0610, LotRI/Ered Nimrais.001, LotRI/White Mountains.003, PE17/168.1014, PE23/133.1609, RSI/Ered Nimrais.001, S/094.2913, SA/nim.016, SA/ras.021, SI/Ered Nimrais.001, UTI/Ered Nimrais.001, WJI/Eryd Nimrais.001 …
+  элементы: S. orod, S. Nimras
+  заметка Eldamo (Пол Штрак): <p>Sindarin name of the “White Mountains” (LotR/258), more literally “White-horns Mountains” (UTI/Ered Nimrais). This name is a combination of the plural of <i><a l="s" v="orod"/></i> “mountain” and the plural of <i><a l="s" v="Nimras"/></i> “White Horn” (SA/nim, ras; PE17/89, 168).</p> <p><b>Conceptual Development:</b> In <i>Lord of the Rings</i> drafts from the 1940s, these mountains were first called N. <i><a l="n" v="Eredvyrn"/></i> or <i>Ered Myrn</i> “Black Mountains” (TI/124), later changed to “White Mountains” with numerous Elvish forms: N. <i>Hebel Orolos</i> &gt;&gt; <i><a l="n" v="Hebel Uilos"/></i> (WR/137) &gt;&gt; <i>Hebel</i> or <i><a l="n" v="Ephel Nimrais"/></i> (WR/137) &gt;&gt; <i>Hebel</i> or <i><a l="n" v="Ered Nimrath"/></i> (WR/137, 167) &gt;&gt; <i><a l="n" v="Ered Nimras"/></i> (WR/168), then briefly to <i><a l="n" v="Eredfain"/></i> before finally <i>Ered Nimrais</i> (WR/288). In later writings it occasionally appeared with the proper Sindarin plural of <i>orod</i>: S. <i>Eryd</i> (PE17/168, WJ/385).</p>
+  [4020169177] N. Ered Nimras «White Mountains» (place-name)
+    источники: SDI1/Ered Nimrais.001, WR/168.0106, WR/288.0605, WRI/Ered Nimrais.001, WRI/Ered Nimrais.014
+    элементы: N. orod, N. nimp, N. rhas
+    заметка Eldamo (Пол Штрак): <p>Earlier name for S. <i><a l="s" v="Ered Nimrais"/></i> (WR/168), with singular <i><a l="n" v="rhas">ras</a></i> “horn” instead of plural <i>rais</i> “horns”. The plural was introduced later (WR/288).</p>
+    [3531771383] N. Eredfain «» (place-name)
+      источники: WR/288.0506, WRI/Ered Nimrais.019
+      элементы: N. orod, N. fein
+      заметка Eldamo (Пол Штрак): <p>Earlier name for S. <i><a l="s" v="Ered Nimrais"/></i> (WR/288), with a final element <i><a l="n" v="fein">fain</a></i> “white” instead of <i>nimrais</i> “white-horns”.</p>
+      [1898242953] N. Ered Nimrath «White Mountains» (place-name)
+        источники: WR/137.2704, WR/167.4501, WRI/Ered Nimrais.011
+        элементы: N. orod, N. nimp, N. rath
+        заметка Eldamo (Пол Штрак): <p>Earlier name for S. <i><a l="s" v="Ered Nimrais"/></i> (WR/137), with a final element <i><a l="n" v="rath"/></i> “course” (“?climb”) instead of <i>rais</i> “horns”, as suggested by Roman Rausch (EE/3.14). It also appeared as <i>Hebel Nimrath</i> (WR/167).</p>
+        [856167967] N. Ephel Nimrais «» (place-name)
+          источники: WR/137.2003, WR/137.2609, WR/137.2702, WRI/Ered Nimrais.017
+          элементы: N. ephel, N. nimp, N. rhas
+          заметка Eldamo (Пол Штрак): <p>Earlier name for S. <i><a l="s" v="Ered Nimrais"/></i> (WR/137), using <i><a l="n" v="ephel"/></i> “outer fence” instead of <i>ered</i> “mountains”. It also appearing as (rejected singular) <i>Ephel Nimras</i> and possibly <i>Hebel Nimrais</i> (the last element is hard to read).</p>
+          [764369559] N. Hebel Uilos «White Mountains» (place-name)
+            источники: WR/137.1908, WR/137.2002, WRI/Ered Nimrais.008, WRI/Ered Nimrais.010
+            элементы: N. hebel, N. Uilos
+            заметка Eldamo (Пол Штрак): <p>Earlier name for S. <i><a l="s" v="Ered Nimrais"/></i> appearing in <i>Lord of the Rings</i> drafts from the 1940s with the gloss “White Mountains” (WR/137). It is a combination of <i><a l="n" v="hebel"/></i> and <i><a l="n" v="Uilos"/></i> “Ever-snow”. The second element was initially (rejected) <i>Orolos</i>, perhaps meaning “?Mountain Snow” as suggested by Roman Rausch (EE/3.14).</p>
+            [2079954511] N. Eredvyrn «Black Mountains» (place-name)
+              источники: TI/124.1806, TI/124.1808, TII/Black Mountains.014, TII/Black Mountains.016
+              заметка Eldamo (Пол Штрак): <p>Earliest name for S. <i><a l="s" v="Ered Nimrais"/></i> glossed “Black Mountains” instead of “White Mountains” (TI/124), with the lenited plural of <i><a l="n" v="morn"/></i> “black” instead of <i>nimrais</i> “white-horns”.</p>
+
+=== K105 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: тёмные идолы → чёрный ужас от них (G. Nan Dumgorthin → Ilk. Nan Dungorthin)
+[820961375] S. Nan Dungortheb «Valley of Dreadful Death» (place-name)
+  источники: LB/348.0601, LBI/Nan Dungorthin.010, LR/299.0401, LRI/Nan-dungorthin.011, LT1I/Nan Dungortheb.001, LT2I/Nan Dungortheb.001, MR/127.2507, MR/297.1406, MRI/Nan Dungortheb.001, S/081.1308, SA/nan(d).004, SI/Nan Dungortheb.001 …
+  элементы: S. nan(d), N. donn, S. gorthob
+  заметка Eldamo (Пол Штрак): <p>The valley in Beleriand where the spider-children of <i><a l="s" v="Ungoliant"/></i> dwelled, translated “Valley of Dreadful Death” (S/81). The initial word of the name is <i><a l="s" v="nan(d)"/></i> “valley” (SA/nan(d)), but the second word is difficult to analyze. Its second element <i>gortheb</i> could be a variant of <i><a l="s" v="gorthob"/></i> “horrible” or it could contain a variant of <i><a l="s" v="gurth"/></i> “death”. The first element <i>Dun-</i> is hard to reconcile, however, as there are no attested Sindarin words of this form meaning anything like “dread” or “death”. Based on its earlier definitions, it might be a variant of [N.] <i><a l="n" v="donn"/></i> “shadowy”; see below.</p> <p><b>Conceptual Development:</b> In the earliest <i>Lost Tales</i>, this name was G. <i><a l="g" v="Nan Dumgorthin"/></i> “Land of the Dark Idols” (LT2/35). In the <i>Lays of Beleriand</i> from the 1920s, the form <i>Dungorthin</i> emerged (LB/148), and in the <i>Silmarillion</i> drafts from the 1930s, this valled was named Ilk. <i><a l="ilk" v="Nan Dungorthin"/></i> (LR/261), which was designated an Ilkorin name in <i>The Etymologies</i> and translated “Vale of Black Horror” (Ety/DUN, NAD, ÑGOROTH). At this stage its initial element was <i><a l="ilk" v="dunn"/></i> “black” (Ety/DUN), whose Noldorin form was N. <i><a l="n" v="donn"/></i> “shady, shadowy” (EtyAC/DUN).</p> <p>In <i>Silmarillion</i> revisions from the 1950s-60s, the name was revised to <i>Nan Dungortheb</i> (MR/127) and given its new translation “Valley of Dreadful Death” (MR/297, footnote), but none of the published material explains how the new name and translation correspond. Absent further evidence, N. <i><a l="n" v="donn"/></i> is my best guess for the element <i>Dun-</i> in this name.</p>
+  [1737280037] Ilk. Nan Dungorthin «Vale of Black Horror» (place-name)
+    источники: Ety/DUN.018, Ety/NAD.021, Ety/ÑGOROTH.031, EtyAC/ÑGOROTH.008, LB/348.0509, LBI/Nan Dungorthin.001, LR/299.0408, LRI/Nan-dungorthin.001, LRI/Nan-dungorthin.008, MR/127.2505, MRI/Nan Dungortheb.008, SMI/Nan Dungorthin.001 …
+    элементы: Ilk. nand, Ilk. dunn, Ilk. ngorthin
+    заметка Eldamo (Пол Штрак): <p>A Doriathrin precursor to S. <i><a l="s" v="Nan Dungortheb"/></i> (LR/261), given in <i>The Etymologies</i> as a combination of <i><a l="ilk" v="nand"/></i> “valley”, <i><a l="ilk" v="dunn"/></i> “black” and <i><a l="ilk" v="ngorthin"/></i> “horrible” (Ety/NAD, DUN, ÑGOROTH).</p>
+    [3517169489] ᴱN. Nan Dungorthin «» (place-name)
+      источники: LB/059.3102, LB/148.2611, LB/148.2702, LBI/Nan Dungorthin.012
+      элементы: ᴱN. nann
+      [3573271205] G. Nan Dumgorthin «Land of the Dark Idols» (place-name)
+        источники: GL/31.4401, GL/31.4803, LBI/Nan Dungorthin.006, LT2/035.0405, LT2/062.2402, LT2/062.2403, LT2A/Nan Dumgorthin.001, LT2I/Nan Dumgorthin.001, LT2I/Nan Dumgorthin.009, MRI/Nan Dungortheb.012
+
+=== K106 — кандидат в раздел «смена значения»; разметка: opp 2, мотив: движение от места → к месту (ᴹQ. lesta- → Q. lenna-)
+[3003113301] Q. lelya-¹ «to go, proceed (in any direction), travel» (vb)
+  источники: WJ/363.1103, WJ/363.1203
+  от: ✶ ledya-
+  заметка Eldamo (Пол Штрак): <p>A verb appearing in the <i>Quendi and Eldar</i> essay (Q&amp;E) from 1959-60, glossed “go, proceed (in any direction), travel” and with a strong past form <i>lende</i>, derived from primitive ✶<i><a l="p" v="ledya-">ledja-</a></i> based on the root √<i><a l="p" v="LED">LED</a></i> (WJ/363).</p> <p><b>Conceptual Development:</b> This verb went through quite a number of revisions, the most stable element being its past form <i>lende</i> “went”. The first iteration of this verb appeared in <i>The Etymologies</i> as ᴹQ. <i><a l="mq" v="lesta-">lesta-</a></i> “to leave” [presumably *<i>led+ta</i>] under a draft entry for the root ᴹ√<i><a l="mp" v="LED">ELED</a></i> “go, depart, leave” (Ety/ELED), but that entry was deleted and the meaning of the extended root was revised to ᴹ√<i><a l="mp" v="ELED">ELED</a></i> “star-folk”. Elsewhere in <i>The Etymologies</i> Tolkien had <i>lenna-</i> “go” [presumably *<i>led+na</i>] with past form <i>lende</i> “went, departed” under the root ᴹ√<i><a l="mp" v="LED">LED</a></i> “go, fare, travel” (Ety/LED; EtyAC/LED). In <i>The Etymologies</i> as published in <i>The Lost Road</i> Christopher Tolkien gave <i>linna</i> “go” (LR/368), but in their <i>Addenda and Corrigenda to the Etymologies</i> Carl Hostetter and Patrick Wynne stated the actual form was <i>lenna</i> (VT45/27).</p> <p>The past form <i>lende</i> appeared regularly in Tolkien’s writings of the 1930s, 40s and 50s, typically glossed “went” (LR/47, 56, 72; SD/310), but sometimes “came” (LR/56; SD/56; PE17/65; VT27/7). These two translations were not contradictory if we assume the verb meant “proceed (in any direction)” and so could mean “go” or “come” depending on circumstance and the relative position of the speaker. Tolkien did not given another version of its stem form until <i> …
+  [296644287] Q. lenna- «to come» (vb)
+    источники: PE16/096.0301, PE16/096.0604, PE17/065.3108-2, PE17/139.2109
+    [3288808295] ᴹQ. lenna- «to go, depart; to come» (vb)
+      источники: Ety/LED.007, Ety/LED.010, EtyAC/LED.005, LR/047.1003, LR/056.2903, LR/056.3104, LR/072.1204, SD/056.2505, SD/056.3203, SD/310.2703, VT27/07.1501
+      [3295567465] ᴹQ. lesta- «to leave» (vb)
+        источники: Ety/ELED.012, Ety/ELED.016
+
+=== K107 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: лесистый → день Дерева через Белое Древо (ᴱQ. aldea → Q. Aldëa)
+[4158418399] Q. Aldëa «*Tuesday, Tree-day (Númenórean)» (n)
+  источники: LotR/1110.3204
+  элементы: Q. alda, Q. -a
+  заметка Eldamo (Пол Штрак): <p>An alternate name for <i><a l="q" v="Aldúya">Aldúya</a></i> [“Day of the Two Trees”] used in Númenór as an adjective based on singular <i><a l="q" v="alda">alda</a></i> “tree” rather than dual <i>aldu</i> “two trees”, in reference to the White Tree of Númenor rather than the Two Trees of Valinor (LotR/1110).</p> <p><b>Conceptual Development:</b> ᴱQ. <i><a l="eq" v="aldea">aldea</a></i> “tree-shadowed” appeared in the <i>Qenya Lexicon</i> of the 1910s as an adjectival form of ᴱQ. <i><a l="eq" v="alda">alda</a></i> “tree” (QL/29).</p>
+  [2047288511] ᴱQ. aldea «tree-shadowed» (adj)
+    источники: LT1A/Aldaron.013, QL/029.7701
+    элементы: ᴱQ. alda, ᴱQ. -a
+
+=== K108 — кандидат в раздел «смена значения»; разметка: mph 3, мотив: свернуть кверху → подняться с места (ᴱQ. tolu- → ᴹQ. tolu-)
+[2537475819] ᴹQ. tolu- «to stand up, get up, leave one’s seat» (vb)
+  источники: PE22/114.1220
+  от: ᴹ✶ TOL²
+  заметка Eldamo (Пол Штрак): <p>A verb in the <i>Quenya Verbal System</i> (QVS) from 1948 given as an example of the <a l="q" v="inceptive verbs">inceptive use of the verbal extension <i>u</i></a> (PE22/114), clearly based on the root ᴹ√<i><a l="mp" v="TOL²">TOL</a></i> (Ety/TOL²).</p> <p><b>Conceptual Development:</b> In the <i>Qenya Lexicon</i>, ᴱQ. <i><a l="eq" v="tolu-">tolu-</a></i> was glossed “roll up, furl” under the early root ᴱ√<i><a l="ep" v="TOL+U">TOL+U</a></i> of similar meaning, contrasted with ᴱQ. <i><a l="eq" v="velu-">velu-</a></i> “unfurl” (QL/94).</p> <p><b>Neo-Quenya:</b> In Tolkien’s later writings it seems <i><a l="q" v="tar-²">tar-</a></i> became the usual verb for “stand”, but I would retain inceptive ᴹQ. <i>tolu-</i> “stand up, get up” for the sake of variety.</p>
+  [1722792473] ᴱQ. tolu- «to roll up, furl» (vb)
+    источники: QL/094.3101

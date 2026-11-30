@@ -1,0 +1,67 @@
+=== K025 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: бук — по острым орешкам или почкам
+[149105095] ᴱQ. neldor «beech» (n)
+  источники: LT2A/Hirilorn.031, PE16/139.8001, PME/065.6105, QL/053.7301-2, QL/065.5601, QL/065.5602
+
+=== K026 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: блуждать — бродить по равнинам
+[11657865] ᴱQ. palava- «to stray, wander» (vb)
+  источники: QL/071.8701, QL/071.8705
+
+=== K027 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: свинья (вепрь) — сильный зверь
+[1135722419] ᴱQ. polka «pig» (n)
+  источники: PME/075.2506, QL/048.8001-2, QL/075.2201
+  заметка Eldamo (Пол Штрак): <p>The word ᴱQ. <i><a l="eq" v="polka">polka</a></i> “pig” appeared in the <i>Qenya Lexicon</i> of the 1910s, under the early root ᴱ√<i><a l="ep" v="POLO">POLO</a></i> “have strength”, but Tolkien marked it with a “?” (QL/75). However, it appeared elsewhere as an element in ᴱQ. <i><a l="eq" v="karkapolka">karkapolka</a></i> “boar” = “*tusk pig” (QL/48).</p> <p><b>Neo-Quenya:</b> I’d retain this word as ᴺQ. <i><a l="nq" v="polca">polca</a></i> for purposes of Neo-Quenya, since √<i><a l="p" v="POL">POL</a></i> survived in Tolkien’s later writings.</p>
+
+=== K028 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: стойкий, неподвижный → твёрдый, плотный
+[3798399679] ᴱQ. rungwa «stiff, solid» (adj)
+  источники: QL/080.8201
+
+=== K029 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: гибкий, как червь-буравчик
+[1708680171] ᴱQ. teren «lissom, lithe» (adj)
+  источники: QL/091.8001
+
+=== K030 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: строить — бить, вколачивать
+[3940319805] ᴱQ. tump-¹ «to build; to beat» (vb)
+  источники: PE14/058.1003, PE14/058.1005, QL/093.7501, QL/093.7503
+  заметка Eldamo (Пол Штрак): <p>A verb in the <i>Qenya Lexicon</i> of the 1910s glossed “build” under the early root ᴱ√<i><a l="ep" v="TṂPṂ">TṂPṂ</a></i> of the same meaning (QL/93). It reappeared in the <i>Early Qenya Grammar</i> of the 1920s with this same derivation but with the gloss “beat” (PE14/58).</p>
+
+=== K031 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: дыра — то, куда ныряют
+[1565851591] ᴱQ. tunda «hole» (n)
+  источники: PE13/122.0804, PE13/165.6403
+  от: ᴱ✶ TUM(B)U
+[1203819] ᴱ√TUM(B)U «‽» (root)
+  источники: LT1A/Tombo.011, QL/095.4501
+
+=== K032 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: лёд — гулко звенящий под ударом
+[573246527] ᴱQ. yalka «ice» (n)
+  источники: QL/039.6803, QL/105.2301
+  заметка Eldamo (Пол Штрак): <p>A noun for “ice” in the <i>Qenya Lexicon</i> under the early root ᴱ√<i><a l="ep" v="ẎALA">ẎALA</a></i> “ring, sound hollow” (QL/105). Elsewhere in the <i>Qenya Lexicon</i> Tolkien contrasted it with ᴱQ. <i><a l="eq" v="helke">helke</a></i> “ice” (QL/39), and in later writings Tolkien retained <i>helke</i> and seems to have abandoned <i>yalka</i>.</p>
+
+=== K033 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: зевота — рот, раскрытый как в крике
+[2547804695] ᴱQ. yáme «yawning» (adj)
+  источники: MC/214.0902, PE16/081.0702
+  от: ᴱ✶ YAMA
+[2526424573] ᴱ√YAMA «*call, shout» (root)
+  источники: QL/105.2601
+
+=== K034 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм neg, мотив: чудовище — не-прекрасный
+[2811065589] ᴱQ. úvanimo «monster» (n)
+  источники: LT1/236.2513, LT1A/Vána.018, LT1I/Úvanimor.001, LT2I/Úvanimor.001, PE13/099.1401, PE14/009.2001, QL/038.5806, QL/098.0601, QL/099.7901, SMI/Úvanimor.001
+  элементы: ᴱQ. ú-, ᴱQ. vanima
+[1084454815] ᴱQ. ú- «un-» (pref)
+  источники: LT1A/Vána.020, QL/098.0401, QL/098.0403
+  [990993015] ᴱQ. úv- «un-» (pref)
+    источники: 
+    см.: ᴱQ. ú-
+[475318191] ᴱQ. vanima «proper, right, as it should be, fair» (adj)
+  источники: LT1A/Vána.014, QL/099.7801, QL/099.8802
+
+=== K035 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: человек назван усталым лесом
+[3182051761] G. Drauthodavros «Weary Forest» (masc-name)
+  источники: LT2/089.4112, LT2/089.4203, LT2A/Dhrauthodavros.001, LT2A/Dhrauthodavros.002, LT2I/Dhrauthodavros.001, LT2I/Dhrauthodavros.008, LT2I/Rúsitaurion.015
+
+=== K036 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: лебедь — видный, приметный обликом
+[1980484413] G. alfa «swan» (n)
+  источники: GL/18.9501, GL/18.9506, GL/67.7102, LT1A/Alqaluntë.006, LT1A/Alqaluntë.021, PE13/109.3101, PE13/109.3106, PE13/109.3201, PE13/109.3705
+  [669929053] G. alf «swan» (n)
+    источники: 
+    см.: G. alfa

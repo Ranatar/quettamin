@@ -1,0 +1,102 @@
+=== K013 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: золотой свет назван поющим
+[1049482055] ᴱQ. Laurelin «Singing-gold» (proper-name)
+  источники: LBI/Glingal.007, LBI/Laurelin.001, LT1A/Laurelin.001, LT1I/Laurelin.001, LT2/216.0710, LT2/216.0803, LT2I/Laurelin.001, LT2I/Lindelaurë.001, LT2I/Lindelaurë.005, PE13/102.0301, PE13/104.0101, PE15/08.1602 …
+  элементы: ᴱQ. laure, ᴱQ. lin¹
+  [3675566739] ᴱQ. Lindelokte «Singing Cluster» (proper-name)
+    источники: LT1/022.1401, LT1/022.1402, LT1/022.1403, LT1/079.1801, LT1/131.1101, LT1A/Lindeloksë.001, LT1A/Lindeloksë.011, LT1A/Lindeloksë.016, LT1A/Lindelos.001, LT1A/Lindelos.061, LT1I/Lindeloksë.001, LT1I/Lindeloksë.007 …
+    элементы: ᴱQ. lin¹, ᴱQ. lokte
+    [1984691603] ᴱQ. Lindelóte «» (proper-name)
+      источники: LT1/079.1802, LT1/131.1102, LT1A/Lindeloksë.024, LT1A/Lindelos.137, LT1I/Lindeloksë.006
+      элементы: ᴱQ. lin¹, ᴱQ. lóte
+[3647025409] ᴱQ. laure «(mystic name of) gold» (n)
+  источники: GL/40.1104, LT1/100.4201, LT1A/Ilsaluntë.018, LT1A/Laurelin.004, LT1A/Tilkal.069, LT2A/Glorfalc.027, PE15/25.5906, PE15/72.8404, PE15/73.0401, QL/042.1807, QL/051.7601, QL/051.7602 …
+[60355713] ᴱQ. lin¹ «melody, air, tune, musical voice» (n)
+  источники: LT1A/Lindelos.002, LT1A/Lindelos.014, PE15/25.3606, PME/054.8104, PME/054.8105, QL/054.6901, QL/054.6902
+  [2446154307] ᴱQ. linde «» (n)
+    источники: 
+    см.: ᴱQ. lin¹
+
+=== K014 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: звезда — синяя пчела
+[185637881] ᴱQ. Nierninwa «Sirius, Blue bee» (proper-name)
+  источники: LT1A/Nielluin.051, PME/065.4407, PME/092.4303, PME/092.4304, QL/065.4001, QL/092.3303
+
+=== K015 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: человек назван «Широким миром»
+[433837997] ᴱQ. Palúrien¹ «Wide World» (fem-name)
+  источники: GL/18.5703, GL/22.4806, GL/22.4901, LBI/Belaurin.005, LBI/Palúrien.001, LT1/079.3701, LT1A/Palúrien.001, LT1A/Palúrien.008, LT1I/Palúrien.001, LT2/281.1807, LT2I/Belaurin.005, LT2I/Palúrien.001 …
+
+=== K016 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: 
+[2461259387] ᴱQ. Varavilindo «*Birdwarden» (masc-name)
+  источники: GL/70.6503, LT1A/Tinfang.024
+  элементы: ᴱ✶ WARA, ᴱ✶ VILI, ᴱQ. lindo
+  заметка Eldamo (Пол Штрак): <p>Qenya cognate of G. <i><a l="g" v="Gwarbilin"/></i> in the <i>Gnomish Lexicon</i> from the 1910s (GL/70) perhaps a combination of the roots ᴱ√<i><a l="ep" v="WARA"/></i> “guard” and ᴱ√<i><a l="ep" v="VILI"/></i> “flight” with <i><a l="eq" v="lindo"/></i> “singer”.</p>
+[1285838643] ᴱ√WARA «care for, guard, watch (over)» (root)
+  источники: GL/46.4606, QL/076.5201, QL/076.5301
+  заметка Eldamo (Пол Штрак): <p>This root appeared in the <i>Qenya Lexicon</i> of the 1910s as ᴱ√<i>QARA</i> “care for, guard, watch (over)” along with derivatives ᴱQ. <i><a l="eq" v="qára">qāra</a></i> “watch, ward”, ᴱQ. <i><a l="eq" v="qárele">qārele</a></i> “watchfulness, anxiety”, and Gnomish variant <i>gwar-</i> (QL/76). In the contemporaneous <i>Gnomish Lexicon</i> G. <i><a l="g" v="gwar-¹">gwar-</a></i> appear with the gloss “watch (all senses)” with an apparent primitive form <i>u̯ar</i> “guard” (GL/46). This may represent a conceptual shift from primitive {ᴱ✶<i>gʷar-</i> &gt;&gt;} ᴱ✶<i>war-</i>, with earlier Qenya <i>kʷar-</i> being the result of the usual change whereby <a l="eq" v="initial voiced stops were unvoiced">initial voiced stops were unvoiced</a> [gʷ- &gt; kʷ-]. Further evidence of this shift may be found in ᴱQ. <i><a l="eq" v="Varavilindo">Varavilindo</a></i>, Qenya cognate of G. <i><a l="g" v="Gwarbilin">Gwarbilin</a></i> “Birdward(en)” (GL/70), where the Qenya form was the result of <a l="eq" v="voiceless and voiced [w] became [f], [v] in Inwelin"><i>w</i> becoming <i>v</i></a>.</p> <p>The most notable derivative of this root was G. <i><a l="g" v="gwareth">gwareth</a></i> “watch, guard, ward” as in G. <i><a l="g" v="Amon Gwareth">Amon Gwareth</a></i> “Hill of Watch” (LT2/158), a name that retained this form and meaning into <i>Silmarillion</i> drafts of the early 1930s (SM/137). In the mid-1930s, Tolkien considered changing the name to N. <i>Amon Thoros</i> (LR/56), but ultimately retained this name as S. <i><a l="s" v="Amon Gwareth">Amon Gwareth</a></i> into the 1950s, though without translation (WJ/200; S/126). It is thus possible this early root ᴱ√<i>(G)WARA</i> “guard” survived, but it just as likely that the name <i>Amon Gwareth</i> survived without being given a proper  …
+  [799162818] ᴱ√GWARA «» (root)
+    источники: 
+    см.: ᴱ✶ WARA
+  [2778715933] ᴱ√QARA¹ «» (root)
+    источники: 
+    см.: ᴱ✶ WARA
+[3801603119] ᴱ√VILI «*air» (root)
+  источники: GL/22.9105, GL/22.9109, GL/23.3102, LT1A/Vilna.006, QL/101.4601, QL/104.0803
+  [1019445699] ᴱ√BILI «*air» (root)
+    источники: 
+    см.: ᴱ✶ VILI
+[484804667] ᴱQ. lindo «singer» (n)
+  источники: LT1A/Tuilérë.024-2
+  от: ᴱ✶ LIÐI
+
+=== K017 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: монастырь — место, где живут мужи
+[3755253199] ᴱQ. anusta «monastery» (n)
+  источники: QL/031.7901
+
+=== K018 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: 
+[3955480101] ᴱQ. fandor «monster» (n)
+  источники: PME/038.6806, QL/038.5801, QL/038.5802, QL/038.5803, QL/038.5804, QL/038.6703
+  [2158528743] ᴱQ. fandos «monster» (n)
+    источники: 
+    см.: ᴱQ. fandor
+  [184584735] ᴱQ. fantor «monster» (n)
+    источники: 
+    см.: ᴱQ. fandor
+
+=== K019 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: хвоя — иглы, растущие по три
+[2222937089] ᴱQ. horinel «pine-needle» (n)
+  источники: QL/041.0301, QL/041.0305
+  заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="horinel">horinel</a></i> “pine-needle” in the <i>Qenya Lexicon</i>, a combination of ᴱQ. <i><a l="eq" v="hóre">hóre</a></i> “pine” and some variant of ᴱQ. <i><a l="eq" v="nelma">nelma</a></i> “needle” (QL/41, 65). Its plural was <i>horinelli</i>, indicating a stem form of <i>horinell-</i>.</p> <p><b>Neo-Quenya:</b> I would update this word to ᴺQ. <i><a l="nq" v="sononel">sononel</a></i> (<i>sononelm-</i>) using my preferred word ᴺQ. <i><a l="nq" v="sono">sono</a></i> [<i>þ</i>] for “pine”.</p>
+
+=== K020 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-s, мотив: узкий — как проходящее сквозь цедилку
+[3574935753] ᴱQ. kolwa «narrow, thin» (adj)
+  источники: QL/047.5601
+  заметка Eldamo (Пол Штрак): <p>An adjective in the <i>Qenya Lexicon</i> of the 1910s glossed “narrow, thin” under the early root ᴱ√<i><a l="ep" v="KOLO¹">KOLO¹</a></i> “to strain through” (QL/47).</p>
+
+=== K021 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-s, мотив: «перед» — открытое пространство впереди
+[1992382089] ᴱQ. la «before; than [comparison]» (prep)
+  источники: PE14/048.1813, PE14/081.0706, PE14/081.1105, PE15/70.2803, PE15/78.0607
+  от: ᴱ✶ LAHA
+[1830755303] ᴱ√LAHA «*open, extend» (root)
+  источники: QL/029.7502, QL/032.2603, QL/050.4301, QL/050.4303
+  [3232516743] ᴱ√LĀ «spread‽» (root)
+    источники: 
+    см.: ᴱ✶ LAHA
+  [3251210121] ᴱ√LA’A «» (root)
+    источники: 
+    см.: ᴱ✶ LAHA
+
+=== K022 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: 
+[382082209] ᴱQ. lalle «pebble» (n)
+  источники: PME/050.6503, QL/050.6401, QL/050.6402
+  заметка Eldamo (Пол Штрак): <p>A word for “pebble” the <i>Qenya Lexicon</i> of the 1910s appearing under the root ᴱ√<i><a l="ep" v="LALA">LALA</a></i>, though Tolkien marked it with a “?” and other derivatives of the root had to do with “babble” (QL/50). This word was also mentioned in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/50).</p>
+
+=== K023 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: половина — пять из десяти пальцев
+[4134373789] ᴱQ. lempea² «half» (adj)
+  источники: PE14/050.0911, PE14/051.1904, PE14/084.2803
+
+=== K024 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: горное озеро — тихая, мягкая вода
+[3230310487] ᴱQ. moile «tarn» (n)
+  источники: GL/58.5104, LT2A/Umboth-muilin.039
+  от: ᴱ✶ MOYO
+  заметка Eldamo (Пол Штрак): <p>A word appearing in the <i>Gnomish Lexicon</i> of the 1910s as a cognate for G. <i><a l="g" v="muil">muil</a></i> “tarn” (GL/58). Its etymology is unclear.</p>
+[53734617] ᴱ√MOYO «*soft, gentle» (root)
+  источники: 

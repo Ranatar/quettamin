@@ -1,0 +1,143 @@
+=== K073 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: перо — оперение стрелы
+[2517110609] ᴹQ. pilen «feather» (n)
+  источники: PE21/33.1701, PE21/34.1701, PE21/34.1801, PE21/34.1802, PE21/34.1803, PE21/34.1804, PE21/34.1805, PE21/34.1806, PE21/34.1808, PE21/34.1809, PE21/34.1810, PE21/34.1811 …
+  от: ᴹ✶ PILIN
+  заметка Eldamo (Пол Штрак): <p>A word for “feather” in the <i>Declension of Nouns</i> from the early 1930s (PE21/33-34), probably a later iteration of ᴱQ. <i><a l="eq" v="pilin">pilin</a></i> “feather” from the <i>Qenya Lexicon</i> of the 1910s (QL/74). The word ᴹQ. <i><a l="mq" v="pilin">pilin</a></i> was more frequently glossed “arrow”.</p>
+[1866647771] ᴹ√PILIN «*arrow» (root)
+  источники: Ety/PÍLIM.001, EtyAC/PÍLIM.009
+  заметка Eldamo (Пол Штрак): <p>An unglossed root in <i>The Etymologies</i> of the 1930s with the derivatives ᴹQ. <i><a l="mq" v="pilin">pilin</a></i> “arrow”; in <i>The Etymologies</i> as recorded by Christopher Tolkien the root was given as ᴹ√<i>PÍLIM</i> (Ety/PÍLIM), but according to Carl Hostetter and Patrick Wynne the root might also be read as ᴹ√<i>PÍLIN</i> (EtyAC/PÍLIM). This root is probably a later iteration of the early root ᴱ√<i><a l="ep" v="PILI²">PILI²</a></i> from the <i>Qenya Lexicon</i> of the 1910s, unglossed and with derivatives like ᴱQ. <i><a l="eq" v="pilin">pilin</a></i> “feather” and ᴱQ. <i><a l="eq" v="pilna">pilna</a></i> “arrow” (QL/74); it also had derivatives like G. <i><a l="g" v="pilon">pilon</a></i> “arrow, dart” from the contemporaneous <i>Gnomish Lexicon</i> (GL/64). Later “feather” words were based on the root ᴹ√<i><a l="mp" v="KWES">KWES</a></i> (Ety/KWES; LotR/1122), but ᴹQ. <i><a l="mq" v="pilin">pilin</a></i> remains the best known Elvish word for “arrow”.</p>
+  [3076857905] ᴱ√PILI² «*feather; arrow» (root)
+    источники: QL/074.0701
+
+=== K074 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-s, мотив: край — изогнутая, кривая линия
+[2995448755] ᴹQ. réna «edge, border, margin» (n)
+  источники: Ety/REG.006, EtyAC/REG.017, EtyAC/REG.018
+  заметка Eldamo (Пол Штрак): <p>A noun appearing as {<i>rāna</i> &gt;&gt; <i>rāne</i> &gt;&gt;} <i>réna</i> in <i>The Etymologies</i> of the 1930s under the root {ᴹ√<i>RAG</i> &gt;&gt;} ᴹ√<i><a l="mp" v="REG">REG</a></i> “edge, border, margin” (Ety/REG; EtyAC/REG). Presumably its meaning is similar to that of the root.</p>
+
+=== K075 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-s, мотив: простыня — то, что стелется внизу
+[776812353] ᴹQ. talat «sheet» (n)
+  источники: PE21/33.1905, PE21/35.0803, PE21/35.0901, PE21/35.0902, PE21/35.0903, PE21/35.0904, PE21/35.0905, PE21/35.0907, PE21/35.0909, PE21/35.0910, PE21/35.0911, PE21/35.0912 …
+  от: ᴹ✶ TAL¹
+  заметка Eldamo (Пол Штрак): <p>A word for “sheet” in the <i>Declension of Nouns</i> (DN) from the early 1930s of unclear derivation.</p> <p><b>Conceptual Development:</b> In Early Qenya Word-lists of the 1920s, ᴱQ. <i><a l="eq" v="talat">talat</a></i> was “dry land” (PE16/139). The word <i>talat</i> also appeared (unglossed) in notes on <i>The Feanorian Alphabet</i> from the mid-to-late 1930s (PE22/20).</p>
+  [156962147] ᴱQ. talat «dry land» (n)
+    источники: PE16/139.1201
+    от: ᴱ✶ TALA
+    заметка Eldamo (Пол Штрак): <p>A noun for “dry land” appearing in Early Qenya Word-lists from the 1920s, possibly a derivative of the root ᴱ√<i><a l="ep" v="TALA">TALA</a></i> “support” from the 1910s, as suggested by Wynne and Gilson (PE16/138). For purposes of Neo-Quenya, I think it is better to use the later term Q. <i><a l="q" v="nór">nór</a></i>.</p>
+[152434505] ᴹ√TAL¹ «foot» (root)
+  источники: Ety/RUN.021, Ety/TAL.001, PE21/56.0504
+  [2077489887] ᴱ√TALA «support» (root)
+    источники: LT2A/Talceleb.056, QL/088.4001
+    [11920367] ᴱ√DALA «support» (root)
+      источники: 
+      см.: ᴱ✶ TALA
+
+=== K076 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм neg, мотив: злой — не-прекрасный
+[3128994017] ᴹQ. uvana «wicked» (adj)
+  источники: PE21/65.2308
+  от: ᴹ✶ BAN
+[680679683] ᴹ√BAN «*beauty» (root)
+  источники: Ety/BAN.001, Ety/GWEN.023, Ety/GŪ.015, Ety/UGU.044, EtyAC/BAN².001
+  [1942689819] ᴱ√VANA «*beauty» (root)
+    источники: LT1A/Vána.007, QL/099.7601, QL/099.8701
+    [2071773499] ᴱ√WANA «» (root)
+      источники: 
+      см.: ᴱ✶ VANA
+
+=== K077 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: перворождённые — звёздный народ, эльфы
+[2864065125] N. Edhel «firstborn, eldest» (n)
+  источники: EtyAC/EDE.022
+
+=== K078 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: золотой свет дерева назван песней
+[4168502961] N. Glewellin «Song of Gold» (proper-name)
+  источники: Ety/LÁWAR.049, LR/210.3709, LRI/Glewellin.001
+  элементы: N. glawar, N. lhinn
+  [1782947945] G. Glorlin «» (proper-name)
+    источники: PE15/08.1601
+[3335260947] N. glawar «sunlight, radiance of Laurelin» (n)
+  источники: Ety/LÁWAR.044, EtyAC/GLAW(-R).007
+  [2375756319] ᴱN. gladwen «radiance, sunshine» (n)
+    источники: PE13/123.2601, PE13/123.2603, PE13/123.2604, PE13/124.2408, PE13/144.4301
+    [2066126107] G. galwen «brilliance» (n)
+      источники: PE13/114.5201
+[2943918337] N. lhinn «air, tune» (n)
+  источники: Ety/LIN².011, Ety/LIN².027-2, Ety/TIN.145-2
+  от: ᴹ✶ lindē
+
+=== K079 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: владыка вод — объемлющий мир
+[3413924877] N. Uiar «Ulmo» (masc-name)
+  источники: Ety/LEP.113, Ety/ULU.032, Ety/WAY.041
+  элементы: N. ui¹
+  заметка Eldamo (Пол Штрак): <p>Noldorin name of ᴹQ. <i><a l="mq" v="Ulmo"/></i> from <i>The Etymologies</i> from the 1930s (Ety/WAY), also appearing as <i>Guiar</i> (Ety/ULU), derived from the primitive form ᴹ✶<i><a l="mp" v="Wāyārō"/></i>.</p> <p><b>Conceptual Development:</b> In the <i>Gnomish Lexicon</i> from the 1910s, his name was given as G. <i><a l="g" v="Gulma"/></i> (GL/18, 43), but appears as <i>Ulm</i> or <i>Ulum</i> in “Official Name List” for the <i>Lost Tales</i> (PE13/101). In the <i>Lays of Beleriand</i> from the 1920s, his name was first given as <i>Gulma</i> but was revised to ᴱN. <i><a l="en" v="Ylmir"/></i> (LB/93), a form that reappeared in the earliest <i>Silmarillion</i> drafts (SM/13).</p>
+  [2864228103] ᴱN. Ylmir «» (masc-name)
+    источники: LB/093.3805, LBI/Gulma.008, LBI/Ylmir.001, SM/013.3009, SMI/Ylmir.001
+    [2042172209] G. Gulma «» (masc-name)
+      источники: GL/18.1106, GL/18.3702, GL/18.3801, GL/22.6404, GL/38.0601, GL/43.1501, GL/43.2804, LB/093.4202, LBI/Gulma.001, LT1A/Uin.018, LT1A/Ulmo.030, LT2A/Ulmonan.007 …
+[3794268799] N. ui¹ «ever» (adv)
+  источники: Ety/EY.016-1, Ety/GEY.021-1, Ety/OY.023-1, WR/341.1104-1
+
+=== K080 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: праздник — исполнение желанного
+[687693505] N. bereth² «feast, festival» (n)
+  источники: Ety/MBER.010, Ety/MBER.030
+  [2979862205] G. dulwen «feast» (n)
+    источники: GL/31.4101
+    элементы: ᴱ✶ DULU, G. -wen¹
+
+=== K081 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: роза — цветок праздника
+[2329988781] N. beril «rose» (n)
+  источники: SD/117.3905-1
+  от: ᴹ✶ M(B)ER
+[3818864254] ᴹ√M(B)ER «*feast, festive» (root)
+  источники: Ety/MBER.001, Ety/MBER.025, Ety/MER.010, EtyAC/MBER.033
+
+=== K082 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: кочка — твёрдое, сбитое вместе
+[1415383647] N. gwastar «hummock» (n)
+  источники: Ety/STAR.016, Ety/WŌ.056
+  элементы: N. go-, ᴹ✶ STAR
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “hummock”, a combination of the prefix N. <i><a l="n" v="go-">gwa-</a></i> “together” and the root ᴹ√<i><a l="mp" v="STAR">STAR</a></i> “stiff” (Ety/STAR; WŌ).</p>
+[830737713] N. go- «together» (pref)
+  источники: Ety/KWET.049, Ety/NAT.027, Ety/WŌ.047, Ety/WŌ.070
+  [461185555] ᴱN. go- «together, co(n)-» (pref)
+    источники: PE13/146.0801, PE13/146.0802, PE13/162.2501, PE13/162.7501
+    [3869580995] ᴱN. gwa- «together, co(n)-» (pref)
+      источники: 
+      см.: ᴱN. go-
+    [3499830491] G. go-¹ «together, in one; with» (pref)
+      источники: GL/21.4001-1, GL/22.3002-1, GL/22.3102-1, GL/34.4702-2, GL/34.4901-2, GL/34.5602-1, GL/40.3801, GL/40.3804, GL/40.4801, GL/40.5504, GL/40.5505, GL/40.5601 …
+      [3248880799] G. gwa- «together, in one; with» (pref)
+        источники: 
+        см.: G. go-¹
+  [2805084939] N. gwa-¹ «together» (pref)
+    источники: 
+    см.: N. go-
+[3892365993] ᴹ√STAR «stiff» (root)
+  источники: Ety/BEL.116, Ety/DING.016, Ety/STAR.001, Ety/WŌ.058, PE22/112.2712
+
+=== K083 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: змея → рыба: скользкое длинное (ᴱQ. lingo → ᴹQ. lingwe)
+[1601162693] Q. lingwë «fish» (n)
+  источники: NM/336.3409
+  от: ᴹ✶ LIW
+  заметка Eldamo (Пол Штрак): <p>A word for “fish” appearing in its plural form <i>lingwi</i> “fish” in notes on <i>The Lands and Beasts of Númenor</i> from 1965 (NM/336) and appearing as ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” from primitive ᴹ✶<i><a l="mp" v="liñwi">liñwi</a></i> under the root ᴹ√<i><a l="mp" v="LIW">LIW</a></i> in <i>The Etymologies</i> of the 1930s (Ety/LIW).</p> <p><b>Conceptual Development:</b> Tolkien had ᴱQ. <i><a l="eq" v="ingwe">ingwe</a></i> “fish” under the early root ᴱ√<i><a l="ep" v="IWI">IWI</a></i> “fish” in the <i>Qenya Lexicon</i> of the 1910s (QL/43), and this word was also mentioned in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/43). The word {<i>engwe</i> &gt;&gt;} <i>ingwe</i> appeared unglossed in Early Qenya Word-lists of the 1920s (PE16/145). ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” with initial <i>l</i> first emerged in <i>The Etymologies</i> of the 1930s, as noted above.</p>
+  [4293989811] ᴹQ. lingwe «fish» (n)
+    источники: Ety/LIW.005
+    [2699251405] ᴱQ. ingwe «fish» (n)
+      источники: PE16/145.5601, PE16/145.5702, PME/043.7203, QL/043.7001, QL/043.7002, QL/049.1201-2, QL/091.2601-2, QL/097.0602
+    [1434550297] ᴱQ. lingwe «snake, worm» (n)
+      источники: PE16/145.1701, PME/054.2902, QL/054.2201, QL/054.2203
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “snake” with variants <i>lingwe</i> and <i>lingo</i>, an elaboration of ᴱQ. <i><a l="eq" v="lin²">lin</a></i> (<i>ling-</i>) of the same meaning (QL/54). <i>Lingwe</i> “snake” also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/54), but in Early Qenya Word-lists of the 1920s it was glossed “worm” (PE16/145). In later writings, <i><a l="q" v="lingwë">lingwë</a></i> was “fish” (NM/336; Ety/LIW).</p>
+      [333679869] ᴱQ. lingo «snake» (n)
+        источники: 
+        см.: ᴱQ. lingwe
+
+=== K084 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: ценить → оберегать (G. gartha- → N. gartha-); разметка: mtn 2, мотив: поставить, назначить → стеречь поставленное (ᴱN. gartha- → N. gartha-)
+[2423374879] ᴺS. gartha- «to defend, ⚠️keep» (vb)
+  источники: 
+  от: ᴹ✶ GARAT
+  [902719883] N. gartha- «to defend, keep» (vb)
+    источники: EtyAC/GAR.096
+    заметка Eldamo (Пол Штрак): <p>There was a deleted verb N. <i><a l="n" v="gartha-">gartho</a></i> “defend, keep” in <i>The Etymologies</i> of the 1930s based on the root ᴹ√<i><a l="mp" v="GARAT">GARAT</a></i>, an extension of ᴹ√<i><a l="mp" v="GAR">GAR</a></i> “keep, maintain, defend” (EtyAC/GAR).</p> <p><b>Neo-Sindarin:</b> I think it is worth restoring ᴺS. <i><a l="ns" v="gartha-">gartha-</a></i> “to defend” for purposes of Neo-Sindarin, but for “keep” I would use better known S. <i><a l="s" v="heb-">heb-</a></i>.</p> <p><b>Conceptual Development:</b> This verb had other meanings in Tolkien’s earlier writings. In the <i>Gnomish Lexicon</i> of the 1910s it was G. <i><a l="g" v="gartha-">gartha-</a></i> “admire, have affection or respect for” based on the early root ᴱ√<i><a l="ep" v="GṚÞṚ">gṛþ-</a></i> (GL/42). The Early Noldorin Dictionary of the 1920s had ᴱN. <i><a l="en" v="gartha-">gartha-</a></i> “to set, put in position, appoint” (PE13/161), perhaps related to the early root ᴱ√<i><a l="ep" v="ƷARA">ƷARA</a></i> “spread, wide places” given the noun ᴱN. <i><a l="en" v="garth">garth</a></i> “place” from the same page in this document.</p>
+    [2470893287] ᴱN. gartha- «to set, put in position, appoint» (vb)
+      источники: PE13/161.7701
+      от: ᴱ✶ ƷARA
+      [3764453901] G. gartha- «to admire, have affection or respect for» (vb)
+        источники: GL/38.0101, GL/38.0103, GL/42.5201, GL/42.5301
+        от: ᴱ✶ GṚÞṚ

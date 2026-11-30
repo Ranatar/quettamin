@@ -1,0 +1,137 @@
+=== K061 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: человек назван лунным кулаком
+[3545563293] S. Ithilbor «*Moon-fist» (masc-name)
+  источники: UTI/Ithilbor.001
+  элементы: S. Ithil, S. paur
+  заметка Eldamo (Пол Штрак): <p>Father of <i><a l="nan" v="Saeros"/></i> (UT/77), his name appears to be a combination of <i><a l="s" v="Ithil"/></i> “moon” and the suffixal form <i>-bor</i> of <i><a l="s" v="paur"/></i> “fist”. Given that his son was Nandorin, the name <i>Ithilbor</i> might be a Nandorin name as well.</p>
+[535385615] S. Ithil «Moon» (n)
+  источники: LB/354.2802, LBI/Ithil.001, Let/425.4207, LotR/1114.3503, LotRI/Moon.002, MRI/Ithil.001, PE17/030.1802, PE17/039.3606, PE17/039.4005, PE17/121.0702, SA/sil.020, WJI/Ithil.001
+  заметка Eldamo (Пол Штрак): <p>The usual name for the Moon in Sindarin, from an augmented form of the root √<i><a l="p" v="THIL">THIL</a></i> (Let/425; Ety/THIL). This word is most likely the proper name of the Moon, analogous to English “Luna”: in <i>The Etymologies</i> of the 1930s Tolkien indicated <i>Ithil</i> was a “poetic name”. Compare this to S. <i><a l="s" v="Raun">Raun</a></i> “Wanderer”, which is more descriptive of the nature of the body and hence closer to “Moon” (and “moon”).</p> <p><b>Conceptual Development:</b> The first precursor to this name seems to be G. <i><a l="g" v="Thilim">Thilim</a></i> “Moon” in an early list of names (PE14/13). This became G. {<i>Thil</i> &gt;&gt;} <i><a l="g" v="Sil">Sil</a></i> “Rose of Silpion, Moon” (GL/67, 72) and G. {<i>Thilmos</i> &gt;&gt;} <i><a l="g" v="Silma">Silma</a></i> in the <i>Gnomish Lexicon</i> of the 1910s (GL/33, 67), both derivatives of the early root ᴱ√<i><a l="ep" v="SILI">SILI</a></i> as suggested by Christopher Tolkien (LT1A/Sil). The name <i>Ithil</i> first appeared in early versions of the tales of Númenor from the 1930s (LR/41).</p>
+  [3088056345] N. Ithil «Moon» (n)
+    источники: Ety/I².016, Ety/SIL.019, Ety/THIL.007, LR/041.3607, LRI/Ithil.001, SD/303.0103, SD/306.1109, WRI/Ithil.001
+    [300662789] G. Sil «Rose of Silpion, Moon» (n)
+      источники: GL/67.6001, GL/72.8101, GL/72.8401, LT1A/Sil.036
+    [1610857683] G. Silma «*Moon» (n)
+      источники: GL/33.6502, GL/33.6503, GL/67.5801, LT1A/Silmo.014, PE14/013.0602
+      [2413036691] G. Thilim «*Moon» (n)
+        источники: 
+        см.: G. Silma
+[3702347683] S. paur «fist, closed hand» (n)
+  источники: PE17/042.1811, PE23/136.0103, PM/179.2304, PM/318.2502, PM/318.2806, SA/celeb.035, VT47/08.1809, VT47/08.2105
+  заметка Eldamo (Пол Штрак): <p>The Sindarin word for a “fist” or a “closed hand” (PE17/42; PM/179), derived from either ✶<i>kwārē</i> or ✶<i><a l="p" v="kwāra">kwāră</a></i> (PE17/42; VT47/8) with the usual sound changes of ancient <a l="at" v="labialized velars became labials"><i>kw</i> to <i>p</i></a> and <a l="os" v="[ā], [au] became [ǭ]"><i>ā</i> to <i>au</i></a>. The word <i>paur</i> is most notable as the element <i>-bor</i> in the name <i><a l="s" v="Celebrimbor">Celebrimbor</a></i> “Silver-fist”, with the usual soft-mutation of <a l="s" v="voiceless stops voiced after vowels"><i>p</i> to <i>b</i></a> and the change of <a l="s" v="[au], [ae] became [o], [e] in polysyllables"><i>au</i> to <i>o</i> in polysyllables</a>. In 1968 notes on <i>Eldarin Hands, Fingers and Numerals</i> Tolkien specified that “its chief use was in reference to the tightly closed hand as in using an implement or a craft-tool rather than to the ‘fist’ as used in punching” (VT47/8). For a “punching fist” the word [N.] <i><a l="n" v="drambor">drambor</a></i> is more likely to be used.</p> <p><b>Conceptual Development:</b> N. <i><a l="n" v="paur">paur</a></i> “fist” first appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="KWAR">KWAR</a></i> (Ety/KWAR). In the first version of this root, the form was N. <i>par</i> “hand” (EtyAC/KWAR).</p> <p>The <i>Gnomish Lexicon</i> of the 1910s instead had G. {<i>gend</i> &gt;&gt;} <i><a l="g" v="gen">gen</a></i> “closed hand, grip” (GL/38).</p>
+  [1935111977] N. paur «fist» (n)
+    источники: Ety/DARÁM.024-2, Ety/KWAR.010, Ety/KWAR.038, Ety/KWAR.039, EtyAC/KWAR.030
+    [1905548689] G. gen «closed hand, grip» (n)
+      источники: GL/38.3901, GL/38.3905
+
+=== K062 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: запрет — выставленная вперёд ладонь
+[694581347] S. ablad «prohibition, refusal» (n)
+  источники: VT47/13.1503
+
+=== K063 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-s, мотив: широкий — простёртый, как земля
+[3437593551] S. land «wide, broad» (adj)
+  источники: PE17/144.3304-2, S/123.3310-2
+  от: ✶ LAD
+  заметка Eldamo (Пол Штрак): <p>A Sindarin word for “broad” or “wide” appearing in names like <i><a l="s" v="Landroval">Landroval</a></i> “Broad Winged” (S/123) and <i><a l="s" v="Lothlann">Lothlann</a></i> “Wide and Empty” (S/123).</p> <p><b>Conceptual Development:</b> This adjective has a long history in Tolkien’s conception of the Elvish languages. G. <i><a l="g" v="land">land</a></i> or <i>lann</i> “broad” appeared in <i>Gnomish Lexicon</i> of the 1910s (GL/52), clearly cognate to ᴱQ. <i><a l="eq" v="landa">landa</a></i> “wide, broad” as suggested by Christopher Tolkien (LT1A/Nori Landar) and thus likely derived to the early root ᴱ√<i><a l="ep" v="LAÐA">LAŘA</a></i> [LAÐA] (QL/34). ᴱN. <i><a l="en" v="lhann">lhann</a></i> “broad” appeared in Early Noldorin Word-lists where it was derived from ᴱ✶<i><a l="ep" v="plandá">plandá</a></i> (PE13/148).</p> <p><i>The Etymologies</i> of the 1930s had noun N. <i><a l="n" v="lhand">lhand</a></i> “open space, level” (Ety/LAT) and adjective N. <i><a l="n" v="lhann">lhann</a></i> “wide” (Ety/LAD), both derived from the root ᴹ√<i><a l="mp" v="LAD">LAD</a></i> “lie flat, be flat”. In drafts of <i>Lord of the Rings</i> appendixes, Noldorin <i>lhann</i> was used in Gondor for “the divisions of the realm, such as Anorien, Ithilien, Lebennin”, equivalent to Westron <i><a l="wes" v="Sûza">sūza</a></i> “shire” (PM/45), but note <i><a l="s" v="Trann">Trann</a></i> “Shire” [mutated <i>Drann</i>] from the <i><a l="s" v="King’s Letter">King’s Letter</a></i> (SD/129).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would used <i>land</i> as both an adjective “wide, broad” and a noun for an “open space, level”, but for “shire” I would use <i><a l="s" v="Trann">Trann</a></i>.</p>
+  [829192723] N. lhand «open space, level» (n)
+    источники: Ety/LAT.024
+  [4233299743] N. lhann «wide; shire» (adj n)
+    источники: Ety/LAD.010, Ety/LAD.012-2, PM/045.2002, PM/068.3705
+    [373572329] ᴱN. lhann «broad» (adj)
+      источники: PE13/142.8101, PE13/148.6501, PE13/148.6504
+      [914357587] G. land «broad» (adj)
+        источники: GL/52.7601, GL/52.7603, LT1A/Nori Landar.031, LT1A/Nori Landar.032
+        от: ᴱ✶ LAÐA
+        [1162685993] G. lann «broad» (adj)
+          источники: 
+          см.: G. land
+  [3686067967] S. lann «wide, broad» (adj)
+    источники: 
+    см.: S. land
+[3390737605] √LAD «bottom, ground» (root)
+  источники: PE17/150.3706, PE17/159.0401
+  заметка Eldamo (Пол Штрак): <p>This root and ones like it were used as that basis for “wide” adjectives throughout Tolkien’s life. The earliest iteration of this root was unglossed ᴱ√<i><a l="ep" v="LAÐA">LAŘA</a></i> [LAÐA] in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="landa">landa</a></i> “wide, broad” and ᴱQ. <i><a l="eq" v="lar">lar</a></i> “region, place” (QL/51). In the contemporaneous <i>Gnomish Lexicon</i> there was G. <i><a l="g" v="land">land</a></i> “broad” (GL/52). In <i>The Etymologies</i> of the 1930s the root became ᴹ√<i><a l="mp" v="LAD">LAD</a></i> with derivatives like ᴹQ. <i><a l="mq" v="landa¹">landa</a></i>/N. <i><a l="n" v="lhann">lhann</a></i> “wide” (Ety/LAD); in this document it was related to both ᴹ√<i><a l="mp" v="DAL">DAL</a></i> “flat” and ᴹ√<i><a l="mp" v="LAT">LAT</a></i> “lie open”.</p> <p>The root was mentioned in the <i>Quenya Verbal System</i> (QVS) from 1948 with the gloss “lie flat, be flat”, distinct from the root ᴹ√<i><a l="mp" v="LAT">LAT</a></i> glossed “be extended, stretch, be situated (of an area)” (PE22/126). √<i>LAD</i> was mentioned again as Quenya-only variant of √<i><a l="p" v="DAL">DAL</a></i> “bottom, ground” in a list of roots from the late 1950s or early 1960s (PE17/150). However, it clearly survived in Sindarin as an element in the names <i><a l="s" v="Landroval">Landroval</a></i> “Broad Winged” (LotR/948; PE17/63) and <i><a l="s" v="Lothlann">Lothlann</a></i> “Wide and Empty” (S/123), not to mention <i><a l="s" v="úlan(n)">úlan(n)</a></i> “not broad, narrow” (PE17/144).</p> <p>One tricky thing about this root was that Tolkien seems to have abandoned √<i><a l="p" v="DAL">DAL</a></i> on which it was originally based, given the change of S. <i><a l="s" v="dalath">dalath</a></i> “plain” to S. <i><a l="s" v="tal …
+  [2762335423] ᴹ√LAD «lie flat, be flat» (root)
+    источники: Ety/DAL.007, Ety/LAD.001, Ety/LAT.033, Ety/LUS.010, Ety/RAM.056, EtyAC/LAD.006, PE22/126.1004
+    [874866025] ᴱ√LAÐA «*broad» (root)
+      источники: QL/034.3603, QL/051.3001
+      [4213800553] ᴱ√LAŘA «» (root)
+        источники: 
+        см.: ᴱ✶ LAÐA
+
+=== K064 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: прекрасный — звучащий как песня
+[3623274737] S. lind² «fair» (adj)
+  источники: RC/587.2901-1
+  от: ✶ LIN²
+[3229840027] √LIN² «sing, make a musical sound» (root)
+  источники: PE17/027.0817, PE17/160.1301, SA/lin².001, UT/253.1503, WJ/382.0510, WJ/382.1402, WJ/382.1404, WJ/382.1405, WJ/411.1507
+  заметка Eldamo (Пол Штрак): <p>This root was conceptually intermingled with √<i><a l="p" v="LIR">LIR</a></i> “sing”, both of which had to do with music. The earliest iteration of this root was ᴱ√<i><a l="ep" v="LINI">LINI</a></i> “gentle” from the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="linda¹">linda</a></i> “gentle, kind; soft” and ᴱQ. <i><a l="eq" v="linta-">linta-</a></i> “soothe” (QL/54). According to Tolkien this early root was confused with ᴱ√<i><a l="ep" v="LIÐI">LIŘI</a></i> “sing” (PME/54), which itself was the earliest precursor to √<i><a l="p" v="LIR">LIR</a></i>; this early root √<i>LIŘI</i> [LIÐI] had derivatives like ᴱQ. <i><a l="eq" v="liri-">liri-</a></i> “to sing” and ᴱQ. <i><a l="eq" v="lindele">lindele</a></i> “song, music” (QL/54). The picture in the contemporaneous <i>Gnomish Lexicon</i> is more muddled, with words like G. <i><a l="g" v="lin-">lin-</a></i> “sound” (as well as <i><a l="g" v="lintha-">lintha-</a></i> “ring bell, play an instrument”) and G. <i><a l="g" v="lir-">lir-</a></i> “sing” hinting at two distinct musical roots *ᴱ√<i>LINI</i> and *ᴱ√<i>LIRI</i>.</p> <p>Indeed, in <i>The Etymologies</i> of the 1930s Tolkien reorganized the two roots into ᴹ√<i><a l="mp" v="LIN²">LIN²</a></i> “sing” and ᴹ√<i><a l="mp" v="LIR¹">LIR¹</a></i> “sing, trill”, the former taking on music words beginning with <i>lind-</i> and the latter musical words beginning with <i>lir-</i> (Ety/LIN², LIR¹). Both these had strengthened forms ᴹ√<i>GLIN</i> and ᴹ√<i>GLIR</i> used in Noldorin words like N. <i><a l="n" v="glinn¹">glinn</a></i> “song, poem, lay” and N. <i><a l="n" v="glaer">glaer</a></i> “long lay, narrative poem”, but entry for the root ᴹ√<i>GLIN</i> was struck through and its Noldorin words adapted to unstrengthened ᴹ√<i>LIN</i>, as in N. <i><a l=" …
+  [1527137863] ᴹ√LIN² «sing» (root)
+    источники: Ety/GLIN.001, Ety/GLIN.021, Ety/LIN².001, Ety/LIN².003, Ety/TIN.147, Ety/TUY.037, EtyAC/GLIR.028, EtyAC/LIND.053
+    [2117741231] ᴱ√LINI «gentle» (root)
+      источники: PME/054.3904, PME/054.8007, QL/054.3401
+  [3489618075] √GLIN(D) «sing» (root)
+    источники: 
+    см.: ✶ LIN²
+  [494554181] √LIND «sing» (root)
+    источники: 
+    см.: ✶ LIN²
+
+=== K065 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: сад — устроенное, сложенное место
+[195870091] S. parth «field, lawn, sward, garden, enclosed grassland» (n)
+  источники: PE23/139.1501, PE23/139.1507, PE23/141.1414, PE23/141.1502, PM/330.3605-1, RC/349.0612, UT/260.1901-1
+  от: ✶ PAR¹
+  заметка Eldamo (Пол Штрак): <p>An element in the names S. <i><a l="s" v="Parth Celebrant">Parth Celebrant</a></i> “Field of Celebrant” and S. <i><a l="s" v="Parth Galen">Parth Galen</a></i> “Green Sward”, variously translated “field, enclosed grassland” (UT/260), “sward” = “*field of short grass” (RC/349), “small enclosed field, lawn” (PE23/139), or “garden” (PE23/141). Its etymology is unclear: it might be a derivative of √<i><a l="p" v="PAR¹">PAR</a></i> “arrange”. It may also be a later iteration of N. <i><a l="n" v="pathw">pathw</a></i> “level place, sward” &lt; ᴹ√<i><a l="mp" v="PATH">PATH</a></i>, and is perhaps derived from *<i>path-re</i> with metathesis to <i>parth(e)</i>.</p>
+[2576731971] √PAR¹ «learn; arrange, [ᴹ√] compose, put together» (root)
+  источники: PE17/171.2501, PE17/180.0908, PE18/101.1503
+  заметка Eldamo (Пол Штрак): <p>This root was the basis for Q. <i><a l="q" v="parma">parma</a></i> “book”, but Tolkien vacillated on the exact sense for the root. It first appeared as unglossed ᴱ√<i><a l="ep" v="PARA">PARA</a></i> in the <i>Qenya Lexicon</i> of the 1910s with a single derivative: ᴱQ. <i><a l="eq" v="parma">parma</a></i> “skin, bark; parchment; †book, writings” (QL/72). In the contemporaneous <i>Gnomish Lexicon</i>, words like G. <i><a l="g" v="padhwen">padhwen</a></i> “bark” and G. <i><a l="g" v="paglos">paglos</a></i> “parchment” are probably related, along with deleted word G. <i><a l="g" v="pand">pand</a></i> “bark; book” (GL/63). These Gnomish forms hint that the early root was probably actually <i>PAŘA</i> [PAÐA]. Another set of words appearing in the same part of the <i>Gnomish Lexicon</i> and thus probably also related are: G. <i><a l="g" v="past">past</a></i> “skin”, G. <i><a l="g" v="pasta-">pasta-</a></i> “skin, peel, flay” and G. <i><a l="g" v="path">path</a></i> “peel, skin of fruit, fine bark (paper)” (GL/63).</p> <p>The root ᴹ√<i><a l="mp" v="PAR">PAR</a></i> reappeared in <i>The Etymologies</i> of the 1930s with a completely different meaning “compose, put together”, though still with the derivative ᴹQ. <i><a l="mq" v="parma">parma</a></i>/N. <i><a l="n" v="parf">parf</a></i> “book” along with ON. <i><a l="on" v="partha-">partha-</a></i> “arrange, compose” (Ety/PAR). The root ᴹ√<i>PAR</i> “compose, arrange” also appeared in the first version of the <i>Tengwesta Qenderinwa</i> (TQ1) also from the 1930s, again as the basis for ᴹQ. <i><a l="mq" v="parma">parma</a></i> “book” (PE18/51). The root √<i>PAR¹</i> “arrange” &gt; Q. <i><a l="q" v="parma">parma</a></i> “writing, composition, book” appeared again in the second version of the <i>Tengwesta Qenderinwa</i> (TQ2) from …
+  [606185575] ᴹ√PAR «compose, put together, arrange» (root)
+    источники: Ety/PAR.001, PE18/051.2917
+
+=== K066 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: запрет — поднятая ладонь, жест «стой»
+[3137014591] T. aplat «prohibition, refusal» (n)
+  источники: VT47/13.1501
+
+=== K067 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм img, мотив: 
+[2992264563] wes. Bralda-hîm «Brandywine, (lit.) Heady Ale» (place-name)
+  источники: LotR/1138.2411, PM/054.1502, PM/083.4304, PM/084.0401
+
+=== K068 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: 
+[3164031991] Ilk. Brilthor «Glittering Torrent» (place-name)
+  источники: Ety/MBIRIL.020, Ety/THOR.076, LRI/Brilthor.001, SMI/Brilthor.001
+  элементы: Ilk. bril, ᴹ✶ THOR(ON)
+[3980972909] Ilk. bril «glass, crystal» (n)
+  источники: Ety/MBIRIL.016
+  заметка Eldamo (Пол Штрак): <p>An Ilkorin word for “glass, crystal” appearing <i>The Etymologies</i> of the 1930s and developed from the primitive form ᴹ✶<i><a l="mp" v="MBIRIL">mbiríl-</a></i> (Ety/MBIRIL), because in Ilkorin <a l="ilk" v="unstressed initial syllables reduced to favored clusters"/>. It was an element in the 1930s Ilkorin name <i><a l="ilk" v="Brilthor">Brilthor</a></i> “Glittering Torrent” (LR/263). This name survived into Silmarillion drafts of the 1950s (WJ/13), so it may be that this word became Sindarin.</p> <p><b>Conceptual Development:</b> Possible precursors include G. <i><a l="g" v="brin(in)">brin(in)</a></i>, the glassy substance used to create the Moon in the <i>Gnomish Lexicon</i> of the 1910s (GL/24), which became ᴱN. <i><a l="en" v="brin">brin</a></i> “dwarf-glass” in Early Noldorin Word-lists of the 1920s (PE13/139).</p>
+  [2857142345] ᴱN. brin «dwarf-glass» (n)
+    источники: PE13/139.8801
+    [462264819] G. brin(in) «glassy substance» (n)
+      источники: GL/24.2901, GL/33.6501, GL/33.6607, LT2A/Failivrin.059
+[3408200903] ᴹ√THOR(ON) «come swooping down» (root)
+  источники: Ety/THOR.001, Ety/THOR.002, Ety/THOR.071, EtyAC/THOR.005
+  заметка Eldamo (Пол Штрак): <p>Tolkien used similar Elvish words for “eagle” for much of this life. The first appearance of its root was ᴱ√<i><a l="ep" v="ÞORO">ŠORO⁽²⁾</a></i> “eagle” from the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="sor(ne)">sorne</a></i> “eagle” and ᴱQ. <i><a l="eq" v="sornion">sornion</a></i> “eyrie” (QL/86). Gilson, Hostetter, Wynne and Smith suggested that the <i>Š</i> may represent more ancient <i>Þ</i>, and Gnomish derivatives from the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="thorn">thorn</a></i> “eagle” and G. <i><a l="g" v="thrond">thrond</a></i> “eyrie, pinnacle” confirm that the actual early root was *ᴱ√<i>ÞORO</i> (GL/73). In <i>The Etymologies</i> of the 1930s Tolkien gave the root as ᴹ√<i><a l="mp" v="THOR(ON)">THOR</a></i> or ᴹ√<i>THÓRON</i> “come swooping down” with derivatives like ᴹQ. <i><a l="mq" v="soron">soron</a></i>/N. <i><a l="n" v="thoron">thoron</a></i> “eagle” and N. <i><a l="n" v="thôr¹">thôr</a></i> “swooping, leaping down” (Ety/THOR). In a 1972 letter to Richard Jeffery, Tolkien gave primitive form ✶<i><a l="p" v="thorono">thorono</a></i> “eagle” as the basis for Q. <i><a l="q" v="soron">sorno</a></i>/S. <i><a l="s" v="thoron">thoron</a></i>, testifying to the enduring nature of this root (Let/427).</p>
+  [3023813881] ᴱ√ÞORO «eagle» (root)
+    источники: LT1A/Sorontur.006, QL/086.1601
+    [2624698297] ᴱ√ŠORO «» (root)
+      источники: 
+      см.: ᴱ✶ ÞORO
+
+=== K069 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-s, мотив: ограда замыкает, как пещера
+[2952753799] Ilk. gad «fence» (n)
+  источники: Ety/GAT(H).061
+  заметка Eldamo (Пол Штрак): <p>A Doriathrin noun meaning “fence” derived from the root ᴹ√<i><a l="mp" v="GAT(H)"/></i> (Ety/GAT(H)), most likely from a primitive form *✶<i>gat-</i>. As pointed out by Helge Fauskanger (AL-Doriathrin/gad), its gloss is a bit peculiar, given that the other derivatives of its root same to have meanings associated with caves. As Mr. Fauskanger suggested, this may represent a transition in Tolkien’s thinking on the meaning of the associated name <i><a l="n" v="Doriath"/></i>: “Land of the Cave” (Ety/GAT(H)) &gt;&gt; “Land of the Fence” (WJ/370).</p>
+
+=== K070 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: восток — где солнце возвращается
+[4121856369] Ilk. radhon «east» (n)
+  источники: Ety/RAD.005
+  заметка Eldamo (Пол Штрак): <p>A Doriathrin word for “east”, derived from the root ᴹ√<i><a l="mp" v="RAD"/></i> “back, return” (Ety/RAD). It could have developed from primitive forms like *✶<i>radon</i> or *✶<i>radn(ǝ)</i>, with <i>-on</i> developing in the second example because <a l="ilk" v="[o] or [u] usually developed between a consonant and final [l], [r], [n], [m]">[o] developed between a consonant and a final [n]</a> in Ilkorin. As noted by Helge Fauskanger (AL-Doriathrin/radhon), the sense “east” probably developed from the meaning “back” because the Elves thought of themselves as facing West when marking directions, so that East was behind them.</p>
+
+=== K071 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: 
+[2291107107] ᴹQ. Rana «Moon, (lit.) Wayward» (n)
+  источники: Ety/RAN.006, EtyAC/RAN.008, LR/240.2203, LRI/Rana.001, PE22/022.0807, PE22/050.1903, PE22/100.3002, RSI/Rana.001
+  [3998993589] ᴱQ. Rána «Moon» (n)
+    источники: GL/64.8404, GL/65.8404, LT1/192.2706, LT1A/Rána.001, LT1I/Rána.001, MC/213.3402, MC/213.3502, MC/214.0102, MC/221.0201, PE13/152.3904, PE15/75.2205, PE16/062.2201 …
+
+=== K072 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: праздник — исполнение желаемого
+[4003745517] ᴹQ. meren(de) «feast, festival» (n)
+  источники: Ety/MBER.003, Ety/MBER.004, Ety/MBER.006, EtyAC/MBER.014, EtyAC/MBER.037, EtyAC/MBER.038
+  заметка Eldamo (Пол Штрак): <p>A noun for “feast, festival” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="M(B)ER">M(B)ER</a></i> (Ety/MBER). It had a longer form <i>merende</i>, and a stem form of {<i>mern-</i> &gt;&gt;} <i>merend-</i> (Ety/MBER; EtyAC/MBER).</p>

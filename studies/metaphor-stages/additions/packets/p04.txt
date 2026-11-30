@@ -1,0 +1,112 @@
+=== K037 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: высокий — как престол, высокое сиденье
+[3066046823] G. annor(in) «lofty» (adj)
+  источники: GL/19.7901, GL/19.7902, GL/19.8104, PE13/110.4201
+  от: ᴱ✶ ÐORO
+  [3458841921] G. annuir «lofty» (adj)
+    источники: 
+    см.: G. annor(in)
+[1216655801] ᴱ√ÐORO «sit» (root)
+  источники: QL/085.8201, QL/085.8203, QL/086.0101, QL/086.0204, QL/086.1108, QL/086.8205
+  заметка Eldamo (Пол Штрак): <p>A root in the <i>Qenya Lexicon</i> of the 1910s glossed “sit” with derivatives mean “sit” or “seat” (QL/85-86). In the <i>Qenya Lexicon</i> Tolkien gave the root as SORO with ÐORO in parenthesis, but Gnomish cognates like G. <i><a l="g" v="dorn">dorn</a></i> “seat” and <i><a l="g" v="dortha-">dortha-</a></i> “to settle” (GL/30) make it clear ÐORO was the true form of the root. There were a variety of different roots for “sit” in later writings such ᴹ√<i><a l="mp" v="KHAM¹">KHAM</a></i> or √<i><a l="p" v="KHAD">KHAD</a></i>.</p>
+  [2261167375] ᴱ√SORO «» (root)
+    источники: 
+    см.: ᴱ✶ ÐORO
+
+=== K038 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: согнуться, как при копании
+[1181741351] G. cavra- «to stoop, cower» (vb)
+  источники: GL/25.6701, GL/25.6708
+
+=== K039 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: золотое сияние → тепло, уют
+[3641038967] G. cluim «warm, cosy» (adj)
+  источники: GL/26.4101
+  от: ᴱ✶ KULU
+[2138792329] ᴱ√KULU «gold» (root)
+  источники: LT1A/Kulullin.010, QL/049.0701
+
+=== K040 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: каирн — груда тяжёлых камней
+[2876508623] G. dal «cairn» (n)
+  источники: GL/29.6701
+  от: ᴱ✶ TALA
+[2077489887] ᴱ√TALA «support» (root)
+  источники: LT2A/Talceleb.056, QL/088.4001
+  [11920367] ᴱ√DALA «support» (root)
+    источники: 
+    см.: ᴱ✶ TALA
+
+=== K041 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: бук — по острым орешкам или почкам
+[3737453239] G. deldron «beech (tree)» (n)
+  источники: GG/08.1201, GG/08.1203, GL/30.0401, GL/42.6105-1, PE13/112.5601, PE13/112.5602, PE13/112.5606, PE13/112.5701, PE13/112.8002
+  от: ᴱ✶ NELE
+  [252181617] G. deil(i)an «beech tree» (n)
+    источники: 
+    см.: G. deldron
+  [2476867477] G. delwen «beech tree» (n)
+    источники: 
+    см.: G. deldron
+[4183444391] ᴱ√NELE «point» (root)
+  источники: QL/065.5001
+
+=== K042 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: движимое — женское, домашнее добро
+[1936677503] G. guinog «chattel» (n)
+  источники: GL/43.0501
+
+=== K043 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: горное озерцо — мягкая, тихая вода
+[992716863] G. muil «tarn» (n)
+  источники: GL/58.5101, LT2A/Umboth-muilin.036
+  от: ᴱ✶ MOYO
+  заметка Eldamo (Пол Штрак): <p>A word appearing in the <i>Gnomish Lexicon</i> glossed “tarn” (GL/58). Its etymology is unclear. In later writings, <i><a l="s" v="muil">muil</a></i> had a number of different meanings.</p>
+[53734617] ᴱ√MOYO «*soft, gentle» (root)
+  источники: 
+
+=== K044 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: мягкое, кроткое — значит безопасное
+[1163665003] G. muin¹ «safe, secure» (adj)
+  источники: GL/58.5201, GL/58.5506
+  от: ᴱ✶ MOYO
+  заметка Eldamo (Пол Штрак): <p>An adjective appearing in the <i>Gnomish Lexicon</i> of the 1910s as G. <i><a l="g" v="muin¹">muin</a></i> “safe, secure” with a variant form <i>muim</i> added and deleted (GL/58).</p>
+[53734617] ᴱ√MOYO «*soft, gentle» (root)
+  источники: 
+
+=== K045 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mtn, мотив: 
+[1535352751] G. naur¹ «ill-tempered, sour, grumbling» (adj)
+  источники: GL/59.8101
+  от: ᴱ✶ NAWA
+[3436374779] ᴱ√NAWA «dwarf» (root)
+  источники: 
+
+=== K046 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: моча названа по горькости
+[1243175491] G. piglin «urine» (n)
+  источники: GL/64.1301
+  от: ᴱ✶ PIQI
+  заметка Eldamo (Пол Штрак): <p>A noun appearing as G. <i><a l="g" v="piglin">piglin</a></i> “urine” in the <i>Gnomish Lexicon</i> of the 1910s (GL/64), probably based on the early root ᴱ√<i><a l="ep" v="PIQI">PIQI</a></i> which had Quenya derivatives having to do with bitterness (QL/74).</p> <p><b>Neo-Sindarin:</b> I would update this word to ᴺS. <i><a l="ns" v="saerlin">saerlin</a></i> “urine”, a combination of [N.] <i><a l="n" v="saer">saer</a></i> “bitter” (Ety/SAG) and the root √<i><a l="p" v="LIN¹">LIN</a></i> which was sometimes connected to the sound of moving water (WJ/382).</p>
+[2044653639] ᴱ√PIQI «*bitter» (root)
+  источники: QL/074.4101
+  заметка Eldamo (Пол Штрак): <p>An unglossed root in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="píqa">píqa</a></i> “bitter” and ᴱQ. <i><a l="eq" v="piqis(se)">piqis(se)</a></i> “grief” (QL/74). It also had derivatives in the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="pigwa">pigwa</a></i> “bitter” and G. <i><a l="g" v="piglin">piglin</a></i> “urine” (GL/64). Later words for “bitter” were derived from the root ᴹ√<i><a l="mp" v="SAG">SAG</a></i>.</p>
+
+=== K047 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм mph-q, мотив: 
+[3162108997] Adû. rôth «foam, white crest of waves» (n)
+  источники: PM/369.3801, PM/376.0810
+  заметка Eldamo (Пол Штрак): An element appearing in the name <i><a l="ad" v="Rothinzil"/></i> “Foam-flower”, attested in later writings (1968) as <i>roth</i> (PM/369, 376). This later form is incompatible with the earlier phonetic rules of Lowdham’s Report from the 1940s, which allowed only long <a l="ad" v="[ō]"/> in Adûnaic words. If this word were used in the phonetic context of Lowdham’s Report (<a l="ad" v="conceptual development">Middle Adûnaic</a>), it should be <i>rôth</i>, and in these earlier texts, the Adûnaic name of Eärendi’s ship was <i>Rôthinzil</i> with a long <i>ô</i> (SD/360). Even in later writings, Tolkien lists <i>róþ</i> ([rōθ] = <i>rôth</i>) as one of its possible forms (PM/369). See the entry on <a l="ad" v="conceptual-changes-in-late-Adûnaic"/> for further discussion.
+
+=== K048 — кандидат в раздел «сдвиг»; разметка: балл 2, механизм feat, мотив: 
+[2963253087] Q. Hávanissi «Bread-women» (collective-name)
+  источники: NM/295.2005
+  элементы: Q. háva, Q. nís
+  заметка Eldamo (Пол Штрак): <p>A term for the women responsible for grinding flour and baking bread, a combination of <i><a l="q" v="háva">háva</a></i> “bread” and the plural of <i><a l="q" v="nís">nissë</a></i> “woman”, a notion tied to the mythical origin of lembas (NM/295). A similar term was <i><a l="q" v="massánië">Massánië</a></i> “Breadgiver” (PM/404), but that was limited to noble elf women.</p>
+[1154583583] Q. háva «bread (collective)» (n)
+  источники: NM/295.1904
+  заметка Eldamo (Пол Штрак): <p>A collective word for “bread” appearing in notes on the origin of Elvish waybread written in 1968 (NM/295). It was derived from primitive ✶<i><a l="p" v="khābā">khābā</a></i> which Tolkien said “originally applied to most vegetable foods, but after the coming of corn was restricted to those made from grain”. Tolkien also specified that the result of its baking was “(unleavened) bread”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would reserve this word for unleavened flat bread, and would use <i><a l="q" v="massa">massa</a></i> for baked bread with yeast and <i><a l="q" v="coimas">coimas</a></i> as the Quenya term for the more specialized Elvish waybread more typically known as [S.] <i><a l="s" v="lembas">lembas</a></i>.</p>
+[75962847] Q. nís «woman (of any kindred: elf, human or dwarf)» (n)
+  источники: MR/213.1905, MR/213.2508, MR/226.0601, MR/229.0704, MR/229.0907, MR/471.2201, MR/471.2203, VT43/31.0101, VT43/31.0307, VT47/18.3801, VT47/33.2205
+  от: ✶ nīs
+  заметка Eldamo (Пол Штрак): <p>The usual Quenya word for “woman” or more exactly a “female person” of any kindred (PE23/87), in later writings appearing as both <i>nís</i> (MR/213, 226, 229) and <i>nisse</i> (VT47/18, 33). Even in the cases where its singular was <i>nís</i>, its plural form was given as <i>nissi</i>, indicating a stem form of <i>niss-</i>. In rough notes from 1968 Tolkien said “The monosyllabic nouns (especially those with only one stem-consonant) were a small dwindling class often replaced by strengthened forms (as <i>nis-</i> was [by] <i>nisse</i>)” (VT47/18).</p> <p>Thus it seems the ancient form was *<i>nis-</i> from the root √<i><a l="p" v="NIS">NIS</a></i>, which like its male counterpart Q. <i><a l="q" v="nér">nér</a></i> “man” inherited a long vowel from the ancient <a l="p" v="subjective">subjective</a> form *<i>nīs</i>. But the voiceless <i>s</i> was felt to be intrinsic to word, and it was thus strengthened to <i>niss-</i> in inflected forms to avoid the sound changes associated with an isolated <i>s</i>. From this a longer form <i>nisse</i> was generalized. In practice I think either form can be used, with singular <i>nís</i> being preserved by analogy with <i>nér</i>. However, I think inflected forms are probably all based on <i>nisse</i>, such as genitive <i>nisseo</i> “of a woman” rather than **<i>nisso</i>.</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s Tolkien had both ᴹQ. <i><a l="mq" v="nis">nis</a></i> and <i>nisse</i> “woman” derived from the root ᴹ√<i><a l="mp" v="NIS">NIS</a></i>, with plural <i>nissi</i> in both cases (Ety/NIS, NDIS). He explained this variation as follows: “<i>nis</i> was a blend of old <i>nīs</i> (<i>nisen</i>) and the elab[orated] form *<i>nis-sē</i>” (EtyAC/NĪ¹). Hence it is was essentially the same as the  …
+  [1144608247] ᴹQ. nis «woman (of any kindred: elf, human or dwarf)» (n)
+    источники: Ety/NDIS.017, Ety/NDIS.019, Ety/NIS.014, Ety/NIS.015, Ety/NĪ¹.022, Ety/NĪ¹.024, Ety/NĪ¹.026, Ety/NĪ¹.028, Ety/NĪ¹.052, EtyAC/NDIS.040, EtyAC/NDIS.041, EtyAC/NIS.103 …
+    [705831773] ᴱQ. qin¹ «woman, female» (n)
+      источники: PE15/79.1507, PE15/79.1601, PE15/79.1604, PE16/135.5001, PE16/135.5002, PME/077.5603, QL/040.4601-2, QL/077.3801, QL/077.3802, QL/077.5005, QL/095.8201-2
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “woman, female” derived from the root ᴱ√<i><a l="ep" v="QIMI">QIMI</a></i> (QL/77). In the <i>Poetic and Mythological Words of Eldarissa</i> it appeared in its stem form <i>qim-</i> (PME/77). The word reappeared with the gloss “woman” in the English-Qenya Dictionary and Early Qenya Word-lists of the 1920s (PE15/79; PE16/135), but seems to have been abandoned after that point.</p>
+    [2518902181] ᴹQ. nisse «woman» (n)
+      источники: 
+      см.: ᴹQ. nis
+  [917240189] Q. nissë «woman» (n)
+    источники: 
+    см.: Q. nís
