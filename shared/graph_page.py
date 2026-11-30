@@ -249,6 +249,13 @@ def build(branches: dict) -> dict:
         ds = sum(1 for y in seen if y != i and nodes[y].get('grp') and not nodes[y].get('x'))
         if ds:
             n['ds'] = ds
+    # Eldamo's neo gloss (@ngloss: the gloss with the senses of the forms filed under the word, each with its
+    # marker, and ⚠️ before senses to avoid), shown instead of the gloss in the Neo-Eldarin vocabulary
+    for i, n in nodes.items():
+        w = W.by_id.get(i)
+        ng = w.get('ngloss') if w is not None else None
+        if ng and ng != (w.get('gloss') or n.get('g')):
+            n['ng'] = ng
     ids = list(nodes)
     index = {x: k for k, x in enumerate(ids)}
     return {
@@ -285,9 +292,9 @@ ADAPT = [
     ('<option value="ns">ᴺS.</option>', '<option value="ns" data-i18n="group.ns">синдарин</option>'),
     ('<option value="np">ᴺ✶</option>', '<option value="np" data-i18n="group.np">праэльфийский</option>'),
     # from the card of a node back to Quettamin
-    ("      ${/^\\d+$/.test(id) ? `<a class=\"ext\" href=\"${SITE}${esc(id)}.html\"",
+    ("      ${/^\\d+$/.test(id) ? `<a class=\"ext\" href=\"${SITE}${esc(id)}.html${tolkien() ? '' : '?neo'}\"",
      "      ${/^\\d+$/.test(id) && (n.k === 'root' || n.grp) ? `<a class=\"ext\" href=\"index.html#${n.k === 'root' ? 'r' : 'w'}=${esc(id)}\">${esc(t('card.quettamin'))}</a>` : ''}\n"
-     "      ${/^\\d+$/.test(id) ? `<a class=\"ext\" href=\"${SITE}${esc(id)}.html\""),
+     "      ${/^\\d+$/.test(id) ? `<a class=\"ext\" href=\"${SITE}${esc(id)}.html${tolkien() ? '' : '?neo'}\""),
     # the language and the theme chosen here and in the atlas are one choice
     ("const LANG_KEY = 'neo-roots-lang';", "const LANG_KEY = 'quettamin-lang';"),
     ("const THEME_KEY = 'neo-roots-theme';", "const THEME_KEY = 'quettamin-theme';"),
