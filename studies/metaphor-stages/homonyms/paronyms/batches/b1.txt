@@ -1,0 +1,85 @@
+P063 [слово ~ слово] «fort, tower, fortress» ~ «steep»
+P055 [слово ~ слово] «wood» ~ «to laugh»
+P035 [слово ~ слово] «to dig» ~ «to bow, make obeisance»
+P001 [слово ~ слово] «young» ~ «blonde»
+P126 [слово ~ слово] «palm of hand» ~ «flat»
+P085 [слово ~ слово] «weary» ~ «shade»
+P029 [слово ~ слово] «bucket» (от √«hold, contains (esp. of liquids)») ~ «green shoot, sapling, sprout»
+P077 [слово ~ слово] «hollow of hand» ~ «to bark, bay (of dogs)» (от √«snarl, snap, bark ill-temperedly»)
+P037 [слово ~ слово] «yesterday» ~ «line, direction, route, road, path»
+H0049 [корень ~ корень] «demonstrative pointing back» ~ «*and»
+P127 [слово ~ слово] «to sleep deep, dream (tr.)» (от √«doze, slumber») ~ «to frown, scowl» (от √«*frown»)
+P027 [слово ~ слово] «soon, early» ~ «to like»
+P002 [слово ~ слово] «ripe juice, sap, ooze, moisture» ~ «a piece of luck»
+P041 [слово ~ слово] «radiance, glittering reflection; light, fire, brightness, shining; bliss» ~ «tree»
+P081 [слово ~ слово] «stained» (от √«stain, soil») ~ «young, *new»
+P075 [слово ~ слово] «narrow» ~ «acute, sagacious»
+P117 [слово ~ слово] «to say, speak» ~ «to fall in steep slant, incline, slope»
+H0026 [корень ~ корень] «revere‽» ~ «be round, roll»
+P017 [слово ~ слово] «to smell, give off a smell» (от √«smell») ~ «to puff, blow, pant» (от √«*blow»)
+P033 [слово ~ слово] «acceptable» ~ «hidden»
+P005 [слово ~ слово] «fat, fat flesh» ~ «to hang, lower (of clouds)»
+P089 [слово ~ слово] «thing, affair, matter» (от √«be, exist») ~ «damp, wet»
+P099 [слово ~ слово] «to travel» (от √«*depart, travel») ~ «behind, back, of time ago, ‘a while back’» (от √«*back, behind, after»)
+P097 [слово ~ слово] «to bark, bay (of dogs)» (от √«snarl, snap, bark ill-temperedly») ~ «to produce, yield, bear fruit»
+P109 [слово ~ слово] «brilliance, clarity» ~ «flower, best of anything; blooming time, acme, floruit» (от √«*leaf»)
+P039 [слово ~ слово] «to smooth out, stroke, caress, soothe, beguile» ~ «to bloom, grow» (от √«*flower»)
+P093 [слово ~ слово] «great gale» ~ «gone, on the road, past, over, lost»
+P087 [слово ~ слово] «tired» ~ «garden, enclosure»
+P015 [слово ~ слово] «mother» ~ «tomorrow, the next day on from one mentioned or in thought, the morrow»
+P105 [слово ~ слово] «ripe juice, sap, ooze, moisture» ~ «to happen (impers.)»
+H0044 [слово ~ слово] «rend, jab» ~ «hate, fierce hatred»
+P031 [слово ~ слово] «horror» (от √«dreadful, abominable, detestable») ~ «beautiful, fine, delicate, lovely»
+P003 [слово ~ слово] «snare» ~ «flap, small hinged door, lid»
+P115 [слово ~ слово] «stained» (от √«stain, soil») ~ «blonde»
+P019 [слово ~ слово] «dry, stale» ~ «cross; crossing»
+P065 [слово ~ слово] «tall» ~ «hill, mound»
+P025 [слово ~ слово] «shout, call; name, nickname» (от √«*call, shout») ~ «burden» (от √«heap up»)
+P079 [слово ~ слово] «egg» (от √«*egg») ~ «rain»
+P125 [слово ~ слово] «thing, affair, matter» (от √«be, exist») ~ «rain»
+P123 [слово ~ слово] «rainy» ~ «copper»
+P101 [слово ~ слово] «long» ~ «gift»
+P090 [слово ~ слово] «maiden» ~ «bond, friendship»
+P021 [слово ~ слово] «to judge» ~ «*to tread, travel»
+P013 [слово ~ слово] «to chew, gnaw» (от √«bite») ~ «hill, knob, prominence» (от √«extended»)
+H0032 [имя ~ слово] «Aule» ~ «wolfhowl»
+P023 [слово ~ слово] «a nose (of men only)» (от √«*smell») ~ «tomorrow, the next day on from one mentioned or in thought, the morrow»
+P071 [слово ~ слово] «metal» ~ «hollow, cavernous»
+P121 [слово ~ слово] «wheel track, rut» ~ «wood, forest»
+P098 [слово ~ слово] «reed» ~ «serpent»
+H0046 [слово ~ слово] «to appear, seem» (от √«*dream») ~ «height, stature»
+P111 [слово ~ слово] «too, *excessively» ~ «egg» (от √«*egg»)
+P095 [слово ~ слово] «to dig» ~ «cairn» (от √«support»)
+P118 [слово ~ слово] «fresh» ~ «horse»
+P103 [слово ~ слово] «sheep» (от √«‽cry, bleat») ~ «dusk»
+P122 [слово ~ слово] «woe» (от √«cause bitter grief or pain») ~ «spearhead, gore, wedge, narrow promontory; angle»
+P067 [слово ~ слово] «himself, herself» ~ «he, *she, it (emphatic)»
+P043 [слово ~ слово] «to throw at, aim at» (от √«hurl, fling») ~ «to cling, cleave to; (+ dative) to wait on, wait for; abide with patience» (от √«cleave, remain»)
+P059 [слово ~ слово] «sour (of milk)» (от √«curdle») ~ «to stoop, cower»
+P007 [слово ~ слово] «towering, tall and massive» ~ «steeple»
+P051 [слово ~ слово] «*hallowed, holy» (от √«blessed; treat with awe/reverence») ~ «lonely»
+P091 [слово ~ слово] «apple» ~ «lofty»
+P107 [слово ~ слово] «to arouse (tr.)» ~ «to awaken (intr.)»
+P082 [слово ~ слово] «brother» ~ «mastery, victory»
+P009 [слово ~ слово] «to gather up, pick up, get» (от √«*pick (up)») ~ «to curl (intr.), bend (intr.), wind (twine round anything), twine» (от √«twine, twist, curl»)
+H0034 [слово ~ слово] «then» ~ «them, they (inanimate)»
+P069 [слово ~ слово] «*thing» (от √«be, exist») ~ «forward, on, in advance» (от √«ahead, in front; after of time, tomorrow»)
+P018 [слово ~ слово] «fruit» ~ «ravine, cleft, gully»
+P057 [слово ~ слово] «time» (от √«*time») ~ «gloom, shade»
+H0037 [слово ~ слово] «as, like, in manner of» ~ «eye, eyeball, pupil»
+P049 [слово ~ слово] «netted, enlaced» ~ «erratic wandering»
+P113 [слово ~ слово] «to bring; to come to; †to support» ~ «isle (with high steep coast)»
+P010 [слово ~ слово] «land, dwelling-place, region where certain people live» ~ «dark»
+P061 [слово ~ слово] «lie» ~ «gulf, gap» (от √«*separate»)
+P119 [слово ~ слово] «smiling, gracious, sweet-faced» ~ «erratic wandering»
+P074 [слово ~ слово] «to keep silent, say nothing (about)» (от √«*silent») ~ «to detest, hate»
+P047 [слово ~ слово] «prime, chief, pre-eminent» ~ «first»
+H0035 [слово ~ слово] «moth» ~ «rust» (от √«yellow»)
+P020 [слово ~ слово] «forward, on, in advance» (от √«ahead, in front; after of time, tomorrow») ~ «to incline head, bend face down» (от √«bow, bend down; stoop, sink»)
+P073 [слово ~ слово] «snake» ~ «fuel, firewood» (от √«*pick (up)»)
+H0029 [слово ~ слово] «up(wards)» ~ «to raise»
+P045 [слово ~ слово] «to embrace» (от √«stretch forward») ~ «to dwell, remain» (от √«‽»)
+P011 [слово ~ слово] «fur» ~ «sweet (to taste only)»
+P083 [слово ~ слово] «to lie» ~ «ten»
+H0042 [слово ~ слово] «yester-, *after» ~ «conception, idea, thought»
+P053 [слово ~ слово] «stench» ~ «spider»
