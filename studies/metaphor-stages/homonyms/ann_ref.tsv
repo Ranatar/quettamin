@@ -1,0 +1,60 @@
+H0001	hom	-	SR	TM	n	2	
+H0002	hom	-	MO	TM	n	2	
+H0003	hom	-	SR	RB	n	2	
+H0004	hom	-	MK	GR	n	2	
+H0005	hom	-	AN	SR	n	2	
+H0006	hom	-	TM	LM	n	2	
+H0007	poly	der	PA	PA	-	3	устроенный ← устроить
+H0008	hom	-	SR	EM	n	2	
+H0009	poly	der	SR	MO	-	3	покатый ← скатываться
+H0010	hom	-	PA	PW	n	2	
+H0011	poly	mtn	TM	TM	-	2	дневной свет → утро
+H0012	hom	-	SO	SO	n	2	
+H0013	poly	gen	LM	LM	-	2	звон струны → пение
+H0014	hom	-	GR	PA	n	2	
+H0015	poly	mtn	MK	MK	-	1	Люди — Последователи (Hildor)
+H0016	poly	mtn	AV	PA	-	2	кора — то, что сдирают
+H0017	poly	gen	GR	GR	-	2	оно → то
+H0018	hom	-	PW	LM	n	2	
+H0019	hom	-	DF	SR	n	2	
+H0020	hom	-	MT	MK	n	2	
+H0021	hom	-	GR	AV	n	2	
+H0022	hom	-	MO	MO	n	1	
+H0023	hom	-	SR	LM	n	2	
+H0024	hom	-	PT	TM	n	2	
+H0025	hom	-	SR	CA	n	2	
+H0026	hom	-	RB	MO	n	2	
+H0027	hom	-	SO	SR	n	2	
+H0028	hom	-	AN	PW	n	2	
+H0029	poly	der	SR	PA	-	3	вверх → поднимать
+H0030	hom	-	AV	DF	n	2	
+H0031	hom	-	AN	PW	n	2	
+H0032	hom	-	RB	AN	n	2	
+H0033	hom	-	DF	MT	n	2	
+H0034	hom	-	TM	GR	n	2	
+H0035	hom	-	AN	PW	n	2	
+H0036	hom	-	QN	SP	n	2	
+H0037	hom	-	GR	BP	n	2	
+H0038	hom	-	FD	MT	n	2	
+H0039	e	-	-	QN	-	3	
+H0040	hom	-	SP	SO	n	2	
+H0041	poly	mtn	BP	SR	-	2	голова → верх
+H0042	hom	-	TM	MT	n	2	
+H0043	poly	mtn	PA	PW	-	1	молот → железо
+H0044	hom	-	PA	EM	n	1	
+H0045	hom	-	PA	WH	n	2	
+H0046	hom	-	SP	QN	n	2	
+H0047	hom	-	PW	PW	n	2	
+H0048	hom	-	AV	SP	n	2	
+H0049	hom	-	GR	GR	n	2	
+H0050	poly	mtn	MK	PW	-	2	эльфы — народ звёзд
+H0051	hom	-	SP	PW	n	2	
+H0052	poly	der	WH	WH	-	3	меч → мечник
+H0053	hom	-	GR	MO	n	2	
+H0054	hom	-	QN	QN	n	2	
+H0055	hom	-	BP	GR	n	2	
+H0056	poly	der	SR	SO	-	3	низкий → унижать
+H0057	poly	mtn	SR	QN	-	2	выше → больше
+H0058	hom	-	DF	SP	n	2	
+H0059	hom	-	GR	PW	n	2	
+H0060	hom	-	SR	PT	n	2	

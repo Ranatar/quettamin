@@ -1,0 +1,92 @@
+H0124 [слово ~ слово] «ready» ~ «to prepare»
+H0905 [слово ~ слово] «mortal man, mortal» ~ «right (hand)»
+H1316 [слово ~ слово] «ever» ~ «cool»
+H0092 [слово ~ слово] «song, poem, lay» ~ «(pale) blue»
+H0053 [слово ~ слово] «you (plural)» ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H1321 [слово ~ слово] «chief» (от √«*strong») ~ «*stronghold»
+H1173 [корень ~ корень] «construct, make with tools» ~ «indicate, show»
+H1250 [слово ~ слово] «high, noble, lofty, sublime, divine» ~ «height, summit; height, loftiness, sublimity»
+H0062 [имя ~ имя] «Sea-dwelling» ~ «Creation as a Whole»
+H1274 [имя ~ слово] «Young, New Land» ~ «pale blue»
+H0224 [слово ~ слово] «crescent moon» ~ «dual 1(b)»
+H0831 [слово ~ слово] «worthy, important; great, mighty» ~ «anguish, pain; evilness»
+H1370 [слово ~ слово] «hush, be silent» ~ «on, above; by, beside; than [in comparisons]»
+H0411 [слово ~ слово] «to be» (от √«to be») ~ «and»
+H0528 [слово ~ слово] «that, it» ~ «it (3rd sg. inanimate)»
+H0910 [слово ~ слово] «steel» ~ «cow»
+H0026 [корень ~ корень] «revere‽» ~ «be round, roll»
+H1133 [слово ~ слово] «less» ~ «late»
+H0321 [слово ~ слово] «to depart, go away, disappear, be lost» ~ «to refuse, forbid»
+H0771 [слово ~ слово] «father (child’s word)» ~ «above»
+H1209 [слово ~ слово] «one half» ~ «ten»
+H1137 [имя ~ слово] «Stiff Neck; Stiff/Tough Passage» ~ «proud»
+H1251 [слово ~ слово] «tired» ~ «garden, enclosure»
+H0582 [корень, раньше → позже] «give» → «*join»
+H0585 [слово ~ слово] «at» ~ «*lo!»
+H0028 [слово ~ слово] «lion» ~ «bank (especially of a river)»
+H0729 [слово ~ слово] «hill» ~ «to rise»
+H0467 [корень ~ корень] «burn; be parched, yellow, warm» ~ «*wealth»
+H0102 [слово ~ слово] «minnow, ‘little fish’» ~ «woman (of any kindred: elf, human or dwarf)»
+H0211 [слово ~ слово] «in, within» ~ «small fly»
+H0222 [слово ~ слово] «eye» ~ «and»
+H0349 [слово ~ слово] «bread» ~ «to tarry, linger»
+H0308 [корень ~ корень] «shadow, darkness» ~ «lump»
+H1072 [имя ~ слово] «one of the wise folk, Noldo» ~ «lore-master, sage»
+H0677 [слово ~ слово] «good (not evil)» ~ «butter»
+H0227 [слово ~ слово] «*his, hers, its (emphatic possessive other)» ~ «to place, set, plant»
+H1464 [слово ~ слово] «oath» ~ «wedding»
+H0948 [слово ~ слово] «have as object[ive], (in)tend, proceed, make for, go towards» ~ «to begin»
+H0392 [слово ~ слово] «to enter (intr.)» ~ «piece, bit (of indeterminate size)» (от √«*little»)
+H0408 [слово ~ слово] «summer» (от √«burn; be parched, yellow, warm») ~ «yourselves»
+H0035 [слово ~ слово] «moth» ~ «rust» (от √«yellow»)
+H1080 [корень ~ корень] «crow, cry aloud» ~ «shut, close»
+H1238 [корень ~ корень] «shine oily» ~ «many»
+H0354 [корень ~ корень] «whine» ~ «*small, tiny, frail»
+H0188 [слово ~ слово] «?with, in(to), on» ~ «nose, beak»
+H1487 [имя ~ слово] «Creation, the (Material) Universe, Cosmos, World; it is, let it be» ~ «to be, exist» (от √«be, exist»)
+H0722 [слово ~ слово] «to will, mean to, intend» ~ «juice»
+H0840 [корень, раньше → позже] «weary» → «shadow, darkness»
+H0085 [слово ~ слово] «to rise, ascend» ~ «to raise»
+H0913 [слово ~ слово] «jaw» ~ «deed, act, fact»
+H0511 [слово ~ слово] «bark» ~ «to strip, flay, peel skin» (от √«*skin»)
+H1295 [слово ~ слово] «to snow» ~ «hoard»
+H1310 [слово ~ слово] «brother or sister» ~ «white, pallid, wan»
+H0552 [слово ~ слово] «water-mead, watered plain» ~ «to harp»
+H0720 [слово ~ слово] «rich, powerful» ~ «lord»
+H0220 [слово ~ слово] «dew» ~ «year, circle»
+H1458 [слово ~ слово] «birthday» ~ «rain» (от √«*damp, wet»)
+H0081 [слово ~ слово] «fire» ~ «that (there)» (от √«demonstrative»)
+H0785 [корень ~ корень] «*spit» ~ «turn round and round, send to and fro; weave»
+H1232 [слово ~ слово] «wounded» ~ «helmet»
+H0942 [слово ~ слово] «our» ~ «peak» (от √«one, first of a series»)
+H1234 [слово ~ слово] «here» ~ «bead, small gem or pearl» (от √«*see»)
+H0066 [слово ~ слово] «void» ~ «to howl»
+H1192 [корень, раньше → позже] «*mother» → «addition, increase, plus»
+H0631 [слово ~ слово] «bond» ~ «to bind»
+H0581 [слово ~ слово] «wood as material» ~ «thither»
+H1305 [слово ~ слово] «*to name» (от √«name») ~ «1st sg pronoun»
+H1496 [корень, раньше → позже] «lament» → «have opportunity, chance or permission; be allowed by circumstance [or] way of the world»
+H0175 [слово ~ слово] «for» ~ «to be, exist»
+H0052 [имя ~ слово] «The Sword» ~ «swordsman»
+H0602 [слово ~ слово] «impersonal plural pronoun» ~ «*alone»
+H0307 [слово ~ слово] «name» (от √«indicate, name») ~ «he, *she, it (emphatic)»
+H1400 [слово ~ слово] «point» (от √«*point») ~ «far away, wide, distant, far off»
+H0027 [слово ~ слово] «high; king or queen (in compounds)» ~ «thither, beyond»
+H0037 [слово ~ слово] «as, like, in manner of» ~ «eye, eyeball, pupil»
+H0433 [слово ~ слово] «to slay» ~ «bite»
+H0850 [слово ~ слово] «to try, put forth effort, strive, endeavour» ~ «to twist»
+H0059 [слово ~ слово] «from; with» ~ «wind»
+H0559 [слово ~ слово] «with (accompaniment)» ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H1336 [слово ~ слово] «*as» ~ «knowing, knowledge»
+H0681 [корень ~ корень] «arch over, roof in» ~ «solid, tangible, firm»
+H1499 [слово ~ слово] «away (of movement)» ~ «to possess, own, keep»
+H1121 [слово ~ слово] «smooth, rolling free, easy, easy going» ~ «to growl, grumble»
+H1010 [слово ~ слово] «very good, all right, I will, I agree of course, of course I do» (от √«ease, comfort, heal; be helpful; be willing to assist (in any work, etc.), agree, consent») ~ «them, they (inanimate)»
+H0042 [слово ~ слово] «yester-, *after» ~ «conception, idea, thought»
+H1291 [слово ~ слово] «dagger» (от √«hurt, grieve») ~ «stricken ill, sick» (от √«hurt, grieve»)
+H0033 [корень ~ корень] «dwell‽» ~ «wish, intend»
+H0158 [корень ~ корень] «to find a way» ~ «tower up»
+H0767 [слово ~ слово] «hand» ~ «what; when»
+H1261 [слово ~ слово] «us» ~ «road, way» (от √«go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region»)
+H0385 [слово ~ слово] «bank (especially of a river)» ~ «wild, untamed»
+H1444 [слово ~ слово] «by name, nicknamed» ~ «to nickname»

@@ -1,0 +1,95 @@
+H0472 [слово ~ слово] «food, feed, fodder» ~ «mead, valley, land»
+H1100 [корень ~ корень] «out» ~ «*iron, steel»
+H0103 [слово ~ слово] «voice» (от √«cry») ~ «lowlying» (от √«under»)
+H1365 [слово ~ слово] «straight, right» ~ «to watch»
+H1054 [слово ~ слово] «away, hence, forth» ~ «well»
+H0323 [слово ~ слово] «bad» ~ «naked, bare»
+H0746 [слово ~ слово] «berry» (от √«drop, fall») ~ «to fall down, drop» (от √«drop, fall»)
+H0152 [корень ~ корень] «*egg» ~ «cry»
+H1449 [слово ~ слово] «to labour» ~ «slave»
+H0963 [имя ~ слово] «Earth, World» ~ «fate»
+H0159 [слово ~ слово] «*so» ~ «through» (от √«pierce»)
+H0396 [слово ~ слово] «?» (от √«cry aloud; (Q. only) command; lead, rule») ~ «shape, framework»
+H0479 [слово ~ слово] «to beat» ~ «to open, unfold, spread»
+H1094 [слово ~ слово] «iris» ~ «surface»
+H0556 [слово ~ слово] «ablative element» ~ «night, a night»
+H0225 [слово ~ слово] «first» ~ «fine, slender»
+H0811 [слово ~ слово] «grandfather» ~ «*thing» (от √«be, exist»)
+H0736 [слово ~ слово] «to cross» ~ «to bound, enclose, separate from, mark the limit of»
+H1058 [корень ~ корень] «*fair» ~ «thick, dense»
+H1461 [слово ~ слово] «round ball» ~ «cheese»
+H0045 [корень, раньше → позже] «strew, spread, ?scatter» → «hunt»
+H0040 [корень, раньше → позже] «gaze‽» → «good (physically), blessed, fortunate, prosperous, health(y)»
+H0048 [корень ~ корень] «*leaf» ~ «listen»
+H1412 [слово ~ слово] «to pound» ~ «pease»
+H0038 [корень, раньше → позже] «juice» → «believe (that statements, reports, traditions, etc. are) true, accept as fact»
+H1418 [слово ~ слово] «to pile, hoard, amass, collect» ~ «arm»
+H0758 [слово ~ слово] «woman, bride, lady» ~ «in»
+H1296 [слово ~ слово] «to sweeten, soothe» ~ «sweet»
+H0976 [слово ~ слово] «hand» ~ «land»
+H0212 [слово ~ слово] «of the» ~ «?»
+H0994 [слово ~ слово] «desiring to start, eager to go» ~ «to desire to go in some direction, wish to go to a place, make for it; to have some end in view»
+H1389 [слово ~ слово] «between» ~ «to insert»
+H0540 [слово ~ слово] «very, exceedingly» ~ «sky»
+H0679 [слово ~ имя] «rime» ~ «female god»
+H1047 [слово ~ слово] «what» ~ «blessing, good thing»
+H0709 [слово ~ слово] «to send, cause to go (in a desired direction)» ~ «have as object[ive], (in)tend, proceed, make for, go towards»
+H0639 [слово ~ слово] «coitus, *sex» ~ «*to copulate»
+H1411 [слово ~ слово] «fastening, rivet» ~ «firm, fixed, fast; steady, (stead)fast»
+H1126 [корень ~ корень] «clever, skillful; neat, fine, delicate; skill, dexterity» ~ «hair»
+H1364 [слово ~ слово] «they» ~ «them»
+H0738 [слово ~ слово] «foot; bottom» ~ «downwards»
+H1246 [слово ~ слово] «huge» ~ «hoard, store; funeral mound»
+H1117 [имя ~ слово] «Moon» ~ «silver light, starlight»
+H0875 [корень ~ корень] «bare, nude» ~ «*foam, wave»
+H0452 [корень ~ корень] «*smooth» ~ «half»
+H0686 [слово ~ слово] «to do, make, build» ~ «deed»
+H0443 [слово ~ слово] «he, she, it [yet another]» ~ «we (inclusive)»
+H1333 [слово ~ слово] «number» ~ «to dance (tr.), dandle, wave»
+H0678 [слово ~ слово] «the last, latest, endmost» ~ «to bring to an end, end, finish; to come to an end, end, finish»
+H1270 [корень ~ корень] «daughter» ~ «friend»
+H1022 [слово ~ слово] «this by us» ~ «to stand»
+H1120 [слово ~ слово] «ear» ~ «to happen»
+H1458 [слово ~ слово] «birthday» ~ «rain» (от √«*damp, wet»)
+H0046 [слово ~ слово] «to appear, seem» (от √«*dream») ~ «height, stature»
+H1384 [корень, раньше → позже] «dual» → «he»
+H0370 [слово ~ слово] «sister» ~ «gay, lively, girlish»
+H0206 [слово ~ слово] «holly-tree» ~ «first»
+H1128 [слово ~ слово] «yoke» ~ «bridge»
+H0209 [слово ~ слово] «young» ~ «evening»
+H0057 [слово ~ слово] «up(wards)» ~ «more»
+H1095 [слово ~ слово] «to dwell» ~ «sand»
+H0425 [слово ~ слово] «plane, level» ~ «six»
+H0891 [слово ~ слово] «quiet, calm, peaceful» ~ «striped, edged» (от √«*border»)
+H1211 [слово ~ слово] «land» ~ «to run (or leap, of animals or men)»
+H1361 [слово ~ слово] «wounded» ~ «helmet»
+H0232 [слово ~ слово] «rain; spindrift, spray, foam» (от √«spindrift, spray») ~ «red-haired, copper-coloured»
+H0657 [слово ~ слово] «me» ~ «wet, *watery»
+H1092 [слово ~ слово] «embrace, clasp» (от √«stretch forward») ~ «liver»
+H0878 [слово ~ слово] «swooping, leaping down» ~ «eagle»
+H0451 [корень ~ корень] «leaf» ~ «listen»
+H0073 [слово ~ слово] «prince» ~ «palace»
+H1012 [корень, раньше → позже] «yawn, gape» → «*warmth»
+H0196 [корень ~ корень] «walk, go, proceed, travel» ~ «*fair»
+H1319 [слово ~ слово] «in» ~ «wool»
+H1112 [слово ~ слово] «to hunt» ~ «beach, shore»
+H1363 [корень, раньше → позже] «*twang (descriptive of plucked strings)» → «pool, mere, lake»
+H0628 [слово ~ слово] «radiance» ~ «natural death (as act)»
+H0343 [слово ~ слово] «ourselves (exclusive)» ~ «?the same person»
+H0267 [слово ~ слово] «sharp, penetrating, going deep in» ~ «blade of a cutting tool or weapon (especially sword-blade)»
+H0649 [имя ~ слово] «Angle» ~ «gore»
+H0820 [слово ~ слово] «they (emphatic); 3rd sg. neut. pronoun» ~ «above»
+H1446 [слово ~ слово] «I, I myself; reflexive, self(same)» ~ «between»
+H0441 [слово ~ слово] «large, great in size» ~ «to (make) grow»
+H1425 [слово ~ слово] «to name» ~ «*his, hers, its (emphatic possessive other)»
+H0558 [слово ~ слово] «wroth» ~ «to crumble»
+H0044 [слово ~ слово] «rend, jab» ~ «hate, fierce hatred»
+H1109 [корень ~ корень] «cluck» ~ «to bubble up»
+H0866 [слово ~ слово] «head» ~ «case, vessel»
+H0200 [слово ~ слово] «throat» ~ «broad sword; prow of a ship»
+H1245 [слово ~ слово] «throng, tight mass, crowd» ~ «to scorch»
+H0059 [слово ~ слово] «from; with» ~ «wind»
+H0231 [слово ~ слово] «and» ~ «too» (от √«two, both»)
+H0308 [корень ~ корень] «shadow, darkness» ~ «lump»
+H0041 [слово ~ слово] «head» ~ «upwards, towards the top»
+H0026 [корень ~ корень] «revere‽» ~ «be round, roll»

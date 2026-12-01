@@ -1,0 +1,60 @@
+H0001 [корень ~ корень] «beside, outside» ~ «day»
+H0002 [слово ~ слово] «to send, cause to go (in a desired direction)» ~ «to begin»
+H0003 [слово ~ слово] «flat» ~ «grave»
+H0004 [слово ~ слово] «father (child’s word)» ~ «they (emphatic); 3rd sg. neut. pronoun»
+H0005 [корень ~ корень] «*horn» ~ «*across»
+H0006 [слово ~ слово] «afresh, anew» ~ «say, says, said»
+H0007 [слово ~ слово] «arranged, settled, done» ~ «to arrange, put together, adjust, settle, reconcile» (от √«*chamber; arrange»)
+H0008 [слово ~ слово] «into» ~ «desiring to start, eager to go»
+H0009 [слово ~ слово] «sloping, tilted, leaning» ~ «to slope, slip (down), slide down, fall»
+H0010 [слово ~ слово] «to stand» (от √«*stand up») ~ «island»
+H0011 [слово ~ слово] «light, daytime (sunlight), 12 hours» ~ «morning»
+H0012 [слово ~ слово] «bad, worthless, useless» ~ «free»
+H0013 [корень, раньше → позже] «*twang (descriptive of plucked strings)» → «sing, make a musical sound»
+H0014 [слово ~ слово] «her» ~ «to peck» (от √«peck, prick»)
+H0015 [имя ~ слово] «Men» ~ «follower»
+H0016 [слово ~ слово] «bark» ~ «to strip»
+H0017 [слово ~ слово] «it (inanimate)» ~ «that [anaphoric]»
+H0018 [слово ~ слово] «earth, soil» ~ «to write»
+H0019 [слово ~ слово] «gate, door» ~ «long»
+H0020 [корень, раньше → позже] «understand, comprehend» → «brother»
+H0021 [слово ~ слово] «do not» ~ «to plant, grow» (от √«grow (like plants), flourish, be healthy, be vigorous, bloom»)
+H0022 [слово ~ слово] «road» ~ «to rush (of both noise and speed, intr.)»
+H0023 [слово ~ слово] «everywhere» ~ «voice»
+H0024 [слово ~ слово] «fat, riches [richness?]» ~ «to happen»
+H0025 [слово ~ слово] «out of, forth, from» (от √«under») ~ «fine wool, down»
+H0026 [корень ~ корень] «revere‽» ~ «be round, roll»
+H0027 [слово ~ слово] «high; king or queen (in compounds)» ~ «thither, beyond»
+H0028 [слово ~ слово] «lion» ~ «bank (especially of a river)»
+H0029 [слово ~ слово] «up(wards)» ~ «to raise»
+H0030 [слово ~ слово] «to get ripe, come to ripeness, get ready, grow up, get mellow» ~ «house, home, dwelling (of men); -land, the Earth»
+H0031 [слово ~ слово] «wild, untamed» ~ «bank (especially of a river)»
+H0032 [имя ~ слово] «Aule» ~ «wolfhowl»
+H0033 [корень ~ корень] «dwell‽» ~ «wish, intend»
+H0034 [слово ~ слово] «then» ~ «them, they (inanimate)»
+H0035 [слово ~ слово] «moth» ~ «rust» (от √«yellow»)
+H0036 [слово ~ слово] «very» ~ «shadow (cast by an object or form), shade»
+H0037 [слово ~ слово] «as, like, in manner of» ~ «eye, eyeball, pupil»
+H0038 [корень, раньше → позже] «juice» → «believe (that statements, reports, traditions, etc. are) true, accept as fact»
+H0039 [слово ~ слово] «?» (от √«cry aloud; (Q. only) command; lead, rule») ~ «four»
+H0040 [корень, раньше → позже] «gaze‽» → «good (physically), blessed, fortunate, prosperous, health(y)»
+H0041 [слово ~ слово] «head» ~ «upwards, towards the top»
+H0042 [слово ~ слово] «yester-, *after» ~ «conception, idea, thought»
+H0043 [слово ~ слово] «great hammer» ~ «of iron»
+H0044 [слово ~ слово] «rend, jab» ~ «hate, fierce hatred»
+H0045 [корень, раньше → позже] «strew, spread, ?scatter» → «hunt»
+H0046 [слово ~ слово] «to appear, seem» (от √«*dream») ~ «height, stature»
+H0047 [слово ~ слово] «polished metal» ~ «rain»
+H0048 [корень ~ корень] «*leaf» ~ «listen»
+H0049 [корень ~ корень] «demonstrative pointing back» ~ «*and»
+H0050 [имя ~ слово] «Elf» ~ «star»
+H0051 [слово ~ слово] «silent, quiet» ~ «spark, sparkle, twinkle of stars»
+H0052 [имя ~ слово] «The Sword» ~ «swordsman»
+H0053 [слово ~ слово] «you (plural)» ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H0054 [слово ~ слово] «one (in a series); the first» ~ «bit, piece»
+H0055 [слово ~ слово] «ear, handle (of a jar)» ~ «ourselves»
+H0056 [слово ~ слово] «lowly, lowlying; base» ~ «to abase, abash; to humble oneself»
+H0057 [слово ~ слово] «up(wards)» ~ «more»
+H0058 [корень ~ корень] «*haven, harbour» ~ «(general word for) noise»
+H0059 [слово ~ слово] «from; with» ~ «wind»
+H0060 [слово ~ слово] «long» ~ «gift»

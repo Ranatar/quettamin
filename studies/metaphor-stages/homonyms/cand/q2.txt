@@ -1,0 +1,125 @@
+=== Q014 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: лето и песнь — поэтичное созвучие
+[1318978407] ᴹQ. laire¹ «summer» (n)
+  источники: EtyAC/LAYA.002, PE22/125.1819, PM/134.2804, PM/134.3005
+  [3275951913] ᴹQ. Úrien² «Summer» (n)
+    источники: PM/134.3007
+    [2100771927] ᴱQ. avesta² «summer» (n)
+      источники: PE13/137.7901, PE13/160.5005
+      [159730343] ᴱQ. austa «(high) summer» (n)
+        источники: PME/033.8902, QL/033.7001
+      [4028735895] ᴱQ. saiwali «summer» (n)
+        источники: PME/081.3105, QL/081.2301
+[1012736025] ᴹQ. laire² «poem» (n)
+  источники: Ety/GLIR.023, PE19/037.2003
+  [756000223] ᴱQ. lirit(ta) «poem, lay, written poem» (n)
+    источники: LT1A/Lindelos.021, PME/054.8103, QL/054.7101, QL/054.7102
+
+=== Q015 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: лист гиацинта и жидкий свет — образ
+[4053756473] Q. linquë¹ «(leaf of a) hyacinth» (n)
+  источники: PE17/062.0615, TAI/197.2603, TMME/184.0101
+  заметка Eldamo (Пол Штрак): <p>A word appearing as an element in a couple of untranslated labels for 1960s plant drawings by Tolkien: <i><a l="q" v="linquë súrissë">linquë súrissë</a></i> “?grass in the wind” and <i><a l="q" v="Ranalinquë">ranalinque</a></i> “?moon-grass” (TMME/184, 198). This word was also mentioned in a discussion of <i><a l="q" v="lassë">lassë</a></i> “leaf” in some Notes on Galadriel’s Song (NGS) from the late 1950s or early 1960s, where Tolkien said “It [<i>lasse</i>] is only applied to certain kinds of leaves, especially those of trees, and would not e.g. be used of leaf of a hyacinth (<i>linque</i>)” (PE17/62). As pointed out by Helge Fauskanger, it is not clear from this note whether <i>linque</i> refers to a “hyacinth” or a “leaf of a hyacinth”. Given the grass-like nature of the two drawings where it appears, I think <i>linque</i> likely means “*grass or grass-like leaf”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would assume <i>linque</i> applies mainly to grass and grass-like leaves but also to “hyacinth” as an example of a plant with such leaves. If you want to distinguish them, though, Tamas Ferencz proposed the neologism ᴺQ. <i><a l="nq" v="iasintë">iasintë</a></i> “hyacinth” as a loan word from Latin “jacintus”.</p>
+[4085198861] Q. linquë² «light-substance; liquid light, *photons» (n adj)
+  источники: NM/280.1802, NM/283.1704, NM/284.0911, NM/285.1101
+  заметка Eldamo (Пол Штрак): <p>A word appearing in notes from the late 1960s described as “light-substance” (NM/280), “light as an ethereal substance” (NM/283), or “liquid light” (NM/285), derived from the root √<i><a l="p" v="LIK">LIK</a></i> “glide, slip, slide, drip” (NM/285). As Tolkien described it:</p> <blockquote>Q. <i>linque</i> (n., adj.) “(bright/clear/gleaming) liquid”. This was applied (in Quenya) to dew (or to fine rain in sunshine); in Sindarin to pools or rills of clear clean water. It was probably in origin a “mythological” word - referring to the primitive Elvish conception of “light” as an actual substance (emitted by light-givers, but then independent), though ethereally fine and delicate (NM/285).</blockquote> <p>As such, it could apply to light itself envisioned as an insubstantial liquid or ethereal substance flowing through the air (photons), or other liquids glistening in the light such as dew or fine rain. This rippling, liquid-like nature of light is surprising compatible with the modern quantum physics behavior of photons as both a particle and a wave, but whether Tolkien intended this is unclear.</p>
+
+=== Q016 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: безмолвие и мерцание звёзд — образ
+[2815966649] S. tîn³ «silent, quiet» (adj)
+  источники: 
+  см.: S. dîn
+[3974564575] S. tîn¹ «spark, sparkle, twinkle of stars» (n)
+  источники: PE17/039.3612, PE17/039.4006, PE17/066.3115
+  от: ✶ tini
+  заметка Eldamo (Пол Штрак): <p>A word for “spark, sparkle, twinkle of stars” appearing as an element in S. <i><a l="s" v="ithildin">ithildin</a></i> “moon-star” (PE17/39, 66). Tolkien sometimes gave it the form <i>tĭn</i> (PE17/39) and sometimes <i>tîn</i> (PE17/66). It was derived from the root √<i><a l="p" v="TIN">TIN</a></i> “sparkle, spark” (PE17/66). Primitive ✶<i><a l="p" v="tini">tĭnĭ</a></i> “spark” from <i>Common Eldarin: Noun Structure</i> of the early 1950s may be its ancient form (PE21/80).</p> <p>In one place Tolkien gave the form <i><a l="norths" v="tim">tim</a></i> “spark” as another name for (apparent) stars, but its final <i>m</i> is hard to explain (MR/388; PE17/22). In notes associated with <i>The Shibboleth of Fëanor</i> from 1968 Tolkien said “In the Northern dialect, however, in final position only, C.E. <i>tw</i> &gt; <i>dw</i>, <i>dw</i> &gt; <i>ðw</i>, <i>thw</i> &gt; <i>þw</i>, <i>nw</i> became <i>b, v, f, m</i>” (VT41/8). Thus, <i>tim</i> may be the North Sindarin equivalent of Q. <i><a l="q" v="tinwë">tinwë</a></i>. However, in the document where it appeared, <i>tim</i> was clearly marked “S” for Sindarin. This form could also be a remnant of Gnomish or Ilkorin <i>tim</i> (see below).</p> <p><b>Conceptual Development:</b> The earliest precursor of this word was G. <i><a l="g" v="tim">tim</a></i> “spark, gleam, (star)” in the <i>Gnomish Lexicon</i> of 1910s, derived from the early root ᴱ√<i><a l="ep" v="TINI">tin-</a></i> (GL/70), cognate to ᴱQ. <i><a l="eq" v="tinwe">tinwe</a></i> (QL/92). In the Gnomish period, <a l="g" v="final [nw] became [m]">final [nw] became [m]</a>, as discussed by Roman Rausch in his <i><a href="../references/ref-HPG.html">Historical Phonology of Goldogrin</a></i> (HGP/§2.7). This was not true later, since in <i>The Etymologies</i> of the 1930s, …
+  [1663915839] N. tinw «spark, small star» (n)
+    источники: Ety/TIN.059
+    [1672309209] G. tim «spark, gleam, (star)» (n)
+      источники: GL/70.9401, LT1A/Tinwë Linto.048
+  [4108870091] S. tin «spark, sparkle, twinkle of stars» (n)
+    источники: 
+    см.: S. tîn¹
+
+=== Q017 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: мёд и сестрица — ласковое слово
+[2264058833] T. nettë² «honey» (n)
+  источники: PE19/091.1910
+[888464515] T. nettë¹ «sister (diminutive)» (n)
+  источники: VT47/14.1904, VT47/14.2306, VT47/15.1411, VT47/33.0210, VT48/06.0911
+
+=== Q018 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: чёрное знание и смрад — образ колдовства
+[4187921567] N. angol¹ «deep lore, magic» (n)
+  источники: Ety/ÑGOL.021
+[1268548799] N. angol² «stench» (n)
+  источники: 
+  см.: N. ongol
+
+=== Q019 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: сердце — гулкий удар, стук
+[3058990217] ᴱQ. londa- «to boom, bang» (vb)
+  источники: QL/056.3701
+  заметка Eldamo (Пол Штрак): <p>A verb appearing as ᴱQ. <i><a l="eq" v="londa-">londa-</a></i> “to boom, bang” in the <i>Qenya Lexicon</i> of the 1910s as a derivative of the early root ᴱ√<i><a l="ep" v="LOÐO">LOŘO</a></i> [LOÐO] (QL/56).</p> <p><b>Neo-Quenya:</b> Since the root √<i><a l="p" v="SLON">(S)LON</a></i> was used for noise words in Tolkien’s later writings, I think this verb might be adapted into Neo-Quenya as ᴺQ. <i><a l="nq" v="hlonda-">hlonda-</a></i> “to boom, bang, make (loud) noise”, a verb form of the noun ᴺQ. <i><a l="nq" v="hlondë">hlondë</a></i> “loud noise”.</p>
+[3075708713] ᴱQ. londa «heart» (n)
+  источники: 
+  см.: ᴱQ. hon²
+
+=== Q020 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: жёлтый жар и богатство складываются в золото
+[2630650401] ᴱ√AWA «burn; be parched, yellow, warm» (root)
+  источники: QL/033.6601, QL/033.7801
+  заметка Eldamo (Пол Штрак): <p>A root in the <i>Qenya Lexicon</i> of the 1910s glossed “burn; be parched, yellow, warm” with derivatives having to do with warmth, sunlight and summer (QL/33; GL/20). For the purposes of Neo-Eldarin, it is probably better to use later roots like √<i><a l="p" v="UR">UR</a></i> “heat” or √<i><a l="p" v="AS¹">AS</a></i> “warmth”.</p>
+[3847414239] ᴱ√AW̯A «*wealth» (root)
+  источники: LT2A/Ausir.022, QL/033.8101
+
+=== Q021 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «чрезмерно» ~ «водопад»: переливание через край
+[3939509697] G. ach «too, *excessively» (adv)
+  источники: GL/17.3201, PE13/108.0401
+[2706181533] G. âch «waterfall» (n)
+  источники: 
+  см.: G. acha
+
+=== Q022 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «сейчас» ~ «река»: гераклитовский образ времени-потока
+[2258828877] S. sí(r) «now» (adv)
+  источники: 
+  см.: S. hí
+[742218303] S. sîr «river, stream» (n)
+  источники: PE17/037.0309, RC/269.0606, RC/384.2307, RC/587.2901-2, SA/sîr.001, UT/263.3415
+  заметка Eldamo (Пол Штрак): <p>A common Sindarin word for “river” or “stream”, a relatively small river compared to S. <i><a l="s" v="duin">duin</a></i>. It is a derivative of √<i><a l="p" v="SIR">SIR</a></i> “flow” (SA/sîr; Ety/SIR).</p> <p><b>Conceptual Development:</b> This word dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s where G. <i><a l="g" v="sîr">sîr</a></i> “river” appeared (GL/67), a derivative of the early root ᴱ√<i><a l="ep" v="SIÐI">SIŘI</a></i> (or a variant of it) as suggested by Christopher Tolkien (LT1A/Sirion). ᴱN. <i><a l="en" v="sîr">sír</a></i> “stream” appeared in Early Noldorin Word-lists from the 1920s, though in that instance it was changed to ᴱN. <i><a l="en" v="hîr">hír</a></i> “lord” (PE13/147). N. <i><a l="n" v="sîr">sîr</a></i> “river” appeared in <i>The Etymologies</i> of the 1930s as a derivative of ᴹ√<i><a l="mp" v="SIR">SIR</a></i> “flow” (Ety/SIR). It appeared several times in Tolkien’s later writings, variously glossed “river” (RC/384) or “stream” (PE17/37; RC/269), as well as being an element in many Sindarin and Noldorin river names.</p>
+  [96684583] N. sîr «river» (n)
+    источники: Ety/SIR.014, RS/433.2110-2
+    [3466973141] ᴱN. sîr «stream» (n)
+      источники: PE13/147.6006
+      [3487864309] G. sîr «river» (n)
+        источники: GL/67.8701, LT1A/Sirion.021
+
+=== Q023 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «тонкий, изящный» ~ «густой»: противоположности в одной форме
+[3880471189] Q. lelya «delicate, beautiful and fine, slender, lovely» (adj)
+  источники: PE17/139.1801, PE17/151.1213, PE17/151.1508
+[899919561] Q. lelya-³ «?thick, thicken & congeal» (vb)
+  источники: 
+  см.: Q. nelya-
+
+=== Q024 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «да» и «не» в одной форме
+[441051823] Q. (a)lá «yes» (interj)
+  источники: PE17/158.2808, PE17/158.2810, PE17/158.3001, PE17/158.3005, VT42/33.0108
+  [3559919139] ᴹQ. lá³ «(?please)» (interj)
+    источники: EtyAC/LAƷ.003
+  [922620063] Q. lá³ «yes» (interj)
+    источники: 
+    см.: Q. (a)lá
+[2392274047] Q. ála «do not» (particle)
+  источники: VT43/22.0109, VT43/22.0113, VT43/22.0303, VT43/22.0508-1, VT44/08.1101, VT49/13.1508, VT49/13.1509
+  элементы: Q. á, Q. lá¹
+
+=== Q025 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: прах и кость — образ тленности
+[1674295359] ᴹQ. asto¹ «dust» (n)
+  источники: Ety/ÁS-AT.003, EtyAC/ÁS-AT.005, PE22/021.3205, PE22/022.0701, PE22/050.1716
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “dust” derived from the root ᴹ√<i><a l="mp" v="ASAT">ÁS-AT</a></i> (Ety/ÁS-AT). It was also mentioned in <i>The Feanorian Alphabet</i> from the late 1930s with the same form and meaning (PE22/21-22), and in the revisions of that document from the 1940s, though there it was replaced with ᴹQ. <i><a l="mq" v="osto">osto</a></i> as a name for one of the tengwar (PE22/50). This replacement may only have to do with tengwar names, and doesn’t necessarily invalidate <i>asto</i> “dust”.</p>
+[4124171555] ᴹQ. asto² «bone» (n)
+  источники: PE21/27.1506
+  [3091502115] ᴱQ. as «bone» (n)
+    источники: MC/214.1602, QL/033.0101, QL/033.0102
+
+=== Q026 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mtn bright=-, мотив: насильный напор ранит
+[3604522033] ᴹ√NID² «hurt, injure» (root)
+  источники: EtyAC/NID².001
+[833503711] √NID «force, press(ure), thrust; will» (root)
+  источники: PE22/165.0415, PE22/165.1605, VT41/13.2204, VT41/17.1107
+  заметка Eldamo (Пол Штрак): <p>This root first appeared as ᴹ√<i><a l="mp" v="NID¹">NID</a></i> “lean against” in <i>The Etymologies</i> of the 1930s with derivatives like ᴹQ. <i><a l="mq" v="nirwa">nirwa</a></i>/N. <i><a l="n" v="nedhw">nedhw</a></i> “bolster, cushion” (Ety/NID). This sense may have replaced the deleted entry ᴹ√<i><a l="mp" v="NID²">NID²</a></i> “hurt, injure” with various words of similar form but different meaning (Ety/NID²). In <i>Late Notes on Verb Structure</i> (LVS) from the late 1960s, Tolkien gave a new meaning to this root as follows:</p> <blockquote>The basic stem NID- ... meant press, thrust, force (in a given direction) and though applicable to the pressure of a person on others, by mind and “will” as well as by physical strength, could also be used of physical pressures exerted by inanimates ... In T. and S. NID became used exclusively of “rational” purpose and will (PE22/165).</blockquote> <p>In this sense its derivatives included Q. <i><a l="q" v="indo">indo</a></i> “mind in its purposing faculty, the will”, whose Sindarin equivalent S. <i><a l="s" v="ind">inn</a></i> meant “some particular purpose or intention of an individual”. In Quenya the verb form Q. <i><a l="q" v="nir-">nir-</a></i> retained the general meaning of “urge, press, force” for both physical and mental pressure, but in Sindarin the verb forms <i><a l="s" v="nídha-">nídha-</a></i> and <i><a l="s" v="nidh-">nidh-</a></i> both had to do with intent, the former very strong in meaning (“I am determined to do it”) but the latter somewhat weaker (“I will do it”).</p> <p>A different precursor to √<i>NID</i> “press, thrust, force” appeared in a list of roots composed in 1959-60: √<i><a l="p" v="NIR">NIR</a></i> “will, intention, conscious resolve to move or do” with derivatives Q. <i><a l="q" v="níra">níra< …
+  [3837242687] ᴹ√NID¹ «lean against» (root)
+    источники: Ety/NID.001

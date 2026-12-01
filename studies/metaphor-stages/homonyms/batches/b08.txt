@@ -1,0 +1,94 @@
+H1059 [слово ~ слово] «netted, enlaced» ~ «smiling, gracious, sweet-faced»
+H1006 [слово ~ слово] «don’t» ~ «to refuse, will not»
+H0438 [слово ~ слово] «conception, idea» ~ «thigh»
+H0550 [слово ~ слово] «neck» ~ «*but»
+H1188 [слово ~ слово] «wolf» ~ «dragon»
+H0815 [слово ~ слово] «thence» ~ «on, above; for»
+H0473 [корень ~ корень] «*great» ~ «?wonder»
+H0172 [корень, раньше → позже] «understand, comprehend» → «back»
+H1408 [корень ~ корень] «origin‽» ~ «*poison»
+H1198 [слово ~ слово] «treasure, treasury» ~ «wound»
+H0930 [слово ~ слово] «first» ~ «to precede»
+H1114 [корень ~ корень] «by, beside, near» ~ «fire»
+H0658 [корень ~ корень] «*gaze» ~ «behind, back (before of time)»
+H0244 [слово ~ слово] «centre» ~ «moreover, further(more), what is more»
+H1341 [слово ~ слово] «through» (от √«pierce, boring») ~ «*to pierce» (от √«pierce, boring»)
+H1381 [слово ~ имя] «*our (emphatic possessive inclusive)» ~ «Elvish»
+H1377 [слово ~ слово] «up in the air, on high» ~ «ugh, alas!, ow!»
+H0410 [имя ~ слово] «Gnome» ~ «to ooze, trickle»
+H0130 [корень ~ корень] «half» ~ «*heart»
+H0529 [корень, раньше → позже] «*sow» → «rise, up, high»
+H0270 [слово ~ слово] «to kindle» ~ «wood (as material), (orig.) firewood»
+H1337 [слово ~ слово] «to appear (of beautiful things); to attract, enchant (with dative)» ~ «to will with conscious purpose, immediate or remote»
+H0867 [слово ~ слово] «number» ~ «to bounce, bound, rebound»
+H0514 [слово ~ слово] «to not be» ~ «beyond, across, athwart, over»
+H0051 [слово ~ слово] «silent, quiet» ~ «spark, sparkle, twinkle of stars»
+H1332 [слово ~ слово] «to be born, become» ~ «under»
+H0742 [корень ~ корень] «sing, trill» ~ «*row»
+H0829 [слово ~ слово] «finish, conclusion, (the great) end» ~ «the heavens, (vault of) heaven, firmament»
+H0266 [слово ~ слово] «to lie (down)» ~ «*to lay (something down)» (от √«lie»)
+H0498 [слово ~ слово] «man» (от √«male (person), man») ~ «hard, difficult»
+H0756 [слово ~ слово] «this (by me)» (от √«this») ~ «now or here»
+H1247 [слово ~ слово] «sloping, tilted, leaning» ~ «to mean»
+H0637 [слово ~ слово] «hand» ~ «to take hold of, grasp»
+H0701 [слово ~ слово] «naked, stripped bare» ~ «friendly, having love (for)»
+H1460 [слово ~ слово] «yet, however» (от √«*separate») ~ «to separate, sever, divide; to depart, leave» (от √«*separate»)
+H0047 [слово ~ слово] «polished metal» ~ «rain»
+H0060 [слово ~ слово] «long» ~ «gift»
+H1158 [слово ~ слово] «sword-point» ~ «thorn»
+H0035 [слово ~ слово] «moth» ~ «rust» (от √«yellow»)
+H0483 [слово ~ слово] «*our (emphatic possessive inclusive)» ~ «sickly»
+H0189 [слово ~ слово] «claw, catch, hook» ~ «tassel, fryse, fringe»
+H0869 [слово ~ слово] «to be» (от √«to be») ~ «eye»
+H0031 [слово ~ слово] «wild, untamed» ~ «bank (especially of a river)»
+H0635 [слово ~ слово] «lord» ~ «to rule»
+H1312 [слово ~ слово] «ridge, comb, crest» ~ «through[?] down[?]»
+H0318 [слово ~ слово] «uphill, against stream» ~ «hill, mount, steep slope»
+H0277 [слово ~ слово] «courtyard» ~ «wide»
+H0572 [слово ~ слово] «life» ~ «storm, overcast sky»
+H0082 [слово ~ слово] «this» ~ «they; 3rd pl. fem. pronoun»
+H0536 [слово ~ слово] «peace» ~ «knowing, knowledge»
+H0972 [слово ~ слово] «to make network or lace; to catch in a net» ~ «to smile»
+H0873 [слово ~ слово] «paved way, road» ~ «to chew» (от √«crush, squeeze, pulp»)
+H0177 [корень ~ корень] «slay» ~ «*net, mesh»
+H0080 [слово ~ слово] «foot; bottom, lowest part» ~ «sail»
+H0540 [слово ~ слово] «very, exceedingly» ~ «sky»
+H0730 [слово ~ слово] «thy» ~ «to shave» (от √«shave»)
+H0029 [слово ~ слово] «up(wards)» ~ «to raise»
+H0192 [слово ~ слово] «(right) down» (от √«‽») ~ «to sleep, drowze» (от √«sleep»)
+H0168 [слово ~ слово] «axle of a wheel» ~ «sea-marge»
+H0760 [слово ~ слово] «?to grow» (от √«spread‽») ~ «beyond, after; before» (от √«spread‽»)
+H1230 [имя ~ слово] «Earth, world» ~ «realm, region»
+H0036 [слово ~ слово] «very» ~ «shadow (cast by an object or form), shade»
+H1134 [слово ~ слово] «king» ~ «child»
+H0045 [корень, раньше → позже] «strew, spread, ?scatter» → «hunt»
+H0949 [слово ~ слово] «to tangle» ~ «to please»
+H0428 [слово ~ слово] «smith, builder, wright, artificer» ~ «*that person»
+H0099 [корень ~ корень] «pool, mere, lake» ~ «sing, make a musical sound»
+H0627 [слово ~ слово] «to wind, turn, bend (intr.)» ~ «*brook, small river»
+H0314 [корень ~ корень] «daughter» ~ «year»
+H0743 [имя ~ слово] «Sun» ~ «(blazing) hot»
+H0621 [слово ~ слово] «out, out of» ~ «*it»
+H0445 [слово ~ слово] «to cut» ~ «serpent»
+H1019 [слово ~ слово] «five» ~ «crook, hook»
+H0814 [слово ~ слово] «decimal» ~ «half»
+H0665 [слово ~ слово] «to hurt, pain» ~ «to be able to (used of capacity, ability)»
+H0691 [слово ~ слово] «to lie down» (от √«lie, rest; dwell») ~ «now» (от √«this by me»)
+H0191 [корень, раньше → позже] «pile up» → «stake»
+H0071 [слово ~ слово] «to boom, bang» ~ «heart»
+H1085 [имя ~ слово] «Judge, Ordainer» ~ «person, somebody (unnamed)»
+H0041 [слово ~ слово] «head» ~ «upwards, towards the top»
+H0833 [слово ~ слово] «shout, blare» ~ «prey, booty»
+H1243 [слово ~ слово] «to, towards» ~ «to be»
+H0027 [слово ~ слово] «high; king or queen (in compounds)» ~ «thither, beyond»
+H0363 [слово ~ слово] «enclosure, yard; town» ~ «yourselves»
+H1473 [корень ~ корень] «glitter, shine, shimmer, twinkle» ~ «repeat, multiply; (great) enhancement»
+H0820 [слово ~ слово] «they (emphatic); 3rd sg. neut. pronoun» ~ «above»
+H1294 [имя ~ слово] «Bold» ~ «festive, gay, joyous»
+H0562 [корень, раньше → позже] «*plain» → «spindrift, spray»
+H1002 [корень ~ корень] «tear, rend» ~ «?stop, end; limit, marge»
+H0667 [слово ~ слово] «desire, longing» ~ «when»
+H0970 [слово ~ слово] «so, so much, *of this degree» ~ «grey, pale»
+H0660 [слово ~ слово] «mountain» ~ «straight»
+H0264 [слово ~ слово] «hand» ~ «interrogative particle» (от √«interrogative base»)
+H0198 [корень, раньше → позже] «*idea, invention, devise» → «?genitive»

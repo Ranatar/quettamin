@@ -1,0 +1,98 @@
+H0313 [имя ~ слово] «Singing Cluster» ~ «laburnum»
+H0242 [слово ~ слово] «hand» ~ «land, region»
+H0301 [слово ~ слово] «woman» ~ «grief, sorrow»
+H0053 [слово ~ слово] «you (plural)» ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H0702 [имя ~ слово] «Moon» ~ «Moria-silver, true-silver»
+H1412 [слово ~ слово] «to pound» ~ «pease»
+H0827 [слово ~ слово] «to slope, slip (down), slide down, fall» ~ «incline»
+H0671 [слово ~ слово] «part» ~ «arch, bridge»
+H1442 [слово ~ слово] «ugh, alas!, ow!» ~ «to rise (from ground)»
+H0973 [слово ~ слово] «first» ~ «to name»
+H1392 [имя ~ слово] «Crown-gift» ~ «queen»
+H0625 [слово ~ слово] «?when, while» ~ «*alone»
+H0035 [слово ~ слово] «moth» ~ «rust» (от √«yellow»)
+H0423 [слово ~ слово] «awkward, difficult, stiff, hard» ~ «to thwart»
+H0027 [слово ~ слово] «high; king or queen (in compounds)» ~ «thither, beyond»
+H0364 [корень ~ корень] «*name» ~ «*idea, invention, devise»
+H0644 [слово ~ слово] «chin» ~ «to cut, shape»
+H0128 [слово ~ слово] «to fall (of night); to grow dark» ~ «to hide (tr.)»
+H0207 [слово ~ слово] «to give» (от √«give, send towards») ~ «upper» (от √«up(wards)»)
+H0839 [имя ~ слово] «Ever-snow» ~ «white flower like a star»
+H0928 [слово ~ слово] «usual» ~ «*my child»
+H0049 [корень ~ корень] «demonstrative pointing back» ~ «*and»
+H1355 [имя ~ слово] «lower airs» (от √«*blow») ~ «to have, hold, possess»
+H0557 [слово ~ слово] «to raise, lift» ~ «to rise»
+H0028 [слово ~ слово] «lion» ~ «bank (especially of a river)»
+H1398 [имя ~ слово] «Sirius» ~ «to gleam, shine pale and silver (as of the moon)»
+H0436 [слово ~ слово] «to value, prize» ~ «dear, valued, precious» (от √«precious»)
+H0335 [слово ~ слово] «they» ~ «*that by you»
+H0437 [слово ~ слово] «he» ~ «crown of head, top»
+H1329 [слово ~ слово] «grit, coarse grain or powder» ~ «to get ripe, come to ripeness, get ready, grow up, get mellow»
+H1174 [слово ~ слово] «it (abstract object)» ~ «that [anaphoric]»
+H0046 [слово ~ слово] «to appear, seem» (от √«*dream») ~ «height, stature»
+H1026 [слово ~ слово] «hither» ~ «*this day, today»
+H0919 [слово ~ слово] «*to tie» ~ «bond»
+H0051 [слово ~ слово] «silent, quiet» ~ «spark, sparkle, twinkle of stars»
+H0504 [слово ~ слово] «earthenware; earthen jar» ~ «to turn» (от √«turn»)
+H1070 [слово ~ слово] «bread» ~ «handful, portion, share, capacity; the personal measure or capacity of a man, a talent»
+H0316 [корень, раньше → позже] «adult male, man» → «hard, difficult»
+H1477 [слово ~ слово] «to join to (intr.), add, increase, add to» (от √«*(en)large, increase») ~ «to go (indefinite), fare, proceed»
+H0653 [слово ~ слово] «to be» (от √«to be») ~ «at»
+H0944 [корень, раньше → позже] «*and» → «*there, over there; (of time) back, ago»
+H0948 [слово ~ слово] «have as object[ive], (in)tend, proceed, make for, go towards» ~ «to begin»
+H0744 [слово ~ слово] «grease» ~ «lack, want, shortage»
+H0050 [имя ~ слово] «Elf» ~ «star»
+H0826 [слово ~ слово] «fire» ~ «wide»
+H0237 [слово ~ слово] «(over) burdened; dull, heavy, sad» (от √«*dark (weather)») ~ «cloud»
+H0567 [слово ~ слово] «to taste (used of the thing)» ~ «blade»
+H1242 [слово ~ слово] «may (be)» ~ «if»
+H1046 [имя ~ слово] «Dwarf» ~ «oak»
+H0249 [слово ~ слово] «each, every» ~ «to slay; to die»
+H1097 [слово ~ слово] «nimble» ~ «crooked»
+H0704 [имя ~ слово] «Primeval Night» (от √«*black, dark») ~ «to hide, conceal, lurk»
+H0163 [корень ~ корень] «screen, hide (from light), overshadow» ~ «small fish»
+H0683 [слово ~ слово] «husband» ~ «shape, cut, fashion, shapeliness»
+H1122 [слово ~ слово] «past suffix» ~ «was; then, ago, before»
+H0612 [слово ~ слово] «sheaf, bundle» (от √«*bind») ~ «many» (от √«*many»)
+H1479 [слово ~ слово] «tiny drop» ~ «to drip»
+H0033 [корень ~ корень] «dwell‽» ~ «wish, intend»
+H0204 [слово ~ слово] «beard» ~ «staff»
+H0221 [слово ~ слово] «that, there» (от √«that, there, then; demonstrative») ~ «so, like that, also; and also, then; etcetera»
+H0143 [слово ~ слово] «*as» ~ «peace»
+H0932 [слово ~ слово] «thorn» ~ «sword»
+H0859 [слово ~ слово] «to prick with a sharp point, stab; to treat with scorn, insult» ~ «to ease, assist»
+H0119 [слово ~ слово] «*thing» ~ «mother»
+H0337 [слово ~ слово] «to lade, burden, load charge; to enjoin; to oppress, weigh down» ~ «shaky, wobbling, tottering; sloping, slanting»
+H0915 [корень ~ корень] «fence in» ~ «*revolve»
+H0339 [слово ~ слово] «sea» ~ «awful, fearful»
+H0038 [корень, раньше → позже] «juice» → «believe (that statements, reports, traditions, etc. are) true, accept as fact»
+H0835 [слово ~ слово] «embrace» ~ «endurance, meekness, patience, gentleness» (от √«‽»)
+H1125 [слово ~ слово] «this» ~ «fly» (от √«peck, bite (of flies), annoy»)
+H0434 [слово ~ слово] «who (f.)» ~ «long (of time)»
+H0278 [слово ~ слово] «(?please)» ~ «to not be»
+H0696 [слово ~ слово] «glass» ~ «prop, support»
+H1021 [слово ~ слово] «sky» ~ «straight»
+H1457 [корень ~ корень] «*soon» ~ «solid, tangible, firm»
+H0502 [слово ~ слово] «to wax, grow, flourish» ~ «plant, herb»
+H0964 [слово ~ слово] «island, remote land difficult to reach» ~ «dark»
+H1492 [корень ~ корень] «wide (open)» ~ «beat»
+H1143 [корень ~ корень] «stand» ~ «across, beyond»
+H1020 [имя ~ слово] «Refuser, Elf who did not journey to Aman» ~ «away down»
+H0611 [слово ~ слово] «to go (away), depart, leave; to pass away, disappear, be lost» ~ «to possess, own, keep»
+H0471 [слово ~ слово] «southern» ~ «compact»
+H1101 [слово ~ слово] «to stray, wander» ~ «to fly, sail»
+H0318 [слово ~ слово] «uphill, against stream» ~ «hill, mount, steep slope»
+H0258 [слово ~ слово] «excelling, *better, *best [with definite article + genitive]» ~ «to excel»
+H0526 [слово ~ слово] «beyond, after; before» (от √«spread‽») ~ «wing» (от √«spread‽»)
+H0426 [слово ~ слово] «at, up to, against» ~ «sharp corner»
+H0336 [слово ~ слово] «we» ~ «lowlying» (от √«under»)
+H0566 [имя ~ слово] «Foam-rider, Shore-Elf» ~ «sea-spirit, nymph»
+H1161 [слово ~ слово] «to be able to (used of opportunity, permission)» ~ «to spread, extend, lie (of country)»
+H1132 [слово ~ слово] «in» ~ «away, off» (от √«*depart, travel»)
+H1014 [корень ~ корень] «‽stick up» ~ «watch; guard; observe»
+H0121 [слово ~ слово] «to kill, slay; to hate» ~ «to bite»
+H0287 [слово ~ слово] «nostril» (от √«*nose») ~ «river, water»
+H0297 [корень, раньше → позже] «air» → «change, alter(nate), shift»
+H1216 [корень ~ корень] «yellow» ~ «crush, squeeze, pulp»
+H0759 [слово ~ слово] «summer» (от √«burn; be parched, yellow, warm») ~ «enclosure, yard; town»
+H0853 [слово ~ слово] «*to smell sweetly» (от √«smell sweet») ~ «woman (of any kindred: elf, human or dwarf)» (от √«woman»)
