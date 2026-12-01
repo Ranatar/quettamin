@@ -345,6 +345,22 @@ class Browser(unittest.TestCase):
         # the map of origins, drawn on a canvas
         page.wait_for_function("!document.getElementById('ov-canvas').hidden && document.getElementById('ov-canvas').width > 0")
 
+    def test_farthest_source_and_common_descendant(self):
+        # the card gives the farthest source with its chain, for a compound the sources of its parts, and the
+        # farthest descendants folded; the path panel finds the nearest common descendant
+        graph = (ROOT / 'app' / 'graph.html').as_uri()
+        page = self.page(graph + '#n-2464648865')                      # Q. alcar
+        page.wait_for_function("document.getElementById('card').textContent.includes('Исток (ступеней: 3)')")
+        card = page.inner_text('#card')
+        self.assertIn('√KALAR', card)
+        self.assertFalse(page.eval_on_selector('#card details.far-card', 'e => e.open'))
+        page.goto(graph + '#n-1498581795')                               # Q. Ungoliantë
+        page.wait_for_function("document.getElementById('card').textContent.includes('Истоки частей')")
+        self.assertIn('ᴹ√SLIG', page.inner_text('#card'))
+        page.goto(graph + '#path-539805327-1329860681-heir')             # Q. alda, rembina
+        page.wait_for_function("document.getElementById('path-out').textContent.includes('общий потомок')")
+        self.assertIn('aldarembina', page.inner_text('#path-out'))
+
     def test_unexpected_etymologies(self):
         # the hand-picked list is a view of its own (#unexpected): sections, conceptions, order; a word opens the
         # graph, and the card repeats the entry; the notes follow the language switch
