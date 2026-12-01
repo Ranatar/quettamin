@@ -1,0 +1,7 @@
+Проверь нео-кандидатов в список неожиданных этимологий эльфийских языков. В сети ничего не ищи.
+
+1. Прочитай задание /home/claude/quettamin/studies/metaphor-stages/mode/neo/TASK_neo.md и образцы /home/claude/quettamin/studies/metaphor-stages/mode/neo/style_neo.md (и, для общего стиля, /home/claude/quettamin/studies/metaphor-stages/mode/tolkien/style.md).
+2. Проверь всех кандидатов пакета /home/claude/quettamin/studies/metaphor-stages/mode/neo/packets/PACK.txt. Можно грепать /home/claude/quettamar/data/unexpected.json и /home/claude/quettamar/data/eldamo-data.xml.
+3. Запиши результат в /home/claude/quettamin/studies/metaphor-stages/mode/neo/out/PACK.jsonl — строго по строке JSON на кандидата.
+
+Ответь одной строкой: сколько принято, в проверку, отклонено.

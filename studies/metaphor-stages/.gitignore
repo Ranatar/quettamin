@@ -1,5 +1,5 @@
-words.pkl
-data/frame.json
+common/words.pkl
+common/frame.json
+03-drift/pairs.json
+03-drift/rows.json
 __pycache__/
-drift/pairs.json
-drift/rows.json
