@@ -1,0 +1,100 @@
+D4204 [слово] раньше «natural death (as act)» → позже «death (of Men), *natural death»
+D3008 [корень] раньше «*base» → позже «base, root, foundation; floor, ground»
+D5452 [слово] раньше «lay, song» → позже «song»
+D5556 [слово] раньше «pool, lake» → позже «lake, pool»
+D2748 [слово] раньше «net» → позже «net, web»
+D3227 [корень] раньше «*silver» → позже «silver»
+D3268 [слово] раньше «sickle» → позже «sickle»
+D5400 [слово] раньше «north» → позже «north, right hand»
+D3320 [слово] раньше «?to be dark» → позже «to grow/be dark»
+D3112 [слово] раньше «to bake, cook» → позже «to bake»
+D5608 [слово] раньше «festival, a special day» → позже «fixed time, festival»
+D5775 [слово] раньше «to blaze» → позже «to blaze, shine (suddenly and) brilliantly»
+D3788 [слово] раньше «*true-silver» → позже «Moria-silver, true-silver»
+D5057 [слово] раньше «to be able» → позже «can, to be (physically) able to»
+D2956 [слово] раньше «branch, wand, stick» → позже «branch»
+D4672 [слово] раньше «jaw» → позже «jaw, row of teeth»
+D2072 [корень] раньше «*greed, lust» → позже «*greed, lust»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D2384 [имя: место] раньше «House or City of the Gods» → позже «City of the Gods»
+D2852 [слово] раньше «word» → позже «word»
+D2488 [слово] раньше «wife» → позже «wife»
+D5660 [имя: место] раньше «White Horn» → позже «White Horn»
+D2592 [слово] раньше «male, masculine» → позже «*masculine»
+D3216 [слово] раньше «letter» → позже «letter»
+D3362 [имя: прочее] раньше «April, *Freshness» → позже «April, *Freshness»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D4100 [слово] раньше «year» → позже «(seasonal) year»
+D3060 [корень] раньше «flame, fire» → позже «fire»
+D3424 [слово] раньше «to do, make» → позже «to do, make»
+D3892 [слово] раньше «desert, waste» → позже «waste, desert»
+D5140 [слово] раньше «like silver» → позже «of silver, like silver»
+D3372 [корень] раньше «*clean» → позже «*clean»
+D5816 [слово] раньше «white» → позже «white; chill, cold; pallid»
+D4048 [имя: прочее] раньше «*alternate name of Valanya» → позже «alternate name of the last day of the Eldarin six-day week»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D5296 [слово] раньше «tree» → позже «great plant, tree»
+D4716 [слово] раньше «radiance, splendour» → позже «radiance, brilliance, glory»
+D2540 [слово] раньше «alike» → позже «(con)similar, alike»
+D5868 [слово] раньше «to fade, wither» → позже «*to fade, wane»
+D4549 [слово] раньше «good» → позже «useful, fit, good (of things)»
+D2442 [слово] раньше «then, at that time mentioned, at that same time» → позже «*then, so, thus»
+D3528 [слово] раньше «to bake» → позже «to bake»
+D4256 [слово] раньше «tale» → позже «tale, saga»
+D2904 [слово] раньше «blue» → позже «blue»
+D4464 [слово] раньше «bridge» → позже «bridge»
+D4932 [слово] раньше «flower(s)» → позже «flower, single blossom; inflorescence, head of small flowers»
+D4828 [имя: место] раньше «Mound of the First Sorrow» → позже «Mound of Slain»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D2124 [слово] раньше «handy, skilled (with hands)» → позже «handy, skilled»
+D3996 [слово] раньше «five» → позже «five»
+D4360 [слово] раньше «swan» → позже «swan»
+D5244 [слово] раньше «to run (of human beings)» → позже «to run (or leap, of animals or men)»
+D4776 [слово] раньше «*it (other)» → позже «other thing»
+D2644 [слово] раньше «thigh» → позже «*thigh»
+D5712 [слово] раньше «flat, smooth» → позже «flat (and wide); open, cleared»
+D5088 [имя: народ] раньше «Twilight People, Dark Elves» → позже «Dark-elves»
+D5036 [слово] раньше «tower» → позже «tower, isolated hill (especially a hill with a watchtower)»
+D3476 [слово] раньше «quiet, rest, hush» → позже «quiet»
+D2332 [слово] раньше «to beat, hit» → позже «to beat, batter; *to clap, applaud (with palms)»
+D4880 [имя: человек] раньше «Elfstone» → позже «Elfstone»
+D3718 [корень] раньше «daughter» → позже «daughter»
+D4724 [имя: прочее] раньше «male god» → позже «Power, God»
+D4152 [корень] раньше «pour, flow» → позже «pour (out), flow»
+D4412 [слово] раньше «eternal» → позже «eternal»
+D4516 [корень] раньше «*growl, grumble» → позже «*growl, grumble, mumble»
+D3164 [слово] раньше «edge, sharp blade» → позже «blade of a cutting tool or weapon (especially sword-blade)»
+D0344 [корень] раньше «turn» → позже «revolve»
+D5348 [слово] раньше «beard» → позже «beard»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D2315 [имя: человек] раньше «Faithful» → позже «*Faithful»
+D4568 [корень] раньше «*juice» → позже «*juice»
+D4620 [слово] раньше «people, folk» → позже «people, folk»
+D2696 [слово] раньше «wain, waggon, cart» → позже «wain, *wagon»
+D5764 [имя: место] раньше «West-march» → позже «West March»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D3142 [слово] раньше «to eat» → позже «to eat»
+D5192 [имя: место] раньше «Pools of Twilight» → позже «Meres of Twilight»
+D2176 [имя: место] раньше «Red Valley» → позже «?Red Valley»
+D3098 [корень] раньше «*be alive, flourish» → позже «*be alive, flourish»
+D2228 [слово] раньше «finish, conclusion, (the great) end» → позже «ending»
+D3316 [корень] раньше «pile up; *break» → позже «break»
+D3684 [слово] раньше «green» → позже «green»
+D5393 [слово] раньше «orc, goblin» → позже «goblin»
+D2800 [слово] раньше «(great or mighty) tower; city on a hill» → позже «watch-tower, tower»
+D4198 [слово] раньше «swift, rushing» → позже «swift, rapid»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D2280 [слово] раньше «spear» → позже «spear-point»
+D3632 [слово] раньше «one third» → позже «one third»
+D3936 [слово] раньше «thorn» → позже «spine, thorn, point»
+D4308 [слово] раньше «twilight» → позже «twilight»
+D3944 [имя: место] раньше «Hill of Watching» → позже «Hill of Watch»
+D5820 [слово] раньше «stone, rock» → позже «stone, rock»
+D3580 [слово] раньше «isolated, solitary, lonely» → позже «isolated»
+D0088 [слово] раньше «impetus, speed, haste, rash courage» → позже «haste, violence, wrath, rushing»
+D2436 [слово] раньше «room, chamber» → позже «room, chamber»
+D3736 [имя: прочее] раньше «Monday» → позже «*Monday, Moon-day»
+D3840 [слово] раньше «plain» → позже «flat field, ‘wang’, plain»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D5504 [слово] раньше «vowel» → позже «vowel»
+D4984 [корень] раньше «*cover» → позже «cover over, hide»

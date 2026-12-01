@@ -1,0 +1,97 @@
+D3154 [имя: прочее] раньше «the inhabited world» → позже «Earth, World»
+D5754 [имя: место] раньше «Crowned with Stars» → позже «Crowned with Stars»
+D3726 [слово] раньше «river, water» → позже «water»
+D2563 [слово] раньше «building, outhouse, shed» → позже «building, house»
+D5177 [слово] раньше «throne» → позже «throne»
+D2842 [слово] раньше «wolf» → позже «wolf»
+D4402 [слово] раньше «fountain» → позже «issue of water, spring, well, fountain»
+D3986 [слово] раньше «outer fence» → позже «outer fence, surrounding ring»
+D5026 [слово] раньше «lamp» → позже «(portable) lamp»
+D2114 [слово] раньше «corpse» → позже «corpse»
+D4870 [слово] раньше «there by you, thither» → позже «there»
+D2873 [имя: место] раньше «Hill of Slain» → позже «Hill of Slain»
+D4142 [имя: человек] раньше «(Woman of) Secret Shadow» → позже «Woman of Secret Shadow»
+D4324 [имя: прочее] раньше «History of the Silmarils» → позже «History of the Silmarils»
+D3570 [имя: человек] раньше «Lord of Caves» → позже «Lord of Caves; Hewer of Caves; Den Dweller»
+D2998 [слово] раньше «sword» → позже «sword»
+D3778 [имя: человек] раньше «*Grey-wise» → позже «Grey-cloak, Greymantle»
+D3102 [имя: народ] раньше «Green-elves» → позже «Green-elves»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D5130 [слово] раньше «fair, lovely» → позже «fair»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D3674 [слово] раньше «spider» → позже «spider»
+D3882 [слово] раньше «pipeweed» → позже «pipeweed, nicotiana, *tobacco»
+D4662 [слово] раньше «to shoot up, grow (high)» → позже «to grow»
+D4298 [слово] раньше «of wood» → позже «wood»
+D5806 [слово] раньше «thing, object» → позже «thing»
+D2374 [слово] раньше «visible, able to be seen» → позже «visible»
+D2946 [слово] раньше «wet» → позже «wet»
+D2530 [имя: место] раньше «Silver Bowl» → позже «Silver Foam, Silver Rain»
+D2270 [имя: прочее] раньше «January» → позже «January»
+D5768 [слово] раньше «cavern» → позже «roof; cave, cavern»
+D2738 [слово] раньше «sun-star» → позже «pimpernel, small golden star-shaped flower»
+D5078 [слово] раньше «foot» → позже «foot; (lower) end»
+D5650 [слово] раньше «to die» → позже «to die»
+D3310 [имя: прочее] раньше «The Children of Húrin» → позже «Children of Húrin»
+D5442 [слово] раньше «to raise, lift» → позже «to raise, lift (up)»
+D3466 [слово] раньше «‘sown’, sown field, acre» → позже «sown field, acre»
+D5598 [слово] раньше «here» → позже «here»
+D5390 [слово] раньше «helmet» → позже «helmet»
+D3622 [имя: место] раньше «*Forest of Hunting» → позже «*Forest of the Hunting»
+D4818 [имя: место] раньше «Land of (Gasping) Thirst» → позже «Land under Choking Ash»
+D3934 [имя: прочее] раньше «White Tree of Valinor» → позже «White Tree»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D3414 [слово] раньше «echoing» → позже «echoing»
+D3362 [имя: прочее] раньше «April, *Freshness» → позже «April, *Freshness»
+D5702 [слово] раньше «fog, gloomy mist» → позже «fog»
+D4409 [слово] раньше «hammer» → позже «hammer»
+D4350 [слово] раньше «death» → позже «death»
+D4506 [слово] раньше «abundant, in very great number, very large» → позже «abundant, swarming, teeming»
+D4038 [слово] раньше «island, isle» → позже «island, (high steep-sided) isle»
+D2894 [имя: место] раньше «Dreadful Pass» → позже «Haunted Pass»
+D5182 [корень] раньше «*man» → позже «adult male, man; bridegroom»
+D4714 [слово] раньше «mastery, victory» → позже «*might, mastery»
+D3830 [слово] раньше «woman» → позже «woman, bride, lady»
+D3050 [слово] раньше «that is (so), yes» → позже «yes, it is so, it is a fact»
+D2786 [имя: народ] раньше «Elf-friends» → позже «Elf-friends»
+D2790 [корень] раньше «ponder, have in mind» → позже «have in mind, consider, ponder; impend, be imminent, approach, draw near»
+D4090 [слово] раньше «single hair» → позже «(single) hair, filament»
+D3518 [слово] раньше «of iron, iron» → позже «of iron»
+D2610 [корень] раньше «demonstrative pointing back» → позже «there, over there; (of time) back, ago»
+D4558 [корень] раньше «roof, cave» → позже «arch over, roof in»
+D4366 [слово] раньше «lengthening, extension» → позже «lengthening»
+D2582 [слово] раньше «light» → позже «*light»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D5234 [слово] раньше «grave, tomb; (piled) mound, heap» → позже «(funeral) mound, grave; heap, piled mound»
+D4922 [корень] раньше «*open, extend» → позже «lie open; be extended, stretch, be situated (of an area)»
+D0233 [корень] раньше «*camel» → позже «lump»
+D2218 [слово] раньше «eighteen» → позже «*eighteen»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D4194 [слово] раньше «hearth» → позже «fireplace, hearth»
+D4246 [корень] раньше «come to life, awake» → позже «awake; live»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D5494 [слово] раньше «merry (of persons)» → позже «merry»
+D5546 [имя: человек] раньше «Tree-lord» → позже «Silver-tree; Silver Tall»
+D0951 [слово] раньше «spider» → позже «gloom»
+D2634 [слово] раньше «tongue of body but also occasionally of land or even = speech» → позже «language, tongue»
+D2322 [слово] раньше «cave» → позже «cave, tunnel»
+D4974 [слово] раньше «one tenth» → позже «one tenth»
+D5286 [слово] раньше «leaf-fading, autumn» → позже «leaf-fall, autumn»
+D5858 [слово] раньше «mighty, great» → позже «great, large»
+D3258 [слово] раньше «rose; (white) flower» → позже «(white) blossom, flower»
+D2743 [корень] раньше «*bitter, poison» → позже «*poison»
+D3091 [имя: место] раньше «Golden-bed, Bed of Gold» → позже «Golden-bed»
+D2426 [корень] раньше «*darkness» → позже «*darkness»
+D4880 [имя: человек] раньше «Elfstone» → позже «Elfstone»
+D5338 [имя: прочее] раньше «Foe-hammer» → позже «Foe-hammer»
+D2686 [слово] раньше «blood» → позже «blood»
+D4610 [слово] раньше «lord» → позже «lord, master»
+D2166 [слово] раньше «him, her, it (other)» → позже «the other»
+D4454 [имя: прочее] раньше «Moon» → позже «Moon»
+D3206 [слово] раньше «fierce» → позже «wild, fierce»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D2478 [слово] раньше «top» → позже «top, summit; beginning»
+D2062 [слово] раньше «father» → позже «father»
+D2831 [имя: прочее] раньше «November, *Misty-one» → позже «November, *Misty-one»
+D4766 [слово] раньше «branch, wand, stick» → позже «branch»

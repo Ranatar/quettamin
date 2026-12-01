@@ -1,0 +1,96 @@
+D4005 [слово] раньше «strong (physically)» → позже «strong in body»
+D2490 [слово] раньше «to finish, make» → позже «to do, make»
+D3797 [слово] раньше «brotherhood, association, college» → позже «brotherhood»
+D4317 [слово] раньше «goblin» → позже «goblin»
+D5773 [имя: прочее] раньше «February» → позже «February, *Wet-ness»
+D2758 [корень] раньше «foam» → позже «foam, splash»
+D2393 [слово] раньше «wide» → позже «wide»
+D3104 [корень] раньше «*shine (pale)» → позже «shine (white or pale)»
+D3433 [слово] раньше «blue-bell» → позже «blue-bell, harebell»
+D4889 [слово] раньше «a nose (of men only)» → позже «nose»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D5565 [слово] раньше «holly» → позже «holly-tree»
+D2322 [слово] раньше «cave» → позже «cave, tunnel»
+D2965 [слово] раньше «spider» → позже «spider»
+D2185 [слово] раньше «to illuminate, to light up» → позже «to illuminate»
+D4629 [слово] раньше «righthanded, dexterous» → позже «righthanded»
+D3148 [слово] раньше «grave» → позже «grave»
+D4993 [имя: прочее] раньше «Combination of Sounds» → позже «Combination of Sounds»
+D4057 [слово] раньше «eye» → позже «eye»
+D5064 [слово] раньше «traveller; pedlar» → позже «pedlar»
+D4161 [корень] раньше «*talk, speech» → позже «*talk, speech»
+D2081 [слово] раньше «mast» → позже «mast»
+D5361 [слово] раньше «female» → позже «female»
+D5357 [слово] раньше «to laugh» → позже «to laugh»
+D5201 [слово] раньше «*its (emphatic possessive)» → позже «his, *her, its (emphatic possessive)»
+D4837 [корень] раньше «compress» → позже «compress»
+D3225 [слово] раньше «elm (tree)» → позже «elm-tree»
+D4525 [слово] раньше «rain» → позже «rain»
+D3745 [корень] раньше «high, lofty; noble» → позже «high»
+D5097 [слово] раньше «shrine, fane, temple» → позже «holy place, fane, sanctuary»
+D4577 [корень] раньше «*bow» → позже «*bow (for shooting)»
+D2497 [имя: человек] раньше «Black Foe» → позже «Black Foe, Dark Foe, Black Enemy, Dark Tyrant»
+D4733 [слово] раньше «upwards, towards the top» → позже «to the top»
+D2913 [имя: место] раньше «Land of Willows» → позже «Land of Willows»
+D5461 [слово] раньше «gone, departed, lost» → позже «departed»
+D2705 [слово] раньше «crowned» → позже «garlanded, crowned»
+D2861 [слово] раньше «river» → позже «river»
+D3069 [слово] раньше «exactly alike, identical» → позже «the same, the identical»
+D4421 [корень] раньше «*time» → позже «*time»
+D3485 [имя: человек] раньше «Fierceness» → позже «*Fierceness»
+D2549 [слово] раньше «feather; arrow» → позже «arrow»
+D3537 [слово] раньше «to seem, appear» → позже «*to seem, appear»
+D2237 [слово] раньше «to approach» → позже «to approach»
+D4941 [слово] раньше «golden» → позже «golden»
+D2601 [имя: место] раньше «Tower of Sorcery» → позже «Tower of Sorcery»
+D4213 [корень] раньше «cut, split» → позже «cut»
+D3589 [корень] раньше «lick» → позже «lick»
+D3849 [слово] раньше «treasure, treasured thing» → позже «treasure»
+D4265 [имя: прочее] раньше «December, *First-winter» → позже «December, *Shuddering-one»
+D5617 [корень] раньше «be, exist» → позже «be (the same as another), exist»
+D5149 [слово] раньше «so, thus, like that» → позже «like that, *in that way»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D2937 [слово] раньше «lion» → позже «lion»
+D3329 [слово] раньше «flow» → позже «to flow»
+D1226 [слово] раньше «at» → позже «at, in»
+D5305 [слово] раньше «to drink» → позже «to drink»
+D3277 [корень] раньше «soil» → позже «soil, earth»
+D2757 [слово] раньше «fountain» → позже «issue of water, spring, well, fountain»
+D5513 [имя: прочее] раньше «Wand of Death» → позже «Wand of Death»
+D2445 [слово] раньше «to rise» → позже «to rise»
+D2341 [слово] раньше «maiden» → позже «maiden, maid»
+D2809 [имя: прочее] раньше «August, *Hot-one» → позже «August, *Hot-one»
+D4473 [слово] раньше «ointment» → позже «ointment»
+D3017 [слово] раньше «*swift» → позже «quick, swift»
+D3641 [слово] раньше «trumpet, trumpeting noise» → позже «horn, trumpet»
+D3693 [слово] раньше «breast, bosom» → позже «breast»
+D3121 [слово] раньше «to become» → позже «to become»
+D4785 [слово] раньше «fine rain, dew» → позже «rain; foam»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D3381 [слово] раньше «great wood, forest» → позже «forest»
+D4681 [слово] раньше «palm of hand» → позже «palm, flat of the hand»
+D5021 [слово] раньше «husband» → позже «husband»
+D4767 [слово] раньше «listen! hark!» → позже «listen, *hark»
+D3857 [слово] раньше «echoing» → позже «echoing»
+D2289 [слово] раньше «jewel» → позже «jewel, precious thing, treasure»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D3173 [слово] раньше «to hear» → позже «to hear»
+D2671 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D5721 [имя: человек] раньше «Star-spray» → позже «Star-spray»
+D5253 [слово] раньше «then, at that time» → позже «then, at that time mentioned, at that same time»
+D4369 [имя: место] раньше «Iron Mountains, Iron Hills» → позже «Iron Mountains»
+D4109 [имя: человек] раньше «Green-leaf» → позже «Green-foliage»
+D5825 [имя: прочее] раньше «Foam-flower» → позже «Foam-flower»
+D5409 [слово] раньше «good fortune, weal, wealth, *well-being» → позже «good (or blessed) thing, blessing, piece of good fortune»
+D3901 [слово] раньше «pale» → позже «pale»
+D3953 [слово] раньше «brook, small river» → позже «brook»
+D5045 [слово] раньше «bird» → позже «(small) bird»
+D2133 [слово] раньше «first» → позже «first»
+D0538 [слово] раньше «creature» → позже «child»
+D0401 [слово] раньше «to possess» → позже «to have»
+D2653 [слово] раньше «hand» → позже «hand»
+D5655 [слово] раньше «sea-fay (male), spirit of the sea foam» → позже «sea-spirit, nymph»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D5669 [слово] раньше «(holm) oak, ilex» → позже «oak»

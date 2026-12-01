@@ -1,0 +1,102 @@
+D3237 [корень] раньше «*desire, ?thought» → позже «desire, long for»
+D4733 [слово] раньше «upwards, towards the top» → позже «to the top»
+D4225 [слово] раньше «two» → позже «two»
+D5118 [слово] раньше «handy, skilled» → позже «handy, skillful; having a hand, handed; shapely»
+D3861 [имя: прочее] раньше «Annals of Valinor» → позже «Annals of Valinor»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D5057 [слово] раньше «to be able» → позже «can, to be (physically) able to»
+D4901 [слово] раньше «flower, lily» → позже «flower(s)»
+D2821 [слово] раньше «clumsy piece or lump» → позже «clumsy piece or lump»
+D5369 [слово] раньше «tear» → позже «tear»
+D2405 [корень] раньше «bite» → позже «bite»
+D2925 [слово] раньше «to catch, snare, trap» → позже «to catch»
+D3757 [имя: прочее] раньше «March, *After-stirring» → позже «March, *Windy-one»
+D2301 [корень] раньше «dwell, live» → позже «dwell, inhabit»
+D4306 [слово] раньше «to come» → позже «to come»
+D4017 [слово] раньше «meal, flour» → позже «meal, grist»
+D2093 [корень] раньше «*fly» → позже «fly, float in air»
+D4381 [слово] раньше «to sprout, spring, gush» → позже «to sprout, spring; to swell»
+D0817 [слово] раньше «to thrive» → позже «to plant, grow»
+D5317 [слово] раньше «much, abundant; large in quantity» → позже «abundant»
+D2814 [слово] раньше «piece of property» → позже «property, ‘own’»
+D4641 [слово] раньше «stout, firm, strong» → позже «firm, strong, (?withstand)»
+D4069 [слово] раньше «*to make» → позже «to do, make»
+D3601 [имя: прочее] раньше «Gnome» → позже «one of the wise folk, Gnome»
+D3648 [корень] раньше «watch, guard» → позже «watch (over), look at, observe, gaze at»
+D5161 [слово] раньше «they, 3rd pl. pronoun» → позже «they, 3rd pl. pronoun»
+D4329 [имя: прочее] раньше «Fire-fading, Autumn» → позже «October, Sun-fading»
+D3653 [слово] раньше «demon» → позже «demon»
+D4121 [слово] раньше «mortal» → позже «mortal»
+D2509 [слово] раньше «who» → позже «who, what person»
+D3081 [имя: место] раньше «Land of Mist» → позже «Land of Mist»
+D2041 [слово] раньше «heart (physical)» → позже «heart (physical organ)»
+D5681 [слово] раньше «light, daytime (sunlight), 12 hours» → позже «light»
+D5073 [слово] раньше «deed» → позже «deed»
+D3341 [слово] раньше «*the heavens» → позже «the heavens, firmament, region of the stars»
+D5525 [слово] раньше «(open) sea» → позже «sea, great sea»
+D4953 [корень] раньше «shine (white or pale)» → позже «shine (white); silver glint; white or silver light»
+D2353 [слово] раньше «island» → позже «island»
+D5473 [слово] раньше «mother» → позже «mother»
+D2665 [имя: место] раньше «East Vale» → позже «East Vale»
+D4849 [слово] раньше «to eat» → позже «to eat»
+D4693 [имя: народ] раньше «Dwarves» → позже «Dwarves»
+D2767 [слово] раньше «woman» → позже «woman, female person»
+D5265 [слово] раньше «vegetable, plant (species)» → позже «plant»
+D3809 [слово] раньше «firm, steady, steadfast» → позже «firm»
+D2197 [слово] раньше «demon» → позже «demon»
+D2873 [имя: место] раньше «Hill of Slain» → позже «Hill of Slain»
+D5665 [слово] раньше «father» → позже «father»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D4173 [имя: место] раньше «Pillar of Heaven» → позже «Pillar of Heaven»
+D3705 [слово] раньше «*true or thingly» → позже «true»
+D4903 [слово] раньше «beard» → позже «beard»
+D3133 [слово] раньше «they (other)» → позже «the other»
+D4433 [слово] раньше «to live, be alive, have life» → позже «*to live, be alive, have life»
+D2457 [слово] раньше «shingle» → позже «shingle, pebble bank»
+D3029 [корень] раньше «rule, have power» → позже «rule, govern, possess»
+D4589 [слово] раньше «pain» → позже «pain»
+D5733 [слово] раньше «round ball» → позже «round, globed»
+D4745 [слово] раньше «*pine» → позже «pine»
+D3185 [слово] раньше «to handle, stroke, feel» → позже «to handle, wield, manage, deal with»
+D2613 [слово] раньше «small, few, little» → позже «little, tiny»
+D5109 [имя: прочее] раньше «Refuser, One who does not go forth» → позже «Refuser, Elf who did not journey to Aman»
+D5577 [слово] раньше «warrior» → позже «warrior»
+D5005 [слово] раньше «bird» → позже «(small) bird»
+D3424 [слово] раньше «to do, make» → позже «to do, make»
+D3913 [слово] раньше «nail» → позже «nail»
+D5421 [корень] раньше «smell sweet» → позже «smell sweet»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D4537 [имя: человек] раньше «Silver-fist» → позже «Silver-fist»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D4568 [корень] раньше «*juice» → позже «*juice»
+D3779 [слово] раньше «swan» → позже «swan»
+D5785 [имя: человек] раньше «Gold-cleaver» → позже «Forging Gold»
+D3445 [слово] раньше «fresh» → позже «fresh, new, renewed»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D3549 [слово] раньше «then, at that time (past now)» → позже «then»
+D2561 [слово] раньше «wet» → позже «wet»
+D5213 [слово] раньше «yellow» → позже «yellow»
+D5629 [слово] раньше «rime, frost; cold» → позже «cold pool or lake (in mountains)»
+D2145 [слово] раньше «fate, doom» → позже «fate, doom, curse»
+D3393 [корень] раньше «heaven, sky» → позже «heavens, firmament»
+D3965 [слово] раньше «lark» → позже «lark»
+D4130 [имя: прочее] раньше «Black-sword» → позже «Black Sword»
+D3289 [слово] раньше «to dance» → позже «to dance»
+D2977 [слово] раньше «pain» → позже «pain»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D2717 [слово] раньше «one ninth» → позже «one ninth»
+D5837 [слово] раньше «star» → позже «star»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D4485 [слово] раньше «?fierce» → позже «wild, fierce»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D4277 [слово] раньше «mother» → позже «mother»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D5370 [имя: народ] раньше «Dwarves» → позже «Dwarves»
+D3497 [имя: прочее] раньше «April, *First-spring» → позже «April, *Freshness»
+D2249 [имя: человек] раньше «Quickbeam» → позже «Quickbeam»
+D2638 [слово] раньше «swallow» → позже «swallow»
+D4797 [слово] раньше «roof» → позже «roofing, roof»
+D2769 [имя: прочее] раньше «child of light» → позже «Son of Light, Valinorian Elda»
+D5497 [слово] раньше «stone (small)» → позже «stone (small)»
+D4863 [слово] раньше «keen, sharp, piercing» → позже «keen, sharp, acute»
+D5455 [слово] раньше «lake, pool» → позже «pool, lake»

@@ -1,0 +1,100 @@
+D3716 [слово] раньше «to find» → позже «to find»
+D3456 [слово] раньше «licking up (food or drink), gluttonous eating» → позже «gluttonous eating»
+D2312 [слово] раньше «youth» → позже «youth»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D2988 [слово] раньше «barren, dry, desert» → позже «dry»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D2865 [имя: место] раньше «defile, pass between high walls» → позже «Narrow Pass»
+D5172 [слово] раньше «builder» → позже «carpenter, wright, builder»
+D4392 [слово] раньше «to see» → позже «to see»
+D4996 [имя: прочее] раньше «*Moon» → позже «Moon»
+D3560 [слово] раньше «(day)light; candle» → позже «light, lamp»
+D5432 [корень] раньше «*cover» → позже «*cover»
+D2676 [имя: прочее] раньше «Monday» → позже «*Monday, Moon-day»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D4548 [слово] раньше «144, a gross; a great number» → позже «gross (144)»
+D5484 [слово] раньше «strife, war» → позже «war, hostility, strife»
+D5744 [имя: прочее] раньше «May, *After-spring» → позже «May»
+D3768 [корень] раньше «*precious» → позже «precious; esteem, value»
+D4756 [корень] раньше «ten» → позже «ten»
+D5224 [слово] раньше «heap, ‘piled mound’» → позже «pile, (artificial) mound, heap»
+D3352 [имя: прочее] раньше «Monday» → позже «*Monday, Moon-day»
+D2999 [слово] раньше «to keep on coming (and going)» → позже «to keep on coming (and going)»
+D5674 [слово] раньше «to bud, open (of flowers and leaves)» → позже «to open (of buds, flowers)»
+D2260 [слово] раньше «lock of hair» → позже «tress; single hair»
+D4808 [слово] раньше «wind» → позже «wind»
+D0107 [слово] раньше «hammer» → позже «hammer»
+D2104 [слово] раньше «wolf» → позже «wolf»
+D2416 [слово] раньше «yellow» → позже «yellow»
+D5276 [слово] раньше «‘second twilight’, first signs of dawn» → позже «(dawn) twilight»
+D4953 [корень] раньше «shine (white or pale)» → позже «shine (white); silver glint; white or silver light»
+D2780 [слово] раньше «(braided) hair» → позже «head of hair, fax, mass of long hair; having fine or beautiful hair»
+D4704 [слово] раньше «eye» → позже «eye»
+D5337 [слово] раньше «servant, slave» → позже «slave, thrall»
+D5328 [слово] раньше «?shapely» → позже «shapely»
+D2095 [слово] раньше «shadow (cast by an object or form), shade» → позже «shadow»
+D2208 [корень] раньше «no, not; to be not» → позже «no, not; negative; not to be»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D4444 [слово] раньше «she (emphatic); 3rd sg. fem. pronoun» → позже «he, *she, it (emphatic)»
+D2624 [слово] раньше «one, only, alone, a single» → позже «one, alone»
+D4340 [слово] раньше «the twilight that follows the night, ‘second twilight’, just before dawn» → позже «(dawn) twilight»
+D5016 [слово] раньше «?to grow» → позже «to grow»
+D2572 [имя: человек] раньше «Elfhelm» → позже «Elfhelm»
+D3508 [слово] раньше «kingship» → позже «kingship»
+D2134 [слово] раньше «large» → позже «abundant, in very great number, very large»
+D4860 [слово] раньше «mighty» → позже «mighty, masterful»
+D3040 [слово] раньше «husband» → позже «husband»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D3391 [слово] раньше «a healing plant» → позже «kingsfoil, a healing herb»
+D3300 [слово] раньше «*her (emphatic possessive)» → позже «his, *her, its (emphatic possessive)»
+D3976 [корень] раньше «feel sexual desire» → позже «desire (for marriage and bodily union)»
+D5068 [слово] раньше «clean» → позже «clean, tidy, neat»
+D3092 [слово] раньше «the heavens, (vault of) heaven, firmament» → позже «vault, dome (of heaven)»
+D5536 [слово] раньше «wreath, crown» → позже «crown»
+D2936 [слово] раньше «everlasting» → позже «everlasting, unceasing, without end, for ever»
+D2884 [имя: человек] раньше «Friend of the Sea» → позже «Lover of the Sea»
+D5380 [имя: прочее] раньше «holy one, angelic spirit» → позже «holy one, spirit»
+D2258 [слово] раньше «ring (?on finger)» → позже «ring»
+D4652 [слово] раньше «palm of the hand» → позже «palm of hand»
+D2468 [слово] раньше «both» → позже «both»
+D4496 [слово] раньше «licking up (food or drink), gluttonous eating» → позже «gluttonous eating»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D4288 [слово] раньше «dream» → позже «dream»
+D5588 [слово] раньше «everyone» → позже «all, everyone, every person/thing»
+D5120 [слово] раньше «fountain, fount» → позже «issue of water, spring, well, fountain»
+D2156 [имя: народ] раньше «Mortal Men» → позже «Men, Aftercomers»
+D5692 [имя: человек] раньше «Lofty, Sublime» → позже «Exalted, Lofty, Sublime»
+D4028 [слово] раньше «holy» → позже «*hallowed, holy»
+D3404 [слово] раньше «deed, act, exploit» → позже «deed»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D5419 [слово] раньше «wool» → позже «wool»
+D2052 [имя: место] раньше «Land of Shadow» → позже «Land Outside»
+D4236 [слово] раньше «gull, seamew» → позже «gull»
+D4184 [слово] раньше «land, country, region where certain people live; clan, race, folk, kindred» → позже «land, country; †people, race, tribe»
+D4964 [корень] раньше «strip» → позже «*strip»
+D5546 [имя: человек] раньше «Tree-lord» → позже «Silver-tree; Silver Tall»
+D3612 [слово] раньше «waybread» → позже «waybread, journey-bread»
+D2728 [слово] раньше «physical strength; might» → позже «*physical strength»
+D3196 [слово] раньше «each, every» → позже «every, each; everything, all facts»
+D5640 [слово] раньше «eagle» → позже «eagle»
+D2520 [имя: место] раньше «Land of (the Shadow of) Dread, Loathly Land» → позже «Land of Great Dread; Land of Shadow of Horror»
+D4132 [слово] раньше «light» → позже «light, bright, sunny»
+D3144 [слово] раньше «to depart» → позже «to go, depart, disappear»
+D2364 [слово] раньше «grass» → позже «grass»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D5796 [слово] раньше «hope» → позже «hope, trust»
+D5848 [слово] раньше «horn» → позже «horn; steep mountain peak»
+D4600 [слово] раньше «wide, broad» → позже «wide»
+D3248 [слово] раньше «host, folk» → позже «crowd, host»
+D4080 [слово] раньше «servant, slave» → позже «slave, thrall»
+D3872 [корень] раньше «quarrel, strive, be wroth» → позже «hate; be wroth, quarrel»
+D5209 [слово] раньше «bread» → позже «bread»
+D3657 [имя: прочее] раньше «February, *Wet-ness» → позже «February, *Wet-ness»
+D5042 [слово] раньше «willow-tree» → позже «willow»
+D4616 [корень] раньше «*lofty, noble» → позже «lofty, high, height combined with strength/size/majesty»
+D4912 [слово] раньше «golden» → позже «*golden»
+D3664 [слово] раньше «firm, steady, settled» → позже «firm»
+D3924 [слово] раньше «like a snowdrop» → позже «like a snowdrop»
+D2832 [слово] раньше «beach» → позже «beach, shore»
+D3820 [имя: человек] раньше «Bold» → позже «Bold»

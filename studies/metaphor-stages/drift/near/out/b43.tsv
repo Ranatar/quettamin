@@ -1,0 +1,99 @@
+D3011	same	0	PA	PA	-	3	
+D0791	ref	0	RB	RB	-	2	
+D4415	same	0	PA	PA	-	3	
+D5403	spec	0	BP	BP	-	3	
+D3531	mtn	1	WH	WH	y	2	вражда → враг; англ. feud ~ foe
+D4467	spec	0	SR	SR	-	3	
+D4987	same	0	LM	LM	-	3	
+D4363	same	0	SR	SR	-	3	
+D4675	mtn	1	QN	SO	y	2	одинокий → лишённый; англ. bereft
+D5819	spec	0	MO	MO	-	3	
+D2855	same	0	MO	MO	-	3	
+D5299	spec	0	BP	BP	-	3	
+D3167	same	0	TM	TM	-	3	
+D2283	ref	0	RB	RB	-	3	
+D3479	same	0	DF	DF	-	3	
+D2647	same	0	TM	TM	-	3	
+D0466	mtn	1	PW	PW	y	2	облако → небо; англ. sky из сканд. «облако»
+D5059	mph	1	GR	TM	y	2	указание назад → давно: пространство во время
+D4935	mtn	1	SP	CA	y	2	серый → серый плащ; ср. англ. Redcoat
+D3720	same	0	RB	RB	-	3	
+D3375	same	0	QN	QN	-	3	
+D4971	same	0	MK	MK	-	3	
+D1518	same	0	MK	MK	-	3	
+D3947	same	0	SP	SP	-	3	
+D2075	same	0	AV	AV	-	3	
+D4883	same	0	BP	BP	-	3	
+D2699	same	0	SR	SR	-	3	
+D4207	same	0	PA	PA	-	3	
+D3271	spec	0	MO	MO	-	3	
+D3843	same	0	PW	PW	-	3	
+D2231	mtn	1	LM	GR	y	2	буква → грамматика; греч. gramma → grammatike
+D5767	mph	1	SR	LJ	y	2	прямой → правый; лат. rectus
+D2335	spec	0	EM	EM	-	3	
+D3583	same	0	SP	SP	-	3	
+D4158	same	0	PW	PW	-	3	
+D4519	same	0	BP	BP	-	3	
+D1453	repl	-	QN	SP	-	2	
+D5507	same	0	DF	DF	-	3	
+D5734	same	0	QN	QN	-	3	
+D2959	same	0	MK	MK	-	2	
+D5195	same	0	LM	LM	-	3	
+D3633	same	0	TM	TM	-	3	
+D4831	spec	0	PA	PA	-	3	
+D2387	same	0	AV	AV	-	3	
+D5693	same	0	BP	BP	-	3	
+D5455	same	0	PW	PW	-	3	
+D5559	spec	0	PW	PW	-	3	
+D4259	same	0	TM	TM	-	3	
+D4311	same	0	MO	MO	-	3	
+D5315	same	0	QN	QN	-	3	
+D2439	same	0	WH	WH	-	3	
+D4779	spec	0	MK	MK	-	3	
+D0582	repl	-	PW	PA	-	3	
+D3427	ref	0	MK	MK	-	2	
+D4890	same	0	AN	AN	-	3	
+D2127	ref	0	TM	TM	-	2	
+D0934	gen	0	DF	DF	-	3	
+D5143	same	0	MK	MK	-	3	
+D4051	same	0	RB	RB	-	3	
+D3999	same	0	RB	RB	-	3	
+D5039	same	0	AN	AN	-	3	
+D3739	same	0	LM	LM	-	3	
+D2543	gen	0	CA	CA	-	3	
+D3635	same	0	SP	SP	-	3	
+D5871	spec	0	SO	SO	-	3	
+D5351	spec	0	AV	AV	-	3	
+D3063	same	0	SO	SO	-	3	
+D3144	gen	0	MO	MO	-	3	
+D3791	mtn	1	MO	BP	y	2	ушедший → умерший; рус. «ушёл»
+D3323	same	0	RB	RB	-	3	
+D5091	same	0	GR	GR	-	3	
+D3219	same	0	MK	MK	-	3	
+D4571	same	0	GR	GR	-	3	
+D3687	same	0	TM	TM	-	3	
+D1083	mtn	1	MO	SR	y	3	идти → путь; рус. ход
+D4623	spec	0	BP	BP	-	3	
+D2026	mtn	1	FD	FD	n	2	мёд → соты, его вместилище
+D5867	same	0	MK	MK	-	3	
+D2357	same	0	SP	SP	-	3	
+D4103	same	0	GR	GR	-	3	
+D2595	same	0	AN	AN	-	3	
+D2491	same	0	PA	PA	-	3	
+D5715	gen	0	MK	MK	-	2	
+D2803	same	0	AN	AN	-	3	
+D5247	same	0	SP	SP	-	3	
+D3895	same	0	FD	FD	-	3	
+D2907	spec	0	PA	PA	-	3	
+D4727	same	0	PW	PW	-	2	
+D5663	same	0	LM	LM	-	3	
+D0389	ref	0	MK	MK	-	2	
+D4419	same	0	PW	PW	-	3	
+D4155	same	0	PW	PW	-	3	
+D3808	spec	0	MT	MT	-	2	
+D3115	same	0	PW	PW	-	3	
+D0999	mtn	1	TM	PW	n	2	день → солнечный зной дня
+D2179	same	0	PT	PT	-	3	
+D2239	same	0	SR	SR	-	3	
+D5611	gen	0	BP	BP	-	2	
+D2751	mph	1	MK	AN	y	2	певец → певчая птица; англ. songster

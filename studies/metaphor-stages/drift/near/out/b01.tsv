@@ -1,0 +1,100 @@
+D3905	same	0	FD	FD	-	3	
+D5569	same	0	GR	GR	-	3	
+D2189	same	0	SR	SR	-	3	
+D5743	same	0	SR	SR	-	3	
+D3801	mtn	1	LM	LM	y	2	приветственный возглас → призыв к вниманию (англ. lo)
+D2969	same	0	BP	BP	-	3	
+D5049	same	0	QN	QN	-	3	
+D4269	mtn	1	AN	LM	y	3	рог животного → рог-труба (англ. horn)
+D5309	same	0	AN	AN	-	3	
+D3229	same	0	TM	TM	-	3	
+D5101	mtn	1	QN	LM	y	3	счёт → пересказ (англ. tell, tale)
+D5673	ref	0	MK	MK	-	3	
+D2940	same	0	PW	PW	-	3	
+D2085	same	0	GR	GR	-	3	
+D0313	same	0	QN	QN	-	3	
+D0382	spec	0	DF	DF	-	2	
+D3437	same	0	SR	SR	-	3	
+D3458	mph	1	PA	PA	n	2	серебристый белый блеск → белый кристалл
+D5153	same	0	PA	PA	-	3	
+D4938	same	0	MK	MK	-	3	
+D5257	spec	0	MO	MO	-	3	
+D0582	repl	-	SR	PA	-	3	
+D2293	same	0	LM	LM	-	3	
+D3749	same	0	WH	WH	-	3	
+D4009	same	0	SP	SP	-	3	
+D5725	same	0	AN	AN	-	3	
+D3073	spec	0	MO	MO	-	3	
+D0248	spec	0	SO	SO	-	3	
+D2674	same	0	WH	WH	-	3	
+D3125	same	0	AN	AN	-	3	
+D4040	same	0	TM	TM	-	3	
+D5517	spec	0	PW	PW	-	3	
+D3385	mph	1	SR	TM	y	2	здесь → сейчас: пространство во время
+D5361	same	0	MK	MK	-	3	
+D4425	same	0	SO	SO	-	3	
+D4633	same	0	AV	AV	-	3	
+D4685	same	0	MT	MT	-	3	
+D5413	same	0	PW	PW	-	3	
+D1560	spec	0	PW	PW	-	3	
+D0288	repl	-	MK	MK	-	3	
+D1899	repl	-	AN	PW	-	3	
+D5533	same	0	BP	BP	-	3	
+D4321	same	0	AN	AN	-	3	
+D3816	same	0	QN	QN	-	3	
+D3697	same	0	DF	DF	-	3	
+D4789	same	0	AN	AN	-	3	
+D4581	same	0	AV	AV	-	3	
+D5615	same	0	PW	PW	-	3	
+D2917	same	0	QN	QN	-	3	
+D5829	mtn	1	TM	MK	y	2	юная → девушка (ср. рус. молодка)
+D2033	same	0	MO	MO	-	3	
+D2813	spec	0	SR	SR	-	3	
+D5465	same	0	BP	BP	-	3	
+D2761	mph	1	PA	EM	y	3	уколоть → уязвить, оскорбить (рус. колкость)
+D2345	gen	0	MO	MO	-	3	
+D4529	spec	0	SP	SP	-	3	
+D4217	mtn	1	PW	PW	n	2	мороз → ледяная снежинка
+D2709	same	0	BP	BP	-	3	
+D2553	mtn	2	PW	LM	n	2	первый возглас эльфов при виде звёзд
+D0282	same	0	EM	EM	-	3	
+D5404	same	0	PA	PA	-	3	
+D3333	spec	0	SO	SO	-	3	
+D4997	spec	0	SR	SR	-	3	
+D2807	same	0	DF	DF	-	3	
+D4945	same	0	PW	PW	-	3	
+D4165	same	0	SR	SR	-	3	
+D2137	mph	1	SR	SO	y	3	высокий → высокородный, знатный
+D3904	same	0	AV	AV	-	3	
+D3593	same	0	TM	TM	-	3	
+D3957	same	0	PA	PA	-	3	
+D3281	spec	0	BP	BP	-	3	
+D3177	same	0	EM	EM	-	3	
+D5777	same	0	PA	PA	-	3	
+D3853	same	0	QN	QN	-	3	
+D3645	spec	0	SR	SR	-	3	
+D4061	same	0	SP	SP	-	3	
+D0344	spec	0	MO	MO	-	3	
+D2397	mtn	1	TM	TM	y	2	до сих пор → всё ещё (англ. still)
+D2449	same	0	BP	BP	-	3	
+D4477	same	0	DF	DF	-	3	
+D2657	spec	0	TM	TM	-	3	
+D5205	same	0	PA	PA	-	3	
+D4898	same	0	PA	PA	-	3	
+D3326	same	0	TM	TM	-	3	
+D3021	same	0	PW	PW	-	3	
+D3151	same	0	BP	BP	-	3	
+D2501	same	0	PA	PA	-	3	
+D4113	gen	0	MO	MO	-	3	
+D3541	mtn	1	SP	BP	y	3	видеть → глаз, орган зрения
+D5621	mph	1	TM	SR	y	2	сейчас → здесь: время и место говорящего
+D4737	same	0	PT	PT	-	3	
+D2865	same	0	PW	PW	-	3	
+D1098	same	0	LM	LM	-	3	
+D4893	mph	1	BP	PW	y	1	клык → острая раздвоенная вершина (фр. Dent)
+D4373	spec	0	BP	BP	-	3	
+D2605	same	0	RB	RB	-	3	
+D3489	same	0	QN	QN	-	3	
+D2241	mtn	1	PW	MO	y	3	воздух → парить в нём
+D4841	gen	0	BP	BP	-	3	
+D2760	mtn	1	PA	SP	y	3	золото → его блеск

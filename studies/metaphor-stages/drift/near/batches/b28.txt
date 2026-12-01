@@ -1,0 +1,103 @@
+D5752 [корень] раньше «love (as friend)» → позже «love»
+D5440 [слово] раньше «warrior» → позже «warrior»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D4036 [слово] раньше «year, period» → позже «year»
+D4452 [слово] раньше «*our (emphatic possessive exclusive)» → позже «*our (emphatic possessive exclusive)»
+D4504 [слово] раньше «spring, spring-time» → позже «spring»
+D2164 [слово] раньше «puff» → позже «puff (of air)»
+D3100 [корень] раньше «beget» → позже «beget, give birth to; be born»
+D5595 [слово] раньше «like copper» → позже «copper»
+D5856 [слово] раньше «werewolf» → позже «werewolf»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D2996 [слово] раньше «*under» → позже «under, beneath»
+D2742 [слово] раньше «to love (as friend)» → позже «to love»
+D3932 [корень] раньше «*door» → позже «door»
+D2424 [слово] раньше «consonantal» → позже «consonantal»
+D3516 [слово] раньше «father» → позже «father»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D5048 [слово] раньше «to eat» → позже «to eat»
+D2476 [корень] раньше «eye; look at, see, observe, direct gaze» → позже «base of eye-words»
+D3412 [слово] раньше «little or tender kiss» → позже «kiss»
+D0031 [слово] раньше «mother» → позже «mother»
+D4816 [слово] раньше «extension» → позже «extension»
+D5681 [слово] раньше «light, daytime (sunlight), 12 hours» → позже «light»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D4323 [слово] раньше «to cover» → позже «to cover»
+D3308 [слово] раньше «short» → позже «short»
+D4920 [имя: человек] раньше «one handed» → позже «Onehand(ed), One-hand Man»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D4556 [слово] раньше «to knock» → позже «to tap, knock»
+D5492 [слово] раньше «nomand, wanderer» → позже «wanderer, pilgrim»
+D5128 [имя: народ] раньше «Easterlings» → позже «*Easterlings»
+D4879 [слово] раньше «wife» → позже «wife»
+D3751 [слово] раньше «shape, fashion; act, deed» → позже «deed»
+D5700 [слово] раньше «to sail» → позже «to sail»
+D3256 [слово] раньше «to enter» → позже «to enter, go in»
+D2788 [корень] раньше «*glass» → позже «glass»
+D4365 [слово] раньше «man, male of the Elda» → позже «man, warrior»
+D2944 [слово] раньше «to prick, sting» → позже «to prick with a sharp point, stab; to treat with scorn, insult»
+D5388 [слово] раньше «to count (up)» → позже «to count (up), reckon, sum up»
+D4348 [имя: прочее] раньше «Mortal» → позже «Mortal»
+D5180 [имя: человек] раньше «*Fiery-prince» → позже «*Fiery-prince»
+D3708 [слово] раньше «great wind» → позже «wind»
+D4088 [имя: прочее] раньше «May» → позже «May»
+D3204 [слово] раньше «thirteenth» → позже «*thirteenth»
+D5284 [слово] раньше «lake» → позже «pool, lake»
+D3568 [корень] раньше «back, again, twice; two» → позже «two, double, bi-, di-; back, re-; across, over, lying from side to side»
+D5810 [слово] раньше «heart» → позже «heart (physical)»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D3828 [слово] раньше «*of this kind» → позже «of this sort»
+D3152 [слово] раньше «of silver, like silver» → позже «like silver (in hue or worth)»
+D5024 [слово] раньше «drink of the fairies, fairy-drink, elfwine» → позже «wine, drink of the Valar»
+D2528 [слово] раньше «shade, shadow» → позже «gloom, shadow»
+D4868 [слово] раньше «The Beautiful; Fair Folk» → позже «beautiful one, fair one»
+D2840 [корень] раньше «three» → позже «three»
+D3724 [слово] раньше «west» → позже «sunset, west»
+D3974 [слово] раньше «of willow» → позже «of willow(s)»
+D2892 [слово] раньше «gold» → позже «gold (metal)»
+D3984 [слово] раньше «crooked» → позже «crooked»
+D5544 [корень] раньше «*depart, travel» → позже «depart, go away, disappear, vanish»
+D2632 [слово] раньше «so, so much, *of this degree» → позже «*this much»
+D4660 [слово] раньше «of wool» → позже «of wool, woollen»
+D2736 [слово] раньше «beach, shore» → позже «beach, shore, strand, surf(line)»
+D5336 [слово] раньше «weight, measure» → позже «measure»
+D4608 [слово] раньше «thick, fat» → позже «thick, fat»
+D4232 [слово] раньше «window» → позже «window»
+D4244 [слово] раньше «glass» → позже «glass»
+D2684 [слово] раньше «ten» → позже «ten»
+D2268 [слово] раньше «*fate» → позже «fate, doom»
+D5596 [слово] раньше «play, game» → позже «play, game, sport»
+D5804 [корень] раньше «pierce» → позже «pierce»
+D2216 [слово] раньше «tiny drop» → позже «drop»
+D5076 [слово] раньше «butterfly» → позже «butterfly»
+D5232 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «one of the wise folk, Gnome»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D4972 [слово] раньше «sweet (to the taste)» → позже «sweet»
+D4764 [слово] раньше «town» → позже «walled house or village, town»
+D2347 [слово] раньше «companion, associate, fellow; monk» → позже «(sworn) brother, associate»
+D3620 [слово] раньше «soap» → позже «soap»
+D4192 [имя: народ] раньше «Green-elves» → позже «Silvan Elves»
+D5305 [слово] раньше «to drink» → позже «to drink»
+D5648 [слово] раньше «star» → позже «star»
+D2320 [слово] раньше «to play» → позже «to play»
+D2060 [имя: прочее] раньше «*Light Elf» → позже «*Light Elf»
+D4140 [слово] раньше «waterfall» → позже «waterfall»
+D3048 [слово] раньше «blue» → позже «blue»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D5721 [имя: человек] раньше «Star-spray» → позже «Star-spray»
+D4792 [слово] раньше «giant» → позже «giant»
+D3776 [слово] раньше «spirit that has gone to the Valar» → позже «departed spirit»
+D4296 [слово] раньше «lion» → позже «lion»
+D4145 [слово] раньше «southern» → позже «southern, south»
+D2580 [слово] раньше «person, -body, one, anyone, someone, they; creature» → позже «male (person or animal)»
+D2112 [слово] раньше «food» → позже «food»
+D3360 [слово] раньше «desert, waste» → позже «waste, desert»
+D4400 [слово] раньше «to mow, cleave» → позже «to cleave»
+D4836 [слово] раньше «heavy» → позже «heavy»
+D3672 [слово] раньше «thigh» → позже «*thigh»
+D3880 [имя: место] раньше «Elf-river» → позже «*Elf-river»
+D2227 [имя: прочее] раньше «female god» → позже «Female Vala»
+D2372 [слово] раньше «swift horse» → позже «horse, swift horse for riding»
+D3464 [слово] раньше «fiery, having fire» → позже «fiery»
+D4712 [имя: человек] раньше «Sea-wanderer» → позже «Sea-wanderer»

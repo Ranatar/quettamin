@@ -19,7 +19,14 @@ def cell(refs, st):
 if __name__ == '__main__':
     W, _ = pickle.load(open(HERE / 'words.pkl', 'rb'))
     items = json.load(open(D / 'items.json')); F = json.load(open(D / 'final.json')); P = json.load(open(D / 'pairs.json'))
+    # the rest of the near pairs (drift_near.py), when annotated: then every pair is in and no weights are needed
+    NE = D / 'near' / 'merged.json'
+    if NE.exists():
+        from drift_agree import load as _load
+        NM = json.load(open(NE)); NM.update(_load(D / 'near' / 'adj_mine.tsv'))
+        near_items = json.load(open(D / 'near' / 'items.json')); items = items + near_items; F = dict(F, **NM)
     nn = Counter(p['near'] for p in P); ns = Counter(i['near'] for i in items); WN = nn[True] / ns[True]
+    assert not NE.exists() or WN == 1.0
     rows = []
     for i in items:
         a = F[i['card']]; e = i['early']

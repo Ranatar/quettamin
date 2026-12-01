@@ -1,0 +1,99 @@
+D3279	same	0	SP	SP	-	3	
+D2135	same	0	SP	SP	-	3	
+D2119	gen	1	SO	PA	y	2	управлять → обращаться, распоряжаться (англ. manage)
+D5151	same	0	SR	SR	-	3	
+D3435	same	0	RB	RB	-	3	
+D3643	same	0	SR	SR	-	3	
+D4891	same	0	BP	BP	-	3	
+D4995	spec	0	PW	PW	-	3	
+D5307	same	0	GR	GR	-	3	
+D0663	spec	0	MO	MO	-	3	
+D4683	same	0	MO	MO	-	3	
+D4007	spec	0	MK	MK	-	3	
+D5411	mtn	1	QN	SO	y	2	многие → многолюдный народ (лат. multitudo)
+D1226	same	0	SR	SR	-	3	
+D3487	same	0	RB	RB	-	3	
+D3799	spec	0	SP	SP	-	3	
+D3383	same	0	GR	GR	-	3	
+D5152	mtn	1	BP	PA	y	3	палец → брать пальцами (англ. to finger)
+D5723	same	0	BP	BP	-	3	
+D2759	same	0	EM	EM	-	3	
+D5671	spec	0	GR	GR	-	3	
+D4475	mtn	1	SO	SO	y	2	огороженное → скрытое (лат. secludere)
+D3903	same	0	GR	GR	-	3	
+D5099	same	0	SR	SR	-	3	
+D3227	same	0	PA	PA	-	3	
+D3019	mtn	1	AN	AN	y	3	дикий → дикий зверь (рус. дикий → дичь)
+D5567	same	0	SR	SR	-	3	
+D0719	mtn	1	SO	MO	y	2	вольный → бродящий где хочет (рус. гулящий)
+D2915	ref	0	TM	TM	-	3	
+D1685	mtn	1	PW	SP	y	2	искра, звёздочка → её мерцание (англ. sparkle)
+D2893	same	0	CA	CA	-	3	
+D2811	same	0	TM	TM	-	3	
+D1711	same	0	QN	QN	-	3	
+D2967	same	0	PW	PW	-	3	
+D4371	mtn	1	BP	QN	y	3	ладонь → сколько в неё входит (рус. горсть)
+D2982	same	0	MO	MO	-	3	
+D4839	same	0	PW	PW	-	3	
+D4735	same	0	QN	QN	-	3	
+D3726	spec	0	PW	PW	-	3	
+D3747	same	0	MO	MO	-	3	
+D3551	spec	0	PA	PA	-	3	
+D5515	gen	0	SP	SP	-	3	
+D2239	same	0	MO	MO	-	3	
+D5203	same	0	WH	WH	-	3	
+D4810	same	0	PW	PW	-	3	
+D4854	repl	-	RB	RB	-	2	
+D2187	same	0	QN	QN	-	3	
+D3695	same	0	AN	AN	-	3	
+D5359	same	0	AV	AV	-	3	
+D4787	same	0	SP	SP	-	3	
+D2499	same	0	DF	DF	-	3	
+D3955	same	0	SR	SR	-	3	
+D4425	same	0	SO	SO	-	3	
+D2291	same	0	EM	EM	-	3	
+D4163	same	0	SO	SO	-	3	
+D5255	same	0	PA	PA	-	3	
+D4423	same	0	PW	PW	-	3	
+D2603	same	0	MK	MK	-	3	
+D4685	same	0	MT	MT	-	3	
+D1909	spec	0	PW	PW	-	3	
+D4319	same	0	MK	MK	-	3	
+D2707	same	0	PW	PW	-	3	
+D4631	same	0	RB	RB	-	3	
+D5463	gen	0	LM	LM	-	2	
+D3071	same	0	BP	BP	-	3	
+D5532	spec	0	SP	SP	-	3	
+D1134	gen	0	TM	TM	-	2	
+D3539	same	0	SR	SR	-	3	
+D2551	spec	0	TM	TM	-	3	
+D5619	gen	0	LM	LM	-	3	
+D4527	same	0	RB	RB	-	3	
+D4579	same	0	MO	MO	-	3	
+D4267	spec	0	PW	PW	-	3	
+D2447	same	0	EM	EM	-	3	
+D4897	spec	0	SO	SO	-	3	
+D2863	same	0	BP	BP	-	3	
+D3175	gen	0	GR	GR	-	3	
+D5065	mtn	1	PW	PW	y	2	разлив → заливная болотистая земля (рус. разливы)
+D3284	same	0	TM	TM	-	3	
+D5775	same	0	SP	SP	-	3	
+D4059	same	0	LM	LM	-	3	
+D4111	same	0	QN	QN	-	3	
+D3123	spec	0	PA	PA	-	3	
+D0538	spec	1	MK	MK	n	2	творение → порождённое дитя
+D3598	same	0	MO	MO	-	3	
+D3591	same	0	QN	QN	-	3	
+D3851	same	0	BP	BP	-	3	
+D3858	same	0	MO	MO	-	3	
+D4943	same	0	MO	MO	-	3	
+D2655	same	0	SP	SP	-	3	
+D0820	same	0	PW	PW	-	3	
+D2395	spec	0	PW	PW	-	3	
+D5047	same	0	PW	PW	-	3	
+D3331	spec	0	DF	DF	-	3	
+D2343	same	0	AN	AN	-	3	
+D4215	same	0	MT	MT	-	3	
+D5827	mtn	2	TM	PW	n	1	лето → жар, огонь
+D2083	same	0	DF	DF	-	3	
+D1278	mtn	2	WH	MK	y	1	крылатые шлемы → носящие их северяне (англ. redcoats)

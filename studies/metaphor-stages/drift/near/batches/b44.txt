@@ -1,0 +1,102 @@
+D5508 [слово] раньше «candle» → позже «taper, candle»
+D4468 [слово] раньше «pivot» → позже «pivot»
+D4416 [слово] раньше «water» → позже «water; lake, pool; (lesser) river»
+D3168 [слово] раньше «one fifth» → позже «one fifth»
+D3324 [имя: место] раньше «Land of Pines» → позже «Land of Pines»
+D4156 [слово] раньше «deep lore, magic» → позже «lore, science, philosophy»
+D2700 [слово] раньше «useful, fit, good (of things)» → позже «good, excellent, fair»
+D4780 [слово] раньше «to count» → позже «to count»
+D2128 [имя: человек] раньше «One-handed» → позже «One-handed»
+D2388 [корень] раньше «*negative» → позже «negative stems»
+D3532 [слово] раньше «they (emphatic); 3rd sg. neut. pronoun» → позже «they (emphatic)»
+D2486 [имя: прочее] раньше «?Day of Kings» → позже «alternate name of the last day of the Eldarin six-day week»
+D2232 [слово] раньше «sweet» → позже «sweet»
+D4988 [слово] раньше «to rise (from ground)» → позже «to rise»
+D5778 [слово] раньше «thirsty» → позже «thirsty, parched»
+D3480 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D2076 [корень] раньше «relate, tell» → позже «tell, relate»
+D4676 [имя: место] раньше «Blue Mountains» → позже «Blue Mountains»
+D5300 [корень] раньше «all; something» → позже «complete, full, whole, all, every»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D3064 [слово] раньше «age, great period» → позже «cycle, age (100 Valian Years)»
+D4624 [слово] раньше «buttress, prop» → позже «support, prop»
+D4378 [имя: прочее] раньше «Unnumbered Tears» → позже «Unnumbered Tears»
+D3584 [слово] раньше «north, right hand» → позже «north»
+D3636 [слово] раньше «true, real, actual» → позже «existing, actual (true)»
+D2754 [слово] раньше «without number, countless» → позже «without reckoning, numberless, innumerable, countless, endless»
+D2529 [слово] раньше «sword» → позже «sword, forged sword blade, cutting sword»
+D3948 [слово] раньше «Shadow of Fear» → позже «horrible fear»
+D3059 [слово] раньше «to slay cruelly» → позже «to slay»
+D0951 [слово] раньше «spider» → позже «gloom»
+D5196 [слово] раньше «reek; dusk, twilight» → позже «dusk, dim light»
+D1881 [слово] раньше «wares» → позже «goods»
+D0344 [корень] раньше «turn» → позже «revolve»
+D4208 [имя: место] раньше «Guarded Plain» → позже «Guarded Plain»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D5040 [слово] раньше «leg, stem» → позже «leg; stem»
+D4000 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «one of the wise folk, Noldo»
+D2752 [слово] раньше «four» → позже «four»
+D2711 [слово] раньше «dusk, mist, haze; bleared» → позже «mist, fog»
+D2276 [имя: прочее] раньше «Black Gate» → позже «Black Gate»
+D2284 [имя: человек] раньше «Fruit-giver» → позже «Giver of Fruits»
+D4312 [слово] раньше «to eat away, devour, corrode» → позже «to eat away, corrode»
+D3688 [слово] раньше «to go round, revolve, return» → позже «to go round, encircle»
+D3376 [слово] раньше «(high) tree» → позже «(straight) tree»
+D3018 [слово] раньше «thumb» → позже «thumb»
+D3220 [имя: место] раньше «Green Hills» → позже «Green Ridges»
+D3896 [слово] раньше «to sell, trade» → позже «to trade»
+D4052 [слово] раньше «six» → позже «six»
+D2336 [корень] раньше «demonstrative pointing back» → позже «there, over there; (of time) back, ago»
+D2180 [корень] раньше «(full grown) woman» → позже «woman»
+D4936 [имя: место] раньше «Wall’s End» → позже «Wall’s End»
+D4364 [слово] раньше «*far» → позже «far, very far away»
+D5404 [слово] раньше «silver» → позже «silver»
+D2908 [слово] раньше «(white) blossom, flower» → позже «inflorescence (of white flowers)»
+D5664 [слово] раньше «fog» → позже «fog»
+D5352 [слово] раньше «to whiten, cleanse» → позже «to whiten, make white; to shine white»
+D2856 [слово] раньше «sinking, going down; west» → позже «west»
+D2960 [слово] раньше «beach» → позже «beach, shore»
+D3272 [слово] раньше «lofty, high» → позже «lofty, tall, high»
+D2596 [слово] раньше «beard» → позже «beard»
+D3740 [слово] раньше «sea» → позже «sea»
+D4520 [слово] раньше «dream, apparition, vision» → позже «dream»
+D5144 [слово] раньше «hole, opening» → позже «hole, perforation, opening, mouth»
+D2667 [слово] раньше «jaws» → позже «jaws, rows of teeth»
+D5560 [слово] раньше «large fly» → позже «large fly»
+D4728 [имя: прочее] раньше «Wednesday» → позже «*Wednesday, Heavens-day»
+D3844 [слово] раньше «leaf-fall, autumn» → позже «autumn»
+D5248 [слово] раньше «stone as a material» → позже «(small) stone, pebble, gem; stony (place)»
+D3012 [имя: место] раньше «Land of the Gods» → позже «Land of the Valar»
+D3765 [слово] раньше «rock, stone (as a material)» → позже «stone, rock»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D4832 [имя: прочее] раньше «Unnumbered Tears» → позже «Tears Unnumbered»
+D2152 [слово] раньше «spear» → позже «spear-point»
+D2648 [слово] раньше «neck» → позже «neck»
+D4804 [имя: прочее] раньше «Unnumbered Tears» → позже «Tears Unnumbered»
+D5872 [слово] раньше «fourth» → позже «fourth»
+D3546 [корень] раньше «*feather; arrow» → позже «*arrow»
+D2492 [имя: место] раньше «Window of the Sunset» → позже «Window of the Sunset»
+D5092 [имя: место] раньше «Tindrock» → позже «Tindrock»
+D5716 [имя: прочее] раньше «Exiled Noldorin» → позже «Exile-Noldorin»
+D1469 [корень] раньше «again, back» → позже «two»
+D5820 [слово] раньше «stone, rock» → позже «stone, rock»
+D5768 [слово] раньше «cavern» → позже «roof; cave, cavern»
+D4572 [слово] раньше «innumerable» → позже «without reckoning, numberless, innumerable, countless, endless»
+D4104 [слово] раньше «maiden» → позже «maiden»
+D4884 [слово] раньше «roof; cave, cavern» → позже «vaulted or arched roof, vaulted hall»
+D0738 [слово] раньше «lofty (of living things, trees, men)» → позже «wholesome»
+D5612 [слово] раньше «door, gate» → позже «great gate»
+D0107 [слово] раньше «hammer» → позже «hammer»
+D2842 [слово] раньше «wolf» → позже «wolf»
+D3279 [корень] раньше «shine» → позже «light; shine, be bright»
+D4260 [слово] раньше «forest» → позже «great wood, forest»
+D2804 [имя: человек] раньше «Skinbark» → позже «Skinbark»
+D3409 [слово] раньше «music, song» → позже «music»
+D3116 [слово] раньше «small snake» → позже «snake»
+D3792 [слово] раньше «having many poplars» → позже «having many poplars»
+D3428 [слово] раньше «gold (as metal)» → позже «gold (metal), gold as material»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D2440 [имя: прочее] раньше «female god» → позже «Power, God (f.)»
+D2544 [корень] раньше «to batter, thud, beat» → позже «beat, hew»
+D2933 [имя: прочее] раньше «January, *New-fire» → позже «January, *New-fire»
+D5456 [слово] раньше «light, bright» → позже «bright, light»

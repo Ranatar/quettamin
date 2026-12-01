@@ -1,0 +1,97 @@
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D4135 [слово] раньше «far, distant, wide, to a great extent, over a wide space, to a distance» → позже «far (and wide), afar, distant»
+D2512 [слово] раньше «star» → позже «star; (bright) spark, silver glint, twinkle of light»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D2136 [слово] раньше «behold, look» → позже «behold!»
+D3303 [слово] раньше «death (abstract)» → позже «death»
+D2159 [слово] раньше «beech tree» → позже «beech»
+D4655 [слово] раньше «hearthgrate, fireplace» → позже «fireplace, hearth»
+D2939 [слово] раньше «pain» → позже «sharp pain»
+D5539 [слово] раньше «ship» → позже «ship»
+D2419 [слово] раньше «east» → позже «eastern, east»
+D0333 [слово] раньше «overcast» → позже «shady»
+D0118 [имя: место] раньше «Black Glass» → позже «Black Glass»
+D3771 [слово] раньше «uphill; arduous, difficult, tiresome» → позже «uphill»
+D3719 [слово] раньше «*your (emphatic possessive)» → позже «*your (emphatic possessive familiar)»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D2367 [слово] раньше «Gondorian tree» → позже «Gondorian hardwood»
+D4239 [слово] раньше «knife» → позже «dagger, knife»
+D5331 [имя: прочее] раньше «April, *Freshness» → позже «April, *Freshness»
+D4863 [слово] раньше «keen, sharp, piercing» → позже «keen, sharp, acute»
+D5071 [корень] раньше «*blessed» → позже «good (physically), blessed, fortunate, prosperous, health(y)»
+D5123 [слово] раньше «wheel» → позже «spinning wheel, turn-table»
+D2991 [имя: место] раньше «Tower of the Moon» → позже «Tower of the (Rising) Moon»
+D3147 [имя: человек] раньше «Master of Fate, Conqueror of Fate» → позже «Master of Doom»
+D3511 [слово] раньше «five» → позже «five»
+D4967 [слово] раньше «young, new» → позже «young, new»
+D3875 [слово] раньше «summer» → позже «summer»
+D5643 [имя: место] раньше «Earth, world» → позже «The World»
+D5591 [корень] раньше «head» → позже «head»
+D4915 [корень] раньше «*beauty» → позже «*beauty»
+D4662 [слово] раньше «to shoot up, grow (high)» → позже «to grow»
+D3823 [слово] раньше «spell, evil enchantment of magic» → позже «spell, charm»
+D4499 [слово] раньше «to destine» → позже «to define, decree, destine»
+D5799 [корень] раньше «air, breath, exhale, puff» → позже «blow, move with audible sound (of air)»
+D5435 [имя: место] раньше «Lonely Mt.» → позже «Lonely Mountain»
+D2731 [слово] раньше «finger» → позже «finger»
+D3979 [корень] раньше «make twang; play harp» → позже «play (on stringed instrument)»
+D4707 [слово] раньше «to kindle, set light to» → позже «to (cause to) shine, light up, kindle (lamp etc.)»
+D2679 [слово] раньше «feather» → позже «feather»
+D3251 [слово] раньше «son» → позже «son»
+D3927 [слово] раньше «sharp» → позже «keen, sharp, acute»
+D2469 [слово] раньше «juice» → позже «juice»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D2315 [имя: человек] раньше «Faithful» → позже «*Faithful»
+D3347 [слово] раньше «eight» → позже «eight»
+D5695 [слово] раньше «eagle» → позже «eagle»
+D2107 [слово] раньше «land, country» → позже «land, dwelling-place, region where certain people live»
+D4395 [слово] раньше «fish» → позже «fish»
+D4551 [слово] раньше «thither» → позже «thither»
+D2055 [слово] раньше «knot» → позже «knot»
+D2887 [слово] раньше «historical» → позже «historical»
+D2211 [слово] раньше «*red» → позже «red»
+D3572 [слово] раньше «head, hill» → позже «head, hill»
+D2263 [слово] раньше «when, whenever» → позже «whenever»
+D2575 [корень] раньше «be alive, flourish» → позже «*be alive, flourish»
+D3833 [слово] раньше «wrist» → позже «wrist»
+D5747 [слово] раньше «long» → позже «long, far»
+D4291 [слово] раньше «nail, pin» → позже «*nail»
+D4187 [имя: прочее] раньше «Elf» → позже «Elf»
+D4031 [слово] раньше «iris» → позже «iris»
+D5467 [слово] раньше «to sing» → позже «to sing, recite poem»
+D3615 [слово] раньше «treasure, thing of great worth, jewel» → позже «jewel, precious thing, treasure»
+D1524 [слово] раньше «and» → позже «and»
+D4811 [корень] раньше «*surf» → позже «*surf»
+D5019 [слово] раньше «*six» → позже «six»
+D3747 [слово] раньше «ship» → позже «ship»
+D3667 [слово] раньше «you (emphatic polite)» → позже «you (emphatic polite)»
+D4343 [слово] раньше «lady» → позже «lady»
+D3043 [слово] раньше «lonely» → позже «lonely»
+D3459 [имя: прочее] раньше «June, ?Before-summer» → позже «June, ?Before-summer»
+D5227 [слово] раньше «thick» → позже «thick, fat»
+D2835 [слово] раньше «gate» → позже «gate, door»
+D2627 [слово] раньше «flat isle on a river» → позже «*flat isle on a river»
+D5175 [слово] раньше «stink, stench» → позже «stench»
+D3199 [корень] раньше «holy spirit» → позже «good (morally), blessed, holy, unmarred, free from evil»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D4759 [слово] раньше «jagged hedge of spikes» → позже «*jagged hedge of spikes»
+D2382 [имя: место] раньше «Deadly Nightshade» → позже «Deadly Nightshade»
+D2052 [имя: место] раньше «Land of Shadow» → позже «Land Outside»
+D3407 [слово] раньше «black, dark» → позже «black»
+D4014 [слово] раньше «three» → позже «three»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D3355 [слово] раньше «serpent, dragon» → позже «fish-dragon, sea-serpent»
+D2523 [слово] раньше «broken» → позже «broken»
+D3095 [слово] раньше «sharp, pointed, piercing» → позже «sharp; *point»
+D5383 [слово] раньше «away, back there; ago» → позже «away back; ago»
+D1134 [имя: прочее] раньше «mid-summer’s day» → позже «Midyear (week)»
+D3563 [слово] раньше «(starry) twilight, starlit dusk» → позже «(starry) twilight, (usually) time near dawn»
+D4447 [слово] раньше «wolf» → позже «wolf, dog»
+D4603 [слово] раньше «five» → позже «five»
+D2471 [слово] раньше «east» → позже «east, uprising, sunrise»
+D2783 [слово] раньше «honey» → позже «honey»
+D5487 [имя: народ] раньше «People of Gondolin» → позже «People of Gondolin»
+D5279 [слово] раньше «closed» → позже «closed, shut»
+D4404 [слово] раньше «eleven» → позже «eleven»
+D5851 [корень] раньше «*sound» → позже «of resonant sounds»
+D4083 [имя: человек] раньше «Nightingale» → позже «Nightingale»

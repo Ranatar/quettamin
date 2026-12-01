@@ -1,0 +1,94 @@
+D5736 [имя: человек] раньше «Child of Tears» → позже «Tear-maiden; Tearful»
+D3385 [корень] раньше «this here by me» → позже «this, here, now»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D5499 [слово] раньше «fine, slender, thin, small» → позже «slender»
+D5060 [корень] раньше «out, forth» → позже «out, forth»
+D3562 [слово] раньше «through» → позже «through»
+D5580 [имя: прочее] раньше «Autumn» → позже «Fire-fading, Autumn»
+D4124 [слово] раньше «to lie» → позже «to lie»
+D2772 [имя: прочее] раньше «Pale Blossom» → позже «White Blossom»
+D3344 [слово] раньше «base, root, root-word» → позже «base, root, root-word»
+D4800 [слово] раньше «babe, a tiny baby» → позже «baby»
+D2564 [имя: человек] раньше «Ruddy-face» → позже «Red-face»
+D3136 [слово] раньше «speech, talk» → позже «tongue, language, talk»
+D3240 [слово] раньше «eagle» → позже «eagle»
+D3552 [имя: человек] раньше «Empty-handed» → позже «Empty-handed»
+D5332 [слово] раньше «half, half a ...» → позже «half»
+D2928 [слово] раньше «to hang, dangle» → позже «*to hang, dangle»
+D1854 [слово] раньше «small» → позже «small»
+D4852 [слово] раньше «yoke» → позже «yoke»
+D3292 [корень] раньше «*long» → позже «long; far»
+D3760 [имя: место] раньше «Land of Gift» → позже «Land of Gift»
+D2096 [слово] раньше «to dream» → позже «to dream»
+D0153 [корень] раньше «support» → позже «foot»
+D5476 [слово] раньше «autumn» → позже «fading; [late] autumn»
+D5008 [имя: человек] раньше «King of Eagles» → позже «King of Eagles»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D4540 [слово] раньше «rust» → позже «rust»
+D5684 [слово] раньше «ship, boat» → позже «ship, boat»
+D4332 [слово] раньше «sword-point» → позже «short stabbing sword»
+D3188 [имя: прочее] раньше «King of Dreams» → позже «*Dream Lands»
+D5840 [слово] раньше «dreamy, dreamlike» → позже «dreamy»
+D3032 [слово] раньше «impossible to make» → позже «not feasible, impossible»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D5788 [слово] раньше «leaf» → позже «leaf»
+D4644 [слово] раньше «breath; spirit» → позже «breath; (movement of) spirit, emission of power (of will or desire)»
+D3500 [слово] раньше «twilight» → позже «twilight»
+D4020 [слово] раньше «?ship» → позже «ship»
+D5632 [слово] раньше «to hew» → позже «to hew»
+D2148 [слово] раньше «worm» → позже «worm»
+D2460 [имя: прочее] раньше «Newyear’s Day» → позже «first day of the year»
+D3968 [корень] раньше «ring, sing, give out a sweet sound» → позже «ring(ing)»
+D3396 [имя: прочее] раньше «language(s) of the Avari» → позже «language(s) of the Avari, *of the Avari»
+D3959 [слово] раньше «mast» → позже «mast»
+D5528 [слово] раньше «lament, lamentation, weeping» → позже «lament, sorrow»
+D3448 [слово] раньше «door» → позже «gate, door»
+D3864 [слово] раньше «half» → позже «half»
+D4176 [слово] раньше «thirsty» → позже «thirsty»
+D4694 [корень] раньше «*lick up» → позже «lick up, *sip»
+D4592 [слово] раньше «dusk» → позже «dusk»
+D2200 [слово] раньше «small flower» → позже «small (single) flower»
+D2824 [слово] раньше «daughter» → позже «*daughter»
+D2356 [слово] раньше «day (24 hours)» → позже «day, morning»
+D0118 [имя: место] раньше «Black Glass» → позже «Black Glass»
+D4488 [имя: место] раньше «City of Stone, Dwelling of Stone» → позже «Stone of the World»
+D2512 [слово] раньше «star» → позже «star; (bright) spark, silver glint, twinkle of light»
+D2252 [имя: человек] раньше «hound» → позже «Great Dog, Hound»
+D3708 [слово] раньше «great wind» → позже «wind»
+D2980 [корень] раньше «*foam» → позже «*foam»
+D3916 [слово] раньше «they (emphatic); 3rd sg. fem. pronoun» → позже «they (emphatic)»
+D2876 [слово] раньше «queen» → позже «queen, spouse; supreme, sublime»
+D4072 [слово] раньше «bark, skin, peel» → позже «skin, fell»
+D5164 [слово] раньше «other (of two)» → позже «the other (of two); second [of two items]; or else»
+D4570 [слово] раньше «grey» → позже «grey, light grey, pale grey»
+D5268 [слово] раньше «to count» → позже «to count, number»
+D2408 [имя: прочее] раньше «winter» → позже «Winter»
+D2668 [слово] раньше «yellow» → позже «yellow, of golden colour»
+D2375 [слово] раньше «eight» → позже «eight»
+D3084 [корень] раньше «come, approach, move towards (point of speaker)» → позже «come, approach, move towards (point of speaker)»
+D1524 [слово] раньше «and» → позже «and»
+D2253 [слово] раньше «willow-tree» → позже «*willow»
+D3656 [имя: человек] раньше «One-handed» → позже «One-handed»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D2044 [слово] раньше «to give» → позже «to give»
+D4956 [корень] раньше «*slay» → позже «hew, slay»
+D4228 [слово] раньше «the heavens, firmament, sky» → позже «the heavens, firmament, sky»
+D5112 [слово] раньше «always, at all times, ever» → позже «*always»
+D4904 [имя: прочее] раньше «Book-language» → позже «Book-language»
+D2304 [слово] раньше «slave, thrall» → позже «slave»
+D5372 [слово] раньше «second, next» → позже «second»
+D0598 [слово] раньше «throat» → позже «neck»
+D2816 [слово] раньше «north» → позже «north»
+D4384 [слово] раньше «roof; sky» → позже «dome, high roof»
+D4280 [корень] раньше «howl» → позже «howl; falsify, deform, disguise»
+D3604 [корень] раньше «*poison» → позже «*bitter, poison»
+D2720 [слово] раньше «to refresh» → позже «to renew, refresh»
+D3812 [слово] раньше «leap» → позже «leap»
+D2616 [слово] раньше «time» → позже «time, hour»
+D5216 [слово] раньше «(friend), lover» → позже «friend, lover»
+D4696 [имя: место] раньше «Rainbow Cleft» → позже «Rainbow Cleft»
+D5320 [слово] раньше «day» → позже «sunlight, warmth (especially of the sun); day»
+D5424 [слово] раньше «same» → позже «the same, the identical»
+D4748 [корень] раньше «*keen, sharp» → позже «keen, sharp, acute»
+D4436 [слово] раньше «ear, handle (of a jar)» → позже «ear»

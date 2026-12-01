@@ -1,0 +1,100 @@
+D4462 [имя: прочее] раньше «female god» → позже «Female Vala»
+D5294 [слово] раньше «female» → позже «female»
+D3110 [слово] раньше «wall» → позже «wall»
+D3370 [слово] раньше «ground, earth» → позже «earth»
+D4046 [корень] раньше «do, make» → позже «make, build, construct»
+D4548 [слово] раньше «144, a gross; a great number» → позже «gross (144)»
+D4202 [слово] раньше «dwarf-glass» → позже «glass, crystal»
+D5554 [имя: место] раньше «Deadly Nightshade» → позже «Deadly Nightshade»
+D4618 [слово] раньше «dear, beloved» → позже «dear»
+D2746 [слово] раньше «proper, right, as it should be, fair» → позже «fair»
+D3266 [слово] раньше «to wed, marry, join others in marriage; (refl.) to get married» → позже «to wed»
+D2642 [слово] раньше «swan» → позже «swan»
+D3474 [слово] раньше «naked» → позже «naked (of persons)»
+D4410 [имя: прочее] раньше «longbeard» → позже «Longbeard»
+D5689 [слово] раньше «garment» → позже «garment»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D5182 [корень] раньше «*man» → позже «adult male, man; bridegroom»
+D4254 [слово] раньше «when, whenever» → позже «whenever»
+D3058 [слово] раньше «to prick» → позже «to prick»
+D2694 [имя: место] раньше «Forest of Night» → позже «Forest of Night»
+D4826 [слово] раньше «to drink» → позже «to drink»
+D3786 [слово] раньше «lovely, desirable» → позже «desirable, lovely, beautiful»
+D5502 [слово] раньше «dwarf» → позже «Dwarf (diminutive)»
+D0031 [слово] раньше «mother» → позже «mother»
+D2235 [слово] раньше «tress, braid of hair» → позже «hair (especially of the head), tress or plait of hair»
+D4722 [слово] раньше «pale» → позже «pale, vague, faint, dim to see»
+D2954 [слово] раньше «orange» → позже «orange [fruit]»
+D3422 [слово] раньше «gold» → позже «gold»
+D5190 [слово] раньше «tower» → позже «tower, fort, city (with a citadel and central watch tower)»
+D4566 [слово] раньше «south» → позже «south»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D3214 [слово] раньше «long» → позже «(for) long»
+D4675 [корень] раньше «remain alone» → позже «one, only, be alone, deprived»
+D2902 [слово] раньше «narrator, reciter, minstrel» → позже «speaker, reciter»
+D4930 [слово] раньше «mast» → позже «mast»
+D3838 [имя: прочее] раньше «March» → позже «March, *Windy-one»
+D4112 [слово] раньше «the one who, the one that» → позже «who»
+D2538 [слово] раньше «tress» → позже «tress, lock [of hair]»
+D5606 [слово] раньше «to grow» → позже «to grow (of plants)»
+D2148 [слово] раньше «worm» → позже «worm»
+D2382 [имя: место] раньше «Deadly Nightshade» → позже «Deadly Nightshade»
+D3526 [слово] раньше «wilderness» → позже «wilderness; wild beast, large beast»
+D2590 [корень] раньше «heap up» → позже «*mound, heap»
+D3890 [слово] раньше «ship, boat» → позже «boat»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D5866 [слово] раньше «mood, heart» → позже «interior reflection or mind, the mind in its purposing faculty, the will; mood, heart»
+D5658 [слово] раньше «blow fly» → позже «large fly»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D4774 [слово] раньше «jaw, row of teeth» → позже «jaws»
+D2798 [слово] раньше «jewel, precious thing, treasure» → позже «jewel, precious thing, treasure»
+D2330 [слово] раньше «father, daddy» → позже «father (hypocoristic)»
+D2174 [слово] раньше «is not» → позже «to not be, to not do»
+D2278 [слово] раньше «queen» → позже «queen»
+D4878 [корень] раньше «rise, up, high» → позже «up(wards); rise (up), go high, mount»
+D4982 [имя: прочее] раньше «Wednesday» → позже «*Wednesday, Heavens-day»
+D4514 [слово] раньше «cruel, evil» → позже «cruel»
+D3318 [слово] раньше «awakening» → позже «awakening»
+D3630 [слово] раньше «to hunt» → позже «to hunt»
+D5814 [корень] раньше «bow» → позже «bow, [ᴱ√] bend»
+D4967 [слово] раньше «young, new» → позже «young, new»
+D3097 [слово] раньше «sharp, piercing, shrill; acute (pain)» → позже «fine, acute»
+D4632 [слово] раньше «under» → позже «under»
+D3405 [имя: прочее] раньше «Cleaver of Throngs» → позже «Throng-cleaver»
+D3994 [слово] раньше «brook, small river» → позже «brook»
+D3942 [слово] раньше «icicle» → позже «icicle»
+D5086 [имя: место] раньше «Plain of Ash» → позже «Plain of Ashes»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D5450 [корень] раньше «same, alike» → позже «same, alike»
+D4373 [слово] раньше «sick, ill; pallid, wan» → позже «sickly, sick, ill»
+D2434 [слово] раньше «to drink» → позже «to drink»
+D0663 [слово] раньше «hence!, begone, be off; (as av.) away, hence, off» → позже «be off!»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D2122 [слово] раньше «grit, coarse grain or powder» → позже «grit»
+D3682 [слово] раньше «torture» → позже «torture»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D5710 [слово] раньше «gold» → позже «gold (metal)»
+D5034 [слово] раньше «gull» → позже «gull»
+D5242 [слово] раньше «demon» → позже «demon, powerful hostile and terrible creature»
+D3162 [слово] раньше «harp» → позже «harp»
+D2850 [слово] раньше «a blow with an axe» → позже «axe-stroke»
+D5646 [корень] раньше «one of the wise folk, Gnome» → позже «*one of the wise folk, Gnome»
+D4757 [корень] раньше «maiden, daughter, [orig.] female of any kind or age» → позже «maiden, girl, virgin; woman»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D3006 [слово] раньше «bad» → позже «bad, evil, wrong; gloom(y)»
+D2486 [имя: прочее] раньше «?Day of Kings» → позже «alternate name of the last day of the Eldarin six-day week»
+D3578 [слово] раньше «to run, roll» → позже «*to run»
+D3734 [слово] раньше «sword, broadsword» → позже «sword»
+D2070 [слово] раньше «full» → позже «full»
+D5346 [корень] раньше «*crown» → позже «wreathe, twine, wind about; wreath, garland, crown»
+D2354 [слово] раньше «empty, bare, leafless (esp. of trees)» → позже «bare, naked; smooth, shaven»
+D4306 [слово] раньше «to come» → позже «to come»
+D4150 [корень] раньше «sing» → позже «sing, trill»
+D5398 [слово] раньше «ash[en]» → позже «ashen, ashy, of ash, ash-coloured, dusty»
+D5774 [корень] раньше «*young» → позже «new, fresh, young»
+D5762 [слово] раньше «under» → позже «under, beneath»
+D4358 [слово] раньше «thorn» → позже «spine, thorn, point»
+D4098 [слово] раньше «to beat» → позже «to beat, batter; *to clap, applaud (with palms)»
+D5138 [имя: прочее] раньше «Sun» → позже «Sun»
+D4670 [имя: прочее] раньше «gnome» → позже «one of the wise folk, Gnome»
+D2226 [имя: человек] раньше «One-handed» → позже «One-handed»

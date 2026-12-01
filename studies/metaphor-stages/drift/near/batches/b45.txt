@@ -1,0 +1,93 @@
+D4001 [слово] раньше «to stick out» → позже «to stick out»
+D5249 [слово] раньше «meeting» → позже «meeting (of pathways)»
+D2649 [слово] раньше «opening, beginning, overture» → позже «beginning»
+D3452 [слово] раньше «to, towards» → позже «to, towards»
+D0951 [слово] раньше «spider» → позже «gloom»
+D2077 [слово] раньше «*after» → позже «*after»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D2805 [слово] раньше «hill» → позже «mount, mountain, hill»
+D5613 [имя: прочее] раньше «Gnome» → позже «one of the wise folk, Gnome»
+D4417 [слово] раньше «to love» → позже «to love»
+D2961 [слово] раньше «bald» → позже «bald»
+D5873 [имя: место] раньше «Hollin» → позже «Hollin»
+D2909 [слово] раньше «one sixth» → позже «one sixth»
+D5145 [слово] раньше «few» → позже «very little, few; a small amount, a small quantity»
+D2337 [имя: человек] раньше «*Fear Stench» → позже «?Mist of Fear»
+D5769 [слово] раньше «water, river, stream» → позже «water»
+D5717 [слово] раньше «innumerable» → позже «without reckoning, numberless, innumerable, countless, endless»
+D3101 [слово] раньше «mother» → позже «mother»
+D5301 [слово] раньше «lord» → позже «master, lord»
+D2129 [слово] раньше «iron» → позже «iron»
+D3273 [слово] раньше «tenth» → позже «tenth»
+D4720 [имя: место] раньше «Elf-river» → позже «River under Veil»
+D3117 [слово] раньше «blue, deep blue» → позже «blue»
+D2285 [слово] раньше «to gnaw, erode, wear away» → позже «to fret, wear away»
+D2857 [слово] раньше «bear» → позже «bear»
+D4209 [слово] раньше «nomand, wanderer (f.)» → позже «wanderer, pilgrim»
+D2701 [корень] раньше «*fire, kindle» → позже «kindle, set light to, fire, light»
+D4937 [слово] раньше «lode, vein» → позже «course, water-channel; lode»
+D2441 [слово] раньше «to lick» → позже «to lick»
+D3949 [слово] раньше «summer» → позже «summer»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D4469 [слово] раньше «Talking Tree» → позже «?spirit tree»
+D2753 [корень] раньше «wind, weave» → позже «weave, twine, weaving with cross-threads or withes»
+D1449 [слово] раньше «tame beast» → позже «animal»
+D2240 [слово] раньше «bowed, bent, concave» → позже «bowed, bow-shaped, bent»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D3793 [корень] раньше «blow» → позже «blow (of wind), be disturbed»
+D2181 [слово] раньше «four» → позже «four»
+D2493 [имя: место] раньше «Land of Seven Rivers» → позже «Land of Seven Rivers»
+D4625 [слово] раньше «brother» → позже «brother»
+D2389 [корень] раньше «have life» → позже «live, have life»
+D4157 [имя: прочее] раньше «Flame of the West» → позже «Flame of the West»
+D4681 [слово] раньше «palm of hand» → позже «palm, flat of the hand»
+D3533 [корень] раньше «batter, thud, beat» → позже «beat, hew»
+D2545 [слово] раньше «ship, boat» → позже «(sharp-prowed) ship; swift gliding»
+D3637 [слово] раньше «farewell» → позже «farewell»
+D5197 [слово] раньше «holy place, fane, sanctuary» → позже «hallow, fane»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D4833 [слово] раньше «here, now (for both you and me)» → позже «here»
+D2319 [слово] раньше «dwarf» → позже «dwarf»
+D2233 [имя: прочее] раньше «(fem.) mortal man» → позже «(Female) Mortal»
+D2597 [слово] раньше «cave» → позже «roof, cave»
+D5316 [слово] раньше «minstrel» → позже «minstrel, reciter»
+D4573 [слово] раньше «fierce» → позже «wild, fierce»
+D5509 [слово] раньше «to flow, stream, float» → позже «to float»
+D3169 [слово] раньше «fire» → позже «fire, heat»
+D4521 [слово] раньше «dream» → позже «dream, vision»
+D4053 [слово] раньше «stone, rock» → позже «stone (as a material)»
+D4261 [корень] раньше «rest» → позже «rest»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D3481 [слово] раньше «you (emphatic)» → позже «you (emphatic polite)»
+D3897 [имя: человек] раньше «Windlord» → позже «Windlord»
+D4989 [слово] раньше «shining, light of day» → позже «ray of light»
+D5561 [имя: место] раньше «Middle-earth» → позже «Middle-earth»
+D4885 [слово] раньше «nightingale» → позже «nightingale»
+D5353 [имя: прочее] раньше «*Monday, Moon-day» → позже «*Monday, Moon-day»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D3741 [слово] раньше «dead, dying» → позже «dead»
+D3325 [имя: прочее] раньше «Moon» → позже «Moon»
+D4509 [слово] раньше «can; to know how to; to have knowledge, craft or skill» → позже «to have knowledge»
+D3585 [имя: человек] раньше «Elfstone» → позже «Elfstone»
+D3429 [корень] раньше «taste» → позже «taste, select, choose»
+D2623 [слово] раньше «year, circle» → позже «year»
+D3221 [корень] раньше «be, exist» → позже «be, exist»
+D3689 [слово] раньше «to handle, stroke, feel; to deal with, wield, treat» → позже «to handle, wield, manage, deal with»
+D5821 [имя: место] раньше «Great Sea» → позже «Great Sea»
+D3065 [имя: место] раньше «Last Peak» → позже «Last Peak»
+D4729 [слово] раньше «fifteen» → позже «*fifteen»
+D4313 [слово] раньше «throat» → позже «throat»
+D3377 [слово] раньше «*like that (relative)» → позже «as, like, [lit.] in the same way as»
+D0031 [слово] раньше «mother» → позже «mother»
+D5665 [слово] раньше «father» → позже «father»
+D5457 [слово] раньше «bark» → позже «bark»
+D4781 [имя: место] раньше «Hill of the Hat» → позже «Bald Hill»
+D5405 [слово] раньше «gift» → позже «gift»
+D4677 [слово] раньше «rainbow» → позже «rainbow»
+D3845 [слово] раньше «to sew» → позже «*to sew»
+D3013 [слово] раньше «this» → позже «this»
+D5093 [корень] раньше «*small, less» → позже «small»
+D5041 [слово] раньше «to make wander» → позже «to stray, *wander»
+D4105 [слово] раньше «we (emphatic inclusive dual)» → позже «we, thou-and-I (emphatic inclusive dual)»
+D4365 [слово] раньше «man, male of the Elda» → позже «man, warrior»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»

@@ -1,0 +1,95 @@
+D4089 [имя: человек] раньше «Werewolf Pale» → позже «Werewolf»
+D3550 [корень] раньше «juice» → позже «juice»
+D4330 [слово] раньше «realm» → позже «region, realm, particular land or region»
+D4652 [слово] раньше «palm of the hand» → позже «palm of hand»
+D0401 [слово] раньше «to possess» → позже «to have»
+D2926 [слово] раньше «unique» → позже «single, distinct, unique»
+D2822 [слово] раньше «clan, family, ‘house’» → позже «family, kindred, clan, house; race, tribe, people»
+D3291 [имя: прочее] раньше «July» → позже «July»
+D3602 [слово] раньше «to see» → позже «to see, behold, look»
+D0233 [корень] раньше «*camel» → позже «lump»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D2614 [слово] раньше «a healing herb» → позже «a healing plant»
+D2666 [слово] раньше «prop, support» → позже «support, prop»
+D3290 [слово] раньше «to jump, leap» → позже «to leap»
+D5630 [слово] раньше «*his (emphatic possessive)» → позже «his, *her, its (emphatic possessive)»
+D2354 [слово] раньше «empty, bare, leafless (esp. of trees)» → позже «bare, naked; smooth, shaven»
+D3706 [корень] раньше «hump» → позже «hump»
+D2041 [слово] раньше «heart (physical)» → позже «heart (physical organ)»
+D2094 [слово] раньше «to live» → позже «to live»
+D4018 [слово] раньше «crow» → позже «crow»
+D3758 [корень] раньше «*fringe» → позже «*fringe»
+D2302 [слово] раньше «sheep» → позже «sheep»
+D4954 [имя: место] раньше «Red Valley» → позже «?Red Valley»
+D5734 [слово] раньше «only» → позже «*only, alone»
+D5422 [слово] раньше «swan» → позже «swan»
+D2562 [слово] раньше «grey» → позже «grey, light grey, pale grey»
+D3342 [слово] раньше «death» → позже «(process of) death, (death) agony»
+D5539 [слово] раньше «ship» → позже «ship»
+D3914 [слово] раньше «fire, heat» → позже «heat»
+D2458 [слово] раньше «voice» → позже «voice, resonance of the vocal chords, vowel»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D5006 [слово] раньше «roof» → позже «roof»
+D4798 [имя: прочее] раньше «Golden Book» → позже «Golden Book»
+D5370 [имя: народ] раньше «Dwarves» → позже «Dwarves»
+D3498 [слово] раньше «father» → позже «father»
+D3654 [слово] раньше «today, nowadays, this morning, this very day» → позже «today»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D2718 [слово] раньше «fate, doom» → позже «fate, doom»
+D4486 [слово] раньше «to make white (or pale), whiten» → позже «to make white, whiten»
+D3082 [слово] раньше «riches, wealth» → позже «wealth, abundance»
+D2406 [корень] раньше «flow» → позже «flow»
+D4382 [слово] раньше «spring» → позже «spring»
+D5266 [корень] раньше «grow» → позже «*grow»
+D5331 [имя: прочее] раньше «April, *Freshness» → позже «April, *Freshness»
+D5526 [слово] раньше «earth, soil, land» → позже «soil, earth; Great Lands»
+D3608 [слово] раньше «far-seer» → позже «far-gazer, far-seer»
+D3966 [корень] раньше «eat» → позже «eat»
+D4434 [слово] раньше «here» → позже «here»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D5474 [слово] раньше «*man, male of the Elda» → позже «man, warrior»
+D4070 [слово] раньше «shuddering, horror» → позже «shuddering»
+D2510 [слово] раньше «of wood, wooden» → позже «wooden»
+D3134 [слово] раньше «swallow» → позже «swallow»
+D2250 [слово] раньше «manly, male» → позже «manly, masculine»
+D5214 [слово] раньше «to blow» → позже «to blow, fly or stream in the wind»
+D5318 [слово] раньше «winter» → позже «winter»
+D4538 [слово] раньше «*werewolf» → позже «werewolf»
+D2978 [слово] раньше «summer» → позже «summer»
+D5838 [слово] раньше «king» → позже «king (of a whole tribe)»
+D4590 [слово] раньше «to strip, flay, peel skin» → позже «to strip»
+D2770 [слово] раньше «stone» → позже «stone as a material»
+D4174 [слово] раньше «*gold» → позже «gold (metal)»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D5162 [слово] раньше «mountain» → позже «mountain»
+D2874 [слово] раньше «(axe) blade» → позже «blade of a cutting tool or weapon (especially sword-blade)»
+D3186 [слово] раньше «craftsman, smith» → позже «smith, builder, wright, artificer»
+D4746 [слово] раньше «tale, story, account, history» → позже «story, narrative, account, history»
+D3238 [слово] раньше «*underground city, fortress» → позже «underground stronghold»
+D2198 [слово] раньше «east, eastern; †rising» → позже «east»
+D2146 [корень] раньше «*under» → позже «*down, under»
+D4850 [имя: место] раньше «Rivendell» → позже «Rivendell»
+D2726 [слово] раньше «finger» → позже «finger»
+D5786 [корень] раньше «*drink» → позже «drink, drain»
+D2042 [слово] раньше «snake» → позже «snake, dragon»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D4392 [слово] раньше «to see» → позже «to see»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D4642 [имя: человек] раньше «Gloomweaver» → позже «Gloomweaver, *Shadow Spider»
+D4902 [слово] раньше «one, alone» → позже «one, alone»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D3446 [слово] раньше «until» → позже «until, up to, as far as, to the point, to reach, still»
+D4433 [слово] раньше «to live, be alive, have life» → позже «*to live, be alive, have life»
+D5058 [слово] раньше «foam, crest of wave, crest» → позже «foam, spindrift, spray»
+D3394 [слово] раньше «mighty, power[ful], doughty; good, excellent, useful (of things)» → позже «good (of things), useful, fit»
+D5110 [слово] раньше «to sing» → позже «to sing, recite poem»
+D4122 [корень] раньше «centre, middle» → позже «centre, middle; three»
+D3862 [корень] раньше «*border» → позже «*edge, border»
+D4694 [корень] раньше «*lick up» → позже «lick up, *sip»
+D2252 [имя: человек] раньше «hound» → позже «Great Dog, Hound»
+D3810 [имя: прочее] раньше «November, *First-winter» → позже «November, *Misty-one»
+D4278 [корень] раньше «*harbour, bay» → позже «*bay»
+D4226 [слово] раньше «to gush» → позже «to spring out (of water), spurt out, gush»
+D5578 [имя: прочее] раньше «Sun» → позже «Sun»
+D3030 [слово] раньше «hollow» → позже «hollow, cavernous»
+D5682 [имя: прочее] раньше «Thursday» → позже «Sea-day, *Thursday»

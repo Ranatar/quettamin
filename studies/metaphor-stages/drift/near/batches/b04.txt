@@ -1,0 +1,97 @@
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D2764 [слово] раньше «heavy; grave, serious» → позже «heavy»
+D2452 [слово] раньше «to spit» → позже «to spit»
+D2972 [слово] раньше «sorcery» → позже «black arts, sorcery, necromancy»
+D2868 [слово] раньше «to spit» → позже «to spit»
+D3076 [слово] раньше «root (especially edible roots)» → позже «root (especially as edible)»
+D5285 [слово] раньше «line, direction, route, road, path» → позже «path, course, line, direction, way»
+D3336 [слово] раньше «foot» → позже «foot; (lower) end»
+D3804 [слово] раньше «place» → позже «place»
+D2248 [корень] раньше «bow» → позже «bow, [ᴱ√] bend»
+D3388 [имя: прочее] раньше «gnome» → позже «one of the wise folk, Gnome»
+D4428 [имя: место] раньше «Pebbly» → позже «Pebbly»
+D4480 [слово] раньше «oats, grain (unground kernels of oats, wheat, etc.); flour» → позже «meal, flour»
+D5578 [имя: прочее] раньше «Sun» → позже «Sun»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D3908 [слово] раньше «lore, wisdom, ancient lore» → позже «lore»
+D1469 [корень] раньше «again, back» → позже «two»
+D3544 [слово] раньше «arrival» → позже «advent, arrival»
+D4324 [имя: прочее] раньше «History of the Silmarils» → позже «History of the Silmarils»
+D2287 [слово] раньше «wailing» → позже «wailing»
+D2816 [слово] раньше «north» → позже «north»
+D2122 [слово] раньше «grit, coarse grain or powder» → позже «grit»
+D3752 [слово] раньше «heart» → позже «heart (physical)»
+D5572 [слово] раньше «a run, race» → позже «race, running»
+D4948 [слово] раньше «Seventh» → позже «seventh»
+D4220 [слово] раньше «eight» → позже «eight»
+D5312 [слово] раньше «iron» → позже «iron»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D5104 [имя: народ] раньше «Orcs» → позже «Orcs»
+D4532 [слово] раньше «sickness» → позже «sickness»
+D4688 [слово] раньше «stone, rock» → позже «rock, stone (as a material)»
+D4584 [слово] раньше «confined to bed, a-bed, bedridden» → позже «bedridden, sick»
+D0107 [слово] раньше «hammer» → позже «hammer»
+D4792 [слово] раньше «giant» → позже «giant»
+D4636 [слово] раньше «row of spikes or teeth» → позже «jagged hedge of spikes»
+D5260 [корень] раньше «go away, depart, leave» → позже «away, forth; out»
+D3024 [слово] раньше «bud» → позже «sprout, bud»
+D3180 [корень] раньше «freeze» → позже «ice, [ᴹ√] freeze»
+D2556 [корень] раньше «scatter, sow» → позже «scatter, sow»
+D5728 [имя: человек] раньше «Jaws of Thirst» → позже «Jaws of Thirst»
+D3700 [корень] раньше «*change» → позже «change, alter(nate), shift»
+D5832 [слово] раньше «crooked, bent, wrong» → позже «crooked»
+D3232 [слово] раньше «builder, smith» → позже «builder, smith, wright, artificer»
+D4064 [слово] раньше «hook, crook» → позже «hook»
+D5416 [имя: прочее] раньше «Black-sword» → позже «Black Sword»
+D3856 [корень] раньше «*see» → позже «eye; look at, see, observe, direct gaze»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D2942 [слово] раньше «bridge» → позже «bridge»
+D5364 [слово] раньше «merry» → позже «merry»
+D5520 [корень] раньше «bore, tunnel» → позже «cave; delve underground, dig, excavate, tunnel, [ᴹ√] bore; [ᴱ√] hollow»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D2088 [слово] раньше «to do, make» → позже «to do, make, build»
+D4116 [слово] раньше «one breath» → позже «*breath, puff of breath»
+D5624 [слово] раньше «duress, prison» → позже «custody, safekeeping; prison, duress»
+D3648 [корень] раньше «watch, guard» → позже «watch (over), look at, observe, gaze at»
+D2504 [слово] раньше «bead, any small round thing, seed» → позже «seed, germ»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D4844 [имя: человек] раньше «Weaver» → позже «Weaver, Ever-weaving»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D5208 [слово] раньше «leaf; petal» → позже «leaf»
+D3284 [слово] раньше «occasion, time» → позже «time, occasion»
+D3596 [корень] раньше «*revolve» → позже «revolve on fixed point»
+D4213 [корень] раньше «cut, split» → позже «cut»
+D5156 [имя: человек] раньше «Son of the Dark» → позже «the Dark One»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D4168 [слово] раньше «arm, strength» → позже «arm»
+D4272 [слово] раньше «ever» → позже «ever»
+D3960 [слово] раньше «gift» → позже «gift, (orig.) thing handed, brought or sent to a person»
+D2608 [слово] раньше «final, ultimate, last» → позже «last, ultimate, final»
+D5406 [слово] раньше «ice-cold, icy, cold» → позже «bitter cold»
+D3440 [слово] раньше «Elf» → позже «Elf»
+D2722 [слово] раньше «(swift) horse» → позже «horse»
+D3026 [слово] раньше «time» → позже «time, occasion»
+D2660 [имя: место] раньше «Valley of Saruman» → позже «Valley of Saruman»
+D2712 [слово] раньше «death, agony» → позже «(process of) death, (death) agony»
+D4344 [слово] раньше «to fix, fasten» → позже «to fasten»
+D5000 [имя: человек] раньше «One-handed» → позже «Onehand(ed), One-hand Man»
+D5468 [слово] раньше «seat, chair» → позже «chair»
+D4376 [слово] раньше «bridge, joining, isthmus» → позже «joining»
+D5052 [слово] раньше «daddy, father» → позже «father (hypocoristic)»
+D5676 [слово] раньше «snake, dragon» → позже «dragon»
+D4740 [слово] раньше «to smell, sniff at» → позже «to smell [something]»
+D2920 [слово] раньше «old, aged, ancient» → позже «ancient, old(en)»
+D2296 [корень] раньше «son» → позже «son, young man, [orig.] male creature of any kind or age»
+D3128 [имя: прочее] раньше «Gnomish» → позже «Gnomish»
+D2400 [слово] раньше «harvest, autumn» → позже «autumn, harvest [time or act]»
+D4085 [слово] раньше «property» → позже «property, ‘own’»
+D4012 [имя: прочее] раньше «Green-elf» → позже «*Green-elf»
+D2036 [слово] раньше «of stone» → позже «*of stone»
+D5780 [слово] раньше «support, prop» → позже «prop, support»
+D4896 [слово] раньше «to watch» → позже «to watch, gaze; to ward, guard»
+D2244 [корень] раньше «mother» → позже «mother»
+D3492 [имя: место] раньше «Lonely Mountain» → позже «Lonely Mountain»
+D2140 [слово] раньше «sister» → позже «sister»
+D4773 [имя: место] раньше «Isengard» → позже «Isengard»
+D2348 [корень] раньше «shape, make» → позже «shape»
+D2192 [имя: место] раньше «Hill of Watch» → позже «Hill of Watch»

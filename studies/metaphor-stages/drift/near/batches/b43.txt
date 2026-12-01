@@ -1,0 +1,99 @@
+D3011 [слово] раньше «sickle» → позже «sickle»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D4415 [корень] раньше «crush, squeeze, pulp» → позже «?crush, pound»
+D5403 [слово] раньше «death agony, agony, death» → позже «death agony»
+D3531 [имя: человек] раньше «*Black Strife» → позже «Black Foe»
+D4467 [слово] раньше «on; above, upon» → позже «above»
+D4987 [слово] раньше «a letter» → позже «letter (epistola)»
+D4363 [слово] раньше «under» → позже «under, beneath»
+D4675 [корень] раньше «remain alone» → позже «one, only, be alone, deprived»
+D5819 [слово] раньше «gone, departed, lost» → позже «departed»
+D2855 [слово] раньше «to jerk, tuck» → позже «to jerk, give quick twist or move, twitch»
+D5299 [слово] раньше «heart» → позже «heart (physical)»
+D3167 [имя: прочее] раньше «November, *Misty» → позже «November, *Misty»
+D2283 [имя: человек] раньше «Mandos» → позже «Mandos, Dread Imprisoner»
+D3479 [слово] раньше «fenced field» → позже «*fenced field»
+D2647 [слово] раньше «today» → позже «*this day, today»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D5059 [корень] раньше «demonstrative pointing back» → позже «there, over there; (of time) back, ago»
+D4935 [имя: человек] раньше «The Grey» → позже «Grey-cloak, Greymantle»
+D3720 [имя: человек] раньше «Queen of Stars» → позже «Queen of the Stars, Star-queen»
+D3375 [слово] раньше «twenty» → позже «twenty»
+D4971 [имя: народ] раньше «High-man» → позже «High-men»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D3947 [слово] раньше «ice-cold» → позже «ice-cold»
+D2075 [имя: прочее] раньше «Foam-flower» → позже «Foam-flower»
+D4883 [слово] раньше «hand» → позже «hand»
+D2699 [слово] раньше «lofty» → позже «lofty»
+D4207 [слово] раньше «to shape» → позже «to shape, fashion»
+D3271 [слово] раньше «fall, falling; fallen, falling» → позже «fall»
+D3843 [имя: место] раньше «White Mountains» → позже «White Mountains»
+D2231 [слово] раньше «letter» → позже «letter; writing, grammar»
+D5767 [слово] раньше «straight» → позже «straight, right»
+D2335 [слово] раньше «kiss» → позже «(soft, sweet) kiss»
+D3583 [корень] раньше «*show» → позже «indicate, show»
+D4158 [имя: место] раньше «Empty and Wide» → позже «Wide and Empty»
+D4519 [слово] раньше «sickness» → позже «sickness»
+D1453 [слово] раньше «small» → позже «grey»
+D5507 [слово] раньше «bed» → позже «bed»
+D5734 [слово] раньше «only» → позже «*only, alone»
+D2959 [имя: народ] раньше «Son of Light, Valinorian Elda» → позже «Elves of the Light»
+D5195 [слово] раньше «song, poem» → позже «song, poem, lay»
+D3633 [имя: прочее] раньше «Year’s end» → позже «last day of the year»
+D4831 [корень] раньше «make, fashion» → позже «construct, make with tools»
+D2387 [слово] раньше «great tree» → позже «great tree»
+D5693 [слово] раньше «thirsty» → позже «thirsty»
+D5455 [слово] раньше «lake, pool» → позже «pool, lake»
+D5559 [слово] раньше «valley» → позже «(deep) valley»
+D4259 [слово] раньше «old» → позже «old»
+D4311 [слово] раньше «to bend» → позже «to bend»
+D5315 [слово] раньше «one eleventh» → позже «*one eleventh»
+D2439 [слово] раньше «spear» → позже «spear»
+D4779 [слово] раньше «ancestress, †mother» → позже «mother»
+D0582 [слово] раньше «a plain» → позже «force»
+D3427 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D4890 [слово] раньше «wolf» → позже «wolf»
+D2127 [имя: прочее] раньше «Friday» → позже «*Friday, Vala-day»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D5143 [имя: народ] раньше «Green-elves» → позже «Green-elves»
+D4051 [имя: прочее] раньше «male god» → позже «Power, God (m.)»
+D3999 [имя: человек] раньше «Queen of Stars» → позже «Queen of Stars»
+D5039 [слово] раньше «cat» → позже «cat»
+D3739 [имя: прочее] раньше «History of the Gnomes» → позже «the History of the Noldor»
+D2543 [слово] раньше «big shoe, clog, sabot» → позже «shoe»
+D3635 [слово] раньше «fine, slender» → позже «fine, slender»
+D5871 [корень] раньше «fortune, happiness; *power» → позже «*power»
+D5351 [слово] раньше «thorn, sword» → позже «thorn»
+D3063 [слово] раньше «people, folk» → позже «people, folk»
+D3144 [слово] раньше «to depart» → позже «to go, depart, disappear»
+D3791 [слово] раньше «gone, on the road, past, over, lost» → позже «gone (for good), departed, vanished, lost, past, over, dead»
+D3323 [имя: прочее] раньше «The One God» → позже «The One, God»
+D5091 [имя: прочее] раньше «uniconsonantal» → позже «uniconsonantal»
+D3219 [слово] раньше «bride» → позже «*bride»
+D4571 [слово] раньше «we (inclusive)» → позже «we, us (inclusive)»
+D3687 [имя: прочее] раньше «Tuesday» → позже «*Tuesday»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D4623 [слово] раньше «head, top, summit» → позже «head»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D5867 [имя: прочее] раньше «Not of Kôr» → позже «Not of Kôr»
+D2357 [слово] раньше «smooth» → позже «smooth»
+D4103 [корень] раньше «dual» → позже «dual»
+D2595 [слово] раньше «lion» → позже «lion»
+D2491 [слово] раньше «hammer» → позже «hammer»
+D5715 [слово] раньше «woman» → позже «woman, bride, lady»
+D2803 [слово] раньше «monster» → позже «monster»
+D5247 [слово] раньше «bright, light» → позже «bright, light»
+D3895 [корень] раньше «*honey» → позже «*honey»
+D2907 [слово] раньше «pen, nib» → позже «pen»
+D4727 [слово] раньше «cave, hollow, grot» → позже «cave, tunnel»
+D5663 [слово] раньше «to babble» → позже «to babble»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D4419 [имя: место] раньше «Black Gulf» → позже «Black Chasm, Black Pit»
+D4155 [слово] раньше «mound» → позже «mound, heap»
+D3808 [слово] раньше «good» → позже «useful, fit, good (of things)»
+D3115 [имя: место] раньше «Land of Willows» → позже «Land of Willows»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D2179 [слово] раньше «gift» → позже «gift»
+D2239 [слово] раньше «to hang (intr.)» → позже «to hang, dangle»
+D5611 [корень] раньше «die (in pain)» → позже «die, pain»
+D2751 [слово] раньше «singer» → позже «singer, singing bird»

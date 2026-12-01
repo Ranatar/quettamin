@@ -1,0 +1,99 @@
+D3019 [слово] раньше «wild, untamed» → позже «wild; wild beast»
+D3170 [слово] раньше «puff, breath, breeze» → позже «breeze, puff»
+D3326 [слово] раньше «young» → позже «young»
+D4782 [слово] раньше «to rise» → позже «to rise»
+D3014 [слово] раньше «bad» → позже «bad, evil, wrong; gloom(y)»
+D5458 [слово] раньше «rain» → позже «rain»
+D4106 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D3378 [слово] раньше «thing» → позже «thing»
+D0333 [слово] раньше «overcast» → позже «shady»
+D5770 [слово] раньше «to drink» → позже «to drink»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D3722 [имя: место] раньше «Land of Willows» → позже «Land of Willows»
+D2182 [слово] раньше «tale, saga, history» → позже «history, account»
+D3950 [корень] раньше «*maiden; woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D2234 [имя: человек] раньше «Greenleaf» → позже «Greenleaf»
+D4834 [имя: прочее] раньше «female god» → позже «Female Vala»
+D5302 [слово] раньше «arrangement, grouping; book» → позже «book»
+D2702 [слово] раньше «wool» → позже «wool»
+D2494 [слово] раньше «year» → позже «year»
+D2116 [имя: место] раньше «*South Water» → позже «*South Water»
+D4522 [слово] раньше «black» → позже «black»
+D4002 [корень] раньше «open, spread out, show» → позже «*open»
+D2598 [имя: прочее] раньше «Song of Gold» → позже «Song of Gold, Singing Gold»
+D3794 [слово] раньше «wild, untamed» → позже «wild, savage; wild beast»
+D3846 [слово] раньше «cat» → позже «cat»
+D5874 [слово] раньше «lip» → позже «lip»
+D4678 [имя: человек] раньше «Leaflock» → позже «Leaflock»
+D4938 [слово] раньше «dwarf» → позже «dwarf»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D4990 [слово] раньше «sufficient» → позже «sufficient, enough, quite»
+D5198 [слово] раньше «*(golden) blossom» → позже «(golden) blossom»
+D0598 [слово] раньше «throat» → позже «neck»
+D5562 [слово] раньше «love» → позже «love (a particular case [between two people])»
+D5614 [имя: прочее] раньше «Starlight» → позже «Starlight»
+D3586 [слово] раньше «sloping down, inclined» → позже «sloping down, (steeply) inclined»
+D2858 [слово] раньше «to watch; to keep, guard, preserve; to look at, gaze at, observe» → позже «to watch»
+D3742 [слово] раньше «pen» → позже «pen»
+D4158 [имя: место] раньше «Empty and Wide» → позже «Wide and Empty»
+D4336 [имя: прочее] раньше «female god» → позже «Female Vala»
+D4574 [слово] раньше «stream, flow» → позже «flowing, flood (tide), stream»
+D2130 [слово] раньше «so, yes (it is)» → позже «that is (so), yes»
+D5354 [имя: место] раньше «*Bitter-biting Fort» → позже «Bitter-biting Fort»
+D2546 [корень] раньше «count, reckon» → позже «count, reckon»
+D2078 [имя: человек] раньше «*Sheen of Ivrin» → позже «*Gleaming of Ivrin»
+D3430 [слово] раньше «goose» → позже «goose»
+D4118 [слово] раньше «?before» → позже «?before»
+D5666 [слово] раньше «to lick» → позже «to lick»
+D3898 [имя: место] раньше «Golden Cleft» → позже «*High Cleft of the Outer Circle»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D3066 [корень] раньше «two, both» → позже «both»
+D3855 [слово] раньше «to jump, leap» → позже «to leap»
+D4262 [корень] раньше «*star-folk» → позже «*Star-Folk, Elf»
+D5019 [слово] раньше «*six» → позже «six»
+D4366 [слово] раньше «lengthening, extension» → позже «lengthening»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D2962 [имя: место] раньше «Langstrand» → позже «Langstrand»
+D2390 [слово] раньше «may; particle of uncertainty» → позже «may (be)»
+D4886 [слово] раньше «leading, chief» → позже «prime, chief, pre-eminent»
+D4470 [слово] раньше «thirteenth» → позже «*thirteenth»
+D5250 [слово] раньше «greedy» → позже «greedy»
+D5094 [слово] раньше «*death» → позже «death»
+D2338 [имя: прочее] раньше «Friday» → позже «*Friday, Vala-day»
+D3274 [имя: человек] раньше «Rose» → позже «Rose»
+D5822 [слово] раньше «to eat» → позже «to eat»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D4626 [слово] раньше «to slay» → позже «to slay»
+D4054 [слово] раньше «to love» → позже «to love»
+D3222 [корень] раньше «*grass, mow» → позже «*grass»
+D5042 [слово] раньше «willow-tree» → позже «willow»
+D2577 [имя: место] раньше «Water of Awakening» → позже «Water of Awakening»
+D2403 [слово] раньше «ring, circle, disc» → позже «ring, circle»
+D4730 [слово] раньше «horn, trumpet» → позже «horn, trumpet»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D4160 [имя: человек] раньше «Greenleaf» → позже «Greenleaf»
+D3118 [слово] раньше «neck; isthmus» → позже «narrow neck, isthmus»
+D3690 [слово] раньше «to sing» → позже «to sing»
+D4210 [слово] раньше «countless» → позже «without reckoning, numberless, innumerable, countless, endless»
+D4418 [слово] раньше «a throng, crowd» → позже «pressed mass, crowd»
+D4314 [имя: место] раньше «Closed Door» → позже «Closed Door, Shut Door»
+D3482 [имя: прочее] раньше «Thursday» → позже «Sea-day, *Thursday»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D2754 [слово] раньше «without number, countless» → позже «without reckoning, numberless, innumerable, countless, endless»
+D5510 [слово] раньше «dark» → позже «*dark»
+D2286 [слово] раньше «hand» → позже «hand»
+D3191 [слово] раньше «iron» → позже «iron»
+D4421 [корень] раньше «*time» → позже «*time»
+D2650 [слово] раньше «fall, bump, drop» → позже «*fall»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D2806 [слово] раньше «another, other (of many)» → позже «anybody (thing, one) else; someone else, another»
+D5406 [слово] раньше «ice-cold, icy, cold» → позже «bitter cold»
+D3321 [слово] раньше «leap» → позже «leap»
+D3534 [имя: прочее] раньше «Feast of (Games and) Reuniting» → позже «Feast of Reuniting»
+D4933 [имя: место] раньше «Dead That Live Again» → позже «(Land of) the Dead that Live»
+D5146 [слово] раньше «master, lord» → позже «lord, master»
+D2910 [имя: человек] раньше «Fruit-giver» → позже «Fruit-giver»
+D2442 [слово] раньше «then, at that time mentioned, at that same time» → позже «*then, so, thus»
+D5188 [слово] раньше «friend» → позже «friend»
+D3638 [слово] раньше «sea» → позже «sea»
+D5718 [слово] раньше «pit, grave» → позже «pit»

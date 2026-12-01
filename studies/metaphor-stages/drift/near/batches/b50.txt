@@ -1,0 +1,95 @@
+D3022 [слово] раньше «people, men, folk» → позже «manhood; man-power, troop of able bodied men, host, regiment»
+D5254 [слово] раньше «tear» → позже «tear»
+D2342 [слово] раньше «ever» → позже «ever, everlastingly; an endless period»
+D4526 [слово] раньше «*finch» → позже «finch»
+D4318 [слово] раньше «after (of place), behind; after (only of time); than» → позже «yester-, *after»
+D5462 [имя: человек] раньше «Star-foam» → позже «Star-foam»
+D4890 [слово] раньше «wolf» → позже «wolf»
+D3226 [слово] раньше «spring» → позже «issue of water, spring, well, fountain»
+D3434 [имя: прочее] раньше «*Silvern Sickle» → позже «Sickle of the Gods»
+D5722 [имя: место] раньше «Sirion’s Well» → позже «Well of Sirion»
+D5202 [слово] раньше «to release» → позже «to release, set free, let go»
+D2498 [слово] раньше «?tale» → позже «tale, story»
+D4630 [слово] раньше «cleaver, sword» → позже «cleaver»
+D2810 [слово] раньше «bad, poor, wretched» → позже «mean, poor, bad»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D5566 [слово] раньше «firm, fixed, fast; steady, (stead)fast» → позже «firm, fixed, sure»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D5150 [слово] раньше «gold» → позже «gold»
+D5098 [слово] раньше «to fall onto, settle on, alight» → позже «to fall»
+D3538 [слово] раньше «uphill; arduous, difficult, tiresome» → позже «uphill»
+D2075 [имя: прочее] раньше «Foam-flower» → позже «Foam-flower»
+D2706 [имя: прочее] раньше «Wand of Death» → позже «Wand of Death»
+D5280 [слово] раньше «speech, language» → позже «speech, language»
+D4838 [слово] раньше «to give» → позже «to give, present; †to add to»
+D4297 [слово] раньше «father (child’s word)» → позже «father (hypocoristic)»
+D5618 [слово] раньше «king» → позже «king»
+D4422 [слово] раньше «haven, harbour, small landlocked bay» → позже «bay»
+D2134 [слово] раньше «large» → позже «abundant, in very great number, very large»
+D4214 [слово] раньше «oak» → позже «oak»
+D2203 [имя: прочее] раньше «Hammer of the Underworld» → позже «Hammer of the Underworld»
+D3850 [корень] раньше «one, only, be alone, deprived» → позже «one, single, only, alone»
+D5306 [слово] раньше «gull» → позже «gull»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D4162 [имя: прочее] раньше «January» → позже «January, *New-fire»
+D2238 [слово] раньше «roof; sky» → позже «dome, high roof»
+D4942 [корень] раньше «female» → позже «*female»
+D5514 [корень] раньше «*foam, splash» → позже «*foam»
+D2550 [имя: место] раньше «Swan-haven» → позже «Haven of the Swans»
+D2966 [слово] раньше «brooch, clasp, pin» → позже «brooch, clasp, fastener, pin»
+D5670 [слово] раньше «green» → позже «green»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D5774 [корень] раньше «*young» → позже «new, fresh, young»
+D2602 [слово] раньше «ever» → позже «ever, everlastingly; an endless period»
+D3382 [корень] раньше «*beauty» → позже «beauty (due to lack of fault or blemish); fair, beautiful»
+D3590 [слово] раньше «breaker, wave» → позже «foam, breaker»
+D4734 [корень] раньше «dwell, inhabit» → позже «settle, dwell; establish, fix, decide, determine, make a decision»
+D4370 [слово] раньше «elephant» → позже «elephant»
+D3954 [слово] раньше «craftsman, smith» → позже «craftsman, smith»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D5826 [слово] раньше «century» → позже «century (100 years)»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D3902 [слово] раньше «rest, repose, peace» → позже «*peace»
+D4006 [слово] раньше «Star-folk, Elf» → позже «star-folk, of the stars»
+D3018 [слово] раньше «thumb» → позже «thumb»
+D2450 [имя: прочее] раньше «Golden Rain» → позже «Golden Rain»
+D3070 [слово] раньше «misty» → позже «misty»
+D5410 [слово] раньше «cleft, pass» → позже «cleft, ravine, defile»
+D4936 [имя: место] раньше «Wall’s End» → позже «Wall’s End»
+D3122 [слово] раньше «head» → позже «head»
+D4474 [имя: человек] раньше «Star-maker, Lady of the Stars» → позже «Star-kindler»
+D2082 [слово] раньше «spark (star)» → позже «spark, [apparent] star»
+D5191 [корень] раньше «ever, eternal» → позже «ever, continual, unceasing»
+D3330 [слово] раньше «straight» → позже «straight, right»
+D3456 [слово] раньше «licking up (food or drink), gluttonous eating» → позже «gluttonous eating»
+D3278 [слово] раньше «compact, compressed» → позже «compressed»
+D3174 [имя: прочее] раньше «Sea-wing» → позже «Sea-wing»
+D5320 [слово] раньше «day» → позже «sunlight, warmth (especially of the sun); day»
+D5109 [имя: прочее] раньше «Refuser, One who does not go forth» → позже «Refuser, Elf who did not journey to Aman»
+D3642 [слово] раньше «flea» → позже «*flea»
+D4643 [имя: прочее] раньше «September, *First-autumn» → позже «September, *Yavanna-ness»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D4786 [корень] раньше «kiss» → позже «kiss»
+D4266 [слово] раньше «ten» → позже «ten»
+D2914 [слово] раньше «to slope, slip (down), slide down, fall» → позже «to slip, slide down, collapse, fall»
+D2862 [имя: народ] раньше «Dark-elves» → позже «Elves of the Darkness»
+D4578 [слово] раньше «golden» → позже «*golden»
+D4682 [имя: место] раньше «Silver Foam, Silver Rain» → позже «Silver Foam, Silver Rain»
+D5046 [слово] раньше «nightingale» → позже «nightingale»
+D2394 [слово] раньше «base, root, root-word» → позже «root»
+D3486 [слово] раньше «?brown» → позже «brown, swart, dark brown»
+D5358 [слово] раньше «cleft, ravine» → позже «*cleft, ravine»
+D3694 [слово] раньше «hammer» → позже «hammer»
+D4994 [корень] раньше «blow» → позже «blow (of wind), be disturbed»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D2758 [корень] раньше «foam» → позже «foam, splash»
+D4110 [слово] раньше «white, radiant» → позже «white, shimmering, shining; white and shining [thing]; dim, dimmed; filmy, fine-woven; (vague) apparition; cloud»
+D4058 [слово] раньше «south, left hand» → позже «south»
+D2290 [слово] раньше «to beget, create» → позже «to beget»
+D3798 [слово] раньше «long mark» → позже «long-mark»
+D2186 [слово] раньше «bear» → позже «bear»
+D2446 [слово] раньше «axe (blade)» → позже «broadsword-blade, axe-blade»
+D2654 [слово] раньше «they, them (dual)» → позже «they, them (dual)»
+D3746 [слово] раньше «cleft, gash, gully, ravine» → позже «cleft, cut, slash; pass»

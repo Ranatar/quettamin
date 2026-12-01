@@ -1,0 +1,105 @@
+D3079 [слово] раньше «small fly» → позже «fly»
+D4327 [слово] раньше «abundance, great quantity» → позже «great collection or crowd of things of the same sort, throng»
+D2854 [слово] раньше «glorious» → позже «glorious, brilliant»
+D5367 [слово] раньше «to carry» → позже «to bear, *carry, wear»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D2663 [слово] раньше «heart» → позже «heart (physical)»
+D5471 [слово] раньше «sticky substance, mire» → позже «mire»
+D4650 [корень] раньше «new, fresh, young» → позже «young»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D4483 [слово] раньше «white, clear white» → позже «snow, snow-white»
+D5055 [слово] раньше «tale, saying» → позже «tale, saga, history»
+D2143 [корень] раньше «in, inside» → позже «in, within, [ᴹ√] inside»
+D2371 [слово] раньше «lord» → позже «lord, master»
+D5731 [слово] раньше «slave» → позже «slave, thrall»
+D5159 [слово] раньше «pipeweed» → позже «pipeweed, nicotiana, *tobacco»
+D2195 [слово] раньше «†sword» → позже «sword»
+D5679 [имя: место] раньше «Blackroot» → позже «Blackroot»
+D5369 [слово] раньше «tear» → позже «tear»
+D5619 [слово] раньше «song» → позже «song, poem, lay»
+D5157 [слово] раньше «life» → позже «life»
+D0333 [слово] раньше «overcast» → позже «shady»
+D5523 [имя: место] раньше «Hells of Iron» → позже «Iron Prison, Hells of Iron»
+D3028 [слово] раньше «East, rising (of the sun)» → позже «east»
+D4951 [слово] раньше «hall» → позже «great hall»
+D5287 [имя: место] раньше «Mountains of Duress» → позже «Mountains of Tyranny»
+D5705 [слово] раньше «city» → позже «city, town (with wall round)»
+D5496 [корень] раньше «live, have life» → позже «*live, have life»
+D5003 [слово] раньше «elm, elm-wood» → позже «elm-tree»
+D3963 [слово] раньше «swan» → позже «swan»
+D5211 [слово] раньше «life, lifetime» → позже «life»
+D4587 [слово] раньше «to possess, have, hold» → позже «to hold, have»
+D4743 [имя: место] раньше «Everlasting Whiteness» → позже «Ever (Snow) White»
+D3339 [имя: прочее] раньше «Necklace of the Dwarves» → позже «Necklace of the Dwarves»
+D3599 [слово] раньше «licking up (food or drink), gluttonous eating» → позже «gluttonous eating»
+D2611 [корень] раньше «short» → позже «cut short, limit, confine, cramp»
+D2559 [имя: место] раньше «Plain of Thirst» → позже «Land of (Gasping) Thirst»
+D3287 [слово] раньше «echo» → позже «echo»
+D2507 [слово] раньше «snake» → позже «snake»
+D0738 [слово] раньше «lofty (of living things, trees, men)» → позже «wholesome»
+D4899 [слово] раньше «swan» → позже «swan»
+D2091 [слово] раньше «orange; piece of gold» → позже «orange [fruit]»
+D4847 [слово] раньше «land, dwelling-place, region where certain people live» → позже «land»
+D2499 [слово] раньше «roof» → позже «roofing, roof»
+D3547 [слово] раньше «maiden, maid» → позже «maiden, *virgin»
+D3183 [слово] раньше «horn» → позже «point, spike, (sharp) horn, tine, ending»
+D3235 [имя: прочее] раньше «Annals of Valinor» → позже «Annals of Valinor»
+D4067 [слово] раньше «here by us» → позже «here, now (for both you and me)»
+D2819 [слово] раньше «guarded» → позже «guarded»
+D2455 [корень] раньше «*grow» → позже «grow, thrive»
+D4639 [слово] раньше «release from bondage, release, freeing» → позже «release from bondage»
+D4015 [корень] раньше «flow, flow away (downhill), run (of water or rivers), run away especially downwards or at end» → позже «flow (down or away), run (of water or rivers), go away»
+D4535 [слово] раньше «gold» → позже «gold (light or colour)»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D2715 [имя: прочее] раньше «December, *Shuddering-one» → позже «December, *Shuddering-one»
+D3201 [слово] раньше «in the west, western» → позже «western»
+D5783 [слово] раньше «son» → позже «son»
+D5835 [слово] раньше «radiance, brilliance» → позже «glory, splendour, radiance, brilliance»
+D2247 [слово] раньше «cleft, pass between hills, gorge; chasm» → позже «cleft, pass»
+D2039 [корень] раньше «lie down» → позже «lie (down)»
+D2724 [имя: место] раньше «Dimrill-dale» → позже «Dimrill Dale»
+D4119 [слово] раньше «tyrant, oppressor» → позже «constrainer; tyrant, oppressor»
+D5107 [слово] раньше «to bring, come» → позже «to come»
+D4275 [слово] раньше «to roar, rush [making a rushing sound]» → позже «roaring»
+D3495 [слово] раньше «collection» → позже «gathering, assembly, assemblage, collection»
+D3859 [слово] раньше «tongue» → позже «tongue»
+D3391 [слово] раньше «a healing plant» → позже «kingsfoil, a healing herb»
+D5575 [слово] раньше «double» → позже «double»
+D5454 [слово] раньше «southern» → позже «southern»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D4431 [слово] раньше «foot; bottom, lowest part» → позже «foot; bottom»
+D2299 [слово] раньше «day, morning» → позже «(whole) day»
+D3131 [слово] раньше «a hair» → позже «(single) hair, filament»
+D5117 [слово] раньше «glass, crystal» → позже «glass, crystal»
+D5315 [слово] раньше «one eleventh» → позже «*one eleventh»
+D4223 [корень] раньше «to, towards» → позже «to, towards; at side of, alongside, besides; moreover, in addition, plus»
+D2871 [слово] раньше «anniversary, year complete» → позже «anniversary day»
+D2351 [слово] раньше «to send hither» → позже «to cause to come, send for, fetch, summon»
+D4474 [имя: человек] раньше «Star-maker, Lady of the Stars» → позже «Star-kindler»
+D3027 [корень] раньше «lick» → позже «lick, move the tongue»
+D4795 [слово] раньше «stream; fountain, spring» → позже «stream, flow»
+D3911 [слово] раньше «gold (as metal)» → позже «gold (metal), gold as material»
+D5419 [слово] раньше «wool» → позже «wool»
+D4691 [имя: место] раньше «Great River» → позже «Great River»
+D0663 [слово] раньше «hence!, begone, be off; (as av.) away, hence, off» → позже «be off!»
+D3703 [слово] раньше «to fill» → позже «to fill»
+D2923 [имя: прочее] раньше «Sutherland; Men of the South» → позже «South-folk, the Harad»
+D2403 [слово] раньше «ring, circle, disc» → позже «ring, circle»
+D4690 [корень] раньше «cleave, hew» → позже «cleave, hew»
+D3289 [слово] раньше «to dance» → позже «to dance»
+D3755 [имя: место] раньше «*Brithon-home» → позже «*Brithon Home»
+D3807 [слово] раньше «sickly» → позже «sickly»
+D3443 [слово] раньше «long-mark» → позже «long-mark»
+D2975 [слово] раньше «to get smell of» → позже «to smell [something]»
+D4379 [слово] раньше «walled house or village, town» → позже «village, town (enclosure)»
+D0538 [слово] раньше «creature» → позже «child»
+D5664 [слово] раньше «fog» → позже «fog»
+D5627 [слово] раньше «thong, rope» → позже «thong of (?leather)»
+D5263 [слово] раньше «builder» → позже «carpenter, wright, builder»
+D3651 [слово] раньше «all, the whole» → позже «every, each, all (of a particular group of things)»
+D2767 [слово] раньше «woman» → позже «woman, female person»
+D4171 [слово] раньше «evening» → позже «evening»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D3512 [имя: прочее] раньше «January, *After-winter» → позже «January»
+D4432 [слово] раньше «sap, juice» → позже «juice, syrup»

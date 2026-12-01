@@ -1,0 +1,103 @@
+D4073 [слово] раньше «path, course, line, direction, way» → позже «line, road»
+D2294 [корень] раньше «extend, make long(er), stretch» → позже «mark, line, limit; stretch, [ᴹ√] extend, make long(er)»
+D3293 [слово] раньше «to bow» → позже «to bow»
+D4352 [слово] раньше «gleaming» → позже «to gleam (white)»
+D4125 [слово] раньше «mother» → позже «mother»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D2994 [слово] раньше «to return» → позже «to come back, return»
+D3397 [слово] раньше «nimble, active, running free» → позже «[Ilk.] nimble, active, running free»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D2357 [слово] раньше «smooth» → позже «smooth»
+D5061 [слово] раньше «dwarf» → позже «Dwarf»
+D3657 [имя: прочее] раньше «February, *Wet-ness» → позже «February, *Wet-ness»
+D4990 [слово] раньше «sufficient» → позже «sufficient, enough, quite»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D4697 [слово] раньше «man» → позже «man, a male person»
+D3241 [слово] раньше «you (emphatic); 2nd sg. pronoun» → позже «you (emphatic polite)»
+D3605 [слово] раньше «to sing (gaily)» → позже «to sing»
+D3761 [имя: прочее] раньше «Music of the Ainur» → позже «Music of the Ainur»
+D4021 [слово] раньше «Earth» → позже «world, the Earth»
+D3651 [слово] раньше «all, the whole» → позже «every, each, all (of a particular group of things)»
+D4541 [слово] раньше «single flower» → позже «single flower»
+D2201 [слово] раньше «round» → позже «round, globed»
+D4593 [слово] раньше «to bite» → позже «to bite»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D4333 [слово] раньше «very, much, intensive» → позже «much (abundant), a great quantity»
+D5581 [слово] раньше «to watch» → позже «to watch (over), guard, heed; to look (at), gaze, observe»
+D4263 [слово] раньше «wounded» → позже «wounded»
+D2045 [слово] раньше «to cause to flow out» → позже «to cause to spring forth, start (water) flowing, tap»
+D3501 [слово] раньше «*may it be» → позже «maybe; be it that, may it be that; perhaps, it may be, there is a chance or possibility»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D5685 [слово] раньше «heir» → позже «heir, follower»
+D3033 [корень] раньше «*spring, sprout» → позже «sprout, spring»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D2641 [слово] раньше «to whiten, make white; to shine white» → позже «to whiten, grow white»
+D2253 [слово] раньше «willow-tree» → позже «*willow»
+D3553 [слово] раньше «to handle, wield; to deal with, treat; to stroke, feel; to wield a weapon, fight» → позже «to handle, wield, use, make use of; to manage, deal with, treat, control»
+D3189 [слово] раньше «book» → позже «book, writing, composition, written document of some size»
+D5165 [слово] раньше «five» → позже «five»
+D4281 [слово] раньше «horror» → позже «horror»
+D3696 [слово] раньше «lady» → позже «lady»
+D5009 [слово] раньше «axe» → позже «axe»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D5841 [имя: человек] раньше «Queen of Stars» → позже «Queen of Stars»
+D2669 [слово] раньше «this» → позже «this»
+D5373 [слово] раньше «beauty» → позже «beauty»
+D2461 [имя: прочее] раньше «Annals of Valinor» → позже «Annals of Valinor»
+D5113 [слово] раньше «king, lord (of a specific region)» → позже «king, lord, chief»
+D2305 [слово] раньше «golden, of gold» → позже «*golden»
+D5529 [слово] раньше «fortification, strengthening» → позже «fortification»
+D3610 [слово] раньше «ten» → позже «ten»
+D2877 [слово] раньше «land, dwelling-place, region where certain people live» → позже «land»
+D4048 [имя: прочее] раньше «*alternate name of Valanya» → позже «alternate name of the last day of the Eldarin six-day week»
+D2565 [корень] раньше «be round, roll» → позже «round»
+D4801 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D5789 [слово] раньше «barren, dry, desert» → позже «dry»
+D4905 [слово] раньше «poison» → позже «poison, poisonous substance»
+D4489 [слово] раньше «dell, deep vale, glen» → позже «deep valley, narrow valley with steep sides, gap, gully»
+D4437 [корень] раньше «lie, rest; dwell» → позже «lie (down)»
+D3085 [слово] раньше «soap» → позже «soap»
+D4957 [слово] раньше «to heal» → позже «to renew, heal»
+D4385 [слово] раньше «treaty» → позже «contract, compact, treaty»
+D5269 [корень] раньше «make marks» → позже «write or draw (signs or letters), make a mark»
+D2825 [слово] раньше «bird» → позже «bird»
+D2617 [имя: место] раньше «Tower of Guard» → позже «Tower of Guard, Tower of Watch»
+D3969 [слово] раньше «trumpet» → позже «horn, trumpet»
+D4749 [слово] раньше «fated, doomed, fey» → позже «doomed, *fated»
+D5217 [слово] раньше «flesh-meat» → позже «flesh»
+D3427 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D4177 [имя: прочее] раньше «*Tuesday» → позже «*Tuesday, Day of the Two Trees»
+D4853 [корень] раньше «friend; love, devotion» → позже «to love (as a friend or equal), be devoted to»
+D5121 [слово] раньше «tear» → позже «tear»
+D2409 [имя: прочее] раньше «male god» → позже «Power, God»
+D3917 [слово] раньше «war» → позже «war»
+D2513 [имя: место] раньше «Loudwater» → позже «Loudwater»
+D4220 [слово] раньше «eight» → позже «eight»
+D2149 [слово] раньше «pine-tree» → позже «pine-tree»
+D2929 [слово] раньше «potter» → позже «potter»
+D2981 [слово] раньше «host, folk» → позже «host, crowd; group plural»
+D5249 [слово] раньше «meeting» → позже «meeting (of pathways)»
+D3137 [слово] раньше «leg» → позже «leg»
+D5372 [слово] раньше «second, next» → позже «second»
+D5425 [слово] раньше «slave, thrall» → позже «slave»
+D5458 [слово] раньше «rain» → позже «rain»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D5633 [имя: прочее] раньше «Ent» → позже «Ent»
+D3865 [корень] раньше «*sick» → позже «sickly»
+D3813 [слово] раньше «wife» → позже «wife»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D4780 [слово] раньше «to count» → позже «to count»
+D3709 [слово] раньше «elm, elm-wood» → позже «elm-tree»
+D2721 [корень] раньше «bend, bow» → позже «bow»
+D3449 [слово] раньше «stone (as a material)» → позже «stone (as a material), (large mass of) rock»
+D5321 [слово] раньше «set free» → позже «free»
+D5541 [слово] раньше «mouth» → позже «mouth (opening of which the lips are the edges)»
+D4645 [слово] раньше «food (of men)» → позже «food»
+D5737 [слово] раньше «tongue» → позже «(physical) tongue; language»
+D2773 [слово] раньше «to come» → позже «to come»
+D2097 [слово] раньше «path, track» → позже «path, pass»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D3345 [слово] раньше «running, course» → позже «course»
+D4229 [имя: прочее] раньше «Divine Radiance» → позже «Divine Radiance»
+D2419 [слово] раньше «east» → позже «eastern, east»
+D5477 [слово] раньше «one tenth» → позже «one tenth»

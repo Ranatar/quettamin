@@ -1,0 +1,101 @@
+D2257 [слово] раньше «at that date/time» → позже «at that time»
+D2153 [слово] раньше «good (of things), useful, fit» → позже «good, proper»
+D2466 [слово] раньше «silent» → позже «silent»
+D3869 [слово] раньше «to stand» → позже «to stand»
+D2413 [слово] раньше «larch» → позже «larch»
+D4337 [слово] раньше «shipbuilder» → позже «shipbuilder, shipwright»
+D5325 [слово] раньше «*sexual desire» → позже «sexual desire (for marriage and procreation)»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D4909 [имя: человек] раньше «Smith of the World» → позже «Earth-smith, Earthbuilder»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D3037 [слово] раньше «six» → позже «six»
+D5013 [слово] раньше «smiling» → позже «smiling, gracious, sweet-faced»
+D3505 [слово] раньше «uphill, against stream» → позже «uphill»
+D3389 [слово] раньше «field» → позже «‘sown’, sown field, acre»
+D3973 [имя: человек] раньше «Master of Fate, Conqueror of Fate» → позже «Master of Doom, Master of Fate»
+D5221 [слово] раньше «ten» → позже «ten»
+D4233 [слово] раньше «clasp, brooch, fastener» → позже «brooch, clasp»
+D5533 [слово] раньше «lip» → позже «lip»
+D3080 [слово] раньше «(native) land, nation, family, country» → позже «land, country, region where certain people live; clan, race, folk, kindred»
+D2465 [слово] раньше «tear» → позже «tear, weeping»
+D4493 [слово] раньше «venom, poison» → позже «poison»
+D2881 [слово] раньше «only, single» → позже «single, sole»
+D4753 [слово] раньше «ice» → позже «ice»
+D5117 [слово] раньше «glass, crystal» → позже «glass, crystal»
+D4389 [слово] раньше «right or north» → позже «north»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D5375 [слово] раньше «to release» → позже «to release, set free»
+D4129 [слово] раньше «fresh» → позже «fresh and green, viridis, green (of leaves/herbiage)»
+D5637 [слово] раньше «row, series, line» → позже «series»
+D2569 [имя: место] раньше «Iron Prison, Hells of Iron» → позже «Iron Prison, Iron-gaol»
+D4857 [слово] раньше «leaf» → позже «leaf»
+D3089 [слово] раньше «plain» → позже «flat field, ‘wang’, plain»
+D3661 [слово] раньше «horror» → позже «horror, dread»
+D3349 [имя: прочее] раньше «*of the Lindar» → позже «*of the Lindar»
+D4869 [слово] раньше «eternal» → позже «eternal»
+D3245 [слово] раньше «eagle» → позже «eagle»
+D2309 [слово] раньше «compact, compressed» → позже «compact»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D3254 [слово] раньше «birch» → позже «birch»
+D3297 [слово] раньше «to travel» → позже «*to tread, travel»
+D5335 [слово] раньше «three» → позже «three»
+D3765 [слово] раньше «rock, stone (as a material)» → позже «stone, rock»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+D5741 [слово] раньше «year» → позже «year»
+D2205 [слово] раньше «by name, named, called» → позже «named»
+D3557 [слово] раньше «to rise» → позже «to rise, ascend»
+D3699 [слово] раньше «evil; bad, wicked, wrong» → позже «evil»
+D5207 [слово] раньше «feminine, female» → позже «*feminine»
+D5377 [слово] раньше «(lower) air» → позже «inner or lower air»
+D3193 [корень] раньше «*glass» → позже «glass»
+D3828 [слово] раньше «*of this kind» → позже «of this sort»
+D2361 [слово] раньше «to seem, appear» → позже «*to seem, appear»
+D5169 [слово] раньше «shady, shadowy, gloomy; gloom(iness)» → позже «shady»
+D5793 [слово] раньше «rain» → позже «rain»
+D1909 [слово] раньше «fire» → позже «flame»
+D4077 [слово] раньше «mother» → позже «mother»
+D2101 [слово] раньше «warrior hero» → позже «hero, dauntless man»
+D4025 [слово] раньше «after, behind (of place)» → позже «in front (of place), before; after (of time)»
+D2933 [имя: прочее] раньше «January, *New-fire» → позже «January, *New-fire»
+D5845 [слово] раньше «shipwright» → позже «shipbuilder, shipwright»
+D2673 [слово] раньше «dark lowering cloud» → позже «cloud; gloom, dark, shade»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D3609 [слово] раньше «melody, air, tune, musical voice» → позже «air, tune»
+D2621 [корень] раньше «nimbleness, skill» → позже «clever, skillful; neat, fine, delicate; skill, dexterity»
+D4649 [слово] раньше «accentuation» → позже «accentuation»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D5585 [имя: место] раньше «Land beyond Gelion» → позже «Land beyond Gelion»
+D4701 [слово] раньше «son» → позже «son»
+D4136 [слово] раньше «pipeweed» → позже «pipeweed, nicotiana, *tobacco»
+D4545 [слово] раньше «every, each; everything, all facts» → позже «every, each, all (of a particular group of things)»
+D4285 [слово] раньше «food» → позже «food»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D2517 [имя: место] раньше «Everlasting Whiteness» → позже «Ever (Snow) White»
+D2829 [слово] раньше «nightingale» → позже «nightingale»
+D3921 [слово] раньше «tale, saga» → позже «tale»
+D2047 [слово] раньше «foggy» → позже «foggy, obscure, vague»
+D4961 [слово] раньше «tree» → позже «(tall straight) tree»
+D2049 [слово] раньше «she-wolf» → позже «wolf, dog»
+D3817 [слово] раньше «old, aged, ancient» → позже «old»
+D4181 [имя: место] раньше «Musical Land» → позже «Land of Music»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D3141 [корень] раньше «go down, sink, set (of Sun, etc.)» → позже «down, under, below; sink, descend, go down»
+D2725 [имя: место] раньше «Mound of the First Sorrow» → позже «Mound of Slain»
+D3453 [слово] раньше «voice» → позже «voice»
+D2777 [слово] раньше «spear-head, spear-point, gore, triangle» → позже «spearhead, gore, wedge, narrow promontory; angle»
+D4805 [слово] раньше «to have, hold, possess» → позже «to hold, have»
+D2297 [слово] раньше «?crow» → позже «crow»
+D5429 [слово] раньше «*death agony» → позже «*death agony»
+D5800 [слово] раньше «crowd, host» → позже «host, great number»
+D5689 [слово] раньше «garment» → позже «garment»
+D3785 [корень] раньше «see, perceive, look at, observe, direct gaze» → позже «see, perceive, note»
+D4441 [слово] раньше «numberless» → позже «without reckoning, numberless, innumerable, countless, endless»
+D2985 [имя: прочее] раньше «of the Elves, Elvish» → позже «of the Eldar; Elvish (language)»
+D4597 [имя: прочее] раньше «Wisdom» → позже «Wisdom»
+D5481 [слово] раньше «tree» → позже «tree»
+D5714 [слово] раньше «to play» → позже «to play»
+D3713 [слово] раньше «two» → позже «two»
+D3401 [слово] раньше «*kingsfoil» → позже «kingsfoil, asëa of the Kings»
+D5065 [слово] раньше «flood» → позже «flood, fenland»
+D5273 [имя: прочее] раньше «*Wednesday, Heavens-day» → позже «*Wednesday, Heavens-day»
+D4094 [слово] раньше «bed» → позже «bed»

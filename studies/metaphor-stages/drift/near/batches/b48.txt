@@ -1,0 +1,105 @@
+D3068 [слово] раньше «to strip, flay» → позже «to strip»
+D2652 [имя: место] раньше «Middle-earth» → позже «Middle-earth»
+D4940 [слово] раньше «flesh meat, meat» → позже «cooked food, meat»
+D2236 [слово] раньше «the fall of the leaf, Autumn» → позже «leaf-fall, autumn»
+D5772 [слово] раньше «eagle» → позже «eagle»
+D4680 [имя: место] раньше «Outer Isle» → позже «Outer Isle»
+D5611 [корень] раньше «die (in pain)» → позже «die, pain»
+D2704 [корень] раньше «give, send towards» → позже «to, towards»
+D5200 [слово] раньше «this» → позже «this; this fact (stated by me)»
+D4888 [слово] раньше «(long) beard» → позже «beard»
+D3637 [слово] раньше «farewell» → позже «farewell»
+D4212 [слово] раньше «fair» → позже «beautiful, fair»
+D3322 [корень] раньше «place, set, fix in place (especially of wood)» → позже «arrange, set in order»
+D2808 [слово] раньше «like» → позже «*alike, having a likeness or similarity»
+D5720 [слово] раньше «six» → позже «six»
+D4524 [слово] раньше «bad, evil, wicked» → позже «bad, evil, wrong; gloom(y)»
+D5356 [слово] раньше «biped» → позже «biped»
+D5512 [слово] раньше «loom» → позже «loom»
+D4264 [слово] раньше «place» → позже «place»
+D3062 [слово] раньше «fall» → позже «fall; falling»
+D3588 [корень] раньше «golden-red» → позже «golden-red»
+D4992 [имя: прочее] раньше «Tree Day» → позже «Day of the Tree, *Tuesday»
+D2007 [корень] раньше «*reek, smoke; dusk» → позже «dusk, evening»
+D3120 [слово] раньше «*gloomy» → позже «shadowed, gloomy»
+D4420 [слово] раньше «fish» → позже «fish»
+D4722 [слово] раньше «pale» → позже «pale, vague, faint, dim to see»
+D3484 [слово] раньше «to name, call, indicate, point out» → позже «*to name»
+D2860 [слово] раньше «firm» → позже «firm, fixed»
+D5460 [слово] раньше «hail» → позже «hail; ha, there you are»
+D4160 [имя: человек] раньше «Greenleaf» → позже «Greenleaf»
+D3172 [слово] раньше «silver, shining white» → позже «crystal (white)»
+D5304 [корень] раньше «tooth» → позже «tooth»
+D3432 [слово] раньше «mouth, lips» → позже «lip, mouth»
+D2496 [слово] раньше «empty» → позже «empty»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D2449 [слово] раньше «tear» → позже «tear»
+D2444 [имя: место] раньше «Fifth» → позже «Fifth»
+D5668 [слово] раньше «cool, cold» → позже «cold»
+D4628 [имя: прочее] раньше «*Sky-warrior» → позже «Swordsman of the Sky»
+D5697 [слово] раньше «one eighth» → позже «one eighth»
+D3016 [слово] раньше «cave» → позже «cave, tunnel»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+D3991 [имя: прочее] раньше «Wednesday» → позже «*Wednesday, Heavens-day»
+D3796 [слово] раньше «drink, draught» → позже «draught»
+D3380 [слово] раньше «eleven» → позже «eleven»
+D2548 [имя: место] раньше «Eagle’s Cleft» → позже «Eagles’ Cleft»
+D4296 [слово] раньше «lion» → позже «lion»
+D4108 [слово] раньше «(swift) horse» → позже «horse»
+D3768 [корень] раньше «*precious» → позже «precious; esteem, value»
+D3848 [слово] раньше «beyond, after; before» → позже «beyond, across, athwart, over»
+D2600 [имя: человек] раньше «Lord of Forests» → позже «Lord of Forests»
+D5252 [корень] раньше «drink» → позже «drink, gulp, quaff, drain»
+D4599 [слово] раньше «slave» → позже «slave, thrall»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D4836 [слово] раньше «heavy» → позже «heavy»
+D0088 [слово] раньше «impetus, speed, haste, rash courage» → позже «haste, violence, wrath, rushing»
+D2132 [слово] раньше «elm tree» → позже «elm-tree»
+D3900 [слово] раньше «old, ancient, belonging to or descending from former times» → позже «old, ancient»
+D4368 [слово] раньше «bow» → позже «bow (for shooting)»
+D5044 [слово] раньше «people, men» → позже «manhood; man-power, troop of able bodied men, host, regiment»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D2184 [слово] раньше «to make, do, perform, act (trans. and absolute)» → позже «to do, make»
+D4472 [слово] раньше «shield» → позже «shield»
+D5408 [слово] раньше «they (emphatic); 3rd sg. fem. pronoun» → позже «they (emphatic)»
+D2392 [слово] раньше «jaw» → позже «jaw, row of teeth»
+D2288 [корень] раньше «new, fresh, young» → позже «young»
+D2404 [слово] раньше «(noise of) wind» → позже «sound of wind»
+D3744 [слово] раньше «heart, mood» → позже «(state of) mind, (inner) thought, mood; will, resolve»
+D4078 [слово] раньше «stone, rock» → позже «rock, stone (as a material)»
+D5616 [слово] раньше «foam, wave» → позже «(crested) wave»
+D4004 [слово] раньше «wall» → позже «wall»
+D5150 [слово] раньше «gold» → позже «gold»
+D2080 [слово] раньше «to play» → позже «to play»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D3640 [слово] раньше «*silver» → позже «of silver»
+D5096 [слово] раньше «of silver» → позже «like silver (in hue or worth)»
+D5530 [имя: место] раньше «Mound of Avarice» → позже «Mound of Avarice»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D3276 [слово] раньше «to give, present» → позже «to give, cause a thing/person to go to an object, send»
+D3692 [слово] раньше «dragon» → позже «dragon»
+D3596 [корень] раньше «*revolve» → позже «revolve on fixed point»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D4732 [слово] раньше «to turn» → позже «to turn»
+D5827 [имя: прочее] раньше «June, *First-summer» → позже «June, *Fire-ness»
+D3536 [слово] раньше «*knowledgeable, wise» → позже «having knowledge, wise, learned»
+D4784 [слово] раньше «inverted» → позже «reversed, inverted»
+D3328 [слово] раньше «mountain» → позже «mountain»
+D2756 [слово] раньше «to meet» → позже «to meet, come to same place»
+D2964 [слово] раньше «butterfly» → позже «butterfly»
+D3192 [имя: место] раньше «Outer Sea, Enfolding Ocean» → позже «Outer Sea»
+D3224 [слово] раньше «to open, unfold, spread» → позже «to unfurl, spread out, open»
+D4316 [слово] раньше «hammer» → позже «hammer»
+D4056 [слово] раньше «to live, be alive» → позже «to be alive»
+D4249 [слово] раньше «heir (m. or f.)» → позже «heir»
+D5564 [слово] раньше «tomorrow» → позже «tomorrow»
+D3812 [слово] раньше «leap» → позже «leap»
+D3952 [имя: место] раньше «Eagles’ Cleft» → позже «Eagle’s Cleft»
+D2117 [имя: прочее] раньше «Hammer of the Underworld» → позже «Hammer of the Underworld»
+D2340 [слово] раньше «day (24 hours)» → позже «day (period from sunset to sunset)»
+D4119 [слово] раньше «tyrant, oppressor» → позже «constrainer; tyrant, oppressor»
+D5148 [слово] раньше «silver» → позже «silver»
+D4576 [слово] раньше «bark; book» → позже «book»
+D2912 [имя: прочее] раньше «Black Sword» → позже «Black-sword»
+D5824 [слово] раньше «father» → позже «father»

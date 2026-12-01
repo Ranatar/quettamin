@@ -1,0 +1,97 @@
+D5241 [слово] раньше «to fix, make firm» → позже «to make firm, confirm, establish»
+D2485 [слово] раньше «?closed» → позже «closed, shut»
+D3993 [слово] раньше «head» → позже «head, hill»
+D2277 [слово] раньше «wolf» → позже «wolf»
+D4721 [корень] раньше «no, not; to be not» → позже «no, not; negative; not to be»
+D2641 [слово] раньше «to whiten, make white; to shine white» → позже «to whiten, grow white»
+D5137 [слово] раньше «horn [of both animals and mountains]» → позже «horn»
+D4617 [слово] раньше «to devour» → позже «to devour, eat up»
+D3785 [корень] раньше «see, perceive, look at, observe, direct gaze» → позже «see, perceive, note»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D2121 [слово] раньше «snowdrop» → позже «snowdrop»
+D3577 [имя: прочее] раньше «Rose of Silpion, Moon» → позже «Moon»
+D5033 [имя: место] раньше «Eagles’ Cleft» → позже «Eagle’s Cleft»
+D2225 [имя: прочее] раньше «one of the gods» → позже «Power, God»
+D5011 [слово] раньше «ever, always» → позже «ever, continually»
+D5657 [слово] раньше «of oak» → позже «*of oak»
+D5293 [слово] раньше «ice» → позже «ice»
+D2616 [слово] раньше «time» → позже «time, hour»
+D2849 [слово] раньше «great wood, forest» → позже «forest, (great) wood»
+D4149 [имя: место] раньше «Shadowy Mountains» → позже «Mountains of the Region of Shadows»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D5310 [корень] раньше «fall down» → позже «fall down, fall to ground»
+D2069 [слово] раньше «of silver» → позже «of silver, like silver»
+D5397 [слово] раньше «strength (physical)» → позже «bodily strength»
+D3140 [корень] раньше «*hair» → позже «*hair»
+D2537 [слово] раньше «golden» → позже «flame-coloured, golden-red»
+D2953 [слово] раньше «to devour» → позже «to gobble up, devour, gorge»
+D4415 [корень] раньше «crush, squeeze, pulp» → позже «?crush, pound»
+D4877 [слово] раньше «always, at all times, ever» → позже «*always»
+D3525 [слово] раньше «homewards» → позже «home, homeward»
+D0538 [слово] раньше «creature» → позже «child»
+D3213 [корень] раньше «*air» → позже «fly, float in air»
+D3314 [корень] раньше «slay» → позже «hew, slay»
+D3889 [имя: прочее] раньше «May» → позже «May»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D3005 [слово] раньше «across, beyond» → позже «across, athwart, over»
+D4461 [слово] раньше «letter» → позже «letter; writing, grammar»
+D4825 [слово] раньше «slaughter, battle» → позже «battle, fight»
+D5709 [слово] раньше «pine-tree» → позже «pine-tree»
+D2109 [слово] раньше «(in) solitude, separation, isolation» → позже «(in) solitude, separation, isolation»
+D4201 [имя: человек] раньше «Frodo» → позже «Frodo»
+D3941 [слово] раньше «foot; (lower) end» → позже «foot; [lower] end»
+D3369 [имя: прочее] раньше «*Moon» → позже «Moon»
+D3473 [слово] раньше «gleaming, silver» → позже «moonlight, light of Silpion, †silver»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D2797 [корень] раньше «*fresh, green» → позже «fair, beautiful; (probably originally) fresh, fair, unblemished (especially of beauty of youth)»
+D5189 [слово] раньше «over there» → позже «over there»
+D3317 [слово] раньше «sole» → позже «sole of foot»
+D3421 [слово] раньше «to run» → позже «to run (or leap, of animals or men)»
+D0951 [слово] раньше «spider» → позже «gloom»
+D4305 [слово] раньше «to shape» → позже «to shape»
+D2693 [слово] раньше «palm of hand» → позже «palm, flat of the hand»
+D4565 [слово] раньше «hand» → позже «hand»
+D3733 [слово] раньше «anger, resentment» → позже «wrath, anger»
+D4981 [корень] раньше «*idea, invention, devise» → позже «think out, devise, contrive»
+D5449 [слово] раньше «*death» → позже «death»
+D2745 [слово] раньше «each; all, every» → позже «every, each; everything, all facts»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D5761 [слово] раньше «sharp, bitter; sharp edge of a blade» → позже «sharp, pointed, piercing»
+D0118 [имя: место] раньше «Black Glass» → позже «Black Glass»
+D3109 [слово] раньше «head» → позже «head»
+D3161 [слово] раньше «?to harp» → позже «to harp»
+D4045 [слово] раньше «deed» → позже «deed»
+D5605 [слово] раньше «tomorrow» → позже «former; yesterday; tomorrow»
+D3057 [корень] раньше «slay» → позже «hew, slay»
+D5813 [слово] раньше «ear (of animals); corner, sticking out edge» → позже «ear»
+D5501 [слово] раньше «fourteen» → позже «*fourteen»
+D2589 [слово] раньше «through» → позже «through»
+D4329 [имя: прочее] раньше «Fire-fading, Autumn» → позже «October, Sun-fading»
+D2569 [имя: место] раньше «Iron Prison, Hells of Iron» → позже «Iron Prison, Iron-gaol»
+D3628 [слово] раньше «to refresh» → позже «to renew, refresh»
+D5553 [слово] раньше «pen» → позже «pen»
+D2381 [слово] раньше «Dwarf» → позже «dwarf; dwarf(ed), stunted»
+D2173 [слово] раньше «seventeen» → позже «*seventeen»
+D3629 [слово] раньше «to drink» → позже «to drink»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D5345 [слово] раньше «light» → позже «radiance, glittering reflection; light, fire, brightness, shining; bliss»
+D3360 [слово] раньше «desert, waste» → позже «waste, desert»
+D4929 [слово] раньше «heavy» → позже «heavy»
+D4669 [слово] раньше «orange-coloured» → позже «orange (coloured); of gold, golden»
+D4357 [имя: человек] раньше «Starry-dome, Sky» → позже «Star-dome»
+D5865 [слово] раньше «wife» → позже «wife»
+D2433 [слово] раньше «summer, midsummer» → позже «summer»
+D4253 [корень] раньше «run, go smoothly, ride, spin» → позже «run as of wheels, roll along»
+D4409 [слово] раньше «hammer» → позже «hammer»
+D3671 [слово] раньше «red» → позже «red»
+D5085 [корень] раньше «*east» → позже «*east»
+D2329 [слово] раньше «palm of the hand» → позже «palm of hand»
+D2901 [слово] раньше «*poem» → позже «long lay, narrative poem»
+D3837 [слово] раньше «liquid, flowing» → позже «flowing, liquid»
+D3265 [корень] раньше «half; *five» → позже «five»
+D3225 [слово] раньше «elm (tree)» → позже «elm-tree»
+D4773 [имя: место] раньше «Isengard» → позже «Isengard»
+D4513 [слово] раньше «when» → позже «when»
+D4097 [корень] раньше «great» → позже «*great»
+D3681 [слово] раньше «bone» → позже «bone»

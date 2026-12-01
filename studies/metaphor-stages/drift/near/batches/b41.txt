@@ -1,0 +1,99 @@
+D2905 [слово] раньше «(large) harp» → позже «harp»
+D2229 [слово] раньше «night, night-time, shades of night, gloom» → позже «night, dimness, twilight, dusk, darkness»
+D5505 [слово] раньше «*their (emphatic possessive neut.)» → позже «*their (emphatic possessive)»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D2437 [слово] раньше «awakening» → позже «awakening»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D3373 [корень] раньше «*down, under» → позже «down, under; go down, sink»
+D2125 [слово] раньше «land, country (inhabited), people of the land» → позже «land, dwelling-place, region where certain people live»
+D4985 [корень] раньше «to seem» → позже «seem, appear»
+D5817 [имя: место] раньше «Land of the Elves» → позже «Land of the Eglir (Forsaken)»
+D3477 [слово] раньше «demon» → позже «demon»
+D4829 [имя: прочее] раньше «first day [of year]» → позже «first day of the year»
+D4309 [слово] раньше «*wool» → позже «wool»
+D2853 [слово] раньше «outside» → позже «outside»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D5733 [слово] раньше «round ball» → позже «round, globed»
+D5141 [слово] раньше «(lunar) month» → позже «lunar month»
+D3016 [слово] раньше «cave» → позже «cave, tunnel»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D2073 [слово] раньше «quiet, rest, hush» → позже «quiet»
+D4029 [слово] раньше «eighteen» → позже «eighteen»
+D5037 [слово] раньше «to count up, reckon; to account, call up; to think, consider» → позже «to count up»
+D4465 [слово] раньше «peak, mountain top» → позже «range of mountain peaks»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D1011 [слово] раньше «island, isle» → позже «island»
+D5453 [корень] раньше «all, every» → позже «all»
+D4361 [имя: прочее] раньше «Dark Elf» → позже «*Dark-folk»
+D2177 [слово] раньше «to blow» → позже «to blow (intr.)»
+D4413 [имя: место] раньше «*Moon Lands» → позже «Land of the Moon»
+D5557 [слово] раньше «through» → позже «through»
+D5609 [слово] раньше «to flow, float, sail» → позже «to float»
+D0031 [слово] раньше «mother» → позже «mother»
+D3581 [корень] раньше «*seize» → позже «take (hold), pick up, grasp, seize quickly (with fingers)»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D2697 [слово] раньше «foot; bottom, lowest part» → позже «foot; bottom»
+D2274 [слово] раньше «*flint» → позже «flint»
+D3841 [слово] раньше «to bloom, flourish» → позже «to be vigorous, flourish»
+D2957 [слово] раньше «cleft, divided, split, cloven, forked, bifurcated; cleft, break, breach» → позже «cleft, split»
+D5272 [слово] раньше «a letter, mark, sign» → позже «mark, stroke»
+D5297 [слово] раньше «air» → позже «air (as a substance)»
+D5193 [корень] раньше «*fat» → позже «rich, fat»
+D3633 [имя: прочее] раньше «Year’s end» → позже «last day of the year»
+D5869 [имя: прочее] раньше «mortal man, mortal» → позже «Mortal»
+D2333 [слово] раньше «woman (of any kindred: elf, human or dwarf)» → позже «woman (of any kindred: elf, human or dwarf)»
+D4418 [слово] раньше «a throng, crowd» → позже «pressed mass, crowd»
+D3945 [имя: место] раньше «*Hollin» → позже «*Hollin»
+D2281 [слово] раньше «willow» → позже «willow-tree»
+D3407 [слово] раньше «black, dark» → позже «black»
+D3985 [слово] раньше «night-shade» → позже «night shadow, dark/black shadow»
+D4205 [имя: человек] раньше «Crafty» → позже «Crafty»
+D2489 [слово] раньше «to stray, wander» → позже «to stray, *wander»
+D3269 [слово] раньше «fading» → позже «*fading»
+D4725 [слово] раньше «hair» → позже «lock of hair»
+D3737 [слово] раньше «edge, lip, brim» → позже «edge, hem, border»
+D4889 [слово] раньше «a nose (of men only)» → позже «nose»
+D3674 [слово] раньше «spider» → позже «spider»
+D4459 [слово] раньше «iron» → позже «iron»
+D3165 [слово] раньше «hollow (of hand)» → позже «hand»
+D3529 [слово] раньше «man, adult male (of any kindred: elf, human or dwarf)» → позже «man, male person (of any kindred: elf, human or dwarf)»
+D4517 [слово] раньше «much» → позже «much (abundant), a great quantity»
+D2645 [слово] раньше «to end, cease» → позже «to end, finish (intr.)»
+D3061 [слово] раньше «wind» → позже «wind»
+D3425 [имя: народ] раньше «*First-elf» → позже «First-born»
+D4114 [имя: прочее] раньше «God Almighty, Almighty Creator» → позже «The One God»
+D2356 [слово] раньше «day (24 hours)» → позже «day, morning»
+D3789 [слово] раньше «to dwell» → позже «to dwell»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D4673 [слово] раньше «waterfall» → позже «waterfall»
+D3321 [слово] раньше «leap» → позже «leap»
+D2112 [слово] раньше «food» → позже «food»
+D5349 [слово] раньше «light» → позже «light»
+D4101 [имя: прочее] раньше «May, *Flowery-one» → позже «May, *Flowery-one»
+D4153 [слово] раньше «star» → позже «star»
+D3217 [слово] раньше «thigh» → позже «thigh»
+D4049 [слово] раньше «vault, dome (of heaven)» → позже «roof, canopy; heaven, sky»
+D2749 [слово] раньше «swan» → позже «swan»
+D4621 [слово] раньше «great, large» → позже «large, great, big»
+D5089 [слово] раньше «dog» → позже «dog»
+D3113 [слово] раньше «ship» → позже «(small swift sailing) ship; swift (especially of things that pass easily through obstacles)»
+D3009 [слово] раньше «boat» → позже «boat»
+D5765 [слово] раньше «to lament» → позже «to lament»
+D2593 [слово] раньше «race, course, track» → позже «riding, race (of people running), charge or gallop»
+D5401 [слово] раньше «holy» → позже «holy thing or object or place»
+D5661 [слово] раньше «west» → позже «west, direction or region of the sunset, occident»
+D4569 [корень] раньше «lie (down)» → позже «lie»
+D5245 [слово] раньше «bow (for shooting)» → позже «bow (for shooting)»
+D2541 [слово] раньше «pool» → позже «pool, mere»
+D2801 [имя: прочее] раньше «May» → позже «May»
+D4881 [слово] раньше «brown, swart, dark brown» → позже «brown, golden-brown»
+D3997 [имя: человек] раньше «Black Sword» → позже «Black Sword»
+D4933 [имя: место] раньше «Dead That Live Again» → позже «(Land of) the Dead that Live»
+D3893 [слово] раньше «to look (out) for, watch for, await, expect» → позже «to watch»
+D2385 [слово] раньше «to stink» → позже «to stink»
+D3685 [слово] раньше «haven» → позже «(land-locked) haven»
+D4257 [слово] раньше «they; 3rd pl. fem. pronoun» → позже «they»
+D5713 [слово] раньше «heart» → позже «heart (physical)»
+D4777 [корень] раньше «*roof» → позже «roof in, put the crown on a building»
+D2931 [слово] раньше «infixion, insertion» → позже «infixion, intrusion»

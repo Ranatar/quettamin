@@ -1,0 +1,97 @@
+D0389	same	0	MK	MK	-	2	
+D2764	spec	0	SP	SP	-	3	
+D2452	same	0	BP	BP	-	3	
+D2972	same	0	RB	RB	-	3	
+D2868	same	0	BP	BP	-	3	
+D3076	same	0	AV	AV	-	3	
+D5285	same	0	SR	SR	-	3	
+D3336	mph	1	BP	SR	y	2	нога → нижний край, как «подножие»
+D3804	same	0	SR	SR	-	3	
+D2248	same	0	MO	MO	-	3	
+D3388	ref	0	MK	MK	-	2	
+D4428	same	0	PW	PW	-	3	
+D4480	spec	0	FD	FD	-	3	
+D5578	same	0	PW	PW	-	3	
+D1514	repl	-	PA	SR	-	3	
+D3908	spec	0	MT	MT	-	3	
+D1469	mtn	2	SR	QN	y	2	снова → второй раз → два (лат. bis)
+D3544	same	0	MO	MO	-	3	
+D4324	same	0	LM	LM	-	3	
+D2287	same	0	LM	LM	-	3	
+D2816	same	0	SR	SR	-	3	
+D2122	spec	0	PA	PA	-	3	
+D3752	spec	0	BP	BP	-	3	
+D5572	same	0	MO	MO	-	3	
+D4948	same	0	QN	QN	-	3	
+D4220	same	0	QN	QN	-	3	
+D5312	same	0	PA	PA	-	3	
+D2002	mph	1	DF	PW	n	2	круглая ограда → круглая насыпь
+D5104	same	0	MK	MK	-	3	
+D4532	same	0	BP	BP	-	3	
+D4688	same	0	PW	PW	-	3	
+D4584	mtn	1	BP	BP	y	2	прикован к постели → болен (рус. «слёг»)
+D0107	same	0	PA	PA	-	3	
+D4792	same	0	MK	MK	-	3	
+D4636	same	0	WH	WH	-	2	
+D5260	mtn	1	MO	SR	y	3	уходить → прочь, вон
+D3024	same	0	AV	AV	-	3	
+D3180	mtn	1	PW	PW	y	3	замерзать → лёд, его итог
+D2556	same	0	PA	PA	-	3	
+D5728	same	0	BP	BP	-	3	
+D3700	same	0	PA	PA	-	3	
+D5832	spec	0	SR	SR	-	3	
+D3232	same	0	PA	PA	-	3	
+D4064	spec	0	PA	PA	-	3	
+D5416	same	0	WH	WH	-	3	
+D3856	mtn	1	SP	BP	y	3	видеть → глаз, орган зрения
+D1307	repl	-	MK	MK	-	2	
+D2942	same	0	DF	DF	-	3	
+D5364	same	0	EM	EM	-	3	
+D5520	mtn	1	PA	PW	y	3	рыть ход → пещера, итог рытья
+D0314	gen	1	MK	AN	y	2	женщина → самка любого рода (англ. female)
+D2088	same	0	PA	PA	-	3	
+D4116	same	0	BP	BP	-	3	
+D5624	gen	0	LJ	LJ	-	2	
+D3648	mtn	1	WH	SP	y	2	стеречь → смотреть (англ. watch)
+D2504	spec	0	AV	AV	-	3	
+D1146	same	0	LM	LM	-	3	
+D4844	same	0	PA	PA	-	3	
+D0999	mtn	1	TM	PW	y	2	день → дневной зной, солнце
+D5208	spec	0	AV	AV	-	3	
+D3284	same	0	TM	TM	-	3	
+D3596	spec	0	MO	MO	-	3	
+D4213	spec	0	PA	PA	-	3	
+D5156	same	0	MK	MK	-	2	
+D0820	same	0	PW	PW	-	3	
+D4168	spec	0	BP	BP	-	3	
+D4272	same	0	TM	TM	-	3	
+D3960	same	0	PT	PT	-	3	
+D2608	same	0	TM	TM	-	3	
+D5406	same	0	SP	SP	-	3	
+D3440	same	0	MK	MK	-	3	
+D2722	same	0	AN	AN	-	3	
+D3026	same	0	TM	TM	-	3	
+D2660	same	0	PW	PW	-	3	
+D2712	same	0	BP	BP	-	3	
+D4344	spec	0	PA	PA	-	3	
+D5000	same	0	BP	BP	-	3	
+D5468	spec	0	DF	DF	-	3	
+D4376	spec	0	PA	PA	-	3	
+D5052	same	0	MK	MK	-	3	
+D5676	spec	0	AN	AN	-	3	
+D4740	same	0	SP	SP	-	3	
+D2920	same	0	TM	TM	-	3	
+D2296	gen	1	MK	AN	y	2	сын → самец любого рода (англ. male)
+D3128	same	0	LM	LM	-	3	
+D2400	same	0	TM	TM	-	3	
+D4085	same	0	PT	PT	-	3	
+D4012	same	0	MK	MK	-	3	
+D2036	same	0	PA	PA	-	3	
+D5780	same	0	PA	PA	-	3	
+D4896	mtn	1	SP	WH	y	3	смотреть → стеречь (англ. watch)
+D2244	same	0	MK	MK	-	3	
+D3492	same	0	PW	PW	-	3	
+D2140	same	0	MK	MK	-	3	
+D4773	same	0	DF	DF	-	3	
+D2348	spec	0	PA	PA	-	3	
+D2192	same	0	PW	PW	-	3	

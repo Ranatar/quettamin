@@ -1,0 +1,93 @@
+D4001	same	0	SR	SR	-	3	
+D5249	spec	0	SR	SR	-	2	
+D2649	spec	0	TM	TM	-	3	
+D3452	same	0	SR	SR	-	3	
+D0951	mtn	2	AN	SP	n	2	через Унголиант: паучиха, ткущая тьму
+D2077	same	0	TM	TM	-	3	
+D0450	mtn	1	LM	EM	n	2	журчащий лепет → смех
+D2805	gen	0	PW	PW	-	3	
+D5613	same	0	MK	MK	-	2	
+D4417	same	0	EM	EM	-	3	
+D2961	same	0	BP	BP	-	3	
+D5873	same	0	PW	PW	-	3	
+D2909	same	0	QN	QN	-	3	
+D5145	gen	0	QN	QN	-	3	
+D2337	mph	1	SP	PW	n	1	смрад → мгла: оба висят в воздухе
+D5769	spec	0	PW	PW	-	3	
+D5717	same	0	QN	QN	-	3	
+D3101	same	0	MK	MK	-	3	
+D5301	same	0	SO	SO	-	3	
+D2129	same	0	PA	PA	-	3	
+D3273	same	0	QN	QN	-	3	
+D4720	repl	-	PW	PW	-	2	
+D3117	spec	0	SP	SP	-	3	
+D2285	same	0	PA	PA	-	3	
+D2857	same	0	AN	AN	-	3	
+D4209	same	0	MK	MK	-	3	
+D2701	same	0	PA	PA	-	3	
+D4937	mph	1	PA	PW	y	2	жила → русло; ср. англ. vein о потоке
+D2441	same	0	BP	BP	-	3	
+D3949	same	0	TM	TM	-	3	
+D0934	gen	0	DF	DF	-	3	
+D4469	mtn	1	AV	AV	n	1	говорящее дерево — значит одушевлённое
+D2753	same	0	PA	PA	-	3	
+D1449	gen	0	AN	AN	-	3	
+D2240	same	0	SR	SR	-	3	
+D0719	mtn	1	SO	MO	n	2	свободный → бродящий без пути
+D3793	mtn	1	PW	EM	y	2	дуть → волноваться; ср. лат. agitare
+D2181	same	0	QN	QN	-	3	
+D2493	same	0	PW	PW	-	3	
+D4625	same	0	MK	MK	-	3	
+D2389	same	0	BP	BP	-	3	
+D4157	same	0	PW	PW	-	3	
+D4681	same	0	BP	BP	-	3	
+D3533	spec	0	PA	PA	-	2	
+D2545	mtn	1	PA	MO	y	2	корабль → его скользящий ход; англ. sail
+D3637	same	0	SO	SO	-	3	
+D5197	same	0	RB	RB	-	3	
+D1702	mph	1	SP	EM	y	2	холод → отвращение; рус. «холодеть от ужаса»
+D4833	spec	0	SR	SR	-	3	
+D2319	same	0	MK	MK	-	3	
+D2233	same	0	MK	MK	-	3	
+D2597	mtn	1	PW	DF	n	2	свод пещеры → кровля
+D5316	same	0	LM	LM	-	3	
+D4573	same	0	EM	EM	-	3	
+D5509	spec	0	MO	MO	-	3	
+D3169	gen	0	PW	PW	-	3	
+D4521	same	0	MT	MT	-	3	
+D4053	spec	0	PW	PW	-	3	
+D4261	same	0	BP	BP	-	3	
+D2026	mtn	1	FD	FD	y	2	мёд → соты, где он; англ. comb honey
+D3481	same	0	GR	GR	-	3	
+D3897	same	0	PW	PW	-	3	
+D4989	spec	0	PW	PW	-	3	
+D5561	same	0	SR	SR	-	3	
+D4885	same	0	AN	AN	-	3	
+D5353	same	0	TM	TM	-	3	
+D1827	gen	0	LJ	LJ	-	2	
+D3741	spec	0	BP	BP	-	3	
+D3325	same	0	PW	PW	-	3	
+D4509	spec	0	MT	MT	-	3	
+D3585	same	0	PA	PA	-	3	
+D3429	mtn	1	SP	MT	y	3	вкушать → выбирать; ср. choose и лат. gustare
+D2623	spec	0	TM	TM	-	3	
+D3221	same	0	GR	GR	-	3	
+D3689	spec	0	PA	PA	-	3	
+D5821	same	0	PW	PW	-	3	
+D3065	same	0	PW	PW	-	3	
+D4729	same	0	QN	QN	-	3	
+D4313	same	0	BP	BP	-	3	
+D3377	same	0	GR	GR	-	3	
+D0031	same	0	MK	MK	-	3	
+D5665	same	0	MK	MK	-	3	
+D5457	same	0	AV	AV	-	2	
+D4781	mph	1	PW	PW	n	1	вершина-шапка → голая макушка холма
+D5405	same	0	PT	PT	-	3	
+D4677	same	0	PW	PW	-	3	
+D3845	same	0	PA	PA	-	3	
+D3013	same	0	GR	GR	-	3	
+D5093	spec	0	QN	QN	-	3	
+D5041	same	0	MO	MO	-	2	
+D4105	same	0	GR	GR	-	3	
+D4365	spec	1	MK	WH	y	2	мужчина → воин; ср. лат. vir
+D1307	repl	-	MK	MK	-	3	

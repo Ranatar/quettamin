@@ -1,0 +1,95 @@
+D3766	same	0	BP	BP	-	3	
+D3506	same	0	PA	PA	-	3	
+D4910	same	0	BP	BP	-	2	
+D2882	same	0	PA	PA	-	3	
+D5638	same	0	MK	MK	-	3	
+D2518	same	0	GR	GR	-	3	
+D5430	spec	0	QN	QN	-	3	
+D3714	spec	0	AV	AV	-	3	
+D3298	same	0	PA	PA	-	3	
+D5742	mtn	1	SR	SR	y	2	против → обратно: нем. wider/wieder
+D2830	same	0	SR	SR	-	3	
+D1501	mtn	1	PW	PW	n	2	капать → брызги, капли воды
+D4483	mtn	1	SP	PW	n	3	белое → снег как его носитель
+D5794	same	0	PW	PW	-	3	
+D2414	spec	0	DF	DF	-	3	
+D4390	mtn	1	PW	PW	y	2	вершина → гора целиком: англ. peak
+D5222	repl	-	SR	MO	-	2	
+D2934	same	0	LM	LM	-	3	
+D4130	same	0	WH	WH	-	3	
+D3870	same	0	PW	PW	-	3	
+D4598	same	0	PW	PW	-	3	
+D5014	ref	0	MK	MK	-	3	
+D0313	same	0	QN	QN	-	3	
+D3662	same	0	MK	MK	-	3	
+D5482	same	0	LM	LM	-	3	
+D4286	same	0	WH	WH	-	3	
+D4962	same	0	SP	SP	-	3	
+D1622	same	0	TM	TM	-	3	
+D0085	same	0	GR	GR	-	3	
+D3974	same	0	AV	AV	-	3	
+D4234	mtn	1	GR	SR	y	2	это → здесь: лат. hic
+D2986	spec	0	AN	AN	-	3	
+D5846	same	0	PW	PW	-	3	
+D0934	same	0	DF	DF	-	3	
+D5378	mph	1	SP	MO	y	2	мерцать → дрожать: рус. трепетать
+D3142	same	0	FD	FD	-	3	
+D2570	spec	0	BP	BP	-	3	
+D2622	same	0	SR	SR	-	3	
+D5274	spec	0	SR	SR	-	3	
+D2552	gen	0	PW	PW	-	2	
+D3818	spec	0	EM	EM	-	3	
+D2864	spec	0	BP	BP	-	3	
+D3922	same	0	MO	MO	-	3	
+D3558	repl	-	PW	PW	-	3	
+D3090	mph	1	BP	SR	y	3	лицо → перед: фр. façade
+D2050	same	0	PW	PW	-	3	
+D1011	same	0	PW	PW	-	3	
+D0748	same	0	GR	GR	-	2	
+D4223	mph	1	SR	QN	y	2	к → в добавление: рус. к тому же
+D2778	same	0	QN	QN	-	3	
+D2362	mtn	1	TM	TM	n	2	поздняя осень — время угасания солнца
+D2102	same	0	PW	PW	-	3	
+D4338	same	0	PW	PW	-	3	
+D2154	same	0	DF	DF	-	2	
+D4026	same	0	LM	LM	-	3	
+D5587	same	0	SO	SO	-	3	
+D0719	mtn	1	SO	MO	n	2	свободный → бродящий без привязи
+D3402	same	0	MK	MK	-	3	
+D5326	same	0	AV	AV	-	3	
+D2466	same	0	SP	SP	-	3	
+D4182	same	0	LM	LM	-	3	
+D5673	ref	0	MK	MK	-	3	
+D2508	same	0	MT	MT	-	2	
+D2258	gen	0	CA	CA	-	3	
+D4546	same	0	BP	BP	-	3	
+D3610	same	0	QN	QN	-	3	
+D2206	spec	0	AV	AV	-	3	
+D3350	same	0	MK	MK	-	3	
+D4702	same	0	WH	WH	-	3	
+D4078	same	0	PW	PW	-	3	
+D3454	same	0	QN	QN	-	3	
+D4806	same	0	DF	DF	-	3	
+D4858	same	0	TM	TM	-	3	
+D2674	same	0	WH	WH	-	3	
+D4754	mph	1	PW	PA	y	2	гладь озера → стекло: англ. glassy sea
+D4650	spec	0	TM	TM	-	3	
+D4494	spec	0	SP	SP	-	3	
+D5504	same	0	LM	LM	-	3	
+D5170	same	0	MO	MO	-	3	
+D1138	same	0	MO	MO	-	3	
+D1662	same	0	RB	RB	-	3	
+D2726	same	0	BP	BP	-	3	
+D3246	same	0	AV	AV	-	3	
+D2378	same	0	SO	SO	-	3	
+D3038	mph	1	SP	RB	y	2	тёмный → злой, адский: рус. тёмные силы
+D2310	spec	0	PW	PW	-	3	
+D5066	spec	0	TM	TM	-	3	
+D4575	same	0	CA	CA	-	3	
+D4698	mtn	1	PA	PA	y	2	твёрдый → опора: лат. firmus/firmamentum
+D5586	same	0	GR	GR	-	3	
+D5118	mph	1	MT	BP	y	2	умелый → статный: англ. handsome
+D3194	same	0	SR	SR	-	3	
+D5690	spec	0	SO	SO	-	3	
+D5534	same	0	SR	SR	-	3	
+D4442	same	0	QN	QN	-	3	

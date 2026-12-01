@@ -1,0 +1,100 @@
+D5748 [имя: человек] раньше «Daisy» → позже «Daisy»
+D4088 [имя: прочее] раньше «May» → позже «May»
+D3704 [слово] раньше «floor» → позже «floor»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D4900 [слово] раньше «tear» → позже «tear»
+D2508 [слово] раньше «well» → позже «well; excellent, admirable»
+D5108 [слово] раньше «slumber» → позже «slumber»
+D5264 [слово] раньше «to taste» → позже «to taste»
+D2165 [слово] раньше «lofty, high, tall» → позже «lofty, high»
+D5524 [корень] раньше «*circle» → позже «*circle»
+D2768 [слово] раньше «to see, heed» → позже «to see»
+D4391 [слово] раньше «strong» → позже «firm, immovable, steadfast; strong»
+D3080 [слово] раньше «(native) land, nation, family, country» → позже «land, country, region where certain people live; clan, race, folk, kindred»
+D2251 [слово] раньше «centre, middle, core» → позже «centre, middle»
+D3652 [имя: место] раньше «Hells of Iron» → позже «Iron Prison, Hells of Iron»
+D2976 [имя: место] раньше «*Twilight Land» → позже «*Echoing-land»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D3288 [слово] раньше «king» → позже «king, lord»
+D5409 [слово] раньше «good fortune, weal, wealth, *well-being» → позже «good (or blessed) thing, blessing, piece of good fortune»
+D3340 [слово] раньше «slain» → позже «slain»
+D2612 [слово] раньше «eye» → позже «eye»
+D2331 [слово] раньше «first» → позже «first»
+D4588 [корень] раньше «beside, outside» → позже «beyond, further than; outside; beside, alongside»
+D2664 [слово] раньше «there» → позже «there»
+D5784 [слово] раньше «twenty» → позже «twenty»
+D4943 [слово] раньше «to speed» → позже «to send flying, speed, urge»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D2456 [слово] раньше «guardian, overseer, lord, master» → позже «master, lord»
+D2560 [слово] раньше «*eleven» → позже «eleven»
+D5580 [имя: прочее] раньше «Autumn» → позже «Fire-fading, Autumn»
+D3132 [слово] раньше «awakening» → позже «awakening»
+D5472 [имя: прочее] раньше «Elf» → позже «Elf»
+D4380 [корень] раньше «dance» → позже «dance»
+D5420 [слово] раньше «to cover» → позже «to cover, roof over»
+D4172 [слово] раньше «great gate, door» → позже «(great) gate, door»
+D4796 [слово] раньше «outside, beyond; outer, exterior» → позже «*outer»
+D4328 [имя: прочее] раньше «Gnome, wise one» → позже «one of the wise folk, Gnome»
+D1449 [слово] раньше «tame beast» → позже «animal»
+D3236 [имя: место] раньше «*Sad Home» → позже «*Sad Home»
+D4484 [слово] раньше «(fibrous fine) root» → позже «root (especially as edible)»
+D5316 [слово] раньше «minstrel» → позже «minstrel, reciter»
+D4016 [слово] раньше «wright, maker» → позже «wright, maker»
+D5212 [корень] раньше «(?road), way» → позже «*way»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D2248 [корень] раньше «bow» → позже «bow, [ᴱ√] bend»
+D5576 [слово] раньше «to sing» → позже «to sing»
+D3028 [слово] раньше «East, rising (of the sun)» → позже «east»
+D5628 [слово] раньше «isle (with high steep coast)» → позже «island, isle»
+D4952 [корень] раньше «*across» → позже «across, beyond»
+D4640 [слово] раньше «woman» → позже «woman, female»
+D3184 [слово] раньше «mouth of a river» → позже «mouth of a river»
+D5680 [корень] раньше «foot» → позже «foot; *flat; [ᴱ√] support»
+D4692 [корень] раньше «*rise» → позже «rise, up, high»
+D2092 [корень] раньше «six» → позже «six»
+D3444 [корень] раньше «drink» → позже «drink, gulp, quaff, drain»
+D4224 [корень] раньше «to savour, taste» → позже «taste»
+D5838 [слово] раньше «king» → позже «king (of a whole tribe)»
+D2352 [слово] раньше «island» → позже «island, (steep) isle»
+D5160 [имя: прочее] раньше «Halfling» → позже «Halfling, Hobbit»
+D3910 [слово] раньше «field» → позже «‘sown’, sown field, acre»
+D3548 [слово] раньше «an ancient, old man» → позже «old man»
+D1524 [слово] раньше «and» → позже «and»
+D3964 [корень] раньше «be radiant» → позже «*be radiant»
+D3392 [слово] раньше «feminine, female» → позже «*feminine»
+D2125 [слово] раньше «land, country (inhabited), people of the land» → позже «land, dwelling-place, region where certain people live»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D5836 [слово] раньше «(small) bird» → позже «(small) bird»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D3756 [слово] раньше «lair, hole» → позже «lair, (secret) hole, excavation»
+D4068 [слово] раньше «mermaid, foam-maid» → позже «*nymph, mermaid, foam-maid»
+D2924 [слово] раньше «finger» → позже «finger»
+D2300 [слово] раньше «we (inclusive)» → позже «*we (inclusive)»
+D0817 [слово] раньше «to thrive» → позже «to plant, grow»
+D2084 [корень] раньше «seize» → позже «lay hold of with hand, seize»
+D2404 [слово] раньше «(noise of) wind» → позже «sound of wind»
+D3808 [слово] раньше «good» → позже «useful, fit, good (of things)»
+D4776 [слово] раньше «*it (other)» → позже «other thing»
+D4432 [слово] раньше «sap, juice» → позже «juice, syrup»
+D4536 [слово] раньше «to find» → позже «to find, discover»
+D3600 [слово] раньше «living, alive» → позже «alive»
+D2144 [корень] раньше «watch; guard; observe» → позже «watch, guard»
+D5056 [слово] раньше «Elf» → позже «Elf»
+D2872 [слово] раньше «folk, many people, ‘they’, a crowd of folk» → позже «people (of one kind or origin)»
+D4848 [слово] раньше «pale» → позже «pale, pallid, white»
+D5004 [слово] раньше «of copper» → позже «copper»
+D5368 [слово] раньше «youth» → позже «youth»
+D3912 [слово] раньше «pebbly» → позже «pebbly»
+D5732 [слово] раньше «also, as well, besides, too» → позже «*also»
+D4002 [корень] раньше «open, spread out, show» → позже «*open»
+D3860 [слово] раньше «double» → позже «double»
+D2196 [слово] раньше «it (emphatic); 3rd sg. neut. pronoun» → позже «he, *she, it (emphatic)»
+D4744 [слово] раньше «letter; writing, grammar» → позже «(written) letter; sign, token, indicator»
+D3496 [имя: прочее] раньше «Tree of Silver» → позже «Tree of Silver»
+D2716 [имя: прочее] раньше «February, *First-stirring» → позже «February, *Wet-ness»
+D4608 [слово] раньше «thick, fat» → позже «thick, fat»
+D2820 [имя: место] раньше «Ever Closed [Door]» → позже «Closed Door, Shut Door»
+D2040 [слово] раньше «inner or lower air» → позже «air, sky»
+D4120 [слово] раньше «you; 2nd sg. pronoun» → позже «you (familiar)»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D4276 [корень] раньше «*fill; full» → позже «fill»

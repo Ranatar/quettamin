@@ -1,0 +1,98 @@
+D5333 [слово] раньше «fear of death» → позже «dread of death, death-horror, shadow of death»
+D5719 [слово] раньше «jerk» → позже «twitch, jerk, trick, sudden move»
+D2941 [слово] раньше «to praise; ?live» → позже «to praise, bless»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D2057 [слово] раньше «spot, mark» → позже «mark (in writing), sign, diacritic»
+D3097 [слово] раньше «sharp, piercing, shrill; acute (pain)» → позже «fine, acute»
+D3087 [слово] раньше «flat (and wide)» → позже «flat, wide»
+D2889 [слово] раньше «frost» → позже «frost»
+D4293 [имя: место] раньше «Wilderland» → позже «Wilderland»
+D5541 [слово] раньше «mouth» → позже «mouth (opening of which the lips are the edges)»
+D4834 [имя: прочее] раньше «female god» → позже «Female Vala»
+D3461 [слово] раньше «to make firm» → позже «to make firm, fix, confirm»
+D5125 [слово] раньше «suffixion» → позже «suffixion»
+D5853 [корень] раньше «drink, drain» → позже «drink, gulp, quaff, drain»
+D4657 [слово] раньше «summit, head, top (only used of mountains etc.); (round) hill; crown of head» → позже «round head, knoll, round hilltop; summit»
+D0582 [слово] раньше «a plain» → позже «force»
+D4137 [слово] раньше «imperative particle» → позже «imperative particle»
+D3357 [слово] раньше «flint» → позже «*flint»
+D4553 [слово] раньше «*sloping» → позже «sloping down, inclined»
+D3409 [слово] раньше «music, song» → позже «music»
+D2369 [слово] раньше «hunting» → позже «*hunting»
+D2213 [слово] раньше «nose» → позже «nose»
+D4709 [корень] раньше «fate» → позже «doom, fate»
+D5593 [слово] раньше «hunting» → позже «hunting»
+D4761 [имя: место] раньше «Gladden» → позже «Gladden River»
+D5489 [слово] раньше «lofty» → позже «lofty»
+D4189 [корень] раньше «*giant» → позже «giant»
+D2421 [слово] раньше «bad» → позже «mean, poor, bad»
+D4917 [слово] раньше «sweet sounding» → позже «*sweet sounding»
+D4015 [корень] раньше «flow, flow away (downhill), run (of water or rivers), run away especially downwards or at end» → позже «flow (down or away), run (of water or rivers), go away»
+D4703 [имя: прочее] раньше «all that is, the World» → позже «Creation, the (Material) Universe, Cosmos, World; it is, let it be»
+D5697 [слово] раньше «one eighth» → позже «one eighth»
+D3513 [слово] раньше «to end» → позже «to end, cease»
+D2525 [слово] раньше «vowel-sign» → позже «vowel-sign»
+D3565 [слово] раньше «grammar; collection of writing» → позже «grammar, morphology, system or code of signs, collection of matter concerning writing, *language structure»
+D2473 [корень] раньше «*grey» → позже «*grey»
+D4363 [слово] раньше «under» → позже «under, beneath»
+D2733 [слово] раньше «nectar, drink of the Valar, sweet drink» → позже «mead, nectar, special wine or cordial, drink of the Elves»
+D4790 [слово] раньше «venomous, poisonous» → позже «venomous»
+D5073 [слово] раньше «deed» → позже «deed»
+D3773 [корень] раньше «perish, die, decay, fade» → позже «fade (away), die away, grow faint; wither»
+D2225 [имя: прочее] раньше «one of the gods» → позже «Power, God»
+D4397 [слово] раньше «to give» → позже «to give»
+D4813 [слово] раньше «name» → позже «name»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+D3045 [слово] раньше «‘sown’, sown field, acre» → позже «sown field, tilled ground, acre; *fair»
+D3721 [слово] раньше «of silver» → позже «*of silver»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D4916 [слово] раньше «one tenth» → позже «one tenth»
+D5229 [слово] раньше «fane, temple» → позже «holy place, fane, sanctuary»
+D3929 [слово] раньше «where [relative]» → позже «where [relative], in which place»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D3981 [слово] раньше «(isolated) tower» → позже «(lofty) tower»
+D4345 [слово] раньше «jerk» → позже «twitch, jerk, trick, sudden move»
+D5046 [слово] раньше «nightingale» → позже «nightingale»
+D4033 [корень] раньше «six» → позже «six»
+D2265 [слово] раньше «fruit» → позже «fruit»
+D3617 [слово] раньше «rigid» → позже «sapless, stiff, rigid, withered»
+D2993 [слово] раньше «chip» → позже «(?chip)»
+D3825 [слово] раньше «glass» → позже «glass»
+D3877 [слово] раньше «sixteen» → позже «*sixteen»
+D5385 [корень] раньше «fetch, bear, bring; move, come; (originally) uphold, support, bear, carry» → позже «come, approach, move towards (point of speaker)»
+D3201 [слово] раньше «in the west, western» → позже «western»
+D5437 [слово] раньше «forest» → позже «forest, great wood»
+D5510 [слово] раньше «dark» → позже «*dark»
+D2652 [имя: место] раньше «Middle-earth» → позже «Middle-earth»
+D4449 [слово] раньше «rabbit» → позже «rabbit»
+D4501 [слово] раньше «compact, compressed» → позже «compact»
+D2383 [слово] раньше «mound, bare hill» → позже «hill, mound»
+D5801 [слово] раньше «height, summit; height, loftiness, sublimity» → позже «height, summit of high mountain»
+D5281 [имя: прочее] раньше «August» → позже «August»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D2785 [слово] раньше «werewolf» → позже «werewolf, wolf (not wild wolves)»
+D3149 [слово] раньше «vocalic extension» → позже «vocalic extension»
+D2109 [слово] раньше «(in) solitude, separation, isolation» → позже «(in) solitude, separation, isolation»
+D5177 [слово] раньше «throne» → позже «throne»
+D5645 [слово] раньше «yoke» → позже «yoke»
+D5749 [слово] раньше «to know» → позже «to know»
+D2317 [слово] раньше «drink of gods» → позже «mead, nectar, special wine or cordial, drink of the Elves»
+D3253 [слово] раньше «slave, thrall» → позже «slave»
+D2837 [корень] раньше «*hillside, slope» → позже «slope, slant down»
+D2629 [слово] раньше «(open) sea; water» → позже «sea, great sea»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D3669 [корень] раньше «*peel» → позже «peel»
+D4085 [слово] раньше «property» → позже «property, ‘own’»
+D4957 [слово] раньше «to heal» → позже «to renew, heal»
+D4969 [корень] раньше «many; large people» → позже «many»
+D2161 [корень] раньше «strong» → позже «*strong»
+D5021 [слово] раньше «husband» → позже «husband»
+D2681 [слово] раньше «gore» → позже «spearhead, gore, wedge, narrow promontory; angle»
+D2577 [имя: место] раньше «Water of Awakening» → позже «Water of Awakening»
+D1469 [корень] раньше «again, back» → позже «two»
+D4241 [слово] раньше «to pass, depart, vanish, go away» → позже «to go, depart, disappear»
+D4605 [корень] раньше «*enfold» → позже «enfold»
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D4865 [слово] раньше «lover» → позже «lover (m.)»
+D3305 [слово] раньше «to fix, make firm, construct» → позже «to fix»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
