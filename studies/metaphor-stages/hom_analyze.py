@@ -47,7 +47,24 @@ if __name__ == '__main__':
             elif norm(byid[la].get('v')) == norm(byid[lb].get('v')): fate['остались омонимами'] += 1
             else: fate['разведены'] += 1
         out.append(f'  {st}: ' + ', '.join(f'{k} {v}' for k, v in fate.most_common()))
-    # comparison: unrelated pairs of different forms — how often are both continued? (baseline for "dropping")
+    # control: pairs of one form whose meanings are related — how often does a later concept keep them identical?
+    from scipy.stats import fisher_exact
+    tab = []
+    for st in 'EM':
+        row = []
+        for hom in (True, False):
+            k = n = 0
+            for r in S:
+                if r['a']['st'] != st or (r['rel'] == 'hom') != hom: continue
+                la, lb = later(r['a']['id']), later(r['b']['id'])
+                if la and lb: n += 1; k += norm(byid[la].get('v')) == norm(byid[lb].get('v'))
+            row += [k, n - k]
+        tab.append(row)
+        out.append(f'  {st}: оба продолжены — одной формой остались омонимы {row[0]}/{row[0]+row[1]}, связанные значения {row[2]}/{row[2]+row[3]} '
+                   f'(Фишер p = {fisher_exact([[row[0], row[1]], [row[2], row[3]]]).pvalue:.3f})')
+    a = [sum(r[i] for r in tab) for i in range(4)]
+    out.append(f'  вместе: омонимы {a[0]}/{a[0]+a[1]} ({100*a[0]/(a[0]+a[1]):.0f}%), связанные {a[2]}/{a[2]+a[3]} ({100*a[2]/(a[2]+a[3]):.0f}%), '
+               f'p = {fisher_exact([[a[0], a[1]], [a[2], a[3]]]).pvalue:.4f}')
     out.append('\n== Корни без связи с другой концепцией и корень той же формы из другой концепции')
     RR = [r for r in rows if r['type'] == 'roots']
     for step in ('EM', 'ML', 'EL'):
