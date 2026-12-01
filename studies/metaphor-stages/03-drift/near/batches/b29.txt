@@ -1,0 +1,101 @@
+D5493 [слово] раньше «fierce» → позже «wild, fierce»
+D4609 [слово] раньше «face, countenance» → позже «look, face, expression, countenance»
+D5389 [имя: прочее] раньше «Glimmering Rain» → позже «Sparkling Rain»
+D2685 [слово] раньше «grass, long mowing grass» → позже «grass»
+D2893 [имя: прочее] раньше «Necklace of the Dwarves» → позже «Necklace of the Dwarves»
+D2633 [корень] раньше «*gate, door» → позже «entrance, gate»
+D3881 [слово] раньше «clothes, clothing» → позже «clothing»
+D5857 [слово] раньше «wing» → позже «wing»
+D2425 [слово] раньше «thigh» → позже «*thigh»
+D2945 [имя: место] раньше «Silent Street» → позже «Silent Street»
+D4089 [имя: человек] раньше «Werewolf Pale» → позже «Werewolf»
+D0031 [слово] раньше «mother» → позже «mother»
+D3413 [слово] раньше «kingly, royal» → позже «*kingly, royal»
+D3257 [слово] раньше «strong» → позже «strong, powerful (in body)»
+D5471 [слово] раньше «sticky substance, mire» → позже «mire»
+D2061 [слово] раньше «shipwright» → позже «shipwright»
+D3219 [слово] раньше «bride» → позже «*bride»
+D3517 [имя: человек] раньше «Sun-maiden» → позже «Maiden of the Sun»
+D4557 [слово] раньше «snow, fallen snow» → позже «snow, fallen snow; snow-white, snowy»
+D5805 [слово] раньше «maid, girl, maiden» → позже «maiden, maid»
+D4453 [имя: место] раньше «Waters of Awakening» → позже «Waters of Awakening»
+D3465 [имя: человек] раньше «Gloomweaver» → позже «Gloomweaver»
+D4193 [корень] раньше «*awake» → позже «come to life, awake»
+D3673 [слово] раньше «name» → позже «*name»
+D2477 [слово] раньше «a straight line» → позже «line, way»
+D4245 [слово] раньше «here» → позже «here»
+D4817 [имя: прочее] раньше «*of the Lembi» → позже «*of the Lembi»
+D3361 [корень] раньше «*smooth» → позже «smooth (to feel), silky»
+D3309 [корень] раньше «to finish, close, end, complete» → позже «come to an end, cease, run out»
+D4141 [слово] раньше «tree» → позже «tree»
+D4037 [слово] раньше «sown-field; tilled» → позже «‘sown’, sown field, acre»
+D5545 [слово] раньше «nail» → позже «nail»
+D5337 [слово] раньше «servant, slave» → позже «slave, thrall»
+D2474 [слово] раньше «of the day, opposite to night; daily» → позже «*daily»
+D3569 [слово] раньше «metal» → позже «metal»
+D4582 [корень] раньше «wood, forest» → позже «wood»
+D3205 [слово] раньше «naked, bare» → позже «naked (of persons)»
+D4921 [слово] раньше «hammer» → позже «hammer»
+D3047 [слово] раньше «*my (emphatic possessive)» → позже «my (emphatic possessive)»
+D1226 [слово] раньше «at» → позже «at, in»
+D2997 [корень] раньше «*oak» → позже «oak»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D4297 [слово] раньше «father (child’s word)» → позже «father (hypocoristic)»
+D5597 [слово] раньше «Earth, ground, soil» → позже «Earth»
+D3985 [слово] раньше «night-shade» → позже «night shadow, dark/black shadow»
+D4869 [слово] раньше «eternal» → позже «eternal»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D3777 [имя: человек] раньше «Heavy-hand(ed)» → позже «Heavy-hand»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D2264 [слово] раньше «that by you» → позже «thee, you (familiar)»
+D5856 [слово] раньше «werewolf» → позже «werewolf»
+D4765 [слово] раньше «to fall» → позже «to fall»
+D5025 [слово] раньше «orange-coloured» → позже «orange (coloured); of gold, golden»
+D4919 [слово] раньше «seven» → позже «seven»
+D5285 [слово] раньше «line, direction, route, road, path» → позже «path, course, line, direction, way»
+D3725 [имя: место] раньше «Place of Light» → позже «*Place of Starlight»
+D5129 [слово] раньше «they» → позже «them, they»
+D5077 [имя: человек] раньше «All-father» → позже «Father of All»
+D4713 [слово] раньше «lip» → позже «lip»
+D2964 [слово] раньше «butterfly» → позже «butterfly»
+D4661 [корень] раньше «spit» → позже «spit»
+D2217 [слово] раньше «lover» → позже «lover (f.)»
+D5649 [корень] раньше «?reed» → позже «?reed»
+D5134 [корень] раньше «*loud noise» → позже «sound, (general word for) noise»
+D5441 [слово] раньше «(mystic name of) gold» → позже «gold»
+D3153 [слово] раньше «a man of craft, wizard» → позже «wizard»
+D4624 [слово] раньше «buttress, prop» → позже «support, prop»
+D5181 [слово] раньше «jewel, precious thing, treasure» → позже «jewel, gem, precious thing, treasure; precious»
+D3664 [слово] раньше «firm, steady, settled» → позже «firm»
+D3883 [имя: прочее] раньше «Necklace of the Dwarves» → позже «Necklace of the Dwarves»
+D3101 [слово] раньше «mother» → позже «mother»
+D2113 [слово] раньше «dual 3a» → позже «them (dual)»
+D3049 [имя: место] раньше «High Heaven» → позже «High Heaven»
+D5089 [слово] раньше «dog» → позже «dog»
+D4349 [слово] раньше «red» → позже «red»
+D3621 [слово] раньше «mouth» → позже «mouth»
+D2165 [слово] раньше «lofty, high, tall» → позже «lofty, high»
+D4401 [имя: место] раньше «ever-snow» → позже «Ever-snow»
+D2789 [слово] раньше «alas» → позже «ah, alas»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D4973 [корень] раньше «ever, everlasting» → позже «ever, continual, unceasing»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D2581 [корень] раньше «lie open; be extended, stretch, be situated (of an area)» → позже «open, unenclosed, free to entry; low, lowlying, at ground level»
+D5233 [имя: прочее] раньше «Elf-race» → позже «Elf-race»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D5701 [слово] раньше «to clothe» → позже «to clothe»
+D3829 [слово] раньше «black» → позже «black, dark; night»
+D2269 [слово] раньше «*interrogative particle» → позже «interrogative particle»
+D4188 [слово] раньше «to be alive» → позже «to be alive»
+D2373 [имя: место] раньше «Spider’s Hole, Spider’s Lair» → позже «Shelob’s Lair»
+D3933 [слово] раньше «to bring, carry, fetch; to move (intr.), come; to produce, bear fruit» → позже «to come»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D5753 [слово] раньше «to run» → позже «to run (or leap, of animals or men)»
+D2737 [корень] раньше «sing» → позже «sing, make a musical sound»
+D3623 [корень] раньше «refuse, deny, say no; away, go away, depart» → позже «refuse, forbid, prohibit, say nay (in refusal or denial)»
+D4750 [имя: место] раньше «Mountain of Fire» → позже «Mountain of Fire»
+D2321 [корень] раньше «*know» → позже «*know»
+D2529 [слово] раньше «sword» → позже «sword, forged sword blade, cutting sword»
+D4505 [слово] раньше «(lower) air» → позже «inner or lower air»
+D2841 [слово] раньше «sparrow» → позже «small bird, sparrow»

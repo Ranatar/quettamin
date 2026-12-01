@@ -1,0 +1,100 @@
+D0031 [слово] раньше «mother» → позже «mother»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D0088 [слово] раньше «impetus, speed, haste, rash courage» → позже «haste, violence, wrath, rushing»
+D0107 [слово] раньше «hammer» → позже «hammer»
+D0118 [имя: место] раньше «Black Glass» → позже «Black Glass»
+D0153 [корень] раньше «support» → позже «foot»
+D0233 [корень] раньше «*camel» → позже «lump»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D0273 [слово] раньше «yester-, *after» → позже «before (of time); at back (of place)»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D0333 [слово] раньше «overcast» → позже «shady»
+D0344 [корень] раньше «turn» → позже «revolve»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D0401 [слово] раньше «to possess» → позже «to have»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D0538 [слово] раньше «creature» → позже «child»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D0582 [слово] раньше «a plain» → позже «force»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D0598 [слово] раньше «throat» → позже «neck»
+D0605 [слово] раньше «*and» → позже «and»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D0663 [слово] раньше «hence!, begone, be off; (as av.) away, hence, off» → позже «be off!»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D0738 [слово] раньше «lofty (of living things, trees, men)» → позже «wholesome»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D0817 [слово] раньше «to thrive» → позже «to plant, grow»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D0951 [слово] раньше «spider» → позже «gloom»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D1011 [слово] раньше «island, isle» → позже «island»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D1134 [имя: прочее] раньше «mid-summer’s day» → позже «Midyear (week)»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D1226 [слово] раньше «at» → позже «at, in»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D1449 [слово] раньше «tame beast» → позже «animal»
+D1453 [слово] раньше «small» → позже «grey»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D1469 [корень] раньше «again, back» → позже «two»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D1524 [слово] раньше «and» → позже «and»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D1645 [слово] раньше «eyelash» → позже «tip, point; [within compounds] finger, toe»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D1854 [слово] раньше «small» → позже «small»
+D1881 [слово] раньше «wares» → позже «goods»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D1909 [слово] раньше «fire» → позже «flame»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D2007 [корень] раньше «*reek, smoke; dusk» → позже «dusk, evening»
+D2026 [слово] раньше «honey» → позже «honeycomb»

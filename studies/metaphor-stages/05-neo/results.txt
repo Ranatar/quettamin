@@ -1,0 +1,145 @@
+== Нео против поздних слов Толкина (те же схема и проверочные карточки; мост к переписи κ — в agreement.txt)
+  Толкин, поздн.: сложения       n=  772  сдвиг 17.5% [15.0–20.1]  смелый  1.2% [0.4–1.9]  | среди сдвигов: образ  43%  метафора   7%  метонимия  23%  признак  21%  параллель  70%
+  нео сочинённые: сложения       n= 1602  сдвиг 28.1% [25.9–30.2]  смелый  1.9% [1.3–2.6]  | среди сдвигов: образ  58%  метафора  11%  метонимия   8%  признак  18%  параллель  76%
+  Толкин, поздн.: сложения, имена n= 1088  сдвиг 43.5% [40.5–46.7]  смелый  0.6% [0.2–1.0]  | среди сдвигов: образ  42%  метафора   9%  метонимия  11%  признак  38%  параллель  84%
+  нео сочинённые: сложения, имена n=   12  сдвиг 16.7% [ 0.0–41.7]  смелый  0.0% [0.0–0.0]  | среди сдвигов: образ  50%  метафора   0%  метонимия  50%  признак   0%  параллель 100%
+  Толкин, поздн.: производные корня n= 1221  сдвиг 27.0% [24.5–29.4]  смелый  2.4% [1.5–3.3]  | среди сдвигов: образ   0%  метафора  29%  метонимия  24%  признак  38%  параллель  77%
+  нео сочинённые: производные корня n=  786  сдвиг 24.2% [21.4–27.1]  смелый  2.8% [1.8–3.9]  | среди сдвигов: образ   0%  метафора  37%  метонимия  25%  признак  23%  параллель  78%
+  Толкин, поздн.: производные корня, имена n=   47  сдвиг 61.7% [48.9–74.5]  смелый  0.0% [0.0–0.0]  | среди сдвигов: образ   0%  метафора   0%  метонимия  17%  признак  83%  параллель  72%
+  нео сочинённые: производные корня, имена n=    0  сдвиг  nan% [ nan– nan]  смелый  nan% [nan–nan]  | среди сдвигов: образ   0%  метафора   0%  метонимия   0%  признак   0%  параллель   0%
+  Толкин, поздн.: от слова       n=  224  сдвиг 33.5% [27.2–39.7]  смелый  1.3% [0.0–2.7]  | среди сдвигов: образ   5%  метафора  13%  метонимия  24%  признак  53%  параллель  91%
+  нео сочинённые: от слова       n=  861  сдвиг 16.3% [13.8–18.8]  смелый  2.2% [1.3–3.3]  | среди сдвигов: образ   0%  метафора  29%  метонимия  29%  признак  19%  параллель  74%
+
+== С поправкой на предметную область (нарицательные сложения и производные; доли нео, перевзвешенные на смесь областей Толкина)
+  compound   сдвиг  : Толкин 17.7%, нео перевзвешенно 25.8% (областей 23, покрыто 99% слов Толкина)
+  compound   смелый : Толкин  1.2%, нео перевзвешенно  1.6% (областей 23, покрыто 99% слов Толкина)
+    чаще всего у нео: SR 137, LM 132, PA 116, EM 112, QN 94, PW 90 | у Толкина: EM 63, SR 62, TM 58, PA 55, PW 52, LM 50
+  derivative сдвиг  : Толкин 26.8%, нео перевзвешенно 25.5% (областей 23, покрыто 93% слов Толкина)
+  derivative смелый : Толкин  2.5%, нео перевзвешенно  3.6% (областей 23, покрыто 93% слов Толкина)
+    чаще всего у нео: EM 91, SR 79, PA 78, BP 56, MO 45, SP 43 | у Толкина: PW 148, SR 124, BP 99, EM 83, ?? 81, SP 77
+
+== По авторам (сочинённые нарицательные, n ≥ 60)
+  Helge Fauskanger               n=  467  сдвиг 17.1% [13.7–20.1]  смелый  1.9% [0.6–3.2]  | среди сдвигов: образ  32%  метафора  14%  метонимия  18%  признак  26%  параллель  71%
+  Luinyelle                      n=  393  сдвиг 35.1% [30.3–39.9]  смелый  4.3% [2.5–6.4]  | среди сдвигов: образ  33%  метафора  25%  метонимия  14%  признак  21%  параллель  72%
+  (не указан)                    n=  336  сдвиг 11.3% [ 8.0–14.6]  смелый  1.2% [0.3–2.7]  | среди сдвигов: образ  29%  метафора  24%  метонимия  24%  признак  13%  параллель  84%
+  Paul Strack                    n=  320  сдвиг 16.6% [12.2–20.3]  смелый  2.2% [0.6–4.1]  | среди сдвигов: образ  26%  метафора  23%  метонимия  23%  признак  13%  параллель  70%
+  Tamas Ferencz                  n=  180  сдвиг 38.3% [31.7–45.0]  смелый  1.7% [0.0–3.9]  | среди сдвигов: образ  36%  метафора  29%  метонимия  12%  признак   9%  параллель  83%
+  Elaran                         n=  156  сдвиг 19.9% [13.5–26.3]  смелый  0.0% [0.0–0.0]  | среди сдвигов: образ  23%  метафора  32%  метонимия  26%  признак   3%  параллель  84%
+  Röandil                        n=  124  сдвиг 20.2% [13.7–26.6]  смелый  0.0% [0.0–0.0]  | среди сдвигов: образ  20%  метафора  20%  метонимия  12%  признак  24%  параллель  84%
+  Arael                          n=  116  сдвиг 25.9% [18.1–34.5]  смелый  6.0% [2.6–10.3]  | среди сдвигов: образ  40%  метафора  23%  метонимия  27%  признак   7%  параллель  67%
+  Fiona Jallings                 n=  112  сдвиг  8.0% [ 3.6–13.4]  смелый  0.9% [0.0–2.7]  | среди сдвигов: образ   0%  метафора  22%  метонимия  22%  признак  22%  параллель 100%
+  NQ-Wiki                        n=  106  сдвиг 25.5% [18.9–34.9]  смелый  1.9% [0.0–4.7]  | среди сдвигов: образ  37%  метафора  26%  метонимия  22%  признак   0%  параллель  89%
+  Orondil                        n=   91  сдвиг 24.2% [16.5–33.0]  смелый  1.1% [0.0–3.3]  | среди сдвигов: образ  45%  метафора   5%  метонимия   9%  признак  36%  параллель  68%
+  Sami Paldanius                 n=   63  сдвиг 25.4% [15.9–36.5]  смелый  0.0% [0.0–0.0]  | среди сдвигов: образ  38%  метафора  31%  метонимия  12%  признак   6%  параллель  88%
+
+== По версии Eldamo, в которой форма появилась (сочинённые нарицательные)
+  0.6.x                          n= 1172  сдвиг 22.4% [20.2–24.9]  смелый  1.5% [0.8–2.1]  | среди сдвигов: образ  26%  метафора  30%  метонимия  16%  признак  14%  параллель  83%
+  0.7.x                          n=  681  сдвиг 17.9% [15.1–21.0]  смелый  1.5% [0.6–2.5]  | среди сдвигов: образ  32%  метафора   9%  метонимия  17%  признак  30%  параллель  78%
+  0.8.x                          n= 1394  сдвиг 28.2% [25.9–30.5]  смелый  3.2% [2.2–4.2]  | среди сдвигов: образ  39%  метафора  18%  метонимия  16%  признак  18%  параллель  72%
+
+== Неологизированные с новой этимологией (слово Толкина, приписанное другому корню или основе)
+  все                            n=  662  сдвиг 28.2% [24.8–31.4]  смелый  3.9% [2.6–5.6]  | среди сдвигов: образ   9%  метафора  25%  метонимия  24%  признак  33%  параллель  72%
+  у Толкина этимологии не было   n=  648  сдвиг 27.8% [24.1–31.0]  смелый  3.7% [2.3–5.2]  | среди сдвигов: образ   8%  метафора  26%  метонимия  24%  признак  32%  параллель  73%
+  у Толкина была другая          n=   14  сдвиг 50.0% [21.4–78.6]  смелый 14.3% [0.0–35.7]  | среди сдвигов: образ  14%  метафора  14%  метонимия   0%  признак  57%  параллель  57%
+
+== Неологизированные с новой глоссой (схема D, n=57): same 0 24, mtn 1 11, gen 0 8, spec 0 7, mph 1 2, mtn 2 2, gen 1 1, opp 1 1, repl 1
+
+== Смелые нео-образы (балл 2–3), сочинённые и переэтимологизированные
+  co nq alon «limestone» ⟵ ala-¹ «to plant, grow» + ondo «stone (as a material), (large mass of)  | 2 img | известняк — растущий камень | Luinyelle
+  co nq amnuféra «potential [energy], (orig.) up-down read» ⟵ AM² «go up» + NŪ/UNU «down, under; go down, sink» + PHER «*ready, prom | 2 img | потенциальная энергия — готовность вверх-вниз | Arael
+  co nq aralussë «aorist» ⟵ ar(a) «beside, next [to]; out» + lussë «(verb) tense» | 2 mph-s | аорист — время вне определённого | Luinyelle, Orondil, 
+  co nq asa «guest» ⟵ √ «ease, comfort, heal; be helpful; be willing to assist (in any work, | 2 mtn | гость — тот, кому помогают и угождают | Helge Fauskanger, NQ
+  co nq astallos «azalea, rhododendron» ⟵ STAL «*valiant» + LOT(H) «flower» | 2 img | азалия — отважный цветок | Valerie
+  co nq atacarmë «vengeance, reaction» ⟵ carmë «production, making; structure; art» | 2 mph-f | месть — ответное деяние, воздаяние | Ales Bican, PPQ
+  co nq calarwa «optical» ⟵ calar «lamp» | 2 mtn | оптический — относящийся к свету лампы | NQ-Wiki
+  co nq cemië «chemistry» ⟵ √ «soil, earth» | 2 mtn | химия — наука о веществе земли; ср. Kemet | NQ-Wiki
+  co nq erna- «to belong to» ⟵ √ «indicate, name» | 2 mtn | принадлежать — числиться под чьим-то именем | Luinyelle
+  co nq eumë «quality, attribute, feature, trait, prop» ⟵ √ «person, being, individual» | 2 mtn | свойство — то, что составляет лицо | Luinyelle
+  co nq falwa «turquoise» ⟵ √ «foam, splash» | 2 mph-q | бирюза — цвет пенной волны; ср. аквамарин | Valerie
+  co ns faul² «thirst» ⟵ √ «gape» | 2 mtn | жажда — разинутый рот (ср. лат. inhiare) | Fiona Jallings, FJNS
+  co nq fermië «readiness; [physics] field» ⟵ ferya- «to make ready (promptly)» | 2 mph-f | поле — готовность пространства к действию | Arael
+  co ns glorchadhu «lotus» ⟵ glaur «gold [light or colour]» + hadhu «seat» | 2 img | лотос — золотое сиденье божества (padmasana) | Echuidor
+  co ns gwimmaf «whale» ⟵ gwing «foam, spindrift» + maf «sheep» | 2 img | кит — пенная овца | 
+  co nq helcehtyar «narwhal» ⟵ helke «ice» + ehtyar «spearman» | 2 img | нарвал — ледяной копейщик | Valerie
+  co nq helen «merely, only» ⟵ √ «*strip» | 2 mph-q | ободранное, голое — лишь; ср. англ. bare, barely | Luinyelle
+  co nq hlócihonda «greedy, miserly, niggardly, ungenerous, » ⟵ hlócë «reptile, snake, serpent, worm» + honda «hearted» | 2 img | скупой — с сердцем змея над кладом | Fëastorno
+  co nq hwinda «mad, crazy» ⟵ hwinde «eddy, whirlpool» | 2 mph-q | безумный — с водоворотом в голове | Tamas Ferencz
+  co nq hyerundurië «winery» ⟵ hyero «wine» + (N)DUR «love, feeling of special concern with, care for | 2 img | винодельня — забота о вине | Arael
+  co nq illangiéla «nevertheless» ⟵ il- «every, *all» + langa «thing that crosses, ferry, ford, crossway,  | 2 img | вопреки всему — через всякую преграду | Arael, NotD
+  co nq imnetyala «hypocritical» ⟵ im- «same, self» + netya- «to trim, adorn» | 2 img | лицемер — приукрашивающий самого себя | Helge Fauskanger, NQ
+  co nq imnetyalë «hypocrisy» ⟵ im- «same, self» + netya- «to trim, adorn» | 2 img | лицемерие — самоукрашательство | Helge Fauskanger, NQ
+  co nq inwissar «opal» ⟵ inwis «change of mind/mood» + sar «stone (small)» | 2 img | опал меняет цвет, как настроение | Valerie
+  co nq itanqualë «aconite» ⟵ ita- «to sparkle» + unqualë «death agony» | 2 img | аконит — сверкающая смертная мука | Fëastorno
+  co ns iâd¹ «waist; isthmus» ⟵ √ «join» | 2 feat | талия — место, где сходится тело | Tamas Ferencz
+  co nq lailinquë «beryllium» ⟵ LAY «*be alive, flourish» + linquë² «light-substance; liquid light, *p | 2 mtn | бериллий — по зелёному свету берилла | Arael
+  co nq laivelyávë «zucchini» ⟵ LAY «*be alive, flourish» + velyávë «gourd, Cucurbitaceae, the gourd f | 2 feat | кабачок — живая, свежая тыква | Luinyelle
+  co nq lindista «music album» ⟵ lindë «singing, song, musical sound» + -sta¹ «land, *part» | 2 img | альбом — земля, удел песен | Vyacheslav Stepanov
+  co nq liscornë «any sweet fried bread, doughnut» ⟵ cirya¹ «(sharp-prowed) ship; swift gliding» + cornë «loaf» | 2 img | пончик — хлеб-кораблик, скользящий в масле | Orondil
+  co nq lissimbas «(sweet) cake (eaten as dessert)» ⟵ cirya¹ «(sharp-prowed) ship; swift gliding» + massa «bread» | 2 img | пирожное — хлеб-кораблик | Luinyelle
+  co nq líva «pear» ⟵ LIB¹ «drip» | 2 feat | груша — сочный, капающий плод | Luinyelle
+  co ns melillin «daffodil, (orig.) yellow song» ⟵ malen «yellow» + lind¹ «song, chant, singing; singer» | 2 img | нарцисс — жёлтая песнь | Paul Strack
+  co nq merillë «rose» ⟵ √ «*feast, festive» | 2 mtn | роза — цветок празднеств | Tamas Ferencz
+  co nq mindata- «to isolate» ⟵ minda «prominent, conspicuous» | 2 mph-s | выступающий → стоящий особо → обособить | Arael
+  co nq mortavar «ebony, ⚠️ivory» ⟵ MOR «black, dark, darkness» + tavar «wood (material)» | 2 gen | «чёрное дерево» → ценный резной материал вообще | Helge Fauskanger, NQ
+  co ns naeag «goat» ⟵ √ «cause bitter grief or pain» | 2 mph-q | козёл — грешник, животное скорби | Gábor Lőrinczi
+  co nq nellon «granite» ⟵ nel- «tri-» + ondo «stone (as a material), (large mass of) rock» | 2 feat | гранит — камень из трёх минералов | Luinyelle, Arael
+  co nq niltelmë «(sun)bonnet» ⟵ nil «blue-bell, harebell» + telme «hood, covering» | 2 img | чепец — капюшон-колокольчик | Luinyelle
+  co nq nurmë «subordination» ⟵ √ «love, feeling of special concern with, care for, or interest in thi | 2 mtn | подчинение — быть под чьей-то опекой | ABNW
+  co nq nutta «comma» ⟵ √ «tie, bind» | 2 mph-f | запятая — то, что связывает части фразы | Raccoon
+  co nq nyollë «bell pepper» ⟵ ÑYEL «ring(ing)» | 2 mph-s | звон → колокол → перец формы колокола (англ. bell pepper) | Luinyelle
+  co nq ohérë «government» ⟵ o- «together» + KHER «possess» | 2 img | правление — совместное владение | Luinyelle, NotD
+  co nq olotsë «collection of flowers» ⟵ √ «snow, whiteness» | 2 mph-q | россыпь цветов — белая, как снег | Boris Shapiro, PPQ
+  co ns pillor «bat (animal)» ⟵ √ «quiet» | 2 feat | летучая мышь — бесшумная тварь | 
+  co nq quettapano «morpheme» ⟵ quetta «word» + pano «piece of shaped wood» | 2 img | морфема — обтёсанная чурка слова | Luinyelle
+  co nq raitando «gospel» ⟵ raita-¹ «to make network or lace; to catch in a net» | 2 mph-f | евангелие — сеть, улавливающая людей | Helge Fauskanger, NQ
+  co ns redrath «ladder» ⟵ RET «climb» + rath «street» | 2 img | лестница — улица, по которой лезут | Paul Strack
+  co nq ricci «wasp» ⟵ RIK² «twist» | 2 feat | оса — изгибающаяся, перетянутая в талии | Luinyelle
+  co ns saera- «to urinate» ⟵ saer «bitter» | 2 mtn | мочиться — по горькой влаге | Paul Strack
+  co ns saerlin «urine» ⟵ saer «bitter» + LIN¹ «pool, mere, lake» | 2 img | моча — горькая лужа | Paul Strack
+  co nq sahyasta- «to till» ⟵ √ «compress» | 2 spec | пахать — давить, вжимать плуг в землю | Luinyelle
+  co nq saláma «shibboleth» ⟵ láma «sound» | 2 mtn | слово-пароль — по особому звучанию произношения | Delle
+  co nq sarassë «hassock, footstool» ⟵ √ «stiff» | 2 feat | скамеечка — тугая набитая подушка | Boris Shapiro, PPQ
+  co nq sardanar «corundum» ⟵ sarda «hard (*as stone)» + Anar «Sun» | 2 img | корунд — твёрдое солнце, сияющий камень | Valerie
+  co nq sarnomo «banker» ⟵ sar «stone (small)» | 2 mtn | банкир — считающий камешками (лат. calculus) | Helge Fauskanger, NQ
+  co nq sinapio «mustard» ⟵ pio «berry, plum, cherry» | 2 mph-s | горчица — мелкие круглые зёрна-ягодки | Helge Fauskanger, NQ
+  co nq sortöa «aloe» ⟵ THOR(ON) «come swooping down» + töa «wood (as material)» | 2 img | алоэ — дерево пикирующего орла (eaglewood) | Helge Fauskanger, NQ
+  co nq súlendil «kite» ⟵ súlë «breath; (movement of) spirit, emission of power (of will or desi | 2 img | воздушный змей — любитель ветра | Delle
+  co nq súleta- «to nitpick» ⟵ súlë «breath; (movement of) spirit, emission of power (of will or desi | 3 mph-f | придираться — дышать на мелочи | Luinyelle
+  co nq tanaurëa «that old, that long lasting» ⟵ tanaurë «on that day» | 2 mtn | столь давний — с того самого дня | Paul Strack
+  co nq telemmar «bank» ⟵ saila «wise» | 3 mtn | банк — место благоразумных | Arael
+  co ns telum «mushroom» ⟵ √ «roof in, put the crown on a building» | 2 mph-s | гриб — накрытый кровлей (шляпка) | 
+  co ns thaes «attraction, temptation» ⟵ √ «oppress, crush, press» | 2 mph-f | соблазн — давление на волю | Hialmr
+  co nq tixa- «to crawl» ⟵ KIT «*tickle» | 2 mtn | ползти — щекочущее движение по коже | Luinyelle
+  co ns uitha- «to smoke (trans.)» ⟵ √ «dusk, evening» | 2 mph-q | дым — сумеречная мгла | Shihali
+  co nq usquanta- «to squander» ⟵ us- «[wrong] with a bad sense; unsuitable, bad, improper, useless, wro | 2 mph-f | растратить — наполнить дурно, впустую | Christopher Gilson
+  co nq ustya- «to smoke (intr.)» ⟵ √ «dusk, evening» | 2 mph-q | дым — сумеречная мгла | Shihali
+  co ns uwedhen «outlaw, outcast» ⟵ gwedhen «oath-bound, allied» | 2 mtn | изгой — связанный клятвой-заклятием, под запретом | 
+  co nq valatë «pride» ⟵ √ «power; powerful, mighty; have power» | 2 mtn | гордость — от сознания своего могущества | Helge Fauskanger, NQ
+  co nq yanaurëa «as old as» ⟵ yanaurë «on the day when» | 2 mtn | ровесник — рождённый в тот же день | Paul Strack
+  co ns ysgia- «to smoke (intr.)» ⟵ √ «dusk, evening» | 2 mph-q | дымить — сумеречно мутнеть | Paul Strack
+  re nq alas «marble» ⟵ √ «joy, be glad» | 3 mph-q | мрамор — радостный, сияющий камень | 
+  re nq alatya- «to ward off, shield [against], ⚠️protect» ⟵ √ «rushing» | 2 mph-f | отражать — бросаться навстречу удару | 
+  re nq almo «shoulder, ⚠️back» ⟵ √ «grow (like plants), flourish, be healthy, be vigorous, bloom» | 3 mph-s | плечо — откуда вырастает рука | 
+  re ns amoth «shoulder» ⟵ √ «go up» | 2 mph-s | плечо — бугор, возвышение на теле | 
+  re nq arcólima «equivalent» ⟵ ar- «by-, beside, near» + cólima «bearable, light (of burdens and thin | 2 img | равноценный — близкий по тяжести | 
+  re ns blaud «pride» ⟵ √ «power; powerful, mighty; have power» | 2 mtn | гордость — следствие могущества | 
+  re ns edol «ivy» ⟵ √ «out, forth» | 2 feat | плющ — то, что ползёт наружу | Paul Strack
+  re nq etil «ivy» ⟵ √ «out, forth» | 2 feat | плющ — то, что тянется наружу | 
+  re ns finios «larch» ⟵ √ «*hair» | 2 mph-s | лиственница — мягкая хвоя как волосы | 
+  re ns glast «marble» ⟵ √ «joy, be glad» | 2 mph-q | мрамор — радостный, сияющий камень | 
+  re ns gweltha- «to squeeze, press» ⟵ √ «*boil, bubble» | 2 mtn | давить — выдавливать нарыв, пузырь | 
+  re ns gwendod «elder tree; elderberry» ⟵ gwend «maiden» + dod «berry» | 2 img | бузина — девичья ягода (ср. Бузинная матушка) | 
+  re ns gwîb «penis» ⟵ √ «live, be active» | 2 feat | уд — живой, деятельный член | 
+  re nq lalië-malina «daffodil» ⟵ lalië «laughter, laughing» + malina «yellow, of golden colour» | 2 img | нарцисс — смеющийся жёлтый цветок | 
+  re nq laulë «mode of life, *lifestyle» ⟵ √ «flourish (green), grow» | 2 mph-f | образ жизни — то, как растёшь и цветёшь | 
+  re nq lindelos «laburnum» ⟵ lindë «singing, song, musical sound» + lós «inflorescence, mass of flo | 2 img | золотой дождь — поющие соцветия | Paul Strack
+  re nq malo «moth» ⟵ √ «?crush, pound» | 2 feat | моль — мягкая, легко давится | 
+  re ns mam «grandmother, ⚠️mother» ⟵ √ «something nice» | 2 feat | мать, бабушка — та, что приятна, любима | 
+  re nq nelma «needle» ⟵ √ «three» | 2 feat | игла — трёхгранное, угловатое острие | 
+  re nq oricon «heather» ⟵ √ «up(wards); rise (up), go high, mount» | 2 mtn | вереск — растение высоких пустошей | 
+  re nq polca «pig» ⟵ √ «can, have physical power and ability; large, big (strong); pound up | 2 feat | свинья — сильная, роющая землю | 
+  re ns rôn «liver» ⟵ √ «solid, tangible, firm» | 2 feat | печень — плотный орган | 
+  re nq tambë «bronze, ⚠️copper» ⟵ √ «construct» | 2 mtn | бронза — металл ремесла, изделий | 
+  re nq tiuta- «to corroborate, confirm; to comfort, con» ⟵ √ «fat, thick» | 2 mph-f | утешить — сделать плотным, крепким; лат. confortare | 
+  re ns tîl «scab, cicatrice, healing of a wound» ⟵ √ «roof in, put the crown on a building» | 2 mph-s | струп — кровля, крышка над раной | 
+  re nq venë «dish, [eating] vessel, ⚠️small boat» ⟵ √ «corner (from inside), angle from inside» | 2 feat | миска, лодка — вогнутое, внутренний угол | 

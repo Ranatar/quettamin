@@ -1,0 +1,97 @@
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D4873 [слово] раньше «water» → позже «water»
+D2477 [слово] раньше «a straight line» → позже «line, way»
+D4145 [слово] раньше «southern» → позже «southern, south»
+D5237 [слово] раньше «hidden, secret» → позже «hidden, secret»
+D3050 [слово] раньше «that is (so), yes» → позже «yes, it is so, it is a fact»
+D3157 [слово] раньше «Elf» → позже «speaker, elf»
+D2169 [слово] раньше «night» → позже «night, dead of night»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D5133 [слово] раньше «‘second twilight’, first signs of dawn» → позже «(dawn) twilight»
+D3105 [слово] раньше «fate, lot» → позже «fate, doom»
+D1134 [имя: прочее] раньше «mid-summer’s day» → позже «Midyear (week)»
+D4457 [слово] раньше «one sixth» → позже «one sixth»
+D5308 [имя: прочее] раньше «(high) summer» → позже «Summer»
+D3365 [слово] раньше «*our (emphatic possessive inclusive)» → позже «*our (emphatic possessive inclusive)»
+D4041 [слово] раньше «dead (of mortals)» → позже «dead»
+D3469 [слово] раньше «to seize, take» → позже «to grasp, seize»
+D3781 [имя: человек] раньше «Wide-winged» → позже «Broad Winged»
+D2949 [слово] раньше «early Spring» → позже «early spring»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D5861 [слово] раньше «cairn» → позже «cairn»
+D5653 [слово] раньше «down, under, beneath» → позже «down, under»
+D2377 [корень] раньше «stiff» → позже «*stiff»
+D2325 [слово] раньше «twelve» → позже «twelve»
+D4561 [слово] раньше «island, isle» → позже «island, (high steep-sided) isle»
+D3989 [слово] раньше «shaky, wobbling, tottering; sloping, slanting» → позже «sloping, tilted, leaning»
+D5497 [слово] раньше «stone (small)» → позже «stone (small)»
+D3833 [слово] раньше «wrist» → позже «wrist»
+D4769 [слово] раньше «fountain» → позже «fountain»
+D3885 [слово] раньше «arrow» → позже «arrow»
+D4022 [слово] раньше «dwarf» → позже «Dwarf (diminutive)»
+D5557 [слово] раньше «through» → позже «through»
+D3261 [корень] раньше «blow» → позже «blow; noise of wind, echoic representation of sound of wind»
+D4405 [слово] раньше «now» → позже «now, here»
+D5705 [слово] раньше «city» → позже «city, town (with wall round)»
+D5809 [слово] раньше «pool» → позже «pool»
+D5289 [слово] раньше «indefinite subject» → позже «indefinite subject»
+D3729 [имя: место] раньше «Pass of Light» → позже «Pass of Light»
+D5081 [слово] раньше «sea» → позже «ocean, sea»
+D3521 [имя: прочее] раньше «*Day of the Trees» → позже «Day of the Two Trees, *Tuesday»
+D4925 [слово] раньше «realm, region» → позже «region, realm, particular land or region»
+D3625 [слово] раньше «north» → позже «north, right hand»
+D2689 [слово] раньше «maidenhood» → позже «maidenhood»
+D2065 [слово] раньше «summit» → позже «height, summit of high mountain»
+D4249 [слово] раньше «heir (m. or f.)» → позже «heir»
+D3677 [слово] раньше «sixth» → позже «sixth»
+D4717 [корень] раньше «eight» → позже «eight»
+D2429 [слово] раньше «eagle» → позже «eagle»
+D2637 [имя: место] раньше «Land of the Valar» → позже «Land of the Valar»
+D5029 [имя: прочее] раньше «Sickle of the Gods» → позже «Sickle of the Valar»
+D2793 [слово] раньше «lock of hair, tress» → позже «tress, lock [of hair]»
+D5601 [слово] раньше «to tug, jerk (out)» → позже «to jerk, twitch, snatch»
+D3937 [корень] раньше «point, horn» → позже «point, horn»
+D4753 [слово] раньше «ice» → позже «ice»
+D2117 [имя: прочее] раньше «Hammer of the Underworld» → позже «Hammer of the Underworld»
+D2533 [слово] раньше «green, (orig.) bright-coloured» → позже «green; fresh, vigorous; †bright»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D2061 [слово] раньше «shipwright» → позже «shipwright»
+D4977 [слово] раньше «interrogative particle» → позже «interrogative particle»
+D5598 [слово] раньше «here» → позже «here»
+D2585 [имя: место] раньше «Mound of Slain» → позже «Hill of Slain»
+D4353 [слово] раньше «to raise» → позже «to raise»
+D3417 [слово] раньше «hair» → позже «lock of hair»
+D2273 [слово] раньше «pipeweed» → позже «pipeweed, nicotiana, *tobacco»
+D5445 [слово] раньше «shoe» → позже «shoe»
+D4821 [слово] раньше «lake, pool» → позже «pool, lake»
+D2481 [корень] раньше «loud noise, horn blast» → позже «horn noise»
+D5393 [слово] раньше «orc, goblin» → позже «goblin»
+D5185 [слово] раньше «sea-marge, surf, coast, line, beach; margin, fringe, edge» → позже «beach, shore»
+D4301 [имя: прочее] раньше «triconsonantal» → позже «triconsonantal»
+D4509 [слово] раньше «can; to know how to; to have knowledge, craft or skill» → позже «to have knowledge»
+D2221 [имя: место] раньше «Lonely Isle» → позже «*Lonely Isle»
+D3313 [слово] раньше «then, next» → позже «then, next»
+D4665 [слово] раньше «will» → позже «*will, intent»
+D5549 [слово] раньше «silver, shining white» → позже «crystal (white)»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D3209 [слово] раньше «to eat» → позже «to eat»
+D4236 [слово] раньше «gull, seamew» → позже «gull»
+D4613 [слово] раньше «when, whenever, at the time mentioned [relative]» → позже «when»
+D2897 [слово] раньше «handy, skilled» → позже «handy, skillful»
+D4197 [слово] раньше «dream, apparition, vision» → позже «dream»
+D3626 [корень] раньше «*leaf» → позже «leaf»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D4839 [имя: место] раньше «Ever-cold» → позже «Ever-cold»
+D3053 [имя: прочее] раньше «September, *Yavanna-ness» → позже «September, *Yavanna-ness»
+D2845 [имя: человек] раньше «Kindler» → позже «(Star) Kindler»
+D4093 [слово] раньше «at no date, *never» → позже «never»
+D3001 [корень] раньше «sleep; dream» → позже «dream, vision»
+D2833 [слово] раньше «flat of hand, palm of hand» → позже «flat of the hand»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D3442 [имя: человек] раньше «Empty-hand(ed)» → позже «Empty-handed»
+D0333 [слово] раньше «overcast» → позже «shady»
+D3573 [слово] раньше «king, prince» → позже «prince»
+D5341 [слово] раньше «to speak» → позже «to say, speak»
+D5757 [слово] раньше «make come» → позже «to make come, fetch, send (from point of view of receiver)»
+D2741 [корень] раньше «*fish» → позже «*fish»

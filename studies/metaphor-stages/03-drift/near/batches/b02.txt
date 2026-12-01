@@ -1,0 +1,101 @@
+D2367 [слово] раньше «Gondorian tree» → позже «Gondorian hardwood»
+D2554 [слово] раньше «she-wolf» → позже «wolf»
+D3438 [корень] раньше «*peel» → позже «peel»
+D2710 [слово] раньше «to (cause to) shine, light up, kindle (lamp etc.)» → позже «to kindle»
+D5570 [корень] раньше «person, being, individual» → позже «person, being, individual»
+D4114 [имя: прочее] раньше «God Almighty, Almighty Creator» → позже «The One God»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D3854 [слово] раньше «to shudder» → позже «to shudder»
+D4478 [слово] раньше «painful» → позже «bitterly painful or grievous»
+D5622 [слово] раньше «under» → позже «under»
+D5466 [слово] раньше «cloud» → позже «(white) cloud; veil, curtain; form or vision of a spiritual being; spirit [embodied]»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D2502 [слово] раньше «of wood, wooden» → позже «wooden»
+D4166 [имя: прочее] раньше «April» → позже «April, *Freshness»
+D3126 [слово] раньше «hill» → позже «hill, rising ground, mount»
+D0663 [слово] раньше «hence!, begone, be off; (as av.) away, hence, off» → позже «be off!»
+D5206 [слово] раньше «snowdrop» → позже «snowdrop»
+D3386 [слово] раньше «ablative element» → позже «ablative, from (a place within the world)»
+D5154 [корень] раньше «spear, (sharp) point, thorn» → позже «sharp point»
+D2606 [слово] раньше «gold» → позже «gold [light or colour]»
+D5258 [слово] раньше «one ninth» → позже «one ninth»
+D3646 [имя: прочее] раньше «Tuesday» → позже «*Tuesday»
+D3197 [имя: человек] раньше «Heavy-hand» → позже «Heavy Hand»
+D4842 [слово] раньше «rose» → позже «rose»
+D4980 [корень] раньше «sleep; dream» → позже «dream, vision, fantasy»
+D3698 [слово] раньше «cold, damp, chilly» → позже «cold»
+D3802 [слово] раньше «tree» → позже «tree»
+D5701 [слово] раньше «to clothe» → позже «to clothe»
+D5194 [имя: человек] раньше «*Lord of the Heavens» → позже «*Lord of the Heavens»
+D5493 [слово] раньше «fierce» → позже «wild, fierce»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D3728 [слово] раньше «also, as well, besides, too» → позже «*also»
+D4426 [слово] раньше «dream» → позже «dream»
+D4516 [корень] раньше «*growl, grumble» → позже «*growl, grumble, mumble»
+D3418 [слово] раньше «a speech, speech, talk» → позже «speech»
+D4471 [слово] раньше «polished, burnished, shining» → позже «smoothed by polishing»
+D5778 [слово] раньше «thirsty» → позже «thirsty, parched»
+D5518 [слово] раньше «after» → позже «after of time; after or behind of place»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D3074 [слово] раньше «pain» → позже «pain»
+D0951 [слово] раньше «spider» → позже «gloom»
+D5674 [слово] раньше «to bud, open (of flowers and leaves)» → позже «to open (of buds, flowers)»
+D2121 [слово] раньше «snowdrop» → позже «snowdrop»
+D2970 [слово] раньше «sky; white» → позже «(white) cloud, white and shining [thing]»
+D2762 [слово] раньше «love» → позже «love»
+D4646 [слово] раньше «to count up» → позже «*to count up, reckon»
+D2242 [имя: прочее] раньше «February» → позже «February, *Wet-ness»
+D2450 [имя: прочее] раньше «Golden Rain» → позже «Golden Rain»
+D2658 [имя: человек] раньше «Grey Wanderer/Pilgrim» → позже «Grey Pilgrim, Grey Wanderer»
+D3542 [слово] раньше «beloved, dear, sweet» → позже «dear, beloved»
+D4738 [корень] раньше «dwarf» → позже «*dwarf»
+D4790 [слово] раньше «venomous, poisonous» → позже «venomous»
+D4387 [корень] раньше «make, build, construct» → позже «do, make, build»
+D5830 [слово] раньше «wood (material)» → позже «wood (as material)»
+D4687 [слово] раньше «yellow» → позже «yellow»
+D4946 [слово] раньше «great, large» → позже «great, mighty; large, big»
+D3022 [слово] раньше «people, men, folk» → позже «manhood; man-power, troop of able bodied men, host, regiment»
+D3334 [слово] раньше «whole» → позже «entire, whole, complete, altogether»
+D4010 [имя: прочее] раньше «*Moon-day» → позже «*Moon-day, Monday»
+D2346 [слово] раньше «lion» → позже «lion»
+D3750 [слово] раньше «head» → позже «head»
+D2866 [слово] раньше «to sell, trade» → позже «to trade»
+D4374 [имя: прочее] раньше «August, *Hot-one» → позже «August, *Hot-one»
+D2034 [имя: прочее] раньше «February, *Watery» → позже «February, *Watery»
+D2190 [слово] раньше «look-out, watch, guard; gaze, regard» → позже «watch, guard»
+D2814 [слово] раньше «piece of property» → позже «property, ‘own’»
+D4998 [слово] раньше «of silver» → позже «silver»
+D2086 [слово] раньше «range of mountain peaks» → позже «line of peaks»
+D4634 [слово] раньше «to be called, be named» → позже «to call, *name»
+D3906 [слово] раньше «deed, act, fact» → позже «deed»
+D4582 [корень] раньше «wood, forest» → позже «wood»
+D4604 [слово] раньше «evil» → позже «evil»
+D5362 [слово] раньше «arch, bridge» → позже «bridge»
+D2138 [слово] раньше «we (inclusive)» → позже «we, us (inclusive)»
+D4270 [слово] раньше «*hearted» → позже «hearted»
+D4218 [слово] раньше «life, being alive» → позже «life»
+D5102 [слово] раньше «horse, mare» → позже «horse»
+D4322 [корень] раньше «die» → позже «die (in pain)»
+D4530 [слово] раньше «annals» → позже «annals»
+D2918 [слово] раньше «*far» → позже «far, very far away»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D4894 [слово] раньше «hand» → позже «hand»
+D1881 [слово] раньше «wares» → позже «goods»
+D5414 [слово] раньше «husband» → позже «husband»
+D5577 [слово] раньше «warrior» → позже «warrior»
+D3958 [слово] раньше «ice-cold» → позже «icy, ice-cold»
+D4062 [слово] раньше «(isolated) tower» → позже «(lofty) tower»
+D3490 [слово] раньше «to eat» → позже «to eat»
+D5050 [слово] раньше «deed, act» → позже «deed»
+D3594 [слово] раньше «everyone» → позже «all, everyone, every person/thing»
+D4686 [слово] раньше «*last» → позже «last, ultimate, final»
+D2247 [слово] раньше «cleft, pass between hills, gorge; chasm» → позже «cleft, pass»
+D3230 [слово] раньше «watch-tower, tower» → позже «watch-tower»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D5310 [корень] раньше «fall down» → позже «fall down, fall to ground»
+D2398 [слово] раньше «to beat» → позже «to beat»
+D3178 [слово] раньше «to carry, bring; to weigh (intr.)» → позже «to bear, *carry, wear»
+D3282 [слово] раньше «husband and wife, married pair» → позже «husband and wife, married pair»
+D2294 [корень] раньше «extend, make long(er), stretch» → позже «mark, line, limit; stretch, [ᴹ√] extend, make long(er)»
+D5726 [имя: прочее] раньше «July, *After-summer» → позже «July, *After-summer»

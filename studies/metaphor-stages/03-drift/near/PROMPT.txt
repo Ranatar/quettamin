@@ -1,0 +1,9 @@
+Ты независимый разметчик в исследовании того, как Толкин менял значения эльфийских слов между концепциями. Работай только с файлами ниже, в сети ничего не ищи и других файлов не открывай.
+
+1. Целиком прочитай схему /home/claude/quettamin/studies/metaphor-stages/03-drift/SCHEME_D.md.
+2. Прочитай эталоны с решениями: /home/claude/quettamin/studies/metaphor-stages/03-drift/anchors_D.md.
+3. Размечай все карточки из /home/claude/quettamin/studies/metaphor-stages/03-drift/near/batches/BATCH.txt.
+
+На каждую карточку — строка из 8 полей через табуляцию: card, rel, dist, src, tgt, par, conf, motive, строго по схеме. Ни одной карточки не пропускай, заголовок не добавляй. Пиши в файл частями по ходу.
+
+Запиши в /home/claude/quettamin/studies/metaphor-stages/03-drift/near/out/BATCH.tsv. Ответь одной строкой: сколько строк записано.

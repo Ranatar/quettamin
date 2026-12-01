@@ -1,0 +1,99 @@
+D5763 [слово] раньше «horn, trumpet» → позже «horn, trumpet»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D2695 [слово] раньше «friendly, dear as friend» → позже «dear, beloved»
+D5035 [слово] раньше «radiant, white» → позже «white, shimmering, shining; white and shining [thing]; dim, dimmed; filmy, fine-woven; (vague) apparition; cloud»
+D2123 [слово] раньше «to eat» → позже «to eat»
+D3527 [корень] раньше «breath; die, expire» → позже «die of natural causes»
+D4151 [слово] раньше «mouths» → позже «mouth of a river»
+D3371 [слово] раньше «edible» → позже «edible»
+D3943 [слово] раньше «no, not» → позже «no, not»
+D2750 [имя: место] раньше «Ivrin’s Well» → позже «Ivrin’s Well»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D4801 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D5243 [слово] раньше «flea» → позже «?flea»
+D4047 [слово] раньше «wind» → позже «*wind»
+D4983 [слово] раньше «one seventh» → позже «one seventh»
+D5864 [имя: место] раньше «Land Beyond» → позже «Land of the Cave»
+D4827 [имя: человек] раньше «Biting-Storm» → позже «Biting-Storm»
+D2435 [слово] раньше «cave, cavern» → позже «roof, cave»
+D4619 [слово] раньше «nymph, mermaid, foam-maid» → позже «*nymph, mermaid, foam-maid»
+D5555 [слово] раньше «deep, lowlying» → позже «deep valley»
+D4567 [слово] раньше «one ninth» → позже «one ninth»
+D3319 [корень] раньше «*gather» → позже «gather»
+D4591 [слово] раньше «seat» → позже «seat»
+D4255 [имя: прочее] раньше «Elvish (Tongue), Elfspeech, Elf-latin; belonging to the Qendi, Quendian» → позже «Elvish, High-elven, Elf-latin, †speech»
+D5399 [слово] раньше «one sixth» → позже «one sixth»
+D5711 [слово] раньше «clasp, brooch» → позже «clasp, brooch»
+D2175 [слово] раньше «third» → позже «third»
+D4879 [слово] раньше «wife» → позже «wife»
+D5603 [слово] раньше «eagle» → позже «eagle»
+D3891 [слово] раньше «release from bondage» → позже «release from bondage, release, freeing»
+D3475 [слово] раньше «bald» → позже «bald, bare, naked»
+D5191 [корень] раньше «ever, eternal» → позже «ever, continual, unceasing»
+D5352 [слово] раньше «to whiten, cleanse» → позже «to whiten, make white; to shine white»
+D4463 [корень] раньше «gather, collect, reap» → позже «*reap»
+D5087 [слово] раньше «six» → позже «six»
+D5295 [слово] раньше «here» → позже «here»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D3111 [имя: прочее] раньше «*Day of the Valar» → позже «*Day of the Valar, Friday»
+D2331 [слово] раньше «first» → позже «first»
+D2971 [слово] раньше «light» → позже «light»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D4203 [слово] раньше «great, large, huge» → позже «great, large»
+D4241 [слово] раньше «to pass, depart, vanish, go away» → позже «to go, depart, disappear»
+D3787 [слово] раньше «shore» → позже «beach, shore»
+D3735 [имя: место] раньше «Deadly Nightshade» → позже «Deadly Nightshade»
+D4775 [имя: место] раньше «Wetwang» → позже «Wetwang»
+D5451 [слово] раньше «music» → позже «music»
+D2383 [слово] раньше «mound, bare hill» → позже «hill, mound»
+D5271 [слово] раньше «to possess, have, keep» → позже «to possess»
+D2279 [имя: прочее] раньше «elf, fairy» → позже «Star-folk, Elf»
+D5607 [слово] раньше «the same, the identical» → позже «same, identical, self-same»
+D3055 [корень] раньше «flow» → позже «flow»
+D4515 [слово] раньше «elm-tree» → позже «elm»
+D3839 [слово] раньше «to strip» → позже «to strip»
+D3579 [слово] раньше «poplar» → позже «poplar-tree»
+D4099 [слово] раньше «scorn» → позже «mocking, scorn»
+D4931 [слово] раньше «stench» → позже «stench»
+D2539 [слово] раньше «finger» → позже «finger»
+D5347 [слово] раньше «horse» → позже «(swift) horse»
+D5659 [имя: народ] раньше «Men, Earth Dwellers» → позже «Mortal Men»
+D2747 [слово] раньше «duress, prison» → позже «prison, custody, duress»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D3631 [слово] раньше «builder» → позже «carpenter, wright, builder»
+D2591 [слово] раньше «patience» → позже «long-suffering, patience»
+D3059 [слово] раньше «to slay cruelly» → позже «to slay»
+D2955 [корень] раньше «run as of wheels, roll along» → позже «run (or leap) of animals or men»
+D4359 [слово] раньше «?fence» → позже «outer fence, surrounding ring»
+D3163 [слово] раньше «smooth» → позже «smooth(ed), sleek, glabrous»
+D3007 [слово] раньше «necklace, carcanet» → позже «necklace»
+D5867 [имя: прочее] раньше «Not of Kôr» → позже «Not of Kôr»
+D4330 [слово] раньше «realm» → позже «region, realm, particular land or region»
+D2799 [слово] раньше «to appear as an apparition; to dream» → позже «to dream»
+D4671 [слово] раньше «wide; shire» → позже «wide, broad»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D2903 [корень] раньше «cleave» → позже «cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D3995 [слово] раньше «dear» → позже «dear»
+D3423 [имя: прочее] раньше «Walls of the World» → позже «Walls of Eä»
+D4411 [слово] раньше «icicle» → позже «icicle»
+D5503 [слово] раньше «that by you» → позже «thee, you (familiar)»
+D5226 [слово] раньше «father» → позже «father (hypocoristic)»
+D2227 [имя: прочее] раньше «female god» → позже «Female Vala»
+D3015 [слово] раньше «*now» → позже «now, here»
+D2487 [слово] раньше «to hew» → позже «to hew»
+D5815 [корень] раньше «swift, rushing» → позже «rushing»
+D2643 [слово] раньше «brooch, clasp, pin» → позже «brooch, clasp, pin»
+D0401 [слово] раньше «to possess» → позже «to have»
+D3215 [слово] раньше «foggy» → позже «foggy, obscure, vague»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D3761 [имя: прочее] раньше «Music of the Ainur» → позже «Music of the Ainur»
+D5139 [слово] раньше «of iron» → позже «of iron»
+D2851 [слово] раньше «nine» → позже «nine»
+D3805 [имя: место] раньше «Land of the Cave» → позже «Land of the Fence»
+D4723 [слово] раньше «spider» → позже «spider»
+D3267 [слово] раньше «to spit» → позже «to spit»
+D2071 [слово] раньше «interior, inwards, centre, inner parts, inside, heart» → позже «heart (inner mind)»
+D4307 [слово] раньше «to-day» → позже «today, nowadays, this morning, this very day»
+D3683 [слово] раньше «beech (tree)» → позже «beech»

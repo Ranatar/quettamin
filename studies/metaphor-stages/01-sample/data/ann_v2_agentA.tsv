@@ -1,0 +1,100 @@
+C003	1	mph-s	SR	MO	y	2	обойти круг — вернуться; ср. англ. revolve
+C010	1	mtn	LM	MT	y	3	учёный — знающий буквы; лат. litteratus
+C034	0	id	PW	PW	-	3	
+C036	0	id	PW	PW	-	3	
+C040	0	id	SR	SR	-	3	
+C063	1	feat	SP	PW	y	2	лужайка — гладкое место; ср. «гладь»
+C069	1	mtn	AV	SP	y	2	зелёный — цвет живого растения; англ. green←grow
+C074	0	id	CA	CA	-	3	
+C080	0	id	TM	TM	-	3	
+C082	0	id	PA	PA	-	3	
+C085	1	gen	MO	GR	y	2	направляться к → «до»; ср. англ. till
+C087	0	id	TM	TM	-	1	
+C088	0	id	PW	PW	-	3	
+C091	0	id	PA	PA	-	3	
+C104	1	mtn	PA	GR	y	2	ряд назван по первой букве; ср. «алфавит»
+C105	0	id	PA	PA	-	3	
+C106	0	id	AV	AV	-	3	
+C113	0	id	SR	PW	-	3	
+C119	0	id	QN	BP	-	2	
+C125	0	id	SP	SP	-	3	
+C129	e	id	EM	QN	-	2	
+C133	0	id	SR	SR	-	3	
+C138	1	mph-q	QN	MT	y	1	иной → странный; ср. лат. alienus
+C155	0	id	MK	MK	-	3	
+C156	0	id	GR	GR	-	3	
+C160	0	id	SR	SR	-	3	
+C164	1	mph-q	QN	SO	y	2	вождь — сильный; ср. «сильные мира сего»
+C167	0	id	SP	SP	-	3	
+C168	0	id	MO	SO	-	3	
+C170	0	id	PA	PA	-	3	
+C172	0	id	AV	AV	-	2	
+C174	0	id	DF	DF	-	3	
+C180	0	id	BP	BP	-	3	
+C189	1	feat	SR	PW	y	2	остров — то, что торчит из воды
+C193	0	id	SR	SR	-	3	
+C194	0	id	PW	PW	-	3	
+C202	0	id	SO	MK	-	2	
+C205	2	img	AV	PW	n	1	остров в белых цветах — серебряный
+C209	0	id	QN	QN	-	3	
+C211	1	mtn	PA	AV	y	2	бревно → дерево; ср. нем. Baum/англ. beam
+C213	0	id	PW	TM	-	2	
+C224	0	id	SP	SP	-	3	
+C225	0	id	SO	SO	-	3	
+C231	0	id	EM	EM	-	3	
+C236	0	id	PW	PW	-	3	
+C240	1	mph-s	SR	SO	y	3	стоящий рядом — поддерживающий; англ. stand by
+C241	0	id	TM	TM	-	3	
+C246	0	id	SP	SP	-	3	
+C250	0	id	PA	PA	-	3	
+C269	0	id	SP	SP	-	3	
+C274	0	id	TM	TM	-	3	
+C276	0	id	MT	PA	-	3	
+C283	1	mtn	AV	SP	y	2	зелёный — цвет цветущего; англ. green←grow
+C285	1	mtn	DF	AV	y	3	боярышник — куст для живой изгороди; англ. hawthorn
+C288	0	id	QN	SP	-	3	
+C305	1	mph-q	MK	EM	y	2	ворчливый — как гном; ср. англ. churlish
+C319	0	id	PA	PA	-	3	
+C323	1	mtn	RB	TM	y	2	день посвящён богине; ср. Thursday — Тор
+C330	0	id	PW	PW	-	3	
+C336	0	id	PA	PA	-	3	
+C338	0	id	SO	SO	-	3	
+C342	1	feat	FD	BP	y	3	челюсть — то, чем едят; лат. mandibula
+C343	1	mtn	TM	SR	n	1	врата Солнца — место восхода
+C346	0	id	QN	QN	-	3	
+C360	0	id	WH	WH	-	3	
+C362	0	id	SP	SP	-	3	
+C367	1	mph-s	SR	SO	y	3	унижать — пригибать к земле; лат. humilis←humus
+C395	0	id	SO	MK	-	3	
+C398	0	id	AV	AV	-	3	
+C403	1	mtn	PW	PW	y	2	пляж назван по песку; ср. «пески»
+C409	0	id	BP	BP	-	3	
+C414	0	id	SO	SO	-	1	
+C415	0	id	GR	GR	-	3	
+C423	0	id	SR	SR	-	3	
+C426	0	id	PW	SR	-	3	
+C437	0	id	FD	FD	-	2	
+C440	0	id	SP	PW	-	3	
+C441	1	gen	EM	LM	y	2	«радуйся» → привет; греч. χαῖρε
+C442	1	spec	SP	SP	y	2	сияющий → яркий → зелёный; ср. и.-е. *ghel-
+C446	0	id	CA	CA	-	3	
+C447	0	id	PA	PA	-	3	
+C449	2	mtn	MT	RB	n	1	чудовище — порождение сна, видение
+C457	0	id	MT	MT	-	3	
+C464	0	id	QN	QN	-	3	
+C475	0	id	QN	QN	-	2	
+C478	0	id	PW	PW	-	3	
+C480	0	id	QN	QN	-	3	
+C483	1	mtn	MO	SO	y	2	венчаться — лечь рядом; ср. «сожительство»
+C485	0	id	DF	DF	-	3	
+C490	1	mtn	PA	EM	y	3	плач — битьё в грудь; лат. plangere
+C491	1	feat	BP	MK	y	2	человек по пустым рукам; ср. Безрукий
+C493	0	id	EM	EM	-	3	
+C494	1	feat	MO	AV	y	3	ландыш — поникший цветок; ср. «плакучая ива»
+C498	0	id	BP	BP	-	3	
+C508	0	id	SO	MK	-	3	
+C511	0	id	SR	MO	-	3	
+C514	0	id	TM	TM	-	3	
+C516	1	feat	MO	BP	y	3	ягодицы — то, на чём сидят; «седалище»
+C529	1	feat	MO	PW	y	2	долина — место, уходящее вниз; нем. Senke
+C534	1	feat	AN	AN	y	3	зимородок — высматривающий рыбу; англ. kingfisher

@@ -1,0 +1,101 @@
+D1176 [слово] раньше «to roll up, furl» → позже «to stand up, get up, leave one’s seat»
+D0373 [корень] раньше «*tower» → позже «lofty, high, height combined with strength/size/majesty»
+D1684 [имя: человек] раньше «Crafty» → позже «*Skilled-Finwë»
+D1614 [корень] раньше «*arch, bridge» → позже «climb (as a tree by clinging[?])»
+D1045 [слово] раньше «tobacco» → позже «pipeweed»
+D0122 [слово] раньше «without reckoning, numberless, innumerable, countless, endless» → позже «unnumbered»
+D1318 [слово] раньше «gloom» → позже «spider’s web»
+D1546 [слово] раньше «it» → позже «it, one, indefinite subject»
+D1647 [слово] раньше «wood-spirit» → позже «mountain dweller»
+D0581 [слово] раньше «globe, ball» → позже «mound»
+D1643 [слово] раньше «lying athwart; situated on far side» → позже «across, beyond»
+D0855 [слово] раньше «living thing, (esp.) vegetable» → позже «plant»
+D1544 [слово] раньше «bush» → позже «(high isolated) tree»
+D1912 [слово] раньше «sloping, inclined, slanting, up or down hill» → позже «declivity»
+D0180 [слово] раньше «to hum like the string of a harp» → позже «to ring, twang»
+D0363 [слово] раньше «oh!» → позже «hail»
+D1160 [слово] раньше «to ravish» → позже «to handle, wield, use, manage, treat, deal with»
+D0153 [корень] раньше «support» → позже «foot»
+D0484 [слово] раньше «quarter, one fourth» → позже «one fourth»
+D0400 [слово] раньше «unfinished» → позже «undone»
+D0404 [корень] раньше «shine silver» → позже «shine (white or silver)»
+D1704 [слово] раньше «to blaze» → позже «to be hot»
+D1657 [имя: место] раньше «Horseland» → позже «Rohan, Horse-country»
+D0796 [имя: прочее] раньше «female god» → позже «Power, God (f.)»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D1895 [имя: человек] раньше «Nightingale» → позже «Nightingale»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D1221 [слово] раньше «course, river-bed» → позже «street»
+D1255 [имя: место] раньше «Shadowy Twilights, Misty-gloom» → позже «Twilit Mist, Land of Mist»
+D0356 [слово] раньше «beautiful» → позже «fair»
+D1074 [корень] раньше «*small» → позже «*tiny»
+D1099 [слово] раньше «one twelfth» → позже «*one twelfth»
+D0378 [имя: прочее] раньше «*Friday, Vala-day» → позже «*Friday, Vala-day»
+D1403 [имя: место] раньше «[Stones of] Denial» → позже «Pillars of the Kings»
+D0338 [корень] раньше «value» → позже «divide, apportion, mark off; space, place»
+D0766 [слово] раньше «no, not, nor» → позже «no»
+D0228 [слово] раньше «air, tune» → позже «singing, song, musical sound»
+D1552 [слово] раньше «virginity» → позже «maidenhood»
+D0331 [имя: прочее] раньше «Sun» → позже «Sun»
+D1297 [слово] раньше «ring (tr. & intr.)» → позже «to sound (of bells)»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D0670 [корень] раньше «*seed» → позже «scatter, sow»
+D0686 [слово] раньше «star» → позже «silver spark»
+D0702 [слово] раньше «knife; slash, slice» → позже «cleaver, sword»
+D1075 [слово] раньше «(?please)» → позже «yes»
+D1854 [слово] раньше «small» → позже «small»
+D0843 [корень] раньше «out» → позже «out, forth»
+D1007 [слово] раньше «a stone» → позже «stone as a material»
+D0465 [слово] раньше «in» → позже «on, above; for»
+D0938 [слово] раньше «it; 3rd sg. neut. pronoun» → позже «he, she, it»
+D1639 [слово] раньше «pivot» → позже «fence of fixed stakes, a ‘pale’»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D1955 [корень] раньше «go, fare» → позже «far, distant, remote»
+D0624 [имя: прочее] раньше «Elf» → позже «Elf»
+D0611 [корень] раньше «*gold» → позже «*gold»
+D1102 [корень] раньше «hollow» → позже «bore, tunnel»
+D1891 [имя: место] раньше «the East» → позже «Eastern (Land)»
+D0960 [слово] раньше «fog, mist» → позже «smoke»
+D0888 [слово] раньше «and» → позже «and; †by, near, beside»
+D1334 [корень] раньше «sword; fight (with a sword), cleave» → позже «strike; cut, hew with a sharp edge; kill, slay; forge metal»
+D0513 [слово] раньше «to be, exist» → позже «to be»
+D1148 [слово] раньше «dense, solid» → позже «thick, fat»
+D0666 [слово] раньше «licking up (food or drink), gluttonous eating» → позже «licking up (food or drink)»
+D0362 [корень] раньше «turn» → позже «revolve»
+D1005 [слово] раньше «one» → позже «one, alone»
+D0487 [имя: прочее] раньше «a (pagan) God» → позже «holy one, angelic spirit»
+D0732 [слово] раньше «feast» → позже «feast, festival»
+D0561 [имя: человек] раньше «Halfwise» → позже «Samwise»
+D1073 [имя: человек] раньше «Good Steward» → позже «Devoted to the House»
+D1571 [слово] раньше «radiant, glorious» → позже «glorious, brilliant»
+D1835 [слово] раньше «stem» → позже «leg»
+D0454 [слово] раньше «from» → позже «from»
+D0797 [слово] раньше «blowing of horns» → позже «loud sound, trumpet-sound»
+D1680 [слово] раньше «lofty, noble, fine; high» → позже «towering; tall and massive»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D0553 [имя: прочее] раньше «Foamflower» → позже «Foam-flower»
+D0950 [слово] раньше «this» → позже «this»
+D1258 [корень] раньше «*hunt» → позже «*roar»
+D0471 [слово] раньше «remote demonstrative» → позже «which, that (relative pronoun)»
+D1108 [слово] раньше «in, within» → позже «in»
+D1757 [имя: человек] раньше «Ælfwine» → позже «Elf-friend»
+D1910 [слово] раньше «city, town with wall round, fort» → позже «fortress, stronghold, strong place»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D1713 [корень] раньше «*plain, valley» → позже «hollow (of structures or natural features more or less concave with rising sides)»
+D1246 [корень] раньше «*rush, run, chase» → позже «*roar»
+D0095 [слово] раньше «crowd, heap, pile; very great number» → позже «assembly»
+D0388 [слово] раньше «thorn, †spear» → позже «spear-point»
+D0327 [слово] раньше «thorn» → позже «spear-point»
+D0723 [слово] раньше «Elf» → позже «one, somebody, anybody»
+D0566 [слово] раньше «superior, eminent, lofty» → позже «tall»
+D1939 [слово] раньше «gentle, kind; soft» → позже «fair, beautiful (of sound)»
+D1468 [имя: место] раньше «Icefang» → позже «Grinding Ice»
+D0270 [имя: человек] раньше «Lamentation» → позже «Sorrowful, Mourning»
+D1974 [слово] раньше «(relative) at the time mentioned, at the same time» → позже «in times when»
+D0822 [слово] раньше «to contort, twist, confuse, disarrange, upset» → позже «to jerk, twitch, snatch»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D0274 [слово] раньше «cave» → позже «mine, boring, tunnel, underground dwel[ling]»
+D1755 [корень] раньше «hold, contains (esp. of liquids)» → позже «water-vessel»
+D0904 [слово] раньше «sunlight, sunshine, gold light, warmth» → позже «day (as opposed to night), daylight, sunlight, morning»
+D1068 [имя: место] раньше «Black Mountains» → позже «White Mountains»
+D1342 [имя: место] раньше «Smooth Valley» → позже «Level Vale»

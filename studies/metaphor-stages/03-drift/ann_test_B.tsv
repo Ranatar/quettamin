@@ -1,0 +1,100 @@
+D0031	same	0	MK	MK	-	3	
+D0072	same	0	QN	QN	-	2	
+D0085	same	0	GR	GR	-	2	
+D0088	mtn	1	MO	EM	n	2	стремительный порыв → буйство, ярость
+D0107	same	0	PA	PA	-	3	
+D0118	same	0	PA	PA	-	3	
+D0153	mtn	1	PA	BP	n	2	опора → нога, на которой стоят
+D0233	mtn	2	AN	PA	n	1	верблюд → его горб, бугор
+D0248	same	0	SO	SO	-	2	
+D0273	opp	2	TM	TM	n	1	после → до: сзади как прошлое
+D0282	same	0	EM	EM	-	2	
+D0288	repl	-	MK	MK	-	3	
+D0293	same	0	PW	PW	-	3	
+D0313	same	0	QN	QN	-	2	
+D0314	gen	0	MK	MK	-	2	
+D0333	mtn	1	PW	PW	n	1	облачность → тень, затенённость
+D0344	spec	0	MO	MO	-	2	
+D0361	ref	0	MK	MK	-	3	
+D0382	same	0	PA	PA	-	2	
+D0389	ref	0	MK	MK	-	3	
+D0401	same	0	PT	PT	-	3	
+D0450	mph	1	LM	EM	n	1	лепет, журчание → смех: звонкий звук
+D0466	mtn	1	PW	SP	y	2	облако → его белизна; небо (англ. sky)
+D0538	spec	1	MK	MK	n	1	существо, тварь → дитя, порождённое
+D0562	gen	0	CA	CA	-	2	
+D0582	repl	-	PW	PA	-	3	
+D0583	gen	0	LM	LM	-	2	
+D0587	same	0	PA	PA	-	3	
+D0590	same	0	PA	PA	-	3	
+D0598	mtn	1	BP	BP	y	3	горло → шея (ср. нем. Hals)
+D0605	same	0	GR	GR	-	3	
+D0620	same	0	SO	SO	-	2	
+D0639	repl	-	MK	MK	-	3	
+D0663	same	0	MO	MO	-	3	
+D0682	same	0	QN	QN	-	3	
+D0713	mtn	1	MO	SR	n	2	вращаться → обходить кругом → ограда, предел
+D0719	mtn	1	SO	MO	n	2	свободный → бродящий без пути
+D0738	mtn	2	SR	BP	n	1	высокорослый → крепкий, здоровый
+D0748	same	0	GR	GR	-	2	
+D0766	same	0	GR	GR	-	3	
+D0791	ref	0	RB	RB	-	2	
+D0817	mtn	1	AV	AV	y	2	расти → растить (ср. англ. grow)
+D0820	same	0	PW	PW	-	3	
+D0846	gen	0	PW	PW	-	3	
+D0925	ref	0	MK	MK	-	3	
+D0934	gen	0	DF	DF	-	2	
+D0943	ref	0	PW	PW	-	3	
+D0951	repl	-	AN	PW	-	1	
+D0999	mtn	1	TM	PW	n	2	день → солнечный зной
+D1011	same	0	PW	PW	-	3	
+D1083	mtn	1	MO	SR	y	3	идти → путь (ср. нем. Weg)
+D1097	same	0	PW	PW	-	3	
+D1098	same	0	LM	LM	-	2	
+D1134	gen	0	TM	TM	-	2	
+D1138	same	0	MO	MO	-	3	
+D1139	gen	0	BP	BP	-	2	
+D1146	same	0	MK	MK	-	3	
+D1177	same	0	PW	PW	-	3	
+D1226	gen	0	SR	SR	-	2	
+D1241	mtn	1	PA	MT	y	3	разделять → отбирать (ср. греч. κρίνω)
+D1278	mtn	2	CA	SR	y	1	крылатые шлемы → носители → их край
+D1299	mtn	1	BP	BP	y	3	член → мужская сила (ср. англ. manhood)
+D1307	repl	-	MK	MK	-	2	
+D1316	mtn	1	SP	PW	n	2	жажда → иссохший песок
+D1347	same	0	SO	SO	-	3	
+D1373	same	0	RB	RB	-	3	
+D1380	mtn	2	GR	GR	n	1	подобно → вместе с: сопоставление и сопровождение
+D1396	same	0	BP	BP	-	2	
+D1449	gen	0	AN	AN	-	3	
+D1453	repl	-	QN	SP	-	2	
+D1460	same	0	QN	QN	-	2	
+D1469	mtn	2	TM	QN	y	2	снова → два: второй раз (лат. bis)
+D1471	spec	0	SO	SO	-	3	
+D1501	mtn	1	PA	PW	n	2	капать → брызги, водяная пыль
+D1503	same	0	SO	SO	-	2	
+D1514	repl	-	MO	SR	-	1	
+D1518	same	0	MK	MK	-	2	
+D1524	same	0	GR	GR	-	3	
+D1556	repl	-	MK	MK	-	2	
+D1560	spec	0	PW	PW	-	2	
+D1568	mph	1	SR	GR	y	1	внутри → наподобие (ср. рус. «в виде»)
+D1586	same	0	PW	PW	-	3	
+D1588	spec	0	LM	LM	-	2	
+D1622	same	0	TM	TM	-	3	
+D1645	mph	2	BP	BP	n	1	ресница → кончик, отросток → палец
+D1662	same	0	RB	RB	-	3	
+D1685	mtn	1	PW	SP	n	2	звёздочка → мерцание звёзд
+D1702	mph	1	SP	EM	y	2	холод → дрожь отвращения (рус. «похолодеть»)
+D1711	same	0	QN	QN	-	3	
+D1788	mph	1	SR	SP	n	2	высокий, крутой → остроконечный
+D1827	gen	0	LJ	LJ	-	2	
+D1854	same	0	QN	QN	-	3	
+D1881	same	0	PT	PT	-	3	
+D1899	repl	-	AN	PW	-	2	
+D1909	same	0	PW	PW	-	2	
+D1990	gen	0	MO	MO	-	3	
+D1993	gen	0	MO	MO	-	3	
+D2002	mtn	1	DF	PW	y	2	ограда-вал → насыпной холм (кельт. dūn)
+D2007	spec	0	TM	TM	-	2	
+D2026	mtn	1	FD	FD	n	2	мёд → соты, где он

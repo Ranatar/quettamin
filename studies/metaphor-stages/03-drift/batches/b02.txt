@@ -1,0 +1,98 @@
+D1411 [слово] раньше «omnipotence; almighty» → позже «omnipotent»
+D1078 [слово] раньше «dark, murk, fog; night, evening» → позже «deep shadow, nightshade»
+D0560 [слово] раньше «male personified form of white» → позже «white man, white male swan, white ship, white (male thing or personification)»
+D0279 [слово] раньше «masc., he» → позже «masculine pronoun»
+D1585 [корень] раньше «relate, tell» → позже «tell, relate»
+D0253 [имя: место] раньше «Watchtower» → позже «Tower of Guard, Tower of Watch»
+D1736 [слово] раньше «omnipotence; almighty» → позже «omnipotent»
+D1225 [слово] раньше «day» → позже «light»
+D1867 [корень] раньше «twinkle» → позже «metal»
+D0704 [слово] раньше «house» → позже «home; earth»
+D1652 [слово] раньше «to come, be sent, approach» → позже «to ride, [lit.] make run (specially used of riding horses or other animals)»
+D0455 [слово] раньше «way» → позже «beaten track, pathway»
+D1624 [слово] раньше «little (of amount)» → позже «small, tiny, frail»
+D1134 [имя: прочее] раньше «mid-summer’s day» → позже «Midyear (week)»
+D1440 [слово] раньше «*than; of» → позже «from, of»
+D1527 [корень] раньше «unite many as one» → позже «*entwine, thread; spider»
+D0406 [слово] раньше «golden yellow, rich, mellow» → позже «of gold»
+D0645 [слово] раньше «bow (for shooting)» → позже «bow (for shooting)»
+D0169 [корень] раньше «bow, bend down; stoop, sink» → позже «*down, under»
+D1831 [имя: человек] раньше «Broadshoulder, Broad-back» → позже «Pointed Helm-crest»
+D1260 [имя: место] раньше «Wilderness» → позже «Wilderland»
+D0327 [слово] раньше «thorn» → позже «spear-point»
+D1136 [имя: прочее] раньше «tree-shadowed» → позже «*Tuesday, Tree-day (Númenórean)»
+D0300 [слово] раньше «if» → позже «if»
+D1796 [слово] раньше «cunning» → позже «skill (of the hand), craft, magic»
+D1896 [слово] раньше «(of plants) alive, having sap, green, vigorous» → позже «warm»
+D0693 [имя: человек] раньше «Idhril» → позже «?Beloved Brilliance»
+D0840 [слово] раньше «three; four» → позже «three»
+D0610 [слово] раньше «from the middle» → позже «sincerely, heartily»
+D1268 [слово] раньше «throat» → позже «neck»
+D0992 [слово] раньше «small» → позже «little, tiny»
+D0168 [слово] раньше «into» → позже «in; ?as, like»
+D1341 [имя: прочее] раньше «Orion» → позже «Warrior of the Sky»
+D0423 [слово] раньше «father» → позже «father (hypocoristic)»
+D1046 [слово] раньше «to be able to (used of opportunity, permission)» → позже «to have a chance of; may, can»
+D1481 [слово] раньше «to puff, snort» → позже «to blow, fly or stream in the wind»
+D1237 [слово] раньше «with, by» → позже «with»
+D0328 [слово] раньше «hall» → позже «dwelling-house, large building of masonry used as a dwelling»
+D1125 [слово] раньше «speck, spot, dot, mote» → позже «small fly»
+D0987 [имя: человек] раньше «The Spider of Night» → позже «Gloomweaver»
+D0743 [корень] раньше «gold» → позже «golden-red»
+D1425 [слово] раньше «house» → позже «home; earth»
+D1164 [слово] раньше «feeling, sensation; notion» → позже «lore, knowledge»
+D1725 [слово] раньше «blade, share» → позже «cleaver, hewer (sword)»
+D1804 [имя: место] раньше «*Misty-gloom» → позже «Land of Mist»
+D1019 [слово] раньше «cave» → позже «mine, boring, tunnel, underground dwelling; minor excavations, den»
+D0504 [слово] раньше «to dive» → позже «to cast down (into a pit[?])»
+D1945 [слово] раньше «bare, nude, fallow, wild (of land)» → позже «naked (of persons)»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D0809 [слово] раньше «sunset» → позже «sunset»
+D1734 [слово] раньше «that» → позже «that»
+D1416 [слово] раньше «to fall, fail, go down, die down» → позже «to sink (esp. in water)»
+D1645 [слово] раньше «eyelash» → позже «tip, point; [within compounds] finger, toe»
+D0656 [слово] раньше «finish, conclusion» → позже «ending»
+D1101 [слово] раньше «to grow» → позже «to grow»
+D0112 [имя: человек] раньше «Vault of Heaven» → позже «Star-dome»
+D0837 [слово] раньше «large» → позже «wide, roomy, extensive»
+D0431 [слово] раньше «stunt or jest» → позже «sport, play»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D1923 [слово] раньше «field acre» → позже «wide grassland»
+D1418 [имя: человек] раньше «Lord-of-West» → позже «Lord of the West»
+D1474 [слово] раньше «ship» → позже «boat»
+D0521 [имя: человек] раньше «Lake Foam» → позже «Star-spray»
+D0836 [корень] раньше «beat; smelt, forge» → позже «knock»
+D1491 [слово] раньше «dawn» → позже «uprising, sunrise, Orient, east»
+D0446 [корень] раньше «spearhead, gore» → позже «narrow»
+D1629 [слово] раньше «also» → позже «too»
+D0233 [корень] раньше «*camel» → позже «lump»
+D1199 [слово] раньше «voiced» → позже «vowel»
+D0137 [слово] раньше «bride» → позже «wife»
+D0659 [корень] раньше «knead» → позже «bake»
+D1479 [слово] раньше «enduring, continually; steadfast, abiding» → позже «ever»
+D0272 [слово] раньше «flat vale» → позже «(deep) valley»
+D0563 [слово] раньше «that, it» → позже «that, there»
+D1111 [слово] раньше «way, path» → позже «beaten track, pathway»
+D0845 [корень] раньше «tap, knock» → позже «non-resonant sounds»
+D0818 [слово] раньше «to go away» → позже «to refuse, deny, say nay»
+D0273 [слово] раньше «yester-, *after» → позже «before (of time); at back (of place)»
+D1079 [слово] раньше «tress» → позже «lock of hair»
+D1728 [слово] раньше «winter» → позже «winter»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D1314 [имя: человек] раньше «God-friend» → позже «Lover of the Valar»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D1317 [слово] раньше «heavy» → позже «heavy; fraught»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D1287 [слово] раньше «to be» → позже «to be, exist»
+D0772 [слово] раньше «spring» → позже «issue of water, spring, well, fountain»
+D1064 [слово] раньше «spear point» → позже «spearhead, gore, wedge, narrow promontory; angle»
+D1172 [слово] раньше «?way» → позже «a step; track, road; ford»
+D0202 [слово] раньше «flesh, living flesh, body» → позже «flesh»
+D0165 [слово] раньше «in» → позже «beneath, not touching, under»
+D0177 [слово] раньше «lamentation» → позже «tears»
+D1961 [имя: прочее] раньше «Sea-elf» → позже «Teleri»
+D2012 [корень] раньше «rest, lie at ease» → позже «cover up, hide away, lay in store»
+D0470 [слово] раньше «rill, stream, runlet» → позже «spring, source»
+D0333 [слово] раньше «overcast» → позже «shady»
+D1311 [слово] раньше «to leap» → позже «to make spring, scatter»
+D1593 [слово] раньше «princess, †queen» → позже «lady»

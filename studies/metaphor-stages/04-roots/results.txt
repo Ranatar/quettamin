@@ -1,0 +1,31 @@
+согласие двойных (n=196): тип 98.5% κ 0.98; имя/не имя 99.5% κ 0.99
+к сверке 3
+
+== Тип корня в парах «раньше → позже» (все 819 пар корней, связанных в Eldamo)
+  EM n=371  раньше: act 51% qual 11% thing 22% abst 4% rel 9%  |  позже: act 44% qual 12% thing 26% abst 5% rel 13%
+     все пары           n=371: признак/действие → имя 45, имя → признак/действие 26, p = 0.032
+     глосса изменилась  n=182: признак/действие → имя 36, имя → признак/действие 19, p = 0.030
+     без смешанных глосс n=332: признак/действие → имя 37, имя → признак/действие 16, p = 0.005
+     смены типа: act→thing 28, act→qual 15, thing→act 15, act→rel 9, qual→thing 8, qual→act 6, act→abst 6, abst→act 5, thing→rel 5, abst→qual 3
+  ML n=387  раньше: act 40% qual 12% thing 28% abst 4% rel 15%  |  позже: act 43% qual 13% thing 24% abst 5% rel 15%
+     все пары           n=387: признак/действие → имя 33, имя → признак/действие 45, p = 0.213
+     глосса изменилась  n=129: признак/действие → имя 18, имя → признак/действие 30, p = 0.111
+     без смешанных глосс n=298: признак/действие → имя 20, имя → признак/действие 31, p = 0.161
+     смены типа: thing→act 22, act→thing 17, thing→qual 13, qual→act 11, act→abst 9, abst→act 8, rel→act 5, qual→thing 5, act→qual 5, act→rel 5
+  EL n=61  раньше: act 54% qual 10% thing 15% abst 5% rel 15%  |  позже: act 61% qual 10% thing 16% abst 2% rel 11%
+     все пары           n=61: признак/действие → имя 6, имя → признак/действие 7, p = 1.000
+     глосса изменилась  n=34: признак/действие → имя 6, имя → признак/действие 4, p = 0.754
+     без смешанных глосс n=51: признак/действие → имя 5, имя → признак/действие 2, p = 0.453
+     смены типа: act→thing 4, abst→act 3, thing→act 3, rel→act 2, thing→qual 1, qual→abst 1, qual→thing 1, act→qual 1, e→act 1
+
+== Примеры EM: признак/действие → имя и обратно
+  AWA «burn; be parched, yellow, warm» → AR¹ «day»; VENE «shape, cut out, scoop» → BEN «corner (from inside), angle fr»; EHE «*sharp» → EK «spear, (sharp) point, thorn»; ƷONO «hard» → GONOD «stone»; ITI² «precious» → ID «*desire, ?thought»; KḶPḶ «hold, contains (esp. of liquid» → KALPA «water-vessel»; ÞEHE «*see» → KHEN(DE) «eye; look at, see, observe, di»; SEHE «*see» → KHEN(DE) «eye; look at, see, observe, di»
+  ḶKḶ «*appearance» → (A)LAK «swift, rushing»; ENE¹ «*idea, invention, devise» → GAW «think out, devise, contrive»; KAMA² «*red flower» → KAM «bind, join»; HILI «*youth, offspring» → KHIL «follow»; SAẆA «*dog» → KHUG «bark, bay»; KILI «edge» → KIL «divide»; KOLO² «*point» → KOL «round, (?rim)»; KULU «gold» → KUL «golden-red»
+
+== Примеры ML: признак/действие → имя и обратно
+  DAL «flat» → DAL «bottom, ground»; GAL¹ «shine» → GAL¹ «light; shine, be bright»; KAL «shine» → KAL «light; shine, be bright»; KAT «shape, make» → KAT «shape»; KHEL «freeze» → KHEL «ice, [ᴹ√] freeze»; KIM «light on, find, come by» → KIM «edge, brink of»; LAD «lie flat, be flat» → LAD «bottom, ground»; LĒ «go, fare» → LEN «*way»
+  BARAT «*tower» → BARAT «lofty, high, height combined w»; DAY «shadow» → DAY «*great»; DORON «oak» → DOR «hard, tough, dried up, unyield»; DOƷ «night» → DU «dark»; GAP «*hook» → GAP «bend (tr.)»; GOR «violence, impetus, haste» → GOR «deep, profound; warn, counsel;»; GYEL «*cry of joy or triumph» → GYEL «ringing»; ID «*desire, ?thought» → ID «desire, long for»
+
+== Примеры EL: признак/действие → имя и обратно
+  KAẆA «stoop» → KAW «shelter»; RUYU «*fierce» → RUTH «anger, rage, wrath»; SṆKṆ «rend, tear» → SNAG «wound, gash»; SṚKṚ «fat» → SRAW «body, flesh»; SURU «to blow» → SUR «noise of wind»; TENE «touch, feel» → TEN «direction; point (toward); end»
+  AW̯A «*wealth» → AW «possess, own, keep (have in ha»; (M)BELEKE «*flame» → MBELEK «mighty, powerful, strong; powe»; PAKA «*pavement» → PAK «close, shut»; FANA «*dream, vision» → PHAN «cover, screen, veil; white, (l»; SATA «value» → SAT «divide, apportion, mark off; s»; SUHYU «air, breath, exhale, puff» → SŪ «blow, move with audible sound »; TANA «*fire, kindle» → THAN «kindle, set light to, fire, li»

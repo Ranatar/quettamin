@@ -1,0 +1,101 @@
+D5475 [слово] раньше «Stirring» → позже «stirring, early spring»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D4279 [имя: прочее] раньше «Longbeard» → позже «Longbeard»
+D0538 [слово] раньше «creature» → позже «child»
+D4262 [корень] раньше «*star-folk» → позже «*Star-Folk, Elf»
+D5631 [слово] раньше «cut» → позже «*cut»
+D2615 [слово] раньше «Autumn» → позже «late autumn and early winter»
+D2355 [слово] раньше «*their (emphatic possessive masc.)» → позже «*their (emphatic possessive)»
+D5059 [корень] раньше «demonstrative pointing back» → позже «there, over there; (of time) back, ago»
+D3707 [слово] раньше «daily» → позже «*daily»
+D0951 [слово] раньше «spider» → позже «gloom»
+D3395 [слово] раньше «finch» → позже «finch»
+D2459 [слово] раньше «to slay» → позже «to slay»
+D2214 [слово] раньше «to not be» → позже «to not be»
+D2251 [слово] раньше «centre, middle, core» → позже «centre, middle»
+D3187 [имя: человек] раньше «Conqueror of Fate» → позже «Master of Fate, Conqueror of Fate»
+D3915 [слово] раньше «flower» → позже «flower(s)»
+D2127 [имя: прочее] раньше «Friday» → позже «*Friday, Vala-day»
+D3551 [корень] раньше «wind, weave» → позже «weave, twine, weaving with cross-threads or withes»
+D4539 [слово] раньше «account, history» → позже «history, narration»
+D2511 [слово] раньше «sea» → позже «sea»
+D5163 [слово] раньше «yoke» → позже «yoke»
+D4071 [слово] раньше «*snowdrop» → позже «snowdrop»
+D4487 [слово] раньше «water; river» → позже «water»
+D2979 [имя: место] раньше «(?Crossway)» → позже «Crossway, Crossing»
+D4851 [имя: человек] раньше «Horned» → позже «Horned»
+D4383 [слово] раньше «*manly» → позже «manly, masculine»
+D5411 [корень] раньше «many» → позже «many; large people»
+D2667 [слово] раньше «jaws» → позже «jaws, rows of teeth»
+D2095 [слово] раньше «shadow (cast by an object or form), shade» → позже «shadow»
+D4610 [слово] раньше «lord» → позже «lord, master»
+D4019 [слово] раньше «wrist» → позже «wrist»
+D4695 [слово] раньше «a sharp point» → позже «point»
+D5371 [корень] раньше «power, control, mastery, victory» → позже «dominate, master, conquer; power [over others], mastery (legitimate or illegitimate), control (of other wills); strong, mighty in power»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D5423 [слово] раньше «seven» → позже «seven»
+D5160 [имя: прочее] раньше «Halfling» → позже «Halfling, Hobbit»
+D5735 [слово] раньше «chief» → позже «commander, chief(tain), ruler, governor; †crier, herald»
+D5527 [слово] раньше «thither» → позже «thither»
+D5683 [слово] раньше «p-series» → позже «p-series»
+D4331 [имя: человек] раньше «Fantur of Death» → позже «Lord of Death-cloud»
+D2927 [корень] раньше «crush, hurt, pain, damage, give maim to» → позже «?crush, pound»
+D3868 [имя: прочее] раньше «High Man» → позже «High Man, Númenórean»
+D2167 [корень] раньше «dual» → позже «dual»
+D4219 [слово] раньше «anguish» → позже «*anguish»
+D5007 [слово] раньше «year» → позже «Elvish long year (144 solar years)»
+D4435 [имя: прочее] раньше «Sun» → позже «Sun»
+D2903 [корень] раньше «cleave» → позже «cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly»
+D2993 [слово] раньше «chip» → позже «(?chip)»
+D3083 [слово] раньше «by name, named, called» → позже «named»
+D4643 [имя: прочее] раньше «September, *First-autumn» → позже «September, *Yavanna-ness»
+D5074 [слово] раньше «song» → позже «song, poem, lay»
+D2407 [корень] раньше «*many» → позже «many; large people»
+D5111 [слово] раньше «screen, hiding, roof of leaves» → позже «cast shadow, shade; screen, hiding, veil»
+D2875 [слово] раньше «demonstrative» → позже «demonstrative»
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D3291 [имя: прочее] раньше «July» → позже «July»
+D3655 [слово] раньше «to laugh» → позже «to laugh»
+D4799 [имя: человек] раньше «Hamfast» → позже «Hamfast»
+D2147 [слово] раньше «sinking, going down; west» → позже «west»
+D5215 [слово] раньше «wedding» → позже «wedding»
+D2823 [слово] раньше «flood» → позже «flood, floodwater, flooded land; flood tide, high tide»
+D4955 [слово] раньше «night» → позже «blackness, dark, night»
+D2043 [слово] раньше «to dwell, abide, reside; to sit» → позже «to sit, stay»
+D3135 [слово] раньше «*thence» → позже «thence»
+D4175 [слово] раньше «animal, living creature» → позже «animal»
+D3759 [слово] раньше «bread» → позже «bread»
+D3204 [слово] раньше «thirteenth» → позже «*thirteenth»
+D4903 [слово] раньше «beard» → позже «beard»
+D2948 [слово] раньше «yellow» → позже «yellow, of golden colour»
+D5319 [слово] раньше «venom (of snakes), poison in general» → позже «venom, poison(ousness)»
+D4864 [слово] раньше «Dark-elf» → позже «*Dark-elf»
+D5787 [корень] раньше «hang» → позже «hang»
+D5267 [слово] раньше «young» → позже «young»
+D3239 [слово] раньше «to listen; to hear» → позже «to listen»
+D4227 [корень] раньше «press, compress» → позже «oppress, crush, press»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D3343 [слово] раньше «to take a sup of, sample, sip» → позже «to lick up, sup, sip»
+D4591 [слово] раньше «seat» → позже «seat»
+D3447 [слово] раньше «ear» → позже «ear»
+D2303 [слово] раньше «to lie quiet» → позже «to lie»
+D3811 [слово] раньше «we (emphatic inclusive)» → позже «we (emphatic inclusive)»
+D3863 [слово] раньше «mountain» → позже «mountain»
+D5579 [слово] раньше «she; 3rd sg. fem. pronoun» → позже «he, she, it»
+D2199 [слово] раньше «ten» → позже «ten»
+D3031 [слово] раньше «swordsman» → позже «swordsman; †forger»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D1645 [слово] раньше «eyelash» → позже «tip, point; [within compounds] finger, toe»
+D4123 [слово] раньше «ray of moonlight» → позже «moonlight»
+D3117 [слово] раньше «blue, deep blue» → позже «blue»
+D2771 [корень] раньше «*cold» → позже «cold»
+D3603 [слово] раньше «to make fixed or firm, confirm» → позже «to make firm, fix, confirm»
+D1469 [корень] раньше «again, back» → позже «two»
+D2719 [слово] раньше «to flap» → позже «to flap, beat (wings etc.)»
+D5839 [корень] раньше «be, exist» → позже «be (the same as another), exist»
+D2563 [слово] раньше «building, outhouse, shed» → позже «building, house»
+D4747 [слово] раньше «arm» → позже «arm»
+D4047 [слово] раньше «wind» → позже «*wind»
+D3967 [имя: человек] раньше «Empty-handed» → позже «Empty-handed»
+D3499 [слово] раньше «snow» → позже «snow»

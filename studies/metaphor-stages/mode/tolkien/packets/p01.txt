@@ -1,0 +1,151 @@
+=== K001 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mph-s, мотив: в маске — лицо сплошь без разрыва
+[4260448757] ᴱN. orthanc «unbroken, without break or cleavage, united, continuous; masked» (adj)
+  источники: PE13/156.4101, PE13/156.4104, PE13/164.7301, PE13/164.7501, PE13/164.7502, PE13/165.3303
+  элементы: ᴱN. ur-, ᴱN. thanc
+  заметка Eldamo (Пол Штрак): <p>A word for “unbroken” and also “without break or cleavage, united, continuous” in Early Noldorin Word-lists of the 1920s (PE13/164-165), a combination of ᴱN. <i><a l="en" v="thanc">thanc</a></i> with the privative prefix ᴱN. <i><a l="en" v="ur-">or-</a></i>. In one place Tolkien said <i>orthanc</i> meant “unmasked” = ᴱN. {<i>ithanc</i> &gt;&gt;} <i><a l="en" v="idanc">idanc</a></i> where the second element appears to be ᴱN. <i><a l="en" v="tanc">tanc</a></i> (PE13/156), though the meaning of <i>tanc</i> in this period was “firm” (PE13/153) which seems inappropriate.</p>
+[877574545] ᴱN. ur- «privative prefix, without, -less» (vb)
+  источники: PE13/155.9101, PE13/156.3301, PE13/156.4001
+  [2056655479] ᴱN. or- «privative prefix, without, -less» (pref)
+    источники: 
+    см.: ᴱN. ur-
+[2725571157] ᴱN. thanc «cleft, divided, split, cloven, forked, bifurcated; cleft, break, breach» (adj n)
+  источники: PE13/154.0701, PE13/154.0803, PE13/165.3201, PE13/165.3207, PE13/165.3302, PE13/165.3501, PE13/165.3506, PE14/066.1402
+
+=== K002 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mtn, мотив: железо — добываемое наружу?
+[645838561] ᴱQ. ere(n) «iron, steel» (n)
+  источники: GL/38.4206, LT1A/Eriol.155, QL/036.1701
+  от: ᴱ✶ EÐE¹
+  заметка Eldamo (Пол Штрак): <p>A word in the <i>Qenya Lexicon</i> of the 1910s glossed “iron or steel” (QL/36), equated ᴱQ. <i><a l="eq" v="yere(n)">yeren</a></i> which was elsewhere glossed “pig iron” (QL/105). ᴱQ. <i>ĕrĕ(n)</i> was also mentioned (along with <i>yĕrĕ(n)</i>) in the contemporaneous <i>Gnomish Lexicon</i> in the entry for G. <i><a l="g" v="ger">ger</a></i> “ore, metal” (GL/38). Its most notable use in the 1910s was as an element in ᴱQ. <i><a l="eq" v="Eremandu">Eremandu</a></i> or <i>Erimandu</i> “Hells of Iron” (PE15/20), a variant of ᴱQ. <i><a l="eq" v="Angamandi">Angamandi</a></i> (LT1/77). Since Tolkien only used the latter form in the narratives, it is likely Tolkien abandoned <i>eren</i> early on.</p>
+[1134104361] ᴱ√EÐE¹ «out» (root)
+  источники: LT1A/Eruman.038, LT1A/Neni Erúmëar.044, QL/036.2301, QL/036.2303
+  [3865368677] ᴱ√EŘE «out» (root)
+    источники: 
+    см.: ᴱ✶ EÐE¹
+  [3164563089] ᴱ√ESE «out» (root)
+    источники: 
+    см.: ᴱ✶ EÐE¹
+
+=== K003 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mph-s, мотив: 
+[2791251837] ᴱQ. pumpole «bubble; merboy» (n)
+  источники: PME/075.7703, QL/075.7601
+  заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “bubble”, an elaboration of <i><a l="eq" v="pumpo">pumpo</a></i> “bubble; bladder; blister” (QL/75). In the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> the word <i>pumpole</i> was glossed “bubble (a merboy)” (PME/75). It isn’t clear whether “a merboy” indicates that it was also the name of a character Tolkien intended to introduce (such as ᴱQ. <i><a l="eq" v="Nardi">Nardi</a></i> “a flower fairy”, a name appearing in QL but nowhere else), or whether <i>pumpole</i> was term for a kind of sea-fairy, a masculine equivalent of ᴱQ. <i><a l="eq" v="oaris">oaris</a></i> “mermaid” or ᴱQ. <i><a l="eq" v="wingil">wingild-</a></i> “[sea] nymph”. I think the second scenario is more likely.</p>
+
+=== K004 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mph-s, мотив: мать — возвышающаяся над детьми
+[3747740827] Q. amil(lë) «mother» (n)
+  источники: VT44/18.2801, VT47/26.1905, VT47/26.2701
+  от: ✶ amal
+  заметка Eldamo (Пол Штрак): <p>Tolkien used a number of similar forms for “mother” for most of his life. The earliest of these are ᴱQ. <i><a l="eq" v="amis">amis</a></i> (<i>amits-</i>) “mother” in the <i>Qenya Lexicon</i> of the 1910s along with variants ᴱQ. <i><a l="eq" v="ambi">ambi</a></i>, <i>âmi</i>, <i>amaimi</i> under the root ᴱ√<i><a l="ep" v="AMA">AMA</a></i> (QL/30). An additional variant <i>ammi</i> appeared in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/30). In Early Qenya Word-lists of the 1920s Tolkien had ᴱQ. <i><a l="eq" v="(m)ambe">ambe</a></i> or <i>mambe</i> “mother” (PE16/135). This became ᴹQ. <i><a l="mq" v="amil">amil</a></i> “mother” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="AM¹">AM¹</a></i> “mother” (Ety/AM¹).</p> <p>This 1930s form <i>amil</i> appears to have survived for some time. It appeared in a longer form <i>Amille</i> in Quenya Prayers of the 1950s (VT43/26; VT44/12, 18), and as an element in the term <i><a l="q" v="amilessë">amilessi</a></i> “mother-names” in a late essay on Elvish naming (MR/217). In the initial drafts of <i>Elvish Hands, Fingers and Numerals</i> from the late 1960s Tolkien used the form <i>amilye</i> or <i>amye</i> as an affectionate word for “mother”, and <i><a l="q" v="amaltil">amaltil</a></i> as the finger name for the second finger (VT47/26-27 note #34 and #35).</p> <p>However, in those documents Tolkien seems to have revised the root for “mother” from √<i>AM</i> to √<i>EM</i> and the affectionate forms from <i>amye</i> to <i><a l="q" v="amya">emya</a></i> or <i><a l="q" v="emmë²">emme</a></i> (VT47/10; VT48/6, 19). The revised word for “mother” appears to be <i>emil</i> based on the 1st person possessive form <i>emil(inya)</i> (VT47/26).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I pre …
+  [2856358783] ᴹQ. amil «mother» (n)
+    источники: Ety/AM¹.004
+    от: ᴹ✶ amī̆l
+    [806519975] ᴱQ. (m)ambe «mother» (n)
+      источники: PE16/135.8801, PE16/135.8803
+      [3781857919] ᴱQ. ambe «mother» (n)
+        источники: 
+        см.: ᴱQ. (m)ambe
+      [847011207] ᴱQ. ambi «mother» (n)
+        источники: PME/030.3504, PME/030.3505, PME/030.3506, QL/030.3401, QL/030.3402, QL/030.3403
+        [8852135] ᴱQ. amaimi «mother» (n)
+          источники: 
+          см.: ᴱQ. ambi
+        [681448327] ᴱQ. âmi «mother» (n)
+          источники: 
+          см.: ᴱQ. ambi
+        [2983223519] ᴱQ. ammi «mother» (n)
+          источники: 
+          см.: ᴱQ. ambi
+      [2874602219] ᴱQ. amis «mother» (n)
+        источники: PME/030.3507, PME/030.3508, QL/030.3404, QL/030.3405
+  [3293067887] Q. emil «mother» (n)
+    источники: 
+    см.: Q. amil(lë)
+[3967298759] ✶ amal «mother» (n)
+  источники: PE21/83.1402, PE21/83.1403, PE21/83.1404, PE21/83.1405, VT48/17.4109, VT48/19.0808, VT48/19.0809, VT48/19.0810
+  от: ✶ AM¹
+  [3282070273] ✶ amas «mother» (n)
+    источники: 
+    см.: ✶ amal
+  [1761638143] ✶ amma «mother» (n)
+    источники: 
+    см.: ✶ amal
+  [143064055] ✶ amme «mother» (n)
+    источники: 
+    см.: ✶ amal
+  [2438390607] ✶ emel «mother» (n)
+    источники: 
+    см.: ✶ amal
+  [10351785] ✶ emer «mother» (n)
+    источники: 
+    см.: ✶ amal
+
+=== K005 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм feat, мотив: 
+[75962847] Q. nís «woman (of any kindred: elf, human or dwarf)» (n)
+  источники: MR/213.1905, MR/213.2508, MR/226.0601, MR/229.0704, MR/229.0907, MR/471.2201, MR/471.2203, VT43/31.0101, VT43/31.0307, VT47/18.3801, VT47/33.2205
+  от: ✶ nīs
+  заметка Eldamo (Пол Штрак): <p>The usual Quenya word for “woman” or more exactly a “female person” of any kindred (PE23/87), in later writings appearing as both <i>nís</i> (MR/213, 226, 229) and <i>nisse</i> (VT47/18, 33). Even in the cases where its singular was <i>nís</i>, its plural form was given as <i>nissi</i>, indicating a stem form of <i>niss-</i>. In rough notes from 1968 Tolkien said “The monosyllabic nouns (especially those with only one stem-consonant) were a small dwindling class often replaced by strengthened forms (as <i>nis-</i> was [by] <i>nisse</i>)” (VT47/18).</p> <p>Thus it seems the ancient form was *<i>nis-</i> from the root √<i><a l="p" v="NIS">NIS</a></i>, which like its male counterpart Q. <i><a l="q" v="nér">nér</a></i> “man” inherited a long vowel from the ancient <a l="p" v="subjective">subjective</a> form *<i>nīs</i>. But the voiceless <i>s</i> was felt to be intrinsic to word, and it was thus strengthened to <i>niss-</i> in inflected forms to avoid the sound changes associated with an isolated <i>s</i>. From this a longer form <i>nisse</i> was generalized. In practice I think either form can be used, with singular <i>nís</i> being preserved by analogy with <i>nér</i>. However, I think inflected forms are probably all based on <i>nisse</i>, such as genitive <i>nisseo</i> “of a woman” rather than **<i>nisso</i>.</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s Tolkien had both ᴹQ. <i><a l="mq" v="nis">nis</a></i> and <i>nisse</i> “woman” derived from the root ᴹ√<i><a l="mp" v="NIS">NIS</a></i>, with plural <i>nissi</i> in both cases (Ety/NIS, NDIS). He explained this variation as follows: “<i>nis</i> was a blend of old <i>nīs</i> (<i>nisen</i>) and the elab[orated] form *<i>nis-sē</i>” (EtyAC/NĪ¹). Hence it is was essentially the same as the  …
+  [1144608247] ᴹQ. nis «woman (of any kindred: elf, human or dwarf)» (n)
+    источники: Ety/NDIS.017, Ety/NDIS.019, Ety/NIS.014, Ety/NIS.015, Ety/NĪ¹.022, Ety/NĪ¹.024, Ety/NĪ¹.026, Ety/NĪ¹.028, Ety/NĪ¹.052, EtyAC/NDIS.040, EtyAC/NDIS.041, EtyAC/NIS.103 …
+    [705831773] ᴱQ. qin¹ «woman, female» (n)
+      источники: PE15/79.1507, PE15/79.1601, PE15/79.1604, PE16/135.5001, PE16/135.5002, PME/077.5603, QL/040.4601-2, QL/077.3801, QL/077.3802, QL/077.5005, QL/095.8201-2
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “woman, female” derived from the root ᴱ√<i><a l="ep" v="QIMI">QIMI</a></i> (QL/77). In the <i>Poetic and Mythological Words of Eldarissa</i> it appeared in its stem form <i>qim-</i> (PME/77). The word reappeared with the gloss “woman” in the English-Qenya Dictionary and Early Qenya Word-lists of the 1920s (PE15/79; PE16/135), but seems to have been abandoned after that point.</p>
+    [2518902181] ᴹQ. nisse «woman» (n)
+      источники: 
+      см.: ᴹQ. nis
+  [917240189] Q. nissë «woman» (n)
+    источники: 
+    см.: Q. nís
+[626937599] ✶ nīs «woman, female person» (n)
+  источники: PE19/102.1916, PE21/71.0402
+  от: ✶ NIS
+  [3166011371] ᴹ✶ nī̆s «woman» (n)
+    источники: Ety/NĒR.015, PE21/55.2008, PE21/64.1705
+
+=== K006 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mph-s, мотив: угасать — уходить, огибая по кругу
+[35838925] Q. pel- «to go round, encircle» (vb)
+  источники: SA/pel.001-1
+  заметка Eldamo (Пол Штрак): <p>A verb for “go round, encircle” (SA/pel) with a long history in Tolkien’s writings. In <i>The Etymologies</i> of the 1930s it appeared under the root ᴹ√<i><a l="mp" v="PEL(ES)">PEL</a></i> “revolve on fixed point” and was glossed “go round” but also “revolve, return” (Ety/PEL). In the <i>Qenya Lexicon</i> of the 1910s ᴱQ. <i><a l="eq" v="pele-">pele-</a></i> was glossed “surround, fence in, pen in” under the early root ᴱ√<i><a l="ep" v="PELE¹">PELE¹</a></i> “fence in” (QL/73).</p> <p><b>Neo-Quenya:</b> In Tolkien’s later writings the root √<i><a l="p" v="PEL">PEL</a></i> meant “edge, bound, fence, limit” (PE17/65) rather than “revolve” (which became √<i><a l="p" v="KWER">KWER</a></i>), so for purposes of Neo-Quenya I would use <i>pel-</i> mainly in the sense “go round, encircle” as suggested by Christopher Tolkien in the <i>Silmarillion Appendices</i> (SA/pel). I would also use the Early Qenya senses “surround, fence in, pen in”, but not the 1930s meanings “revolve, return” for which I would use <i><a l="q" v="quer-">quer-</a></i> (“revolve”) or <i><a l="q" v="entul-">entul-</a></i> (“return”) instead.</p>
+  [1297353459] ᴹQ. pel- «to go round, revolve, return» (vb)
+    источники: Ety/PEL.007
+    [1063772929] ᴱQ. pele- «to surround, fence in, pen in» (vb)
+      источники: QL/073.1701, QL/073.1707
+
+=== K007 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mtn, мотив: народ, край — пара, связка двоих
+[1926942351] S. gwaith «people; region» (n)
+  источники: Let/224.1211-2, PE17/190.0105, PE17/190.0201, PE17/190.1114, SA/gwaith.001
+  [698767415] N. gweith «manhood; man-power, troop of able bodied men, host, regiment» (n)
+    источники: Ety/WEG.121, EtyAC/WEG.010
+    [3681592673] ᴱN. gwaith «people, men, folk» (n)
+      источники: PE13/122.1306, PE13/124.0301, PE13/146.6005, PE13/162.7701, PE15/62.1201, PE15/62.3503
+      [3936102969] G. gwaith¹ «people» (n)
+        источники: GL/44.7403, LT1A/Bronweg.060, PE13/117.0801
+        элементы: G. gweg
+        [3382348473] G. gweith «people» (n)
+          источники: 
+          см.: G. gwaith¹
+      [2866736951] G. gwiaith «people, men» (n)
+        источники: 
+        см.: ᴱN. gwaith
+
+=== K008 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mtn, мотив: 
+[2326322697] S. hû¹ «spirit, shadow» (n)
+  источники: PE17/086.1109
+
+=== K009 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mtn, мотив: левая — рука, держащая шлем?
+[3154105811] ᴹQ. hyarya «left (hand)» (adj)
+  источники: Ety/KHYAR.009, Ety/KHYAR.060-1, PE22/051.1514
+  заметка Eldamo (Пол Штрак): <p>A word appearing as {<i>harya</i> &gt;&gt;} <i>hyarya</i> “left” in <i>The Etymologies</i> of the 1930s under the root {ᴹ√<i>KHAR</i> &gt;&gt;} ᴹ√<i><a l="mp" v="KHYAR">KHYAR</a></i> (Ety/KHYAR). A prefixal form <i>hyar-</i> “left-hand” was mentioned in notes on <i>The Feanorian Alphabet</i> from the 1940s (PE22/51).</p>
+
+=== K010 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mtn, мотив: уходить — то, что сделали эльфы
+[3295567465] ᴹQ. lesta- «to leave» (vb)
+  источники: Ety/ELED.012, Ety/ELED.016
+
+=== K011 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mph-s, мотив: кролик — подобие малой лошади
+[2793048775] ᴹQ. lopo «rabbit» (n)
+  источники: PE21/10.0605-1, PE21/31.2406
+  [342273337] ᴱQ. lapatte «rabbit» (n)
+    источники: GL/52.2805, QL/051.1401, QL/051.1402, QL/051.1608
+
+=== K012 — кандидат в раздел «сдвиг»; разметка: балл 3, механизм mph-s, мотив: клин земли — словно язык пламени
+[2435038485] N. Narthas «The Gore» (place-name)
+  источники: EtyAC/NARTA.045, TI/244.2803, TI/288.2005, TII/Narthas.001
+  заметка Eldamo (Пол Штрак): <p>Earliest name for the <i><a l="s" v="Naith"/></i> in <i>Lord of the Rings</i> drafts from the 1940s (TI/288). This name also appeared in a deleted entry in <i>The Etymologies</i> as a derivative of a rejected gloss “spear point, gore, triangle” for the root ᴹ√<i><a l="mp" v="NARTA">NARTA</a></i>, whose gloss was changed to “kindle” (EtyAC/NARTA).</p>

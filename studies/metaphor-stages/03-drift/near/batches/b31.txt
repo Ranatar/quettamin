@@ -1,0 +1,96 @@
+D5755 [слово] раньше «(high isolated) tree» → позже «(tall) tree»
+D4559 [слово] раньше «steady, firm» → позже «firm, immovable, steadfast; strong»
+D5027 [слово] раньше «light» → позже «light, fire, brightness, shining»
+D2349 [имя: место] раньше «Place of Reeds» → позже «Land of Reeds»
+D3363 [слово] раньше «smith» → позже «smith»
+D3623 [корень] раньше «refuse, deny, say no; away, go away, depart» → позже «refuse, forbid, prohibit, say nay (in refusal or denial)»
+D0314 [корень] раньше «*woman» → позже «maiden, daughter, [orig.] female of any kind or age»
+D2843 [слово] раньше «wind» → позже «wind»
+D2427 [слово] раньше «across, athwart» → позже «athwart, (to a point) beyond»
+D2687 [слово] раньше «white, pale» → позже «white, pale»
+D3178 [слово] раньше «to carry, bring; to weigh (intr.)» → позже «to bear, *carry, wear»
+D3311 [корень] раньше «eat» → позже «eat»
+D4195 [корень] раньше «pool» → позже «pool, mere, lake»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D2583 [слово] раньше «*golden» → позже «golden (of hue)»
+D5287 [имя: место] раньше «Mountains of Duress» → позже «Mountains of Tyranny»
+D3519 [слово] раньше «tree, branch» → позже «tree»
+D2271 [корень] раньше «lack, be without; miss, fail to go» → позже «go wrong, fail»
+D3415 [имя: прочее] раньше «Man» → позже «Man»
+D3259 [имя: прочее] раньше «Bee of Azure, Blue Bee, Sirius» → позже «?Ice or Sky Blue»
+D4715 [корень] раньше «two» → позже «two»
+D2895 [имя: место] раньше «Fortress of the Stars» → позже «Citadel of the Stars»
+D3831 [слово] раньше «he, *she, it (emphatic)» → позже «he, *she, it (emphatic)»
+D3779 [слово] раньше «swan» → позже «swan»
+D4403 [слово] раньше «finger» → позже «*finger»
+D4247 [слово] раньше «downhill; (figuratively) easy-going, easy, not arduous» → позже «downhill, inclined, prone»
+D5597 [слово] раньше «Earth, ground, soil» → позже «Earth»
+D5703 [слово] раньше «neck, throat» → позже «throat»
+D5641 [слово] раньше «today» → позже «*this day, today»
+D5131 [корень] раньше «(?outer) mouth» → позже «*lip, mouth»
+D4663 [слово] раньше «half» → позже «half»
+D5391 [имя: прочее] раньше «Singing-gold» → позже «Song of Gold»
+D2531 [слово] раньше «light, lamp» → позже «lamp, (device for shining) light»
+D2635 [корень] раньше «mist, fog» → позже «mist»
+D5079 [слово] раньше «swan» → позже «swan»
+D3220 [имя: место] раньше «Green Hills» → позже «Green Ridges»
+D3727 [слово] раньше «everywhere about» → позже «everywhere»
+D2999 [слово] раньше «to keep on coming (and going)» → позже «to keep on coming (and going)»
+D5443 [слово] раньше «young» → позже «young, *new»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D2375 [слово] раньше «eight» → позже «eight»
+D5183 [слово] раньше «deep valley (under or among hills, with high sides)» → позже «deep vale, valley»
+D5547 [слово] раньше «clean, tidy» → позже «clean, pure»
+D2115 [слово] раньше «fifteen» → позже «*fifteen»
+D4923 [слово] раньше «meal, meal time» → позже «food, meal»
+D3051 [слово] раньше «honey» → позже «honey»
+D2219 [слово] раньше «youth» → позже «youth»
+D4962 [слово] раньше «blue» → позже «blue»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D3883 [имя: прочее] раньше «Necklace of the Dwarves» → позже «Necklace of the Dwarves»
+D4819 [слово] раньше «bucket, vessel» → позже «water-vessel, bucket»
+D3675 [слово] раньше «thirteenth» → позже «*thirteenth»
+D2167 [корень] раньше «dual» → позже «dual»
+D4039 [имя: место] раньше «Thousand Caves» → позже «Thousand Caves»
+D2323 [слово] раньше «to sing, chant» → позже «to sing»
+D3987 [слово] раньше «foundation, basis, root» → позже «basis»
+D4143 [слово] раньше «to hear» → позже «to hear»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D5235 [слово] раньше «spring, fount, source» → позже «issue of water, spring, well, fountain»
+D0538 [слово] раньше «creature» → позже «child»
+D3928 [слово] раньше «prince» → позже «prince»
+D4975 [слово] раньше «spindrift, flying spray» → позже «foam, spindrift»
+D5599 [слово] раньше «bridge of heaven, rainbow» → позже «rainbow»
+D2700 [слово] раньше «useful, fit, good (of things)» → позже «good, excellent, fair»
+D4351 [слово] раньше «to aid, come to aid of, rescue, save» → позже «to rescue, save»
+D5307 [корень] раньше «*intensive, excessive» → позже «intensive prefix»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D5495 [слово] раньше «fragrant» → позже «fragrant»
+D3207 [слово] раньше «a slender pillar» → позже «post, wooden pillar»
+D2739 [слово] раньше «steed, horse» → позже «horse»
+D2479 [слово] раньше «*hence» → позже «hence»
+D4091 [слово] раньше «but; and» → позже «and; but»
+D3155 [слово] раньше «they» → позже «them, they»
+D4611 [слово] раньше «wide, expansive» → позже «wide, broad»
+D5807 [слово] раньше «fresh» → позже «fresh»
+D4767 [слово] раньше «listen! hark!» → позже «listen, *hark»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D5651 [слово] раньше «*singing» → позже «singer, singing»
+D2063 [корень] раньше «horror» → позже «dread, terror, fear, horror»
+D5339 [имя: прочее] раньше «Downfall(en)» → позже «Downfall(en)»
+D3441 [слово] раньше «ford, crossing» → позже «ford, crossing»
+D4838 [слово] раньше «to give» → позже «to give, present; †to add to»
+D3103 [слово] раньше «silver» → позже «silver»
+D5135 [слово] раньше «the two lips, the (closed) mouth» → позже «mouth»
+D5859 [слово] раньше «*bitter-biting» → позже «bitter-biting»
+D4871 [слово] раньше «awakening» → позже «awakening»
+D4299 [слово] раньше «of iron» → позже «of iron»
+D2947 [слово] раньше «to insert; to come in» → позже «to insert»
+D3571 [слово] раньше «arch, bridge» → позже «bridge»
+D2791 [имя: место] раньше «?West Lord Land» → позже «Tower of the West»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D3935 [слово] раньше «(very) many» → позже «frequent, many»
+D3467 [слово] раньше «woman» → позже «woman (of any kindred: elf, human or dwarf)»
+D4507 [слово] раньше «to relate, tell, recite (in sing-song voice), talk» → позже «to relate, recite»
+D4455 [слово] раньше «eighth» → позже «eighth»

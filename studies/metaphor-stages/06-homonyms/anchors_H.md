@@ -1,0 +1,27 @@
+# Эталоны схемы H
+
+- `H0001 [корень ~ корень] «beside, outside» ~ «day»` — **hom - SR→TM bright=n**
+- `H0002 [слово ~ слово] «to send, cause to go (in a desired direction)» ~ «to begin»` — **hom - MO→TM bright=n**
+- `H0003 [слово ~ слово] «flat» ~ «grave»` — **hom - SR→RB bright=n**
+- `H0004 [слово ~ слово] «father (child’s word)» ~ «they (emphatic); 3rd sg. neut. pronoun»` — **hom - MK→GR bright=n**
+- `H0005 [корень ~ корень] «*horn» ~ «*across»` — **hom - AN→SR bright=n**
+- `H0006 [слово ~ слово] «afresh, anew» ~ «say, says, said»` — **hom - TM→LM bright=n**
+- `H0007 [слово ~ слово] «arranged, settled, done» ~ «to arrange, put together, adjust, settle, reconcile» (от √«*chamber; arrange»)` — **poly der PA→PA bright=-** — устроенный ← устроить
+- `H0008 [слово ~ слово] «into» ~ «desiring to start, eager to go»` — **hom - SR→EM bright=n**
+- `H0009 [слово ~ слово] «sloping, tilted, leaning» ~ «to slope, slip (down), slide down, fall»` — **poly der SR→MO bright=-** — покатый ← скатываться
+- `H0010 [слово ~ слово] «to stand» (от √«*stand up») ~ «island»` — **hom - PA→PW bright=n**
+- `H0011 [слово ~ слово] «light, daytime (sunlight), 12 hours» ~ «morning»` — **poly mtn TM→TM bright=-** — дневной свет → утро
+- `H0012 [слово ~ слово] «bad, worthless, useless» ~ «free»` — **hom - SO→SO bright=n**
+- `H0013 [корень, раньше → позже] «*twang (descriptive of plucked strings)» → «sing, make a musical sound»` — **poly gen LM→LM bright=-** — звон струны → пение
+- `H0014 [слово ~ слово] «her» ~ «to peck» (от √«peck, prick»)` — **hom - GR→PA bright=n**
+- `H0015 [имя ~ слово] «Men» ~ «follower»` — **poly mtn MK→MK bright=-** — Люди — Последователи (Hildor)
+- `H0016 [слово ~ слово] «bark» ~ «to strip»` — **poly mtn AV→PA bright=-** — кора — то, что сдирают
+- `H0017 [слово ~ слово] «it (inanimate)» ~ «that [anaphoric]»` — **poly gen GR→GR bright=-** — оно → то
+- `H0018 [слово ~ слово] «earth, soil» ~ «to write»` — **hom - PW→LM bright=n**
+- `H0019 [слово ~ слово] «gate, door» ~ «long»` — **hom - DF→SR bright=n**
+- `H0020 [корень, раньше → позже] «understand, comprehend» → «brother»` — **hom - MT→MK bright=n**
+- `H0021 [слово ~ слово] «do not» ~ «to plant, grow» (от √«grow (like plants), flourish, be healthy, be vigorous, bloom»)` — **hom - GR→AV bright=n**
+- `H0022 [слово ~ слово] «road» ~ «to rush (of both noise and speed, intr.)»` — **hom - MO→MO bright=n**
+- `H0023 [слово ~ слово] «everywhere» ~ «voice»` — **hom - SR→LM bright=n**
+- `H0024 [слово ~ слово] «fat, riches [richness?]» ~ «to happen»` — **hom - PT→TM bright=n**
+- `H0025 [слово ~ слово] «out of, forth, from» (от √«under») ~ «fine wool, down»` — **hom - SR→CA bright=n**

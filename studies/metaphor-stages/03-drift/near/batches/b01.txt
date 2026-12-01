@@ -1,0 +1,100 @@
+D3905 [слово] раньше «flour, meal» → позже «meal, grist»
+D5569 [слово] раньше «*by this means» → позже «by this means, so»
+D2189 [слово] раньше «of the dawn, Eastern» → позже «eastern»
+D5743 [имя: место] раньше «land of the Gods in the West» → позже «Land of the Valar»
+D3801 [слово] раньше «hail» → позже «hail; behold, lo»
+D2969 [слово] раньше «tired, weary» → позже «weary»
+D5049 [слово] раньше «very, much» → позже «much (abundant), a great quantity»
+D4269 [слово] раньше «horn, curled horn» → позже «horn, trumpet»
+D5309 [слово] раньше «snake» → позже «snake»
+D3229 [слово] раньше «youth» → позже «youth»
+D5101 [слово] раньше «number» → позже «tale, number»
+D5673 [имя: прочее] раньше «Son of Light» → позже «Son of Light, Valinorian Elda»
+D2940 [слово] раньше «existence, being, creature» → позже «being, existence»
+D2085 [слово] раньше «we (emphatic); 1st pl. inclusive pronoun» → позже «we (emphatic inclusive)»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D3437 [слово] раньше «short» → позже «short»
+D3458 [слово] раньше «silver, shining white» → позже «crystal (white)»
+D5153 [слово] раньше «to fashion, shape; make» → позже «to form, make, shape, cut out»
+D4938 [слово] раньше «dwarf» → позже «dwarf»
+D5257 [слово] раньше «to follow; to succeed» → позже «to follow»
+D0582 [слово] раньше «a plain» → позже «force»
+D2293 [слово] раньше «harping, vain or monotonous repetition» → позже «continual repetition»
+D3749 [слово] раньше «warrior» → позже «warrior»
+D4009 [слово] раньше «pale, yellowish» → позже «fallow, pale»
+D5725 [имя: человек] раньше «Nightingale» → позже «Nightingale»
+D3073 [слово] раньше «to jump, leap» → позже «to leap»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D2674 [слово] раньше «war» → позже «war»
+D3125 [слово] раньше «crow» → позже «crow»
+D4040 [слово] раньше «day» → позже «day»
+D5517 [слово] раньше «cave, tunnel» → позже «small grot, tunnel»
+D3385 [корень] раньше «this here by me» → позже «this, here, now»
+D5361 [слово] раньше «female» → позже «female»
+D4425 [слово] раньше «a throng, crowd» → позже «pressed mass, crowd»
+D4633 [слово] раньше «daisy» → позже «daisy»
+D4685 [слово] раньше «very much alike» → позже «*alike, having a likeness or similarity»
+D5413 [имя: место] раньше «Pools of Twilight» → позже «Twilight Meres, Veiled Pool»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D5533 [слово] раньше «lip» → позже «lip»
+D4321 [слово] раньше «rabbit» → позже «rabbit»
+D3816 [слово] раньше «seventh» → позже «seventh»
+D3697 [слово] раньше «hearth» → позже «fireplace, hearth»
+D4789 [слово] раньше «swallow» → позже «swallow»
+D4581 [слово] раньше «willow» → позже «willow-tree»
+D5615 [имя: место] раньше «White Mountains» → позже «White Mountains»
+D2917 [слово] раньше «mighty, huge, great» → позже «large, great, big»
+D5829 [корень] раньше «young» → позже «(young) woman, female person; sister; fresh, lively, merry»
+D2033 [слово] раньше «to stand» → позже «to stand»
+D2813 [слово] раньше «street, road» → позже «street, (made or stone) road»
+D5465 [имя: человек] раньше «One-handed» → позже «One-handed»
+D2761 [слово] раньше «to prick, stab» → позже «to prick with a sharp point, stab; to treat with scorn, insult»
+D2345 [слово] раньше «to run» → позже «to run (or leap, of animals or men)»
+D4529 [слово] раньше «wan, pale, sickly» → позже «pale»
+D4217 [слово] раньше «frost» → позже «frost; ice-flake or snow-flake»
+D2709 [слово] раньше «head» → позже «head»
+D2553 [корень] раньше «star, starry sky» → позже «lo, behold; star»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D5404 [слово] раньше «silver» → позже «silver»
+D3333 [слово] раньше «crowd, throng, press, pack; crowded, packed» → позже «throng, press, pressure»
+D4997 [слово] раньше «high; king or queen (in compounds)» → позже «high»
+D2807 [слово] раньше «bridge» → позже «bridge»
+D4945 [имя: место] раньше «Mountains of Terror» → позже «Mountains of Terror»
+D4165 [слово] раньше «up(wards)» → позже «up(wards)»
+D2137 [корень] раньше «*high» → позже «high, lofty; noble»
+D3904 [имя: прочее] раньше «Pale Blossom» → позже «White Blossom, Pale Blossom»
+D3593 [имя: прочее] раньше «summer» → позже «Summer»
+D3957 [слово] раньше «carving tool» → позже «carving tool»
+D3281 [слово] раньше «thirsty, parched» → позже «thirsty»
+D3177 [слово] раньше «beloved, favourite» → позже «beloved, dear, sweet»
+D5777 [слово] раньше «to kindle, make to spark» → позже «to kindle, cause to spark»
+D3853 [корень] раньше «count» → позже «count, reckon»
+D3645 [слово] раньше «long (also used of time)» → позже «long»
+D4061 [корень] раньше «*hiss» → позже «hiss»
+D0344 [корень] раньше «turn» → позже «revolve»
+D2397 [слово] раньше «until» → позже «until, up to, as far as, to the point, to reach, still»
+D2449 [слово] раньше «tear» → позже «tear»
+D4477 [имя: место] раньше «Long Wall» → позже «Long Wall»
+D2657 [слово] раньше «ancient, old(en)» → позже «old»
+D5205 [корень] раньше «grind (fine)» → позже «grind (fine)»
+D4898 [слово] раньше «metal» → позже «metal»
+D3326 [слово] раньше «young» → позже «young»
+D3021 [имя: место] раньше «Iron Mountains» → позже «Iron Mountains»
+D3151 [слово] раньше «tress, braid of hair» → позже «tress, braid of hair»
+D2501 [слово] раньше «yoke» → позже «yoke»
+D4113 [корень] раньше «climb (as a tree by clinging[?])» → позже «climb»
+D3541 [корень] раньше «*see» → позже «eye; look at, see, observe, direct gaze»
+D5621 [слово] раньше «*now» → позже «now, here»
+D4737 [слово] раньше «gift» → позже «gift»
+D2865 [имя: место] раньше «defile, pass between high walls» → позже «Narrow Pass»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D4893 [имя: место] раньше «Mount Fang» → позже «Mount Fang, Forked Height»
+D4373 [слово] раньше «sick, ill; pallid, wan» → позже «sickly, sick, ill»
+D2605 [слово] раньше «holy» → позже «holy, revered, numinous»
+D3489 [слово] раньше «two» → позже «two»
+D2241 [корень] раньше «*air» → позже «fly, float in air»
+D4841 [слово] раньше «face» → позже «look, face, expression, countenance»
+D2760 [слово] раньше «*gold» → позже «sheen of gold»

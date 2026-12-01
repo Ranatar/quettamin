@@ -1,0 +1,156 @@
+R0527 «*dry»
+R0305 «to cry»
+R0235 «bottom, ground»
+R0605 «*dwarf»
+R0154 «twist»
+R0335 «*slope»
+R0955 «die (in pain)»
+R0348 «extended»
+R0578 «go wrong, fail»
+R0746 «violence, impetus, haste»
+R1064 «drink»
+R1080 «hard, tough, dried up, unyielding»
+R0752 «*dark (weather)»
+R0505 «go away, depart, leave»
+R0877 «*oak»
+R1027 «duress, prison, doom, hell»
+R0710 «abound; large number»
+R0583 «be»
+R0655 «beat; smelt, forge»
+R0394 «?crush, pound»
+R0223 «land; hard, firm; [ᴹ√] dwell, stay, rest, abide»
+R1010 «*beside, close to»
+R0275 «dance»
+R0892 «drink, drain»
+R0115 «intensive prefix»
+R0290 «*search»
+R0558 «shade»
+R0788 «unite, join»
+R0597 «*red flower»
+R0705 «cover, screen, veil; white, (light white) shape; shape, vision»
+R1040 «cleave, hew»
+R0678 «(inarticulate voiced) sound»
+R0577 «*dig»
+R0491 «play»
+R0365 «*wild»
+R0049 «shine silver»
+R1051 «arrange, set in order»
+R1058 «two»
+R0807 «swift, rushing»
+R0259 «(be) dry»
+R0297 «friend; love, devotion»
+R1069 «*crooked»
+R0274 «*shout»
+R0343 «howl; falsify, deform, disguise»
+R0957 «*hair»
+R0041 «do, make, build»
+R0802 «fate»
+R0091 «desire, long for»
+R0166 «radiate, send out rays of light»
+R0537 «precious»
+R0896 «fill»
+R0714 «be quiet, still, calm»
+R0065 «blow (of wind), be disturbed»
+R0229 «*sound»
+R0632 «weave, twine, weaving with cross-threads or withes»
+R1053 «*chamber; arrange»
+R0645 «here it is, root of relatives»
+R0497 «blow, cause an air movement»
+R0158 «fit, suit, be agreeable, agree»
+R1005 «*point»
+R0171 «mind, think, reflect, be aware»
+R0590 «*gleam»
+R0122 «blow»
+R0138 «shape, cut out, scoop»
+R0596 «bind, encircle‽»
+R0344 «dusk, evening»
+R0478 «have life»
+R0460 «spearhead, gore»
+R0382 «maiden, daughter, [orig.] female of any kind or age»
+R0635 «weave»
+R0507 «demonstrative»
+R0978 «oil»
+R0467 «welcome, be kind to»
+R0337 «*feather»
+R0648 «small bird»
+R0052 «light; shine, be bright»
+R0654 «twinkle»
+R0991 «*grass»
+R0782 «*fall»
+R0693 «*high»
+R0616 «down, under; go down, sink»
+R0674 «arrange»
+R0214 «delve»
+R0838 «bleat»
+R0603 «centre, middle»
+R0116 «dream, vision, fantasy»
+R0295 «from, away, from among, out of»
+R0742 «puff, blow»
+R1035 «*support»
+R1066 «all»
+R0662 «*twist»
+R0318 «*fruit»
+R0350 «*fierce»
+R1015 «*wind»
+R0194 «fruit»
+R0739 «loose, unbind, let, permit»
+R0532 «extend, make long(er), stretch»
+R0806 «flow (strongly), flood, drench, inundate, pour»
+R0813 «*stalwart, steady, firm»
+R0852 «*grass, mow»
+R0600 «swallow»
+R0191 «exhale, expire, breathe out»
+R0368 «batter, thud, beat»
+R0704 «*meal, flour»
+R0800 «good (physically); to thrive, be in a good state»
+R0082 «know, understand»
+R0388 «awake; live»
+R0501 «mist»
+R0314 «see, perceive, look at, observe, direct gaze»
+R0854 «live, have life»
+R0541 «*desire, ?thought»
+R0805 «denial of fact, privation, negative element»
+R0389 «close eyes, blink, wink»
+R1036 «spirit»
+R0822 «leaf»
+R0179 «in, inside»
+R0718 «press, compress»
+R0433 «*dog»
+R0842 «physically strong»
+R0495 «point»
+R0472 «*saw»
+R0113 «fat»
+R0652 «cut short, limit, confine, cramp»
+R0289 «*rise»
+R1048 «wound, gash»
+R1020 «express, cause to exude (by pressure)»
+R0687 «Star-Folk, Elves»
+R0660 «construct, make with tools»
+R0865 «shape»
+R0579 «*awake»
+R0227 «dread, terror, fear, horror»
+R0524 «*fat»
+R0045 «crow, cry aloud»
+R0323 «(young) woman, female person; sister; fresh, lively, merry»
+R0044 «cut»
+R0463 «nine»
+R0110 «smooth (to feel), silky»
+R1026 «gather, together in confusion, jumble»
+R0553 «doom, fate»
+R0499 «*plait, weave»
+R0961 «crush, hurt, pain, damage, give maim to»
+R0057 «power, control, mastery, victory»
+R0623 «away (from); go (away), depart, pass away, move (from speaker); before (of time), ago»
+R0385 «worm»
+R0520 «*spin»
+R0612 «silver»
+R0665 «sing, trill»
+R0970 «warmth»
+R0280 «lump»
+R0381 «gap»
+R0412 «sharp point»
+R0691 «beside, outside»
+R0081 «*greed, lust»
+R1009 «flash, glitter of metal»
+R0831 «indicate, show»
+R0317 «*grey»

@@ -1,0 +1,98 @@
+D4250 [имя: место] раньше «Torrent» → позже «Torrent»
+D1645 [слово] раньше «eyelash» → позже «tip, point; [within compounds] finger, toe»
+D2066 [слово] раньше «tall, high» → позже «tall»
+D5267 [слово] раньше «young» → позже «young»
+D2232 [слово] раньше «sweet» → позже «sweet»
+D2638 [слово] раньше «swallow» → позже «swallow»
+D4406 [слово] раньше «baby» → позже «baby»
+D3979 [корень] раньше «make twang; play harp» → позже «play (on stringed instrument)»
+D2482 [слово] раньше «sheep» → позже «sheep»
+D1524 [слово] раньше «and» → позже «and»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D5446 [слово] раньше «heavy» → позже «heavy»
+D3366 [слово] раньше «crooked» → позже «crooked»
+D4874 [слово] раньше «ringing sound, echo; sound» → позже «sound»
+D3314 [корень] раньше «slay» → позже «hew, slay»
+D5290 [слово] раньше «to sit, sit down» → позже «sit»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D1588 [корень] раньше «shout» → позже «crow, cry aloud»
+D2534 [имя: место] раньше «?Grey Havens, Grey Gulf» → позже «Grey Havens»
+D5810 [слово] раньше «heart» → позже «heart (physical)»
+D4718 [слово] раньше «wind» → позже «wind»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D4666 [слово] раньше «three» → позже «three»
+D5862 [слово] раньше «middle» → позже «central, middle»
+D2311 [корень] раньше «*death» → позже «death; to die»
+D3470 [слово] раньше «silver» → позже «silver»
+D2170 [слово] раньше «agony» → позже «death agony»
+D2794 [слово] раньше «beech-tree» → позже «beech»
+D2742 [слово] раньше «to love (as friend)» → позже «to love»
+D5082 [слово] раньше «mist, drizzle» → позже «drizzle»
+D0153 [корень] раньше «support» → позже «foot»
+D3938 [слово] раньше «soon» → позже «soon»
+D3158 [слово] раньше «thigh» → позже «*thigh»
+D4094 [слово] раньше «bed» → позже «bed»
+D5550 [слово] раньше «crooked» → позже «crooked»
+D3054 [имя: человек] раньше «Throng-cleaver» → позже «Throng-cleaver»
+D4302 [слово] раньше «across, athwart» → позже «across, beyond»
+D3210 [слово] раньше «here» → позже «here»
+D2898 [слово] раньше «diphthong» → позже «diphthong»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D3886 [слово] раньше «wing, pinion» → позже «wing»
+D3106 [слово] раньше «sunset» → позже «sunset, (orig.) going down; west; evening»
+D5394 [слово] раньше «flat (and wide); open, cleared» → позже «flat, wide»
+D5342 [слово] раньше «western» → позже «western»
+D4922 [корень] раньше «*open, extend» → позже «lie open; be extended, stretch, be situated (of an area)»
+D5186 [слово] раньше «star» → позже «spark (star)»
+D4614 [корень] раньше «yellow» → позже «yellow»
+D2107 [слово] раньше «land, country» → позже «land, dwelling-place, region where certain people live»
+D4770 [слово] раньше «bird» → позже «bird»
+D5706 [имя: прочее] раньше «Sea-day» → позже «Sea-day, *Thursday»
+D3626 [корень] раньше «*leaf» → позже «leaf»
+D4822 [слово] раньше «fist» → позже «fist, closed hand»
+D4562 [слово] раньше «to beget» → позже «to beget, create»
+D4354 [слово] раньше «enclosure» → позже «round enclosure»
+D3418 [слово] раньше «a speech, speech, talk» → позже «speech»
+D3678 [слово] раньше «merry» → позже «merry»
+D5134 [корень] раньше «*loud noise» → позже «sound, (general word for) noise»
+D5498 [слово] раньше «sufficient» → позже «sufficient, enough, quite»
+D4198 [слово] раньше «swift, rushing» → позже «swift, rapid»
+D2326 [слово] раньше «to flow smoothly» → позже «to flow»
+D2222 [слово] раньше «today» → позже «*this day, today»
+D4458 [слово] раньше «someone, somebody» → позже «one, anyone, someone, somebody»
+D2145 [слово] раньше «fate, doom» → позже «fate, doom, curse»
+D3782 [слово] раньше «silver; money» → позже «silver»
+D2118 [слово] раньше «underground city, fortress» → позже «underground stronghold»
+D4926 [слово] раньше «to seize, take; to ravish, seize and carry off forcibly» → позже «to grasp, seize»
+D2274 [слово] раньше «*flint» → позже «flint»
+D5758 [слово] раньше «under» → позже «under»
+D2586 [корень] раньше «adult male, man» → позже «male (person), man»
+D5602 [слово] раньше «to receive, accept, take, require, cost» → позже «to take»
+D2522 [слово] раньше «air-spirit; wind, gale» → позже «wind, breeze»
+D4510 [слово] раньше «wife» → позже «wife»
+D2846 [имя: место] раньше «*Great City» → позже «Great Fortress, Great City»
+D3262 [слово] раньше «of iron» → позже «of iron»
+D2378 [слово] раньше «host, countless number» → позже «crowd, host»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D4146 [слово] раньше «both; the two» → позже «two»
+D5179 [слово] раньше «bird» → позже «(small) bird»
+D4978 [слово] раньше «to number, count, reckon» → позже «to count»
+D3834 [слово] раньше «honey» → позже «honey»
+D2950 [слово] раньше «thing, affair, matter» → позже «thing»
+D3990 [слово] раньше «first, forth» → позже «first»
+D5643 [имя: место] раньше «Earth, world» → позже «The World»
+D5815 [корень] раньше «swift, rushing» → позже «rushing»
+D5686 [имя: народ] раньше «*Light Elves» → позже «Elves of the Light»
+D2690 [имя: человек] раньше «Starlight» → позже «Starlight»
+D3522 [слово] раньше «to ride, move (tr.)» → позже «to ride, [lit.] make run (specially used of riding horses or other animals)»
+D3138 [слово] раньше «radiance, sunshine» → позже «sunlight, radiance of Laurelin»
+D2430 [слово] раньше «bread» → позже «bread»
+D5238 [слово] раньше «hill» → позже «hill»
+D5654 [слово] раньше «supposing, suppose, maybe» → позже «supposing, suppose, maybe»
+D3730 [имя: прочее] раньше «Moon» → позже «Moon»
+D3002 [корень] раньше «listen» → позже «listen»
+D3574 [слово] раньше «fair, beautiful (of sound)» → позже «beautiful (of sound), sweet, melodious; soft, gentle, light»
+D1469 [корень] раньше «again, back» → позже «two»
+D4150 [корень] раньше «sing» → позже «sing, trill»
+D4042 [корень] раньше «*beside, close to» → позже «by, beside, near»
+D5030 [слово] раньше «foot» → позже «foot; (lower) end»

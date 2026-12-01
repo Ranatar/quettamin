@@ -1,0 +1,99 @@
+D0522	repl	-	PW	SO	-	3	
+D1658	gen	0	AN	AN	-	2	
+D1295	gen	0	CA	CA	-	2	
+D0811	same	0	SR	SR	-	3	
+D0821	mtn	1	DF	DF	n	2	ограда → огороженное ею поле
+D1298	spec	0	AN	AN	-	3	
+D1341	ref	0	PW	PW	-	3	
+D1446	same	0	SR	SR	-	2	
+D0575	same	0	MK	MK	-	3	
+D1457	same	0	GR	GR	-	3	
+D0668	same	0	AN	AN	-	3	
+D1836	same	0	PW	PW	-	3	
+D1549	same	0	QN	QN	-	3	
+D1968	same	0	QN	QN	-	2	
+D1822	same	0	SP	SP	-	2	
+D1167	gen	1	MK	AN	n	2	человек → всякое живое существо
+D0543	same	0	SO	SO	-	3	
+D1769	same	0	BP	BP	-	3	
+D0604	same	0	RB	RB	-	3	
+D0887	mtn	1	SP	AN	n	2	рычать, лаять → тот, кто лает
+D1850	same	0	PW	PW	-	3	
+D0661	ref	0	MK	MK	-	2	
+D0503	mtn	1	SP	SP	n	2	шум → свойство шумного, громкий
+D1264	repl	-	QN	QN	-	2	
+D1316	mtn	1	BP	PW	n	2	жажда → пески, где мучит жажда
+D0886	mtn	1	SR	PW	y	2	ровное → низ, земля; ср. англ. flats
+D0974	same	0	SP	SP	-	3	
+D1294	same	0	BP	BP	-	3	
+D1788	mph	1	SR	SP	y	2	крутой → острый; ср. англ. sharp rise
+D2030	mtn	1	MK	SO	n	3	дитя → тот, кто наследует
+D0786	same	0	PA	PA	-	3	
+D1586	same	0	PW	PW	-	3	
+D0524	spec	0	BP	BP	-	3	
+D0255	gen	1	MK	MK	y	3	дочь → девушка; ср. франц. fille
+D1507	same	0	MK	MK	-	3	
+D1335	mtn	1	MO	AV	n	2	расползаться вширь → разрастаться, процветать
+D0096	same	0	RB	RB	-	3	
+D0263	mtn	1	SO	SO	n	2	королева → её величие и мощь
+D1303	mtn	1	AN	MO	y	2	орёл → его бросок; ср. англ. to hawk
+D0730	mph	1	SR	SR	y	2	одно измерение → другое; ср. лат. altus
+D0097	gen	1	MK	MK	y	3	дочь → девушка; ср. франц. fille
+D1877	mtn	1	SO	EM	n	2	гневное деяние → сам гнев
+D1864	mph	1	SP	SO	y	2	сияющий → славный; ср. лат. clarus
+D0108	same	0	PW	PW	-	3	
+D0682	same	0	QN	QN	-	3	
+D0679	spec	0	SR	SR	-	3	
+D0719	mtn	2	SO	MO	n	1	вольный → бродящий куда вздумается
+D1977	ref	0	RB	RB	-	3	
+D1104	same	0	GR	GR	-	3	
+D0398	spec	0	RB	RB	-	3	
+D0456	mtn	1	PA	AV	y	2	бревно → лес; ср. нем. Holz
+D0723	gen	1	MK	GR	y	3	эльф → кто-то; ср. франц. on < homo
+D1908	same	0	AV	AV	-	3	
+D1736	same	0	RB	RB	-	3	
+D0217	same	0	SP	SP	-	3	
+D1328	repl	-	AV	PA	-	3	
+D0625	mtn	1	QN	QN	y	3	сочтённые → немногие; ср. рус. «считанные»
+D0181	gen	0	PA	PA	-	3	
+D0290	same	0	SR	SR	-	3	
+D0700	same	0	EM	EM	-	3	
+D1427	gen	1	MK	AN	n	2	человек, воин → всякое живое существо
+D1307	repl	-	MK	MK	-	3	
+D1941	mtn	1	SR	MO	y	2	склон → скатываться; ср. рус. скат/скатиться
+D1990	gen	0	MO	MO	-	3	
+D0438	gen	0	BP	BP	-	3	
+D0525	mtn	1	SR	PW	y	2	ровный → расчищенный; ср. рус. «чистое поле»
+D1193	same	0	SO	SO	-	3	
+D1489	same	0	RB	RB	-	2	
+D1202	mtn	1	BP	BP	y	3	плакать → слеза; ср. рус. слезить/слеза
+D0190	mtn	2	QN	QN	n	2	половина десяти пальцев → пять
+D1905	mtn	1	MO	MO	n	2	нырять → низвергать: каузатив
+D1299	mtn	1	BP	MK	y	2	член → мужественность; ср. лат. virilia/virilitas
+D1605	gen	0	GR	GR	-	3	
+D1782	repl	-	AN	SP	-	3	
+D0415	mph	1	PW	AV	n	2	снежинка → белый опадающий лепесток
+D1685	same	0	PW	PW	-	3	
+D0636	ref	0	RB	RB	-	3	
+D0225	same	0	AN	AN	-	3	
+D0126	same	0	TM	TM	-	3	
+D1678	mph	1	SP	SP	y	2	чистый → прозрачный; ср. рус. «чистый»
+D2000	gen	0	GR	GR	-	2	
+D0865	same	0	EM	EM	-	3	
+D1407	mtn	2	GR	GR	n	1	подобный → сопутствующий, стоящий рядом
+D1511	mtn	1	PA	DF	y	3	покрывать → кровля; ср. рус. крыть/крыша
+D1880	same	0	BP	BP	-	3	
+D1901	same	0	LM	LM	-	3	
+D1894	mtn	1	SR	SO	n	2	область → подвластная земля, владение
+D0205	gen	0	MO	MO	-	3	
+D1143	mtn	1	SP	MO	y	2	стук шагов → ходьба; ср. рус. «топать»
+D1789	mtn	1	DF	SR	n	2	загон → ограда, край, предел
+D1054	mtn	1	SP	SP	y	2	раскалённый → красный; ср. англ. red-hot
+D1521	spec	0	WH	WH	-	3	
+D0600	repl	-	SR	BP	-	2	
+D2009	same	0	BP	BP	-	3	
+D0777	mtn	1	RB	MK	y	2	темница → её страж; ср. Аид
+D0313	same	0	QN	QN	-	3	
+D1086	repl	-	MO	BP	-	2	
+D1720	same	0	SR	SR	-	3	
+D1171	gen	0	EM	EM	-	2	

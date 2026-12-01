@@ -1,0 +1,100 @@
+D2224	same	0	PW	PW	-	3	
+D3368	same	0	PW	PW	-	3	
+D3836	spec	0	FD	FD	-	3	
+D3576	same	0	PW	PW	-	3	
+D2796	same	0	FD	FD	-	3	
+D2952	same	0	PW	PW	-	3	
+D4304	same	0	SP	SP	-	3	
+D3182	same	0	MT	MT	-	3	
+D2523	same	0	PA	PA	-	3	
+D5054	same	0	MK	MK	-	3	
+D3404	same	0	PA	PA	-	3	
+D5812	gen	0	LM	LM	-	2	
+D2312	same	0	TM	TM	-	3	
+D4772	same	0	TM	TM	-	3	
+D5519	same	0	MO	MO	-	3	
+D2068	same	0	QN	QN	-	3	
+D4713	same	0	BP	BP	-	3	
+D5477	same	0	QN	QN	-	3	
+D0587	same	0	PA	PA	-	3	
+D4148	same	0	SP	SP	-	3	
+D2791	repl	-	PW	DF	-	2	
+D4841	same	0	BP	BP	-	3	
+D5552	same	0	PW	PW	-	3	
+D3992	same	0	AN	AN	-	3	
+D0620	same	0	SO	SO	-	3	
+D2276	same	0	DF	DF	-	3	
+D1460	same	0	QN	QN	-	2	
+D5136	same	0	EM	EM	-	3	
+D4668	same	0	PW	PW	-	3	
+D5500	same	0	PW	PW	-	3	
+D0288	repl	-	MK	MK	-	3	
+D2835	gen	0	DF	DF	-	3	
+D4824	mph	1	MT	BP	y	2	ловкий → статный, как англ. handsome
+D2380	same	0	WH	WH	-	3	
+D3004	same	0	TM	TM	-	3	
+D5604	mph	1	BP	MT	y	2	сердце → суть, сокровенная мысль
+D0361	ref	0	MK	MK	-	3	
+D4512	same	0	SO	SO	-	3	
+D3680	same	0	TM	TM	-	3	
+D3212	same	0	PA	PA	-	3	
+D4252	same	0	MK	MK	-	3	
+D2432	same	0	MO	MO	-	3	
+D2900	same	0	QN	QN	-	3	
+D3108	same	0	SO	SO	-	3	
+D3628	same	0	PA	PA	-	3	
+D5708	same	0	SR	SR	-	3	
+D2848	same	0	LM	LM	-	3	
+D2640	gen	0	MK	MK	-	3	
+D3888	same	0	QN	QN	-	3	
+D5344	same	0	PW	PW	-	3	
+D4928	same	0	SR	SR	-	3	
+D4356	spec	0	MO	MO	-	3	
+D3732	same	0	DF	DF	-	3	
+D3784	same	0	QN	QN	-	3	
+D1396	same	0	PW	PW	-	3	
+D4044	same	0	BP	BP	-	3	
+D5773	same	0	TM	TM	-	3	
+D2536	same	0	LM	LM	-	3	
+D2744	gen	0	PW	PW	-	3	
+D3524	same	0	SP	SP	-	3	
+D5396	mtn	1	BP	QN	y	3	рука → горсть, как англ. handful
+D2484	same	0	AV	AV	-	3	
+D4980	spec	0	MT	MT	-	3	
+D3096	same	0	WH	WH	-	3	
+D5188	same	0	SO	SO	-	3	
+D2661	same	0	GR	GR	-	3	
+D0382	same	0	PW	PW	-	3	
+D3940	same	0	BP	BP	-	3	
+D4408	same	0	SP	SP	-	3	
+D3472	gen	0	LM	LM	-	3	
+D3056	same	0	TM	TM	-	3	
+D3316	spec	0	PA	PA	-	3	
+D4200	gen	0	SO	SO	-	3	
+D2328	same	0	MK	MK	-	3	
+D3420	mtn	1	GR	SP	y	2	иной → чужой, странный, как лат. alienus
+D4876	same	0	AN	AN	-	3	
+D2588	same	0	PA	PA	-	3	
+D5032	spec	0	MT	MT	-	3	
+D0333	mtn	1	PW	PW	y	3	пасмурно → тенисто: состояние и следствие
+D5864	repl	-	PW	PW	-	3	
+D4460	same	0	PW	PW	-	3	
+D4564	mtn	1	AV	AV	y	2	расти → выращивать, сажать, как англ. grow
+D3160	same	0	SO	SO	-	3	
+D5240	mph	1	PW	PW	n	2	дождь → брызги волн: водяная пыль
+D5139	same	0	PA	PA	-	3	
+D2172	same	0	MK	MK	-	3	
+D4720	repl	-	PW	PW	-	3	
+D4616	same	0	SR	SR	-	3	
+D5448	gen	0	AV	AV	-	3	
+D4096	same	0	MO	MO	-	3	
+D5084	same	0	GR	GR	-	3	
+D2692	same	0	RB	RB	-	3	
+D1909	spec	0	PW	PW	-	3	
+D3264	same	0	MK	MK	-	3	
+D4966	mtn	1	MO	MO	y	2	кренить → соскальзывать, падать
+D5656	same	0	QN	QN	-	3	
+D2120	mph	1	SR	TM	y	3	прочь → тому назад, как англ. ago
+D5292	same	0	PA	PA	-	3	
+D5760	gen	0	PT	PT	-	2	
+D1568	mph	2	SR	GR	n	1	внутри → в качестве, как

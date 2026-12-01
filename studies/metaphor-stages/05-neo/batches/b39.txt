@@ -1,0 +1,100 @@
+1GHA0 [имя: прочее] «Christmas» ⟵ «*Christ» + «birth, birthday»
+9ARG5 [comp] «to sell» ⟵ «away (from)» + «to trade»
+3AXPY [deri] «to tangle; *to get tangled, [by extension] go wrong» ⟵ √ «*tangle; weave, twine»
+BMYQJ [deri] «good fortune, weal, wealth, *well-being» ⟵ √ «grow, thrive»  | гнездо: «to (make) grow»; «to grow»; «growth, plant»; «?increase, growth»
+UCPVV [deri] «service» ⟵ √ «follow, serve»  | гнездо: «server»; «to serve»; «(single) service or favour»; «follower, vassal»
+ABG7I [comp] «report» ⟵ «report, give account of, inform of things unknown or wished to be known» + «instrumental suffix»
+MAFU9 [deri] «to bray, blare, screech, shriek» ⟵ √ «horn noise»  | гнездо: «Horn-Blowing»; «horn»; «Horn of Oromë»; «Oromë»; «bray, blare, screech, shriek»; «loud»
+ZVVV9 [comp] «Gondorian hardwood» ⟵ «finger» + «(tall straight) tree»
+4LAUT [от слова] «union» ⟵ «to unite»
+UBW7M [имя: прочее] «Eorlingas» ⟵ «eagle»
+CFBXC [deri] «to gird, encircle» ⟵ √ «belt, girdle»  | гнездо: «belt, girdle»
+91XNX [от слова] «compromise» ⟵ «to compromise»
+HTYJP [от слова] «knowledge, philosophy (including science), department of wisdom (science, etc.)» ⟵ «lore, knowledge, long study»
+48WKR [от слова] «roughness; rudeness» ⟵ «uneven, rough; rude»
+FJVL0 [от слова] «mill» ⟵ «to grind, pulverize»
+1AMZ5 [от слова] «antiquity» ⟵ «old, ancient»
+6YMXU [deri] «to test, try [out], pick, choose» ⟵ √ «test, try [out], choose, select, taste»  | гнездо: «to (put to the) test, *verify»; «to (put to the) test, *verify»
+KP46R [от слова] «*my child» ⟵ «child»
+U32QC [имя: место] «The West» ⟵ «sunset, (orig.) going down; west; evening»
+U2T76 [имя: прочее] «Time of the Children» ⟵ «time; period of time; hour» + «child»
+Q3NJ4 [deri] «(physical) tongue; language» ⟵ √ «lick, move the tongue»  | гнездо: «(physical) tongue»; «language, tongue, dialect»; «gluttonous eating»; «to lick»; «gluttonous eating»; «physical tongue»; «language»
+KMEAD [deri] «to echo» ⟵ √ «(inarticulate voiced) sound»  | гнездо: «?to echo»; «echo»; «echo»
+CA8UR [deri] «fair weather, clear sky, blue sky» ⟵ √ «light; shine, be bright»  | гнездо: «glory, splendour, radiance, brilliance»; «to shine»; «lamp, (device for shining) light»; «to kindle»; «glory, brilliance, splendour, radiance»; «to shine»; «light, fire, brightness, shining»
+6YOGD [comp] «sceptre» ⟵ «high» + «branch, wand, stick»
+LEWVP [comp] «hypothesis» ⟵ «before (of time); at back (of place)» + «assumption, supposition»
+ZMPHA [имя: человек] «Ill-fate» ⟵ «fate, doom» + «no, not, negative; impossible»
+E3L7N [deri] «to drain» ⟵ √ «drink, gulp, quaff, drain»  | гнездо: «thirsty»; «to give to drink, drench»; «draught, [G.] a drink»
+14WZE [comp] «court, courthouse» ⟵ «to judge» + «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home»
+M6ZO3 [comp] «software» ⟵ «soft, pliant» + «goods»
+33TKA [deri] «to twist, contort; *to confuse, disarrange, upset» ⟵ √ «twist»  | гнездо: «elbow»; «wrong, [G.] awry, twisted, distorted, perverse, leering (of face)»
+1MO22 [от слова] «disturbance» ⟵ «to disturb»
+WW0JW [от слова] «community» ⟵ «to come together, meet; to gather, assemble»
+9JL2Z [comp] «different, dissimilar» ⟵ «not, in-, un-» + «*alike, having a likeness or similarity»
+U9X27 [deri] «scored, striped» ⟵ √ «*strip, stripe, rim»  | гнездо: «stripe, strip»; «to cut in strips, tear up; to stripe, mark in parallel lines; to flay, flog»
+ULTQZ [deri] «to anoint» ⟵ √ «oil»
+U8Z5M [имя: прочее] «(female) angel» ⟵ «blessed; treat with awe/reverence»
+XA27W [от слова] «to fatten, to feed up» ⟵ «thick, fat»
+O8RDX [deri] «to found, establish, settle (as dwelling)» ⟵ √ «settle, dwell; establish, fix, decide, determine, make a decision»  | гнездо: «The World, Earth»; «to abide, be settled or fixed, dwell»; «home, dwelling, habitation»; «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home»; «fate, doom, curse»; «world, the Earth»; «fate, doom»
+KEWQP [deri] «ever» ⟵ √ «ever, continual, unceasing»  | гнездо: «everlasting, unceasing, without end, for ever»; «ever, everlastingly; an endless period»
+PJM3S [deri] «loathing, hatred» ⟵ √ «*hate»  | гнездо: «to fight»
+SVEBY [deri] «needle» ⟵ √ «sharp point»  | гнездо: «urchin, hedgehog»; «short stabbing sword»
+VXMW3 [deri] «to build» ⟵ √ «handle, manage, control, wield; serve, be of use»  | гнездо: «handiness»; «hand»
+NLILY [deri] «to ask for, request» ⟵ √ «request, ask for»  | гнездо: «to beg, ‘pray’ [ask earnestly]»; «requirement»; «request; if you please, please»
+63D22 [deri] «to smite» ⟵ √ «hammer, beat»
+ZA1WU [comp] «body-feeling, [physical] sensation» ⟵ «flesh, body» + «feeling, sensation»
+IQ0WS [deri] «?to echo» ⟵ √ «(inarticulate voiced) sound»  | гнездо: «echo»; «to echo»; «echo»
+C7ORT [comp] «greenfinch» ⟵ «fresh and green, viridis, green (of leaves/herbiage)» + «song, chant, singing; singer»
+OFCH9 [deri] «carcase, *carcass» ⟵ √ «fade, die away, grow faint»  | гнездо: «to go round, encircle»; «to fade»; «*to fade, wane»; «to rot»; «ruin, utter end, perdition, end, death»
+DITOT [deri] «to skim» ⟵ √ «skim»  | гнездо: «to take off (of clothes), doff»; «milk (after separation)»
+OD1EE [comp] «to dazzle» ⟵ «light; shine, be bright» + «to blind»
+RIKV2 [deri] «to have a chance of; may» ⟵ √ «may (be); have chance, opportunity or permission; it is open»  | гнездо: «*might, maybe»; «to offer, propose, suggest»; «opportunity, chance»; «may(be), might»
+PW7PY [comp] «(indoor) swimming bath» ⟵ «to float» + «vaulted or arched roof, vaulted hall»
+YABQ7 [от слова] «sending, message» ⟵ «to send, cause to go (in a desired direction)»
+J9CVF [comp] «dictionary» ⟵ «together, co-, com-» + «word»
+S08WB [от слова] «stray» ⟵ «to stray about»
+WE209 [comp] «k-series» ⟵ «light, lamp» + «row, series, line»
+JPB2Q [comp] «magnetism, (orig.) push-pull phenomenon» ⟵ «draw, bring» + «force, press(ure), thrust; will»
+JGMC0 [deri] «lively, living; awake» ⟵ √ «*live, have life»  | гнездо: «stirring, early spring»; «living»; «*to live, be alive, have life»; «life»; «to live»; «to be alive»; «alive, living»
+8N2IA [deri] «army, band, troop» ⟵ √ «gather, together in confusion, jumble»
+CT578 [comp] «hand-pleasure, writing for pleasure of hand and eye» ⟵ «hand» + «to please»
+7SLPR [от слова] «fingered, of fingers» ⟵ «finger»
+ACZJV [deri] «to be ill, vomit» ⟵ √ «*sick»  | гнездо: «to ail, be ill»
+3CJDI [имя: народ] «Seconds (original clan name of the Noldor)» ⟵ «second»
+ESQNP [deri] «garden, enclosure» ⟵ √ «*hedge, fence, enclosure»  | гнездо: «hawthorn»; «hedge, fence, enclosure; border, rim»; «hedge, fence»; «hedge, fence»
+B8QGQ [deri] «camel» ⟵ √ «hump»  | гнездо: «to hump up, look lumpy»; «lump, ball»; «hollow»; «to bend (tr).»
+A7MMC [comp] «lichen» ⟵ «tree» + «cobweb»
+PVX33 [от слова] «pear» ⟵ «drip»
+JNODV [deri] «choking smog, smoke» ⟵ √ «*choke, suffocate, drown»  | гнездо: «to choke, suffocate, (esp.) drown»; «drowned, choked, speechless»; «to choke, drown (trans.)»
+Y0NQJ [comp] «constellation» ⟵ «with» + «spark, [apparent] star» + «abstract noun»
+ZH8IF [имя: прочее] «Grey-elf» ⟵ «*grey» + «Elf» + «grey»
+DACBY [имя: прочее] «Children of Húrin» ⟵ «-son»
+60XGI [deri] «appetite» ⟵ √ «something nice»  | гнездо: «grandmother, mother»; «pleasure; pleasant taste, pleasant»; «to like»
+AC781 [comp] «student» ⟵ «lore, knowledge, long study» + «agental suffix»
+MWJ05 [deri] «to make happy, cheer (up)» ⟵ √ «joy, be glad»  | гнездо: «happiness»; «to be happy or merry, rejoice»; «to be merry, rejoice»; «marble»; «to be glad»; «merry, joyous, happy»; «marble»
+0BY27 [имя: место] «Ford(s) of Aros» ⟵ «ford, *crossing»
+7KBZC [от слова] «skill, handicraft; legerdemain, sleight» ⟵ «handy, skillful; having a hand, handed; shapely»
+YI7TS [comp] «particularly» ⟵ «out (of)» + «to set aside, appropriate to a special purpose or owner»
+D527C [comp] «gourd, Cucurbitaceae, the gourd family» ⟵ «*boil, bubble» + «fruit»
+ZWOTF [от слова] «counting, accounting; reckoning» ⟵ «to count (up), reckon, sum up»
+5P4OR [от слова] «liberator, saviour» ⟵ «free(d), *liberated»
+MCEJ5 [deri] «solitary, deserted» ⟵ √ «one, single, only, alone»  | гнездо: «one, alone»; «singularity»; «(physical) matter»; «The One, God»; «day (period from sunset to sunset)»; «single»; «only»
+SXL4I [comp] «trusty follower, loyal companion» ⟵ «faithful, trust, loyal, rely, steadfast» + «agental suffix»
+4JK36 [от слова] «spun, rounded, cylindrical» ⟵ «to stir, stir round, make spin»
+F5TE2 [от слова] «fearful, afraid» ⟵ «fear»
+BPR77 [deri] «earth» ⟵ √ «soil, earth»  | гнездо: «the earth; earth»; «*Earth»; «flowerpot, ceramic vessel»; «clay»; «chemistry»
+VL7PC [deri] «design» ⟵ √ «beget, give birth to; be born»  | гнездо: «born»; «to be born, become»; «to be born, be generated, result»
+FJ5KS [comp] «magnetic lode» ⟵ «magnetism, (orig.) push-pull phenomenon» + «course»
+YUD4E [comp] «skeleton» ⟵ «bone» + «land, *part»
+H2CAX [comp] «outlook, sight, view, spectacle» ⟵ «out, forth» + «see, perceive, note»
+2NKC2 [имя: человек] «Star-?foam» ⟵ «(all) stars; ?silver» + «?fire, ?foam»
+EF4U1 [comp] «to solder» ⟵ «*melt, thaw» + «to link, join»
+UG6JO [comp] «sinking, falling, setting of heavenly bodies» ⟵ «abstract noun» + «going-down, descent, down-fall; abyss, depth»
+2HSQT [deri] «*to admire» ⟵ √ «*precious»  | гнездо: «jewel»; «jewel, precious thing, treasure»
+NZH56 [deri] «tin (metal)» ⟵ √ «*grey»  | гнездо: «Grey-elf»; «grey, pale or silvery grey»; «*Sinda, Grey-Elf»; «grey, pale or silvery grey»
+ZVZ8N [comp] «chastisement» ⟵ «to exact or inflict a penalty, punish» + «verbal noun suffix»
+F68L3 [comp] «foxglove» ⟵ «death» + «small bell»
+9EF7A [deri] «gallop; sound of horse’s feet» ⟵ √ «horse»  | гнездо: «rabbit»; «to run (of animals), gallop, *lope»
+8BNY7 [имя: прочее] «male god» ⟵ «noun suffix» + «one of the gods»
+WM8IX [deri] «to follow» ⟵ √ «follow (behind)»  | гнездо: «heir, follower»; «Men, Aftercomers»; «follower»; «following (act of)»; «following (situation), succession, continuation; sequence»; «offspring, *descendant»; «posterity; one’s descendants, progeny, offspring»
+8R02B [от слова] «to translate (speech), interpret» ⟵ «interpretation»

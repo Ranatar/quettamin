@@ -1,0 +1,207 @@
+=== Z037 — разметка: балл 2, механизм img, мотив: пирожное — хлеб-кораблик; сочинено
+[4042904093] ᴺQ. lissimbas «(sweet) cake (eaten as dessert)» (n)
+  источники: 
+  элементы: Q. cirya¹, Q. massa
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2024-05-03 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="lissë¹">lissë¹</a></i> (<i>lissi-</i>) “sweet” and <i><a l="q" v="massa">m(b)assa</a></i> “bread”.</p>
+[2977430193] Q. cirya¹ «(sharp-prowed) ship; swift gliding» (n)
+  источники: Let/427.2015, MC/221.3904, MC/222.0304, MC/222.2904, PE17/058.1704, PE17/074.1009, PE17/147.1806-1, PE17/147.1901, PE21/80.0911, PE21/80.1009, PE21/80.1113, PE22/150.1905 …
+  от: ✶ kiryā
+  заметка Eldamo (Пол Штрак): <p><i>Cirya</i> has been the Quenya word for “ship” for much of Tolkien’s life, and is very well-attested with this meaning. ᴱQ. <i><a l="eq" v="kirya">kirya</a></i> “ship” first appeared in the <i>Early Qenya Grammar</i> of the 1920s (PE14/46, 79) and in the <i>English-Qenya Dictionary</i> of this same period, where Tolkien described it as the “general term” for a ship, as opposed to ᴱQ. <i><a l="eq" v="lunte">lunte</a></i> “boat” (PE15/77).</p> <p>Tolkien regularly used ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” in lists of noun declensions from the late 1920s and early 1930s (PE16/112-115; PE21/4, 46, 53). In one of these it was glossed “boat” rather than “ship” (PE21/53). ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” appeared in <i>The Etymologies</i> from around 1937 under the root ᴹ√<i><a l="mp" v="KIR">KIR</a></i> (Ety/KIR), and it was derived from the root √<i><a l="p" v="KIR">KIR</a></i> in later notes as well (PE22/150). It continued to be used in declension examples all the way up to the famous <a ref="Plotz">Plotz letter</a> of 1966-7 (VT6/14).</p> <p>The second version of <i>Tengwesta Qenderinwa</i> (TQ2) from around 1950 specified that its primitive antecedent had two variants: noun ✶<i><a l="p" v="kiryā">kíryā</a></i> “small swift sailing ship” and adjective <i>kiryā́</i> “swift (especially of things that pass easily through obstacles)”, distinguished only by ancient patterns of stress (PE18/106). Hints of this second adjectival meaning can be seen in <i>Late Notes on Verb Structure</i> (LVS) from 1969, where Tolkien glossed <i>kirya</i> as an adjective meaning “swift gliding” in a note where he tried to distinguish the meaning of the roots √<i><a l="p" v="KIR">KIR</a></i> and √<i>KER</i> (PE22/150).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Qu …
+  [3243851509] ᴹQ. kirya «ship, boat» (n)
+    источники: Ety/KIR.003, PE19/060.1511, PE19/060.1512, PE19/060.1703, PE21/04.0403, PE21/04.0505, PE21/04.0604, PE21/04.0704, PE21/04.0804, PE21/04.0904, PE21/04.1004, PE21/04.1104 …
+    от: ᴹ✶ kiryā
+    [2514072513] ᴱQ. kirya «ship, boat» (n)
+      источники: MC/213.1903, MC/213.2303, MC/214.1204, MC/216.1201, MC/220.3502, MC/220.4101, MC/221.0801, PE14/046.2502, PE14/046.2504, PE14/046.2508, PE14/046.2510, PE14/046.2906 …
+      от: ᴱ✶ KIÐI
+[257433983] Q. massa «bread» (n)
+  источники: PE17/052.0912, VT43/18.2505
+  заметка Eldamo (Пол Штрак): <p>A word for “bread” appearing as <i>massa</i> (VT43/12) or <i>massë</i> (PE17/52) in Tolkien’s later writings, most notably as an element in Q. <i><a l="q" v="massánië">massánië</a></i> “breadgiver” (PM/404). It was in competition with, and possibly replaced, the word <i><a l="q" v="masta">masta</a></i> “bread”. The distinction between the two was discussed in notes from 1960s (PE17/52):</p> <blockquote>Assume a Primitive Eldarin derivation *<i>mbassē</i> “(baked) bread”. The other derivatives were *<i>mbasta</i> with short final, an infinitive or verbal noun formation denoting a single action of the stem .. and *<i>mbazdā</i> denoting the passive result of the action, and when used substantivally a single product of this: <i>mbazda</i> would thus mean baked or a baked thing ... In Quenya we have <i>masse</i> “bread” as a material, and <i>masta</i> “a cake or loaf” (<i>zd</i> &gt; <i>st</i>).</blockquote> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I prefer to use <i>massa</i> as the typical word for “bread” rather than <i>massë</i>, to avoid conflict with other words like [ᴹQ.] <i><a l="mq" v="masse¹">masse</a></i> “where”. I would also use <i><a l="q" v="masta">masta</a></i> as a more general word for baked goods, including bread but also other baked things like cakes and loafs.</p>
+  [977239363] Q. massë¹ «bread» (n)
+    источники: 
+    см.: Q. massa
+
+=== Z038 — разметка: балл 2, механизм feat, мотив: груша — сочный, капающий плод; сочинено
+[1539515987] ᴺQ. líva «pear» (n)
+  источники: 
+  элементы: ᴹ✶ LIB¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for “pear” coined by Luinyelle posted on 2025-11-23 in the Vinyë Lambengolmor Discord Server (VLDS) based on ᴹ√<i><a l="mp" v="LIB¹">LIB¹</a></i> “drip” due to its drop-like shape.</p>
+[3914786375] ᴹ√LIB¹ «drip» (root)
+  источники: Ety/LIB¹.001
+  заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s glossed “drip” with derivative ᴹQ. <i><a l="mq" v="limba">limba</a></i> “drop” (Ety/LIB¹). Earlier hints to this root can be seen in the Early Noldorin words ᴱN. <i><a l="en" v="lim">lim</a></i> “water” (&lt; *<i>limb-</i>?) and ᴱN. <i><a l="en" v="limig">limig</a></i> “drop of water” from the 1920s (PE13/123, 124). This 1930s root may also have inherited some of the senses of 1910s ᴱ√<i><a l="ep" v="LIPI">LIPI</a></i> which had derivatives like ᴱQ. <i><a l="eq" v="lipte-">lipte-</a></i> “to drip” and ᴱQ. <i><a l="eq" v="litl">litl</a></i> “a tiny drop”, though ᴹ√<i><a l="mp" v="LIP">LIP</a></i> itself did reappear in <i>The Etymologies</i> of the 1930s and retained its 1910s derivative ᴹQ. <i><a l="mq" v="limpe">limpe</a></i> “wine”; see √<i><a l="p" v="LIP">LIP</a></i> for further discussion.</p>
+
+=== Z039 — разметка: балл 2, механизм feat, мотив: моль — мягкая, легко давится; неологизировано с новой этимологией
+[2269261831] ᴺQ. malo «moth» (n)
+  источники: 
+  от: ᴹ✶ MBAL
+  [3754836411] ᴱQ. malo¹ «moth» (n)
+    источники: PME/058.3206, PME/058.3207, QL/058.2301, QL/058.2304
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="malo¹">malo</a></i> “moth” in the <i>Qenya Lexicon</i> of the 1910s derived from primitive ᴱ✶<i>[mal]wǝ</i> under the early root ᴱ√<i><a l="ep" v="MALA¹">MALA</a></i> “crush, squeeze, pulp” (QL/58). It had a plural <i>malwi</i>, and in the <i>Poetic and Mythological Words of Eldarissa</i> it was given the stem form of <i>malu-</i>.</p> <p><b>Neo-Quenya:</b> This word conflicts with later words like ᴹQ. <i><a l="mq" v="malo¹">malo</a></i> (<i>malu-</i>) “pollen, yellow powder” (Ety/SMAL) or “rust” (PE21/12; PE15/77), making its continued validity as “moth” rather questionable. However, the only other attested Elvish “moth” word is G. <i><a l="g" v="fufril">fufril</a></i> of unclear etymology (GL/36), making it very challenging to adapt to Neo-Quenya. Thus I currently recommend retaining ᴺQ. <i><a l="nq" v="malo">malo</a></i> for “moth”, as a derivative of the later root ᴹ√<i><a l="mp" v="MBAL">MBAL</a></i>, but altering its stem form to <i>malo-</i> (&lt; *<i>mbalō</i>) to make it more distinct from the “pollen, rust” words.</p>
+[3343056359] ᴹ√MBAL «?crush, pound» (root)
+  источники: Ety/MBAL.001
+  заметка Eldamo (Пол Штрак): <p>An unglossed root in <i>The Etymologies</i> of the 1930s serving as the basis for the word ᴹQ. <i><a l="mq" v="malle">malle</a></i> “street” and ᴹQ. <i><a l="mq" v="ambal">ambal</a></i> “shaped stone, flag”, the second gloss probably meaning “flag stone” (Ety/MBAL). In the <i>Qenya Lexicon</i> of the 1910s, the strengthened root ᴱ√<i><a l="ep" v="MBALA">MBALA</a></i> was glossed “crush, hurt, pain, damage, give maim to” with Gnomish variant <i>bal-</i> and derivatives like ᴱQ. <i><a l="eq" v="maldor">maldor</a></i> “agony” and G. <i><a l="g" v="bal">bal</a></i> “anguish, pain” (QL/58; GL/21); the root entry is given under ᴱ√<i>MALA³</i>, but a list of roots at the end of the M-section make it clear the strengthened root is in fact ᴱ√<i>MBALA</i> (QL/63).</p> <p>The <i>Qenya Lexicon</i> also has an unstrengthened root ᴱ√<i><a l="ep" v="MALA¹">MALA¹</a></i> “crush, squeeze, pulp” to which ᴱ√<i>MBALA</i> may (QL/63) or may not (QL/58) be related, whose derivatives include ᴱQ. <i><a l="eq" v="mal-">mal-</a></i> “to crush”, ᴱQ. <i><a l="eq" v="malle">malle</a></i> “street” and G. <i><a l="g" v="mal¹">mal</a></i> “paved way, road” (QL/58; GL/56). There was another variant root ᴱ√<i><a l="ep" v="MḶÐḶ">MLŘL</a></i> [MḶÐḶ] “crush, pound”, also connected to ᴱ√<i>MALA¹</i> and with Gnomish variant <i>blid[h]-</i>, though it had no obvious derivatives in the contemporaneous <i>Gnomish Lexicon</i> (QL/62-63). In <i>The Etymologies</i> of the 1930s, it seems the “torment” words were transferred to ᴹ√<i><a l="mp" v="(Ñ)GWAL">(Ñ)GWAL</a></i>: in the 1910s it seems in initial element of G. <i><a l="g" v="Balrog">Balrog</a></i> was from ᴱ√<i><a l="ep" v="MBALA">MBALA</a></i> (GL/21; LT1A/Balrog) but in the 1930s it was from N. <i><a l="n" v="baul">baul</a></i> “torment” &lt; ᴹ√<i><a l …
+  [4021687559] ᴱ√MALA¹ «crush, squeeze, pulp» (root)
+    источники: LT1A/Balrog.072, LT1A/Olórë Mallë.014, QL/058.2001, QL/058.3004, QL/063.3804, QL/063.6601
+    [1819274519] ᴱ√MBALA «crush, hurt, pain, damage, give maim to» (root)
+      источники: LT1A/Balrog.062, QL/032.5502-1, QL/058.4301, QL/063.6901
+  [1603432561] ᴱ√MḶÐḶ «crush, pound» (root)
+    источники: QL/062.1701, QL/063.7001
+    [3674234077] ᴱ√MLŘL «crush, pound» (root)
+      источники: 
+      см.: ᴱ✶ MḶÐḶ
+
+=== Z040 — разметка: балл 2, механизм feat, мотив: мать, бабушка — та, что приятна, любима; неологизировано с новой этимологией
+[4244141585] ᴺS. mam «grandmother, ⚠️mother» (n)
+  источники: 
+  от: ᴺ✶ MAB
+  [381827095] G. mam «grandmother, mother» (n)
+    источники: GL/57.3201
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as <i><a l="g" v="mam">mam</a></i> “grandmother, mother” in the <i>Gnomish Lexicon</i>, derived from ᴱ√<i><a l="ep" v="MAɃA">maƀ</a></i> or <i>mam</i> “something nice” (GL/57).</p> <p><b>Neo-Sindarin:</b> As we have no other attested alternatives, I would use ᴺS. <i><a l="ns" v="mam">mam</a></i> for “grandmother” in Neo-Sindarin, based on a Neo-Root ᴺ√<i><a l="np" v="MAB">MAB</a></i> (from primitive *<i>mamba</i>), but would not use it as “mother” for which we have plenty of later words.</p>
+[2869551329] ᴺ✶ √MAB «something nice» (root)
+  источники: 
+  [1111912583] ᴱ√MAɃA «something nice» (root)
+    источники: GL/57.1701, GL/57.1702
+    заметка Eldamo (Пол Штрак): <p>A root given as <i>maƀ</i> or <i>mam</i> in the <i>Gnomish Lexicon</i> of the 1910s glossed “something nice”, with derivatives like G. <i><a l="g" v="mab(a)">mab(a)</a></i> “mother”, G. <i><a l="g" v="mam">mam</a></i> “grandmother”, G. <i><a l="g" v="mav-">mav-</a></i> “like”, and G. <i><a l="g" v="mavri">mavri</a></i> “appetite” (GL/57). There are no signs of this root in Tolkien’s later writing, but I think it is worth positing a Neo-Sindarin root ᴺ√<i><a l="np" v="MAB">MAB</a></i> to salvage some of these early words.</p>
+    [977420413] ᴱ√MAMA «something nice» (root)
+      источники: 
+      см.: ᴱ✶ MAɃA
+
+=== Z041 — разметка: балл 2, механизм mph-s, мотив: выступающий → стоящий особо → обособить; сочинено
+[3747143857] ᴺQ. mindata- «to isolate, (lit.) make stand out» (vb)
+  источники: 
+  элементы: ᴹQ. minda
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Arael posted on 2024-05-21 in the Vinyë Lambengolmor Discord Server (VLDS), a transitive weak verb based on [ᴹQ.] <i><a l="mq" v="minda">minda</a></i> “prominent, conspicuous”, with a weak past <i>mindatáne</i> (<i>mindatane-</i>).</p>
+[652679485] ᴹQ. minda «prominent, conspicuous» (adj)
+  источники: Ety/MINI.011
+  заметка Eldamo (Пол Штрак): <p>An adjective for “prominent, conspicuous” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="MIN">MINI</a></i> “stand alone, stick out” (Ety/MINI).</p>
+
+=== Z042 — разметка: балл 2, механизм gen, мотив: «чёрное дерево» → ценный резной материал вообще; сочинено
+[484743307] ᴺQ. mortavar «ebony, ⚠️ivory» (n)
+  источники: 
+  элементы: ✶ MOR, ᴹQ. tavar
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Helge Fauskanger in his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT). He translated it as “ivory”, but the elements of the word are √<i><a l="p" v="MOR">MOR</a></i> “dark” and [ᴹQ.] <i><a l="mq" v="tavar">tavar</a></i> “wood”, so the actual meaning is probably intended to be “ebony”. For “ivory” I recommend instead ᴺQ. <i><a l="nq" v="ilcaxo">ilcaxo</a></i>.</p>
+[4048309247] √MOR «black, dark, darkness» (root)
+  источники: Let/308.0801, Let/382.4108, Let/384.1703, PE17/036.3312, PE17/073.0201, PE17/165.3801, SA/mor.001
+  заметка Eldamo (Пол Штрак): <p>This root was connected to “black” and “darkness” for all of Tolkien’s life. It first appeared as unglossed ᴱ√<i><a l="ep" v="MORO">MORO</a></i> in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="móre">móre</a></i> “night” and ᴱQ. <i><a l="eq" v="morna">morna</a></i> “black” (QL/62). In the contemporaneous <i>Gnomish Lexicon</i> it had derivatives like G. <i><a l="g" v="morn">morn</a></i> “dark, black” and G. <i><a l="g" v="morth">morth</a></i> “darkness” (GL/58). It appeared as ᴹ√<i><a l="mp" v="MOR">MOR</a></i> in <i>The Etymologies</i> of the 1930s with a similar set of derivatives (Ety/MOR) and √<i>MOR</i> was mentioned regularly in Tolkien’s later writings with glosses like “black, dark, darkness” (Let/308, 382; PE17/73).</p>
+  [1672219845] ᴹ√MOR «*black, dark» (root)
+    источники: Ety/KHYEL(ES).015, Ety/MOR.001, Ety/TIN.154, EtyAC/LOƷ.033, EtyAC/MAK.104
+    [1429322425] ᴱ√MORO «*black, dark» (root)
+      источники: LT1A/Mornië.013, LT1A/Morwinyon.026, QL/062.7201
+[2461710201] ᴹQ. tavar «wood (material)» (n)
+  источники: Ety/TÁWAR.031
+  [2837657007] ᴱQ. aldare «wood» (n)
+    источники: PE14/007.3003
+    от: ᴱ✶ ALA²
+    элементы: ᴱQ. alda, ᴱQ. -re
+    заметка Eldamo (Пол Штрак): <p>A word glossed “wood” in the margins of Tolkien’s notes on <i>The Creatures of the Earth</i> from the 1910s, clearly an elaboration ᴱQ. <i><a l="eq" v="alda">alda</a></i> “tree” as suggested by Patrick Wynne and Christopher Gilson (PE14/7).</p>
+
+=== Z043 — разметка: балл 2, механизм feat, мотив: гранит — камень из трёх минералов; сочинено
+[877920035] ᴺQ. nellon «granite, (lit.) tri-rock» (n)
+  источники: 
+  элементы: ᴹQ. nel-, Q. ondo
+  заметка Eldamo (Пол Штрак): <p>A neologism for “granite” coined by Luinyelle and Arael in a 2022 Discord discussion of words for stones, a combination of [ᴹQ.] <i><a l="mq" v="nel-">nel-</a></i> “tri-” and <i><a l="q" v="ondo">ondo</a></i> “stone”.</p>
+[1039187959] ᴹQ. nel- «tri-» (pref)
+  источники: Ety/NEL.015
+  заметка Eldamo (Пол Штрак): <p>A prefix for “tri-” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="NEL">NEL</a></i> “three” (Ety/NEL).</p> <p><b>Conceptual Development:</b> In the <i>Early Qenya Grammar</i> (EQG) of the 1920s, ᴱQ. <i><a l="eq" v="nel">nel</a></i> meant “thrice” (PE14/51, 84).</p>
+  [215288325] ᴱQ. nel «thrice» (adv)
+    источники: PE14/051.1208, PE14/084.1601
+[3686939787] Q. ondo «stone (as a material), (large mass of) rock» (n)
+  источники: Let/410.1112, MC/222.3001, MC/222.3613, PE17/029.2011, PE18/099.2206, PE19/070.1814, RC/347.1902, SA/gond.027, UTI/Ondosto.021
+  от: AQ. ondō
+  заметка Eldamo (Пол Штрак): <p>The basic word for “stone” in Quenya. More specifically, it was “stone as a material, a large mass of stone or great rock” (RC/347; PE17/28; Ety/GOND) as opposed to a small individual stone, which was Q. <i><a l="q" v="sar">sar</a></i> (Ety/SAR). <i>Ondo</i> was derived from the root ᴹ√<i><a l="mp" v="GONOD">GONOD</a></i> of essentially the same meaning, as was its Sindarin cognate S. <i><a l="s" v="gond">gond</a></i> (Ety/GOND).</p> <p><b>Conceptual Development:</b> The earliest iteration of this word was ᴱQ. <i><a l="eq" v="on(d)">on(d)</a></i> “a stone” in the <i>Qenya Lexicon</i> of the 1910s under the root ᴱ√<i><a l="ep" v="ƷONO">ONO</a></i> “hard” (QL/70); it was <i>ond(o)</i> in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/50). Its Gnomish cognate was G. <i><a l="g" v="gonn">gonn</a></i> “great stone, rock” (GL/41) meaning the early root form was probably *ᴱ√<i>ƷONO</i>, with the initial <a l="eq" v="initial [ɣ] vanished or became [h]"><i>ʒ</i> vanishing in Qenya</a> but <a l="g" v="initial voiced spirants became stops">becoming <i>g</i></a> in Gnomish. Later on, this derivation no longer worked, since Tolkien decided that initial <i>ʒ</i> became <i>h</i> in Qenya, as reflected in the form ᴱQ. {<i>ŋonda</i> &gt;&gt;} <i><a l="eq" v="hon¹">hond-</a></i> “stone, rock” in the Early Noldorin Dictionary of the 1920s (PE13/162).</p> <p>However, the usual form became <i>ondo</i> as of the <i>Early Qenya Grammar</i> and various word lists in the 1920s (PE14/43-44; PE15/77; PE16/138), and ᴹQ. <i><a l="mq" v="ondo">ondo</a></i> “stone (as a material)” appeared in <i>The Etymologies</i> of the 1930s, already with the derivation given above (Ety/GOND). Tolkien stuck with this form thereafter.</p>
+  [2811380025] ᴹQ. ondo «stone (as a material)» (n)
+    источники: Ety/GOND.004, PE19/052.1403, PE21/05.0203, PE21/05.0304, PE21/05.0403, PE21/05.0503, PE21/05.0603, PE21/05.0604, PE21/05.0703, PE21/05.0803, PE21/05.0903, PE21/05.1003 …
+    [2593297977] ᴱQ. ondo «stone, rock» (n)
+      источники: LT1A/Gondolin.009, LT2A/Gondolin.025, MC/213.3301, MC/214.1302, MC/220.4501, MC/221.0703, PE14/043.2109, PE14/044.0601, PE14/044.0602, PE14/044.0603, PE14/044.0604, PE14/044.0704 …
+      [1646355593] ᴱQ. hon¹ «stone, rock» (n)
+        источники: PE13/162.4601, PE13/162.4603, PE13/162.5202, PE13/162.5203
+        от: ᴱ✶ ƷONO
+        [976377547] ᴱQ. on(d) «(a) stone» (n)
+          источники: LT2A/Gondolin.024, PE15/25.8502, QL/070.2401
+
+=== Z044 — разметка: балл 2, механизм feat, мотив: игла — трёхгранное, угловатое острие; неологизировано с новой этимологией
+[1104202725] ᴺQ. nelma «needle» (n)
+  источники: 
+  от: ✶ NEL
+  [1481423911] ᴱQ. nelma «needle» (n)
+    источники: PME/065.6906, QL/041.0301-2, QL/065.6001, QL/065.6501, QL/065.6701
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="nelma">nelma</a></i> “needle” in the <i>Qenya Lexicon</i> of the 1910s, but Tolkien vacillated on whether it was derived from the early root ᴱ√<i><a l="ep" v="NELE">NELE</a></i> “point” or ᴱ√<i><a l="ep" v="NEME">NEME</a></i> “*sew” (QL/65). As a derivative of ᴱ√<i><a l="ep" v="NEME">NEME</a></i>, Tolkien considered an alternate form <i>nemya</i>. The word <i>nelma</i> “needle” also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/65).</p> <p><b>Neo-Quenya:</b> I would retain ᴺQ. <i><a l="nq" v="nelma">nelma</a></i> “needle” for purposes of Neo-Quenya, but as a derivative of √<i><a l="p" v="NEL">NEL</a></i> since √<i>NEM</i> “sew” did not survive in Tolkien’s later writing. In Quenya of the 1930s and later, the root √<i>NEL</i> was generally glossed “three”, but was still associated with pointed things like in √<i><a l="p" v="NELEK">NELEK</a></i> “tooth” due to triangular shapes.</p>
+    [1521957655] ᴱQ. nemya «*needle» (n)
+      источники: 
+      см.: ᴱQ. nelma
+[962324493] √NEL «three» (root)
+  источники: VT42/24.0606, VT42/26.2705, VT47/10.1911, VT47/11.2406, VT47/16.3302, VT47/24.3808, WJ/421.3903
+  заметка Eldamo (Пол Штрак): <p>This root served as the basis for Elvish words for “three” for much of Tolkien’s life. However, in its earliest appearance in the <i>Qenya Lexicon</i> of the 1910s, ᴱ√<i><a l="ep" v="NELE">NELE</a></i> was glossed “point” with derivatives like ᴱQ. <i><a l="eq" v="neldor">neldor</a></i> “beech”, ᴱQ. <i><a l="eq" v="nele">nele</a></i> “tooth” and ᴱQ. <i><a l="eq" v="nelt">nelt</a></i> “corner”, while the derived numeral was ᴱQ. <i><a l="eq" v="nelde">nelde</a></i> “four” (QL/65). The contemporaneous <i>Gnomish Lexicon</i> also had G. <i><a l="g" v="nel">nel</a></i> “point, end, tip, jutting end” (GL/60), and G. <i><a l="g" v="deldron">deldron</a></i> “beech” was almost certainly derived from a strengthened form of the root <i>ndel-</i> (PE11/8; GL/30). ᴱQ. <i><a l="eq" v="nelde">nelde</a></i> “three” first appeared in the <i>Early Qenya Grammar</i> of the 1920s (PE14/49, 82).</p> <p>In the first layer of <i>The Etymologies</i> of the 1930s, this root was glossed “point, triangle” (EtyAC/NEL), but Tolkien changed the gloss of ᴹ√<i><a l="mp" v="NEL">NEL</a></i> to “three” and gave it two extended roots ᴹ√<i><a l="mp" v="NELED">NELED</a></i> (also “three”) and ᴹ√<i><a l="mp" v="NELEK">NELEK</a></i> “tooth” (Ety/NEL, NELEK). In this revised paradigm, probably “tooth” was derived from the sense “triangle”. In <i>The Etymologies</i> of the 1930s, Ilk. <i><a l="ilk" v="neldor">neldor</a></i> “beech” was still derived from this root, but was said to refer to the “three trunks” of <i><a l="ilk" v="Hirilorn">Hirilorn</a></i>.</p> <p>In later writings from the 1950s and 60s, the gloss of √<i>NEL</i> was consistently “three” (WJ/421; VT42/24; VT47/10-11), and the extended form √<i><a l="p" v="NELED">NELED</a></i> “three” appeared regularly as well (VT42/24; VT47/11). √<i><a l="p"  …
+  [495972983] ᴹ√NEL «three» (root)
+    источники: Ety/BERÉTH.025, Ety/LEP.071, Ety/NEL.001, Ety/TIL.036, EtyAC/NEL.022
+    [4183444391] ᴱ√NELE «point» (root)
+      источники: QL/065.5001
+
+=== Z045 — разметка: балл 2, механизм mtn, мотив: подчинение — быть под чьей-то опекой; сочинено
+[2449900637] ᴺQ. nurmë «subordination» (n)
+  источники: 
+  от: ✶ (N)DUR
+[3684699955] √(N)DUR «love, feeling of special concern with, care for, or interest in things» (root)
+  источники: NM/020.3501, PE17/151.3501, PE17/151.3601, PE17/152.1513, PE17/167.3101
+  заметка Eldamo (Пол Штрак): <p>Counterpart to the root √<i><a l="p" v="N(D)IL">N(D)IL</a></i>, this root first appeared in a marginal note from <i>The Etymologies</i> of the 1930s as ᴹ√<i><a l="mp" v="N(D)UR">NDUR</a></i> or ᴹ√<i>DUR</i> “bow down, bend (down), obey, serve”, an elaboration of ᴹ√<i><a l="mp" v="NDŪ">NDŪ</a></i> “go down, sink, set (of Sun, etc.)” (Ety/NDŪ; EtyAC/NDŪ). In the <i>Quenya Verbal System</i> (QVS) from 1948, ᴹ√<i>NDUR</i> was glossed “grow, be dark”, no doubt in connection to N./S. <i><a l="s" v="dûr">dûr</a></i> “dark” (PE22/103), but later this “dark” word was connected more directly to √<i>NDU</i> “under, down”. Indeed, in a 1955 letter to David Masson, Tolkien gave √<i>(N)DUR</i> an origin distinct from √<i>N(D)U</i>, basing it on an independent root √<i>DUR</i> “to show special interest in things” (PE17/152); there was also an unglossed and deleted root ᴹ√<i><a l="mp" v="DUR">DUR</a></i> in <i>The Etymologies</i> of the 1930s (EtyAC/DUR). However, in a 1967 letter to Mr. Rang, <i>-(n)dur</i> again meant “to serve” (Let/386).</p> <p><b>Neo-Eldarin:</b> For purposes of Neo-Eldarin, I think it is best to keep the connection between √<i>NDUR</i> “bow down = serve” and √<i>NDU</i> “descend”. As for the semantic distinctions between <i>-(n)dil</i> and <i>-(n)dur</i>, see the entry on the root √<i><a l="p" v="N(D)IL">N(D)IL</a></i> for details.</p>
+  [1177829771] ᴹ√DUR «» (root)
+    источники: EtyAC/DUR.001
+    заметка Eldamo (Пол Штрак): <p>A deleted root in <i>The Etymologies</i> of the 1930s with no glosses or derivatives and no clear function (EtyAC/DUR).</p>
+  [133290863] ᴹ√N(D)UR «bow down, bend (low), obey, serve; grow/be dark» (root)
+    источники: Ety/NDŪ.068, Ety/NDŪ.069, EtyAC/NDŪ.046, EtyAC/NDŪ.047, PE22/103.1810
+
+=== Z046 — разметка: балл 2, механизм mph-f, мотив: запятая — то, что связывает части фразы; сочинено
+[2303260557] ᴺQ. nutta «comma, (lit.) that what ties or binds (together)» (n)
+  источники: 
+  от: ᴹ✶ NUT
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Raccoon posted on 2024-05-03 in the Vinyë Lambengolmor Discord Server (VLDS), based on the root ᴹ√<i><a l="mp" v="NUT">NUT</a></i> “tie, bind”.</p>
+[2707610183] ᴹ√NUT «tie, bind» (root)
+  источники: Ety/NAT.003, Ety/NUT.001
+  заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s glossed “tie, bind”, with derivatives like ᴹQ. <i><a l="mq" v="núte">núte</a></i>/N. <i><a l="n" v="nûd">nûd</a></i> “bond” and ᴹQ. <i><a l="mq" v="nauta">nauta</a></i>/N. <i><a l="n" v="naud">naud</a></i> “bound” (Ety/NUT).</p>
+
+=== Z047 — разметка: балл 2, механизм mph-s, мотив: звон → колокол → перец формы колокола (англ. bell pepper); сочинено
+[1446669789] ᴺQ. nyollë «bell pepper» (n)
+  источники: 
+  элементы: ✶ ÑYEL
+  заметка Eldamo (Пол Штрак): <p>A neologism for “bell pepper” coined by Luinyelle posted on 2025-11-23 in the Vinyë Lambengolmor Discord Server (VLDS) based on √<i>ÑYOL</i>, a variant of <i><a l="p" v="ÑYEL">ÑYEL</a></i> that is the basis for bell-words.</p>
+[3876681867] √ÑYEL «ring(ing)» (root)
+  источники: PE17/138.3403, PE17/138.3405, PE17/155.1002, PE17/155.1004, PE17/169.3901, PE17/169.3902, PE18/094.3110, PE18/094.3111
+  заметка Eldamo (Пол Штрак): <p>This root first appeared in <i>The Etymologies</i> of the 1930s as ᴹ√<i><a l="mp" v="NYEL">NYEL</a></i> “ring, sing, give out a sweet sound”, with derivatives like ᴹQ. <i><a l="mq" v="nyelle">nyelle</a></i>/N. <i><a l="n" v="nell">nell</a></i> “bell”, ᴹQ. <i><a l="mq" v="nyello">nyello</a></i> “singer” and N. <i><a l="n" v="nella-">nella-</a></i> “sound (of bells)” (Ety/NYEL, EtyAC/NYEL), though an earlier hint of it might be seen in the Gnomish verb G. <i><a l="g" v="nelu-">nelu-</a></i> “ring (tr. &amp; intr.)” from the <i>Gnomish Lexicon</i> of the 1910s (GL/60). Tolkien also mentioned this root in the first version of <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1) as having a variant √<i>NYOL</i>, also meaning “ring” but representing a deeper sound (PE18/45).</p> <p>In the second version of <i>Tengwesta Qenderinwa</i> from the early 1930s (TQ2), he gave the variants as √<i>ŊYEL</i>/√<i>ŊYOL</i> “ring”, in keeping with his decision to remove initial palatalized dentals from Primitive Elvish. A similar set of variants √<i>(Ñ)GYEL</i>/√<i>(Ñ)GYOL</i> “ringing” appeared in a list of sound roots from around 1959-60 (PE17/138).</p> <p><b>Neo-Eldarin:</b> For purposes of Neo-Eldarin, I think it is best to ignore Tolkien’s decision to remove initial palatalized dentals from Primitive Elvish, and I recommend retaining √<i>NYEL</i> as the root for “bell” words.</p>
+  [134732393] ᴹ√NYEL «ring, sing, give out a sweet sound» (root)
+    источники: Ety/NYEL.001, Ety/PHAL.033, Ety/SOL.024, EtyAC/NYELED.001, PE18/045.2006, PE18/045.2007
+    [2666845529] ᴹ√NYOL «ring» (root)
+      источники: 
+      см.: ᴹ✶ NYEL
+  [2426650113] √ÑYOL «ring(ing)» (root)
+    источники: 
+    см.: ✶ ÑYEL
+
+=== Z048 — разметка: балл 2, механизм img, мотив: правление — совместное владение; сочинено
+[3403109285] ᴺQ. ohérë «government» (n)
+  источники: 
+  элементы: Q. o-, ✶ KHER
+  заметка Eldamo (Пол Штрак): @@@ by Luinyelle in the “Neologism of the Day” series on the Vinyë Lambengolmor Discord Server (VLDS) on 2023-04-16
+[3022220127] Q. o- «together» (pref)
+  источники: PE17/013.1602, PE17/013.3811, PE17/016.2211, PE17/191.2202, PE19/106.0510, PE19/106.0602, PE22/168.1501, VT48/29.1910, WJ/367.1710, WJ/367.1802, WJ/367.2808
+  заметка Eldamo (Пол Штрак): <p>A prefix meaning “together” derived from primitive √<i><a l="p" v="WO">WO</a></i> (WJ/367). The modern Quenya form of the prefix is the result of the sound change whereby “unstressed <i>wo</i> was often reduced to <i>o</i> with loss of <i>w</i>” (PE19/106). Note that “when stressed the [primitive] sequence <i>wo</i> was usually changed &gt; <i>wa</i>”, so in theory Quenya might have a variant prefix *<i>va-</i> “together” that was the result of an ancient stressed prefix, much like Sindarin <i><a l="s" v="go-">go-</a></i> vs. <i><a l="s" v="gwa-">gwa-</a></i>. However, there is little sign of such a prefix <i>va-</i> in Quenya; the only example is <i><a l="q" v="ovéa">vávea</a></i> “(con)similar”. Instead, the short <i>o-</i> generally became <i>ó-</i> in those rare cases where it was stressed (WJ/367).</p> <p>In the <i>Quendi and Eldar</i> essay from 1959-60 Tolkien said that <i>o-</i> was “used in words describing the meeting, junction, or union of two things or persons, or of two groups thought of as units”, as opposed to <i><a l="q" v="yo-">yo-</a></i> used for three or more things (WJ/361, 367). In examples elsewhere, though, <i>o-</i> “together” seems to have a more general meaning in words like <i><a l="q" v="olass(i)ë">olass(i)ë</a></i> “foliage, collection of leaves” or <i><a l="q" v="ombari">ombari</a></i> “company, dwellers together” (NM/117). I would therefore assume <i><a l="q" v="yo-">yo-</a></i> is only used when plurality was emphasized, and <i>o-</i> “together” was the default choice otherwise.</p> <p><b>Conceptual Development:</b> The earliest precursor to this suffix appeared in the <i>Gnomish Lexicon</i> of the 1910s as ᴱQ. <i><a l="eq" v="ma-">ma-</a></i> “together” derived from primitive ᴱ✶<i><a l="ep" v="ŋu̯a">ŋu̯a</a></i> (GL/40). This was par …
+  [384656067] ᴹQ. o- «together» (pref)
+    источники: Ety/WŌ.025, PE19/053.1510, PE19/053.1512
+    [462678975] ᴱQ. va- «together» (pref)
+      источники: PE13/162.2604, PE13/162.7504
+      [2231300391] ᴱQ. ma- «together, in one» (pref)
+        источники: GL/40.3808, GL/40.5502
+        [1185242833] ᴱQ. -ngwe «*together» (suf)
+          источники: VT40/08.1002, VT40/08.1702
+          от: ᴱ✶ ŋu̯a
+  [3733938955] Q. wa- «together» (pref)
+    источники: 
+    см.: Q. o-
+    [516671455] ᴹQ. wa- «together» (pref)
+      источники: 
+      см.: ᴹQ. o-
+[205673835] √KHER «possess» (root)
+  источники: Let/178.2706
+  заметка Eldamo (Пол Штрак): <p>The basic root for rulership was √<i>KHER</i> for most of Tolkien’s life. The root appeared as ᴱ√<i><a l="ep" v="HERE">HERE</a></i> “rule, have power” in the <i>Qenya Lexicon</i> of the 1910s, and in this period already had the derivative ᴱQ. <i><a l="eq" v="heru">heru</a></i> “lord” and ᴱQ. <i><a l="eq" v="heri">heri</a></i> “lady” (QL/40), words that retained the same form and meaning throughout Tolkien’s life. Gnomish derivatives from this period include G. <i><a l="g" v="herma">herma</a></i> “protection, lordship, sway”, G. <i><a l="g" v="hermon">hermon</a></i> “lord”, G. <i><a l="g" v="hîr">hîr</a></i> “care, anxiety; heed”, and G. <i><a l="g" v="hiril">hiril</a></i> “queen†, princess” (GL/49).</p> <p>In <i>The Etymologies</i> of the 1930s these last two Gnomish words became N. <i><a l="n" v="hîr">hîr</a></i> “master” and N. <i><a l="n" v="hiril">hiril</a></i> “lady” as derivatives of ᴹ√<i><a l="mp" v="KHER">KHER</a></i> “rule, govern, possess”; the words ᴹQ. <i><a l="mq" v="heru">heru</a></i>/ᴹQ. <i><a l="mq" v="heri">heri</a></i> reappeared as well (Ety/KHER). All four of these words reappeared frequently in Tolkien’s later writing, though S. <i><a l="s" v="hîr">hîr</a></i> was more typically glossed “lord” (PM/210; SD/129; VT41/9; Let/382; UT/318). The root √<i>KHER</i> itself reappeared in a 1954 letter to Naomi Mitchison with the gloss “possess” (Let/178).</p>
+  [2267271193] ᴹ√KHER «rule, govern, possess» (root)
+    источники: Ety/BARAS.025, Ety/BES.026, Ety/BES.058, Ety/KHER.001, Ety/NIL.030
+    [2229751727] ᴱ√HERE «rule, have power» (root)
+      источники: LT1/248.0812, LT1A/Valahíru.023, QL/040.2201

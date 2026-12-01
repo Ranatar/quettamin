@@ -1,0 +1,95 @@
+D3766 [слово] раньше «yawning» → позже «yawning»
+D3506 [слово] раньше «thing» → позже «thing, object»
+D4910 [слово] раньше «stout, thick» → позже «thick, fat»
+D2882 [слово] раньше «to pursue, look for, search» → позже «to search, examine (in order to find something)»
+D5638 [имя: народ] раньше «Half-eldar» → позже «Half-elven»
+D2518 [слово] раньше «he, *she, it (emphatic)» → позже «he, *she, it (emphatic)»
+D5430 [слово] раньше «full, whole, all» → позже «full»
+D3714 [слово] раньше «root» → позже «root (especially as edible)»
+D3298 [слово] раньше «to labour, toil» → позже «to labour»
+D5742 [слово] раньше «*against» → позже «back to, (back in return) against, down upon, back on, back again»
+D2830 [корень] раньше «wide (open)» → позже «wide, broad, extended»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D4483 [слово] раньше «white, clear white» → позже «snow, snow-white»
+D5794 [слово] раньше «dense wood or forest» → позже «forest, great wood»
+D2414 [слово] раньше «home; earth» → позже «house, dwelling, home»
+D4390 [слово] раньше «mountain-top» → позже «mount, mountain, hill»
+D5222 [имя: место] раньше «*Place of Splashing Foam» → позже «Ship of Long Foam»
+D2934 [слово] раньше «curved horn, trump» → позже «horn, trumpet»
+D4130 [имя: прочее] раньше «Black-sword» → позже «Black Sword»
+D3870 [имя: место] раньше «Mountains of Shadow» → позже «Mountains of Shadow»
+D4598 [корень] раньше «*snow, white» → позже «snow, whiteness»
+D5014 [имя: прочее] раньше «Gnome» → позже «one of the wise folk, Gnome»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D3662 [слово] раньше «son» → позже «son»
+D5482 [слово] раньше «to write, draw» → позже «to write, draw, inscribe, make marks or signs»
+D4286 [имя: прочее] раньше «Black-sword» → позже «Black Sword»
+D4962 [слово] раньше «blue» → позже «blue»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D3974 [слово] раньше «of willow» → позже «of willow(s)»
+D4234 [слово] раньше «this» → позже «this, here»
+D2986 [слово] раньше «swarm, flock» → позже «swarm»
+D5846 [слово] раньше «rainbow» → позже «rainbow»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D5378 [слово] раньше «*to sparkle» → позже «to twinkle, sparkle, glitter, give tremulous light, †tremble»
+D3142 [слово] раньше «to eat» → позже «to eat»
+D2570 [слово] раньше «wing; arm» → позже «wing»
+D2622 [слово] раньше «out, forth» → позже «out (of), forth»
+D5274 [слово] раньше «steep, tall; high, lofty, sublime; chief» → позже «steep»
+D2552 [корень] раньше «*plain» → позже «*plain, valley»
+D3818 [слово] раньше «laughter, mirth, merriment» → позже «laughter»
+D2864 [слово] раньше «last hour, last breath, (act of) death» → позже «natural death (as act)»
+D3922 [корень] раньше «hurl, fling» → позже «hurl, cast, send through air, loose from hand»
+D3558 [имя: место] раньше «Border Hills» → позже «Drear Hills»
+D3090 [слово] раньше «cheek; face» → позже «front, face»
+D2050 [слово] раньше «waterfall» → позже «waterfall»
+D1011 [слово] раньше «island, isle» → позже «island»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D4223 [корень] раньше «to, towards» → позже «to, towards; at side of, alongside, besides; moreover, in addition, plus»
+D2778 [слово] раньше «to count» → позже «to count»
+D2362 [имя: прочее] раньше «October, *After-autumn» → позже «October, Sun-fading»
+D2102 [имя: место] раньше «Great River» → позже «Great River»
+D4338 [имя: место] раньше «Mount Doom» → позже «Mount Doom»
+D2154 [слово] раньше «basis, foundation, ground floor» → позже «base, foundation, root»
+D4026 [слово] раньше «consonant» → позже «consonant»
+D5587 [слово] раньше «companion, associate, fellow (f.); nun» → позже «[sworn] sister, associate [f.]»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D3402 [слово] раньше «son» → позже «son»
+D5326 [корень] раньше «*leaf» → позже «*leaf»
+D2466 [слово] раньше «silent» → позже «silent»
+D4182 [слово] раньше «word» → позже «word»
+D5673 [имя: прочее] раньше «Son of Light» → позже «Son of Light, Valinorian Elda»
+D2508 [слово] раньше «well» → позже «well; excellent, admirable»
+D2258 [слово] раньше «ring (?on finger)» → позже «ring»
+D4546 [слово] раньше «finger» → позже «*finger»
+D3610 [слово] раньше «ten» → позже «ten»
+D2206 [слово] раньше «reed, sedge» → позже «reed»
+D3350 [слово] раньше «father (hypocoristic)» → позже «daddy, father (familiar/family)»
+D4702 [слово] раньше «helmet» → позже «helmet»
+D4078 [слово] раньше «stone, rock» → позже «rock, stone (as a material)»
+D3454 [слово] раньше «one eleventh» → позже «*one eleventh»
+D4806 [слово] раньше «couch, bed» → позже «bed»
+D4858 [слово] раньше «when» → позже «when»
+D2674 [слово] раньше «war» → позже «war»
+D4754 [имя: место] раньше «Lake-Black» → позже «Black Glass»
+D4650 [корень] раньше «new, fresh, young» → позже «young»
+D4494 [слово] раньше «to shine» → позже «to shine (white)»
+D5504 [слово] раньше «vowel» → позже «vowel»
+D5170 [слово] раньше «to dance» → позже «to dance»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D2726 [слово] раньше «finger» → позже «finger»
+D3246 [слово] раньше «tree» → позже «tree»
+D2378 [слово] раньше «host, countless number» → позже «crowd, host»
+D3038 [слово] раньше «dark» → позже «dark (with evil implications), gloomy, hellish»
+D2310 [слово] раньше «haven, quiet water, anchorage, harbour» → позже «(land-locked) haven»
+D5066 [слово] раньше «ago, once (in past), †it was» → позже «ago, in the past»
+D4575 [корень] раньше «*shoe» → позже «*shoe»
+D4698 [корень] раньше «*steady, firm» → позже «*support, prop; steady, firm»
+D5586 [слово] раньше «they» → позже «them, they (inanimate)»
+D5118 [слово] раньше «handy, skilled» → позже «handy, skillful; having a hand, handed; shapely»
+D3194 [слово] раньше «crossing, ford» → позже «crossing, ford»
+D5690 [слово] раньше «compulsion, duress, need, oppression» → позже «oppression, pressure»
+D5534 [слово] раньше «north» → позже «north»
+D4442 [корень] раньше «*fill; full» → позже «fill»

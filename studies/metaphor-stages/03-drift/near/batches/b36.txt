@@ -1,0 +1,100 @@
+D2224 [слово] раньше «cleft, gash; cleft, ravine, cliffs» → позже «*cleft, ravine»
+D3368 [слово] раньше «sea» → позже «sea»
+D3836 [слово] раньше «flour, meal» → позже «meal»
+D3576 [имя: прочее] раньше «Earth, World» → позже «The World, Earth»
+D2796 [слово] раньше «food» → позже «food»
+D2952 [слово] раньше «light» → позже «light (as an ethereal substance)»
+D4304 [слово] раньше «cold» → позже «cold, chill»
+D3182 [имя: прочее] раньше «History of the Elves» → позже «History of the Elves»
+D2523 [слово] раньше «broken» → позже «broken»
+D5054 [слово] раньше «mother» → позже «mother»
+D3404 [слово] раньше «deed, act, exploit» → позже «deed»
+D5812 [слово] раньше «mark, stroke» → позже «sign, symbol, mark»
+D2312 [слово] раньше «youth» → позже «youth»
+D4772 [имя: прочее] раньше «September, *Yavanna-ness» → позже «September, *Yavanna-ness»
+D5519 [слово] раньше «*to rise» → позже «to rise»
+D2068 [слово] раньше «number» → позже «number»
+D4713 [слово] раньше «lip» → позже «lip»
+D5477 [слово] раньше «one tenth» → позже «one tenth»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D4148 [слово] раньше «thirsty» → позже «thirsty, parched»
+D2791 [имя: место] раньше «?West Lord Land» → позже «Tower of the West»
+D4841 [слово] раньше «face» → позже «look, face, expression, countenance»
+D5552 [корень] раньше «shade» → позже «*shade»
+D3992 [слово] раньше «monster» → позже «monster, corrupt or evil creature»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D2276 [имя: прочее] раньше «Black Gate» → позже «Black Gate»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D5136 [корень] раньше «strive; angry» → позже «quarrel, strive, be wroth»
+D4668 [слово] раньше «dale, dell» → позже «dell, deep vale, ravine, glen»
+D5500 [слово] раньше «crossing, ford» → позже «ford, crossing»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D2835 [слово] раньше «gate» → позже «gate, door»
+D4824 [слово] раньше «handy, skilled» → позже «handy, skilled; shapely»
+D2380 [имя: прочее] раньше «Iron-cleaver» → позже «Iron-cleaver»
+D3004 [слово] раньше «winter» → позже «winter»
+D5604 [слово] раньше «heart» → позже «inner thought, meaning, heart»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D4512 [слово] раньше «family, kinship» → позже «clan, family, ‘house’»
+D3680 [слово] раньше «winter» → позже «winter»
+D3212 [слово] раньше «a clumsy piece or lump» → позже «a clumsy piece or lump»
+D4252 [слово] раньше «husband» → позже «husband»
+D2432 [корень] раньше «stand» → позже «stand»
+D2900 [слово] раньше «much» → позже «much (abundant), a great quantity»
+D3108 [слово] раньше «lady» → позже «lady»
+D3628 [слово] раньше «to refresh» → позже «to renew, refresh»
+D5708 [слово] раньше «long» → позже «long»
+D2848 [слово] раньше «word» → позже «word»
+D2640 [слово] раньше «son» → позже «son, boy»
+D3888 [слово] раньше «enough» → позже «sufficient, enough, quite»
+D5344 [слово] раньше «lake, pool» → позже «pool, lake»
+D4928 [слово] раньше «long (of space)» → позже «long»
+D4356 [слово] раньше «to flow, float» → позже «to float»
+D3732 [слово] раньше «flet» → позже «platform, flat space, flet [Middle English = ‘floor’]»
+D3784 [слово] раньше «nine» → позже «nine»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D4044 [слово] раньше «to spit» → позже «to spit»
+D5773 [имя: прочее] раньше «February» → позже «February, *Wet-ness»
+D2536 [корень] раньше «say» → позже «say, speak, utter words»
+D2744 [слово] раньше «pool» → позже «pool, lake»
+D3524 [слово] раньше «echo» → позже «echo»
+D5396 [слово] раньше «hand» → позже «(cupped) hand, holding hand; handful»
+D2484 [слово] раньше «beech» → позже «beech»
+D4980 [корень] раньше «sleep; dream» → позже «dream, vision, fantasy»
+D3096 [слово] раньше «shield» → позже «shield»
+D5188 [слово] раньше «friend» → позже «friend»
+D2661 [слово] раньше «you (plural)» → позже «you»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D3940 [слово] раньше «strength (physical)» → позже «bodily strength»
+D4408 [слово] раньше «pallor» → позже «pallor»
+D3472 [слово] раньше «writing» → позже «sign, token, indication; writing»
+D3056 [слово] раньше «winter» → позже «winter»
+D3316 [корень] раньше «pile up; *break» → позже «break»
+D4200 [слово] раньше «king» → позже «king, lord, chief»
+D2328 [имя: прочее] раньше «Star-folk, Elf» → позже «Elf»
+D3420 [слово] раньше «another, other (of many)» → позже «alien, strange, any other, of another sort, other»
+D4876 [слово] раньше «*finch» → позже «finch»
+D2588 [корень] раньше «iron» → позже «iron»
+D5032 [слово] раньше «knowledge, lore» → позже «knowledge»
+D0333 [слово] раньше «overcast» → позже «shady»
+D5864 [имя: место] раньше «Land Beyond» → позже «Land of the Cave»
+D4460 [слово] раньше «hill» → позже «hill»
+D4564 [слово] раньше «to grow» → позже «to plant, grow»
+D3160 [слово] раньше «*kingdom» → позже «*kingdom»
+D5240 [слово] раньше «rain» → позже «rain; spindrift, spray, foam»
+D5139 [слово] раньше «of iron» → позже «of iron»
+D2172 [имя: человек] раньше «King of Forests» → позже «Lord of Forests»
+D4720 [имя: место] раньше «Elf-river» → позже «River under Veil»
+D4616 [корень] раньше «*lofty, noble» → позже «lofty, high, height combined with strength/size/majesty»
+D5448 [слово] раньше «beech nuts, mast [= fruit of beech, oak, chestnut]» → позже «mast, *fallen nuts or acorns»
+D4096 [слово] раньше «to sail» → позже «to sail»
+D5084 [слово] раньше «this» → позже «this»
+D2692 [слово] раньше «holy, sacred» → позже «*hallowed, holy»
+D1909 [слово] раньше «fire» → позже «flame»
+D3264 [слово] раньше «woman, female» → позже «woman (of any kindred: elf, human or dwarf)»
+D4966 [слово] раньше «to make slope, incline (tr.), decline, shake at foundations, make totter» → позже «to slope, slip (down), slide down, fall»
+D5656 [корень] раньше «five» → позже «five»
+D2120 [корень] раньше «away, forth; out» → позже «away (from); go (away), depart, pass away, move (from speaker); before (of time), ago»
+D5292 [корень] раньше «dig, excavate» → позже «*dig»
+D5760 [слово] раньше «to give» → позже «to give, †add to»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»

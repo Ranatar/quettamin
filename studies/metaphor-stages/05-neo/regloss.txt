@@ -1,0 +1,67 @@
+D0605 [слово] раньше «*and» → позже «and»
+N047 [слово] раньше «I, 1st-singular pronoun» → позже «I»
+N043 [слово] раньше «foam maiden, mermaid» → позже «mermaid»
+N038 [слово] раньше «to twist; to deceive, cheat, take in» → позже «to trick, deceive, cheat, take in»
+N029 [слово] раньше «to wash» → позже «*to bathe»
+N033 [слово] раньше «adult (of men), fullgrown; manly» → позже «manly, masculine»
+N027 [слово] раньше «to write» → позже «to mark (i.e. by incision), notch, score; (by later extension) †to write [on]»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+N053 [слово] раньше «metal» → позже «*mineral, ⚠️[G.] metal»
+N032 [слово] раньше «breastplate» → позже «*breast, chest; ⚠️breastplate»
+N028 [слово] раньше «jewel, gem» → позже «mineral [as in any solid inorganic substance], ⚠️gem, metal»
+N055 [слово] раньше «(foot)path» → позже «footpath»
+D1453 [слово] раньше «small» → позже «grey»
+N037 [слово] раньше «labour» → позже «[G.] weary, toilworn, tired; ⚠️[ᴱN.] labour»
+N050 [слово] раньше «to blaze, burn (intr.)» → позже «to burn (tr. and intr.)»
+N044 [слово] раньше «brother or sister, *sibling; †consanguinity» → позже «sibling»
+N046 [слово] раньше «slumber» → позже «sleep, slumber»
+D1524 [слово] раньше «and» → позже «and»
+N021 [слово] раньше «*three times» → позже «thrice, three times»
+N057 [слово] раньше «to make firm, confirm, settle, steady; to comfort» → позже «to support, *steady, comfort; ⚠️to make firm, confirm»
+N023 [слово] раньше «to feed» → позже «to graze, pasture, give to feed, feed»
+N001 [слово] раньше «worship» → позже «reverence, worship, religion»
+D0951 [слово] раньше «spider» → позже «gloom»
+N040 [слово] раньше «succour, salvation» → позже «aid, support, help, succour, ⚠️salvation»
+N003 [слово] раньше «equal, equivalent» → позже «equivalent»
+N009 [слово] раньше «through[?] down[?]» → позже «[ᴱQ.] to hurl, fling, *throw»
+N016 [слово] раньше «pease» → позже «pea»
+N030 [слово] раньше «of copper» → позже «of bronze, ⚠️[ᴱQ.] of copper»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+N008 [слово] раньше «*one time» → позже «once, one time»
+N041 [слово] раньше «a rime (i.e. the 2 actual rhyming words)» → позже «rhyme, rime (the two actual rhyming words), rhyming poem»
+N025 [слово] раньше «kinswoman, cousin» → позже «female cousin, kinsman, *relative»
+N022 [слово] раньше «speaking down the nose» → позже «to condescend, (orig.) speak down the nose»
+D0344 [корень] раньше «turn» → позже «revolve»
+N054 [слово] раньше «nose, nostrils, snout» → позже «nostrils»
+N056 [слово] раньше «to close, end, finish» → позже «to end, finish»
+N020 [слово] раньше «to guess» → позже «to suspect, ⚠️guess»
+N011 [слово] раньше «brother, sister, *sibling» → позже «*sibling»
+N013 [слово] раньше «very» → позже «very»
+N048 [слово] раньше «then, next, again; then, after(wards)» → позже «*before (of time); ⚠️[G.] afterwards, again, later»
+N045 [слово] раньше «a wind, a twist; guile, deceit» → позже «bend, loop, wind, twist; guile, deceit»
+N042 [слово] раньше «teors, *penis» → позже «penis»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+N017 [слово] раньше «cacare [Latin], *to empty bowels» → позже «*to defecate, empty bowels»
+N007 [слово] раньше «being, essence» → позже «existence, being»
+N012 [слово] раньше «family, offspring» → позже «offspring, *descendant»
+N018 [слово] раньше «nothing» → позже «*zero, naught, ⚠️nothing»
+N024 [слово] раньше «mem. vir., *penis» → позже «male organ, penis»
+N035 [слово] раньше «husband» → позже «spouse (m.)»
+N034 [слово] раньше «wife» → позже «spouse (f.)»
+N015 [слово] раньше «to pull» → позже «to haul, drag, [ᴱQ.] pull (behind)»
+N004 [слово] раньше «well, spring, source» → позже «source, origin»
+N049 [слово] раньше «no, none» → позже «no, none»
+N052 [слово] раньше «to wash, cleanse, soap» → позже «to clean, tidy, cleanse, ⚠️purify»
+N019 [слово] раньше «spiteful remark, snap of a dog» → позже «*rend, tear; [ᴱQ.] snap of a dog; spiteful remark»
+N036 [слово] раньше «very» → позже «very»
+N026 [слово] раньше «tube, hollow cylinder» → позже «pipe, tube»
+N002 [слово] раньше «worshipful» → позже «reverent, worshipful, religious»
+N005 [слово] раньше «to find» → позже «[ᴱQ.] to heed, *obey; ⚠️[ᴹQ.] to find»
+N006 [слово] раньше «to live» → позже «to waken, rouse; ⚠️to live»
+N010 [слово] раньше «to rule» → позже «to lord it over, be master of, own, [ᴱQ.] rule»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+N051 [слово] раньше «surf, land’s edge» → позже «[G.] oar; ⚠️[ᴱN.] surf, land’s edge»
+N014 [слово] раньше «with» → позже «with, [ᴹQ.] by (means of), ⚠️[ᴱQ.] with (accompaniment)»
+N039 [слово] раньше «north» → позже «[N.] right (hand); ⚠️north»
+N031 [слово] раньше «mannikin» → позже «little doll»

@@ -1,0 +1,560 @@
+[
+{
+"type": "roots",
+"a": {
+"id": "3015723195",
+"l": "mp",
+"v": "THAR²",
+"st": "M",
+"gloss": "stand",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "1109264615",
+"l": "p",
+"v": "THAR²",
+"st": "L",
+"gloss": "vigour",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0710",
+"text": "H0710 [корень, раньше → позже] «stand» → «vigour»",
+"rel": "poly",
+"link": "mph",
+"src": "PA",
+"tgt": "BP",
+"bright": "-",
+"motive": "стоять твёрдо → крепость, сила"
+},
+{
+"type": "same",
+"a": {
+"id": "3078119591",
+"l": "pad",
+"v": "IR",
+"st": "L",
+"gloss": "*love",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "1232090169",
+"l": "pad",
+"v": "ʔIR",
+"st": "L",
+"gloss": "one, alone",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0968",
+"text": "H0968 [корень ~ корень] «*love» ~ «one, alone»",
+"rel": "hom",
+"link": "-",
+"src": "EM",
+"tgt": "QN",
+"bright": "y",
+"motive": "любовь и одиночество — одна форма"
+},
+{
+"type": "roots",
+"a": {
+"id": "1846649757",
+"l": "mp",
+"v": "STAL",
+"st": "M",
+"gloss": "steep",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "1716126055",
+"l": "p",
+"v": "STAL",
+"st": "L",
+"gloss": "strong",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H1031",
+"text": "H1031 [корень, раньше → позже] «steep» → «strong»",
+"rel": "poly",
+"link": "mph",
+"src": "SR",
+"tgt": "PA",
+"bright": "-",
+"motive": "крутой — крепкий"
+},
+{
+"type": "roots",
+"a": {
+"id": "4041468429",
+"l": "mp",
+"v": "KYEL",
+"st": "M",
+"gloss": "come to an end, cease, run out",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "285407375",
+"l": "p",
+"v": "KYEL¹",
+"st": "L",
+"gloss": "go down slowly",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0495",
+"text": "H0495 [корень, раньше → позже] «come to an end, cease, run out» → «go down slowly»",
+"rel": "poly",
+"link": "mph",
+"src": "TM",
+"tgt": "MO",
+"bright": "-",
+"motive": "иссякать → медленно закатываться"
+},
+{
+"type": "roots",
+"a": {
+"id": "79653367",
+"l": "mp",
+"v": "LEN",
+"st": "M",
+"gloss": "(?road), way",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "2356139855",
+"l": "p",
+"v": "LEÑ",
+"st": "L",
+"gloss": "*way, method, manner",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0135",
+"text": "H0135 [корень, раньше → позже] «(?road), way» → «*way, method, manner»",
+"rel": "poly",
+"link": "mph",
+"src": "MO",
+"tgt": "MT",
+"bright": "-",
+"motive": "дорога → способ, образ действия"
+},
+{
+"type": "same",
+"a": {
+"id": "4108312129",
+"l": "ilk",
+"v": "dol",
+"st": "M",
+"gloss": "head, *hill",
+"speech": "n",
+"kind": "word",
+"rootgloss": "*head"
+},
+"b": {
+"id": "3741819873",
+"l": "ilk",
+"v": "dôl",
+"st": "M",
+"gloss": "flat/lowlying vale",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0091",
+"text": "H0091 [слово ~ слово] «head, *hill» (от √«*head») ~ «flat/lowlying vale»",
+"rel": "hom",
+"link": "-",
+"src": "BP",
+"tgt": "PW",
+"bright": "y",
+"motive": "«холм» и «низина» — антонимы рельефа в одной форме"
+},
+{
+"type": "roots",
+"a": {
+"id": "192756063",
+"l": "mp",
+"v": "OY²",
+"st": "M",
+"gloss": "live, pass one’s days",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "1860127531",
+"l": "p",
+"v": "OY",
+"st": "L",
+"gloss": "ever, continual, unceasing",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0414",
+"text": "H0414 [корень, раньше → позже] «live, pass one’s days» → «ever, continual, unceasing»",
+"rel": "poly",
+"link": "mtn",
+"src": "BP",
+"tgt": "TM",
+"bright": "-",
+"motive": "проводить дни → непрестанно"
+},
+{
+"type": "same",
+"a": {
+"id": "2258828877",
+"l": "s",
+"v": "sí(r)",
+"st": "L",
+"gloss": "now",
+"speech": "adv",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "742218303",
+"l": "s",
+"v": "sîr",
+"st": "L",
+"gloss": "river, stream",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H1098",
+"text": "H1098 [слово ~ слово] «now» ~ «river, stream»",
+"rel": "hom",
+"link": "-",
+"src": "TM",
+"tgt": "PW",
+"bright": "y",
+"motive": "«сейчас» ~ «река»: гераклитовский образ времени-потока"
+},
+{
+"type": "same",
+"a": {
+"id": "3880471189",
+"l": "q",
+"v": "lelya",
+"st": "L",
+"gloss": "delicate, beautiful and fine, slender, lovely",
+"speech": "adj",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "899919561",
+"l": "q",
+"v": "lelya-³",
+"st": "L",
+"gloss": "?thick, thicken & congeal",
+"speech": "vb",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0195",
+"text": "H0195 [слово ~ слово] «delicate, beautiful and fine, slender, lovely» ~ «?thick, thicken & congeal»",
+"rel": "hom",
+"link": "-",
+"src": "SP",
+"tgt": "PW",
+"bright": "y",
+"motive": "«тонкий, изящный» ~ «густой»: противоположности в одной форме"
+},
+{
+"type": "same",
+"a": {
+"id": "441051823",
+"l": "q",
+"v": "(a)lá",
+"st": "L",
+"gloss": "yes",
+"speech": "interj",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "2392274047",
+"l": "q",
+"v": "ála",
+"st": "L",
+"gloss": "do not",
+"speech": "particle",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0950",
+"text": "H0950 [слово ~ слово] «yes» ~ «do not»",
+"rel": "hom",
+"link": "-",
+"src": "GR",
+"tgt": "GR",
+"bright": "y",
+"motive": "«да» и «не» в одной форме"
+},
+{
+"type": "same",
+"a": {
+"id": "4273482913",
+"l": "q",
+"v": "Ambar",
+"st": "L",
+"gloss": "The World, Earth",
+"speech": "n",
+"kind": "name",
+"rootgloss": ""
+},
+"b": {
+"id": "95686817",
+"l": "q",
+"v": "ambar",
+"st": "L",
+"gloss": "fate, doom",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H1184",
+"text": "H1184 [имя ~ слово] «The World, Earth» ~ «fate, doom»",
+"rel": "hom",
+"link": "-",
+"src": "PW",
+"tgt": "RB",
+"bright": "y",
+"motive": "мир и рок одним словом: судьба мира"
+},
+{
+"type": "same",
+"a": {
+"id": "4282112705",
+"l": "eq",
+"v": "vanga²",
+"st": "E",
+"gloss": "beard",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "293387791",
+"l": "eq",
+"v": "vanga¹",
+"st": "E",
+"gloss": "staff",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0204",
+"text": "H0204 [слово ~ слово] «beard» ~ «staff»",
+"rel": "hom",
+"link": "-",
+"src": "BP",
+"tgt": "DF",
+"bright": "y",
+"motive": "борода и посох — атрибуты мага"
+},
+{
+"type": "roots",
+"a": {
+"id": "3173182517",
+"l": "ep",
+"v": "E",
+"st": "E",
+"gloss": "that (by you)",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "2862017893",
+"l": "mp",
+"v": "Ē¹",
+"st": "M",
+"gloss": "indeed",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0260",
+"text": "H0260 [корень, раньше → позже] «that (by you)» → «indeed»",
+"rel": "poly",
+"link": "mtn",
+"src": "GR",
+"tgt": "GR",
+"bright": "-",
+"motive": "«то самое» → «именно, действительно»"
+},
+{
+"type": "same",
+"a": {
+"id": "922620063",
+"l": "q",
+"v": "lá³",
+"st": "L",
+"gloss": "yes",
+"speech": "interj",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "1882535733",
+"l": "q",
+"v": "lá-",
+"st": "L",
+"gloss": "to not be",
+"speech": "vb",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0616",
+"text": "H0616 [слово ~ слово] «yes» ~ «to not be»",
+"rel": "hom",
+"link": "-",
+"src": "GR",
+"tgt": "GR",
+"bright": "y",
+"motive": "«да» совпало с «не быть»"
+},
+{
+"type": "same",
+"a": {
+"id": "3989707245",
+"l": "s",
+"v": "brethil¹",
+"st": "L",
+"gloss": "silver birch",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "3086128205",
+"l": "s",
+"v": "brethil²",
+"st": "L",
+"gloss": "princess",
+"speech": "n",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0662",
+"text": "H0662 [слово ~ слово] «silver birch» ~ «princess»",
+"rel": "hom",
+"link": "-",
+"src": "AV",
+"tgt": "SO",
+"bright": "y",
+"motive": "белая берёза — стройная царевна, фольклорный образ"
+},
+{
+"type": "same",
+"a": {
+"id": "3581410859",
+"l": "mq",
+"v": "vanya",
+"st": "M",
+"gloss": "beautiful, fair",
+"speech": "adj",
+"kind": "word",
+"rootgloss": ""
+},
+"b": {
+"id": "1697167947",
+"l": "mq",
+"v": "vanya-",
+"st": "M",
+"gloss": "to go, depart, disappear",
+"speech": "vb",
+"kind": "word",
+"rootgloss": ""
+},
+"card": "H0841",
+"text": "H0841 [слово ~ слово] «beautiful, fair» ~ «to go, depart, disappear»",
+"rel": "hom",
+"link": "-",
+"src": "SO",
+"tgt": "MO",
+"bright": "y",
+"motive": "прекрасное — исчезающее: элегический мотив"
+},
+{
+"type": "roots",
+"a": {
+"id": "2118381369",
+"l": "mp",
+"v": "LIÑ",
+"st": "M",
+"gloss": "*twang (descriptive of plucked strings)",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "3229840027",
+"l": "p",
+"v": "LIN²",
+"st": "L",
+"gloss": "sing, make a musical sound",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H0013",
+"text": "H0013 [корень, раньше → позже] «*twang (descriptive of plucked strings)» → «sing, make a musical sound»",
+"rel": "poly",
+"link": "gen",
+"src": "LM",
+"tgt": "LM",
+"bright": "-",
+"motive": "звон струны → пение"
+},
+{
+"type": "roots",
+"a": {
+"id": "582775727",
+"l": "mp",
+"v": "LAT",
+"st": "M",
+"gloss": "lie open; be extended, stretch, be situated (of an area)",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"b": {
+"id": "2539773479",
+"l": "p",
+"v": "LAT²",
+"st": "L",
+"gloss": "fall (to the ground)",
+"speech": "root",
+"kind": "root",
+"rootgloss": ""
+},
+"card": "H1102",
+"text": "H1102 [корень, раньше → позже] «lie open; be extended, stretch, be situated (of an area)» → «fall (to the ground)»",
+"rel": "poly",
+"link": "mtn",
+"src": "SR",
+"tgt": "MO",
+"bright": "-",
+"motive": "пасть наземь — лежать простёртым"
+}
+]

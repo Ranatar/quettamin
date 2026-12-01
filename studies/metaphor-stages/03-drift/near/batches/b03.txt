@@ -1,0 +1,100 @@
+D3439 [слово] раньше «plain» → позже «plain, valley»
+D2399 [слово] раньше «bud» → позже «sprout, bud»
+D5623 [слово] раньше «dear» → позже «dear, beloved»
+D4899 [слово] раньше «swan» → позже «swan»
+D3817 [слово] раньше «old, aged, ancient» → позже «old»
+D4167 [слово] раньше «begetter, parent» → позже «begetter»
+D2453 [корень] раньше «pour, flow fast» → позже «pour, flow»
+D4999 [слово] раньше «border, shore» → позже «edge, hem, border»
+D5727 [слово] раньше «cave, cavern» → позже «roof, cave»
+D2867 [слово] раньше «path, course, line, direction, way» → позже «path, road, way, line»
+D2919 [слово] раньше «he, she, it» → позже «he, she, it, 3rd person singular pronoun»
+D2555 [слово] раньше «daughter» → позже «daughter»
+D5259 [имя: место] раньше «Iron Mountains» → позже «Iron Mountains»
+D4531 [слово] раньше «pen» → позже «pen»
+D4375 [корень] раньше «come to an end, cease, run out» → позже «(come to an) end, cease, run out»
+D4479 [имя: место] раньше «Land of Cranthir» → позже «Land of Caranthir»
+D3699 [слово] раньше «evil; bad, wicked, wrong» → позже «evil»
+D4323 [слово] раньше «to cover» → позже «to cover»
+D2675 [слово] раньше «one sixth» → позже «one sixth»
+D2607 [слово] раньше «sum, number, account, total» → позже «calculation, sum»
+D5616 [слово] раньше «foam, wave» → позже «(crested) wave»
+D3231 [корень] раньше «fix, fasten, stick» → позже «fix, make fast; make»
+D2035 [слово] раньше «two» → позже «two»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D4041 [слово] раньше «dead (of mortals)» → позже «dead»
+D3907 [имя: прочее] раньше «Monday» → позже «*Monday, Moon-day»
+D3283 [слово] раньше «to release» → позже «to release»
+D4843 [слово] раньше «to laugh» → позже «to laugh»
+D2139 [слово] раньше «beginning» → позже «beginning»
+D2087 [слово] раньше «(great) forest» → позже «great wood, forest»
+D4427 [слово] раньше «ray (of light), light of day; shining» → позже «ray of light»
+D3643 [слово] раньше «away» → позже «(away) from»
+D2971 [слово] раньше «light» → позже «light»
+D2711 [слово] раньше «dusk, mist, haze; bleared» → позже «mist, fog»
+D0925 [имя: прочее] раньше «Ilkorin» → позже «Not-of-Kôr»
+D5363 [слово] раньше «to bring; to come to; †to support» → позже «to come»
+D5675 [слово] раньше «*we (inclusive)» → позже «us, we (inclusive)»
+D3023 [имя: человек] раньше «Weaver» → позже «Weaver»
+D1881 [слово] раньше «wares» → позже «goods»
+D2451 [слово] раньше «river» → позже «river»
+D3387 [слово] раньше «heart» → позже «(physical) heart»
+D4011 [имя: место] раньше «Crowned with Stars» → позже «Crowned with Stars»
+D4563 [имя: прочее] раньше «January» → позже «January»
+D4219 [слово] раньше «anguish» → позже «*anguish»
+D2295 [слово] раньше «to cause» → позже «to cause»
+D2243 [слово] раньше «to raise» → позже «to raise»
+D3751 [слово] раньше «shape, fashion; act, deed» → позже «deed»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D4947 [корень] раньше «*wool» → позже «*wool»
+D4115 [слово] раньше «jaws, animal’s mouth» → позже «jaws, (animal’s) mouth»
+D4635 [слово] раньше «turret, tower» → позже «(isolated) tower»
+D0401 [слово] раньше «to possess» → позже «to have»
+D5155 [слово] раньше «son» → позже «son»
+D5467 [слово] раньше «to sing» → позже «to sing, recite poem»
+D4583 [слово] раньше «*great wall» → позже «great wall»
+D2347 [слово] раньше «companion, associate, fellow; monk» → позже «(sworn) brother, associate»
+D5051 [имя: место] раньше «Vale of Morghul» → позже «Morgul Vale»
+D3491 [слово] раньше «full» → позже «full»
+D5831 [слово] раньше «nomand, wanderer (f.)» → позже «wanderer, pilgrim»
+D3543 [слово] раньше «bear; fierce fighter» → позже «bear»
+D4791 [слово] раньше «twin» → позже «twin-born; one of a pair of twins»
+D3855 [слово] раньше «to jump, leap» → позже «to leap»
+D2763 [имя: место] раньше «Echoing Mountains» → позже «Echoing Mountains»
+D5415 [слово] раньше «roof, cave» → позже «(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]»
+D5207 [слово] раньше «feminine, female» → позже «*feminine»
+D2538 [слово] раньше «tress» → позже «tress, lock [of hair]»
+D5571 [корень] раньше «sprout, spring» → позже «sprout, bud»
+D5779 [имя: место] раньше «Tower of the Sun» → позже «Tower of the (Setting) Sun»
+D3068 [слово] раньше «to strip, flay» → позже «to strip»
+D4168 [слово] раньше «arm, strength» → позже «arm»
+D5103 [слово] раньше «open, free, cleared (of land)» → позже «free (of movement), not encumbered with obstacles»
+D3287 [слово] раньше «echo» → позже «echo»
+D3335 [слово] раньше «heat, rage; hot, raging, wroth» → позже «heat»
+D5534 [слово] раньше «north» → позже «north»
+D3959 [слово] раньше «mast» → позже «mast»
+D3803 [слово] раньше «net» → позже «net, web»
+D4895 [слово] раньше «‘sown’, sown field, acre» → позже «sown field»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D5519 [слово] раньше «*to rise» → позже «to rise»
+D2659 [слово] раньше «uprising, sunrise, Orient, east» → позже «sunrise, east»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D3075 [имя: место] раньше «River under Veil» → позже «River under Veil, River under Shade»
+D2503 [слово] раньше «honey» → позже «honey»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D0233 [корень] раньше «*camel» → позже «lump»
+D4687 [слово] раньше «yellow» → позже «yellow»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D5240 [слово] раньше «rain» → позже «rain; spindrift, spray, foam»
+D4271 [слово] раньше «tooth» → позже «tooth»
+D5311 [имя: место] раньше «Westernesse» → позже «Westernesse»
+D4939 [слово] раньше «track, path, way» → позже «path, track»
+D4063 [имя: прочее] раньше «Terrible Battle» → позже «*Battle of All Battles»
+D3179 [корень] раньше «sing, trill» → позже «sing, warble»
+D2815 [слово] раньше «dead» → позже «dead»
+D3509 [слово] раньше «to sit down» → позже «to sit down, take a seat»
+D2191 [слово] раньше «to lick, sup, lick up, sup up; to sip, taste; to drink» → позже «to lap up, drink greedily»
+D4739 [слово] раньше «flower, bloom, blossom» → позже «(large single) flower»
+D3127 [имя: место] раньше «White Mountains» → позже «White Mountains»
+D3595 [корень] раньше «*black, dark» → позже «black, dark, darkness»
+D3647 [корень] раньше «dig, excavate» → позже «*dig»

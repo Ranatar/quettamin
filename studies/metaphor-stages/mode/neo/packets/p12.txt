@@ -1,0 +1,224 @@
+=== Z133 — разметка: балл 1, механизм img, мотив: смог — сумеречный, темнящий туман; сочинено
+[2790358771] ᴺQ. hisquë «smog» (n)
+  источники: 
+  элементы: ✶ KHITH, ✶ USUK
+  заметка Eldamo (Пол Штрак): <p>A neologism for “smog” coined in a Discord discussion between Röandil and Orondil in 2021-12-20 as an erosion of *<i>khith-us(u)kwē</i> “grey smoke”. They coined this word to give an alternative to ᴺQ. <i><a l="nq" v="quonda">quonda</a></i> for those Neo-Quenya writers who feel that <i>quo-</i> is not a valid combination in Quenya. However, I personally think <i>quo-</i> is probably valid in Quenya, as discussed in the entry on how <a l="q" v="[wo] became [o]">[wo] became [o]</a>, and as such I prefer to retain ᴺQ. <i><a l="nq" v="quonda">quonda</a></i>. If you disagree, however, then <i>hisquë</i> “smog” is a good alternative.</p>
+[382926797] √KHITH «mist» (root)
+  источники: PE17/073.2104, PE17/157.1701
+  заметка Eldamo (Пол Штрак): <p>This root and its variants were the basis for “mist” words for much of Tolkien’s life. It first appeared as ᴱ√<i><a l="ep" v="HISI">HISI</a></i> with derivatives like ᴱQ. <i><a l="eq" v="híse">híse</a></i> “dusk” and ᴱQ. <i><a l="eq" v="hiswa">hiswa</a></i> “dim, fading” (QL/40), and as an element in ᴱQ. <i><a l="eq" v="Hisilóme">Hisilóme</a></i> which was glossed “Shadowy Twilights” in the earliest <i>Lost Tales</i> (LT1/112). Thus the early root might have meant “*dusk, dimness, shadow”. The root was probably also an element in the Gnomish equivalent <i><a l="g" v="Hithlum">Hithlum</a></i> from this period (GL/20), perhaps the result of the sound change whereby <a l="g" v="[s] became [θ] before [l], [r], [w]">[s] became [θ] before [l]</a> in Gnomish.</p> <p>The sense “haze” and “mist” for ᴱQ. <i><a l="eq" v="híse">híse</a></i> first appeared in drafts of the <a l="eq" v="Oilima Markirya">Oilima Markirya</a> poem (PE16/62, 75). In <i>The Etymologies</i> of the 1930s Tolkien gave this root as ᴹ√<i><a l="mp" v="KHITH">KHITH</a></i> with variant ᴹ√<i>KHIS</i> and the gloss “mist, fog”; ᴹ√<i>KHIS</i> was listed first but all the actual derivatives were from ᴹ√<i>KHITH</i> (Ety/KHIS). The root appeared again in Notes on Galadriel’s Song from the late 1950s or early 1960s as √<i>KHIΘ</i> “mist” (NGS, PE17/73).</p> <p>Tolkien’s continued use of Q. <i><a l="q" v="Hísilómë">Hísilómë</a></i> and (Northern) S. <i><a l="norths" v="Hithlum">Hithlum</a></i> throughout his life testifies to the enduring nature of this root, though it seems to have shifted in sense from 1910s “*shadow” to 1930s “mist”, and from <i>s</i> to <i>th</i>.</p>
+  [1974092087] ᴹ√KHITH «mist, fog» (root)
+    источники: Ety/KHIS.001, Ety/KHIS.002, Ety/LUM.009, EtyAC/MITH.004
+    [590129111] ᴱ√HISI «*mist, dimness» (root)
+      источники: LT1A/Hisilómë.005, QL/040.7101
+    [4055541941] ᴹ√KHIS «» (root)
+      источники: 
+      см.: ᴹ✶ KHITH
+[3385955907] √USUK «dusk, evening» (root)
+  источники: PE18/100.1813, PE21/71.3504
+  заметка Eldamo (Пол Штрак): <p>This root has a long history in Tolkien’s Elvish languages, but its meaning shifted over time. The earliest iteration of this root was unglossed ᴱ√<i><a l="ep" v="ṢQṢ">ṢQṢ</a></i> in the <i>Qenya Lexicon</i> of the 1910s (marked by Tolkien with a “?”) with derivatives like ᴱQ. <i><a l="eq" v="usqe">usqe</a></i> “fog” and G. <i><a l="g" v="usc">usc</a></i> “fog, mist” (QL/98; GL/75). In <i>The Etymologies</i> of the 1930s Tolkien had unglossed ᴹ√<i><a l="mp" v="USUK">USUK</a></i> with derivatives like ᴹQ. <i><a l="mq" v="usqe">usqe</a></i> “reek” and N. <i><a l="n" v="osp">osp</a></i> “smoke” (Ety/USUK). In both the first and second version of <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1) and around 1950 (TQ2) Tolkien had √<i>USUK</i> &gt; Q. <i><a l="q" v="usquë">usquë</a></i> “dusk” (PE18/50, 100). In <i>Common Eldarin: Noun Structure</i> Tolkien had primitive ✶<i>usuk</i> “dusk, evening”, again with derivative Q. <i><a l="q" v="usquë">usquë</a></i> (PE21/71). For purposes of Neo-Eldarin, I would stick with the 1930s sense “*smoke, reek” for this root, as Elvish languages already have plenty of roots for “dusk”.</p>
+  [2071767617] ᴹ√USUK «*reek, smoke; dusk» (root)
+    источники: Ety/USUK.001, PE18/050.0603
+    [69862579] ᴱ√ṢQṢ «*fog, mist» (root)
+      источники: QL/098.7403
+
+=== Z134 — разметка: балл 1, механизм img, мотив: сердцебиение — барабан сердца (сердце колотится); сочинено
+[1722299371] ᴺQ. hontompa «heartbeat» (n)
+  источники: 
+  элементы: Q. hón, ᴺQ. tompa
+  заметка Eldamo (Пол Штрак): @@@ Discord 2022-07-18
+[4054949657] Q. hón «heart (physical organ)» (n)
+  источники: NM/176.0202, NM/176.0203
+  заметка Eldamo (Пол Штрак): <p>The word for the “heart” as a physical organ, as opposed to more metaphorical words like Q. <i><a l="q" v="órë">órë</a></i> and Q. <i><a l="q" v="indo">indo</a></i>. Its stem form was <i>hom-</i> in Tolkien’s later writings (NM/176, PE19/97).</p> <p><b>Conceptual Development:</b> The base word for “heart” was quite stable in Tolkien’s mind, but its exact stem form varied. It first appeared as ᴱQ. <i><a l="eq" v="hon²">hon</a></i> (<i>hond-</i>) “heart” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="HONO">HONO</a></i>, above a longer form <i>hondo</i> (QL/40). It became <i>honde</i> “heart” in Early Qenya Word-lists of the 1920s (PE16/137), but in the contemporaneous Early Noldorin Word-lists, it was <i>londo</i> (PE13/149, 162).</p> <p>In the <i>Declension of Nouns</i> from the early 1930s it was ᴹQ. <i><a l="mq" v="hón">hón</a></i> “heart” with stem form <i>hom-</i> (PE21/23), but in <i>The Etymologies</i> written around 1937 it was derived from the root ᴹ√<i><a l="mp" v="KHO(N)">KHŌ-N</a></i> “heart (physical)” (Ety/KHŌ-N). In 1968 notes on gender, <i>hón</i> the “physical organ heart” again had a stem form <i>hom-</i>, and in green ink addendums to the <i>Outline of Phonology</i> (OP2) from around 1970, Tolkien gave the primitive form as ✶<i><a l="p" v="KHOM">khō̆m</a></i> (PE19/97 and 98 note #142). In this last note, Tolkien said it “is not the physical heart, but ‘the interior’ used of the whole range of emotions or feelings”; this seems to be the only place Tolkien indicated this word was metaphorical in nature rather than referring to the physical organ.</p>
+  [1878036075] ᴹQ. hón «heart (physical)» (n)
+    источники: Ety/KHŌ-N.005, LR/063.2503, LR/072.0602, PE21/19.2105, PE21/23.1601, PE21/23.1701, PE21/23.1702, PE21/23.1703, PE21/23.1704, PE21/23.1705, PE21/23.1706, PE21/23.1707 …
+    [1413634939] ᴱQ. hon² «heart» (n)
+      источники: PE13/149.3606, PE13/162.4701, PE13/162.5403, PE15/32.0806, PE16/137.2901, QL/040.8501, QL/040.8502, QL/040.8601
+      [2707942927] ᴱQ. honde «heart» (n)
+        источники: 
+        см.: ᴱQ. hon²
+      [745758147] ᴱQ. hondo «heart» (n)
+        источники: 
+        см.: ᴱQ. hon²
+      [3075708713] ᴱQ. londa «heart» (n)
+        источники: 
+        см.: ᴱQ. hon²
+[2990893285] ᴺQ. tompa «(small) drum» (n)
+  источники: 
+  от: ✶ TOM
+  [3144653141] ᴱQ. tompa «small drum» (n)
+    источники: QL/094.4601
+
+=== Z135 — разметка: балл 1, механизм img, мотив: деталь — отмеренная часть работы (фр. détail); сочинено
+[3385340295] ᴺQ. hraitasta «detail» (n)
+  источники: 
+  элементы: ✶ SRIT, ✶ SAT
+  заметка Eldamo (Пол Штрак): <p>A neologism for “detail” coined by Robert Reynolds in a <a href="https://gilruin.gitlab.io/lome-archive/posts/LNNrMTJpCPA">Google+ post</a> in 2018. It is a combination of √<i><a l="p" v="SRIT">SRIT</a></i> “work or design” and √<i><a l="p" v="SAT">SAT</a></i> “portion”.</p>
+[1599566955] √SRIT «to complete a work or design» (root)
+  источники: PE17/145.4415, PE17/151.1104, PE17/182.3001, PE17/185.2201, PE17/185.2202, PE17/185.2901
+  заметка Eldamo (Пол Штрак): <p>A root appearing with variant form √<i>RIT</i> (marked with a “?”) in Quenya Notes (QN) from 1957 where it was contrasted with √<i><a l="p" v="DEL²">DEL</a></i> “fair” (PE17/151). Tolkien said it was a stem of varied significance and described its meaning as follows:</p> <blockquote>The basic sense being probably one of craft: “to complete a work or design, to add the final details and finishing touches”, hence to decorate, qualify, modify, variegate etc. Hence *<i>raitē</i> was used of all those details and special characteristics belonging to an individual of a sort; or to a subdivision of a kind. It could thus be translated often “peculiar hue”, (special) fashion - but it was only applied to details and characteristics that were fair (PE17/185).</blockquote> <p>The only derivatives of this root Tolkien gave were S. {<i>raed</i> &gt;&gt;} <i><a l="s" v="rhaed">rhaed</a></i> apparently also meaning “peculiar hue, (special) fashion” which in suffixal form <i>-r(h)ed</i> applied to colours and shapes, as well as the word <i>rhîd</i> of unclear meaning. Given the possible association with colours, it is conceivable this root is a later iteration of ᴹQ. <i><a l="mq" v="laite">laite</a></i> “colour” from the early 1930s (PE21/7), but that’s a pretty big stretch.</p>
+  [3508935249] √RIT «to complete a work or design» (root)
+    источники: 
+    см.: ✶ SRIT
+[643662627] √SAT «divide, apportion, mark off; space, place» (root)
+  источники: VT42/19.3602, VT48/11.2301
+  заметка Eldamo (Пол Штрак): <p>The root √<i>SAT</i> appeared in notes on <i>The Rivers and Beacon-hills of Gondor</i> from 1967-69 glossed “space, place, a limited area naturally or artificially defined” as well as “divide, mark off”, having various derivatives like Q. <i><a l="q" v="sat-">sati-</a></i>/S. <i><a l="s" v="seidia-">seidia-</a></i> “set aside, appropriate to a special purpose or owner”, Q. <i><a l="q" v="satya">satya</a></i>/S. <i><a l="s" v="said">said</a></i> “private, separate, not common, excluded”, and S. <i><a l="s" v="sad">sad</a></i> “place, spot” (VT42/19-20). Tolkien said the root “also applied to recognized periods or divisions of time”, though he also indicated that this temporal usage only applied to Quenya.</p> <p>The same root appeared in notes on fractions from 1968 with the gloss “divide, apportion”. It was likely also connected to the primitive suffix ✶<i><a l="p" v="-stā">-stā</a></i> (PE18/35; PE21/57, 82) that was the basis for the Sindarin/Noldorin collective suffix <i><a l="s" v="-ath">-ath</a></i>, as well as the Quenya suffix Q. <i><a l="q" v="-sta¹">-sta</a></i> often seen in place names like the regions of Númenor, and apparently meaning “any particular arrangement, grouping or collection [of things]” (VT39/16, 20 note #27).</p> <p>A possible early precursor is the (hypothetical) root ᴱ√<i><a l="ep" v="SATA">SATA</a></i> needed to explain words in <i>Gnomish Lexicon</i> of the 1910s such as G. <i><a l="g" v="sad-">sad-</a></i> “reck, care, value, esteem, show respect for, consider” and G. <i><a l="g" v="sâd">sâd</a></i> “riches, wealth” (GL/66), but the apparent meaning “*value” is far removed from the later meaning of the root √<i>SAT</i> = “apportion; space”. There was, however, another root √<i><a l="p" v="SAT(AR)">SAT(AR)</a></i> Quenya Notes (QN) from  …
+  [376507665] ᴱ√SATA «value» (root)
+    источники: 
+  [1472983491] √SAT(AR) «faithful, trust, loyal, rely, steadfast» (root)
+    источники: PE17/145.4412, PE17/145.4413, PE17/183.2301, PE17/183.2302
+
+=== Z136 — разметка: балл 1, механизм img, мотив: заговор — плетение зла (плести козни); сочинено
+[1566004065] ᴺQ. hrulanya- «to plot, conspire, (lit.) weave evil» (vb)
+  источники: 
+  элементы: Q. hru-, ᴹQ. lanya-
+  заметка Eldamo (Пол Штрак): <p>A neologism for “plot, conspire” coined by Luinyelle posted on 2025-11-11 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="hru-">hru-</a></i> “evil” and <i><a l="mq" v="lanya-">lanya-</a></i> “weave”.</p>
+[4179712901] Q. hru- «evil-» (pref)
+  источники: PE17/170.0909, PE17/170.0910, PE17/170.0911
+  [382793119] Q. ru- «evil-» (pref)
+    источники: 
+    см.: Q. hru-
+[2506586071] ᴹQ. lanya- «to weave» (vb)
+  источники: Ety/LAN.004
+  заметка Eldamo (Пол Штрак): <p>A verb in <i>The Etymologies</i> of the 1930s glossed “weave” under the root ᴹ√<i><a l="mp" v="LAN">LAN</a></i> of the same meaning (Ety/LAN).</p>
+
+=== Z137 — разметка: балл 1, механизм img, мотив: зависть — дурной взгляд; лат. invidia; сочинено
+[3416655953] ᴺQ. hrúcen «envy, (lit.) evil-sight» (n)
+  источники: 
+  элементы: Q. hru-, Q. cen
+  заметка Eldamo (Пол Штрак): @@@ also hrucen
+[4179712901] Q. hru- «evil-» (pref)
+  источники: PE17/170.0909, PE17/170.0910, PE17/170.0911
+  [382793119] Q. ru- «evil-» (pref)
+    источники: 
+    см.: Q. hru-
+[1836197855] Q. cen «sight» (n)
+  источники: MR/230.2401-2
+  элементы: Q. cen-
+
+=== Z138 — разметка: балл 1, механизм img, мотив: обман — злое искусство; рус. ловкач, мошенник; сочинено
+[3854998903] ᴺQ. hrúfinta- «to cheat» (vb)
+  источники: 
+  элементы: Q. hru-, Q. finta-
+  заметка Eldamo (Пол Штрак): <p>A neologism for “to cheat” coined by Tamas Ferencz in the “Neologism of the Day” (NotD) series on the Vinyë Lambengolmor Discord Server (VLDS) posted at 2023-05-22, a combination of <i><a l="q" v="hru-">hrú-</a></i> “evil-” and <i><a l="q" v="finta-">finta-</a></i> “to show skill”; compare <i><a l="q" v="fintalë">fintalë</a></i> “trick”.</p>
+[4179712901] Q. hru- «evil-» (pref)
+  источники: PE17/170.0909, PE17/170.0910, PE17/170.0911
+  [382793119] Q. ru- «evil-» (pref)
+    источники: 
+    см.: Q. hru-
+[2889331379] Q. finta- «to make, finish off, decorate a thing with delicate work; to show skill» (vb)
+  источники: PE17/017.3109, PE17/017.3110, PE17/119.0305
+  заметка Eldamo (Пол Штрак): <p>A verb glossed “to make, finish off, or decorate a thing with delicate work” based on the root √<i><a l="p" v="PHIN¹">PHIN</a></i> also seen in the name <i><a l="q" v="Finwë">Finwë</a></i> (PE17/17). It had a weak past form <i>fintane</i>. In another place <i>finta-</i> was glossed “show skill” (PE17/119). As such, I would assume it means “make/finish/enhance skillfully”.</p>
+
+=== Z139 — разметка: балл 1, механизм img, мотив: пемза — камень-губка, пористый; сочинено
+[1138136865] ᴺQ. hwandasar «pumice, (lit.) sponge-stone» (n)
+  источники: 
+  элементы: ᴹQ. hwan, Q. sar
+  заметка Eldamo (Пол Штрак): @@@ Discord 2022-07-05
+[926599885] ᴹQ. hwan «sponge, fungus» (n)
+  источники: Ety/SWAD.004, Ety/SWAD.005
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “sponge, fungus” derived from primitive ᴹ✶<i><a l="mp" v="swanda">swanda</a></i> under the root ᴹ√<i><a l="mp" v="SWAD">SWAD</a></i> (Ety/SWAD). Its plural <i>hwandi</i> indicates a stem form of <i>hwand-</i>.</p>
+[3855390275] Q. sar «stone (small)» (n)
+  источники: LotR/0375.1514-2
+  заметка Eldamo (Пол Штрак): <p>A word for “stone”, most notably in the name Q. <i><a l="q" v="Elessar">Elessar</a></i> “Elfstone” (LotR/375). The genitive for that name was given as <i>Elesarno</i> (PE22/158; VT49/28), so the stem for this word is probably <i>sarn-</i>, especially given its better-attested Sindarin cognate S. <i><a l="s" v="sarn">sarn</a></i>. It is a derivative of the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, and referred to a small (individual) stone (Ety/SAR), as opposed to Q. <i><a l="q" v="ondo">ondo</a></i> which is stone as a material or large rocks or bodies of stone.</p> <p><b>Conceptual Development:</b> The earliest hint of this word was ᴱQ. <i><a l="eq" v="sar">sar</a></i> “earth, soil” in Early Qenya Word-lists of the 1920s, but this was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139). ᴹQ. <i><a l="mq" v="sar">sar</a></i> “(small) stone” appeared in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, but there it had a plural <i>sardi</i> and hence a stem form of <i>sard-</i> (Ety/KEM). In that document, N. <i><a l="n" v="sarn">sarn</a></i> was “stone as material” and hence not directly related. But later S. <i><a l="s" v="sarn">sarn</a></i> was used for individual stones, and thus was probably a direct cognate of Q. <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>), as discussed above.</p>
+  [4281546245] ᴹQ. sar «stone (small)» (n)
+    источники: Ety/SAR.003, Ety/SAR.005
+    [4030809621] ᴱQ. sar «earth, soil» (n)
+      источники: PE16/139.0401
+      заметка Eldamo (Пол Штрак): <p>A word for “earth, soil” in Early Qenya Word-lists of the 1920s, but it was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139).</p>
+
+=== Z140 — разметка: балл 1, механизм img, мотив: пар — тёплое дуновение; сочинено
+[3784247835] ᴺQ. hwestalauca «vapour» (n)
+  источники: 
+  элементы: Q. hwesta, Q. lauca
+  заметка Eldamo (Пол Штрак): <p>A neologism for “vapour” from the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of Q. <i><a l="q" v="hwesta">hwesta</a></i> “breeze” and Q. <i><a l="q" v="lauca">lauca</a></i> “warm”.</p>
+[2569461293] Q. hwesta «breeze» (n)
+  источники: LotR/1123.0112
+  от: ᴹ✶ SWES
+  заметка Eldamo (Пол Штрак): <p>A noun in Appendix E of <i>The Lord of the Rings</i> glossed “breeze”, the name of tengwa #12 [<span class="tengwar">c</span>] (LotR/1123).</p> <p><b>Conceptual Development:</b> ᴹQ. <i><a l="mq" v="hwesta">hwesta</a></i> “breath, breeze, puff of air” appeared in <i>The Etymologies</i> of the 1930s as a derivative of the root ᴹ√<i><a l="mp" v="SWES">SWES</a></i> “noise of blowing or breathing” (Ety/SWES).</p>
+  [727966619] ᴹQ. hwesta «breeze, breath, puff of air» (n)
+    источники: Ety/SWES.012, PE22/022.1707, PE22/051.0514
+[100847577] Q. lauca «*warm» (adj)
+  источники: PE18/093.0508
+  от: ✶ LAW
+  [336246173] ᴹQ. lauka «warm» (adj)
+    источники: Ety/LAW.006
+
+=== Z141 — разметка: балл 1, механизм img, мотив: столица — владычная крепость (лат. caput); сочинено
+[636180883] ᴺQ. hérosto «capital city» (n)
+  источники: 
+  элементы: Q. heru, Q. osto
+[3187467167] Q. heru «lord, master» (n)
+  источники: DTS/54.01, Let/282.1802, Let/282.1803, PE17/097.4213, PE23/139.2401, PM/210.2202, PM/210.2203, SA/heru.001, SA/roch.022, VT41/09.2402, VT43/29.0802, VT44/12.3501
+  [213463853] ᴹQ. heru «lord, master» (n)
+    источники: Ety/KHER.006, EtyAC/KHER.006, SD/246.3901-2, SD/290.1109, SD/311.2602-2
+    [4294817751] ᴱQ. heru «lord» (n)
+      источники: GL/49.2707, LT1A/Valahíru.030, PME/040.3704, QL/040.2401
+  [3061765823] Q. hér «lord» (n)
+    источники: 
+    см.: Q. heru
+[3860062497] Q. osto «fortress, stronghold, strong place» (n)
+  источники: MR/350.0603, MR/471.3001, NM/228.1301, SA/os(t).001, VT39/06.3908, WJ/414.3607
+  заметка Eldamo (Пол Штрак): <p>The best known Quenya word for “city”, but strictly speaking really a fortification or a stronghold (Ety/OS; MR/350; NM/228; PE22/124; WJ/414). The two were more or less synonymous, since in Middle-earth most cities were fortified. In theory <i>osto</i> might also be used of any large fortification, not just a fortified city, as was the case with its Sindarin cognate <i><a l="s" v="ost">ost</a></i>, but in most of the Quenya examples it was used in city-names.</p> <p><b>Conceptual Development:</b> Possible precursors include the words ᴱQ. <i><a l="eq" v="os">os</a></i> (<i>ost-</i>) {“dwelling, hamlet” &gt;&gt;} “cottage, house”, ᴱQ. <i><a l="eq" v="osta">osta</a></i> {“walled tower” &gt;&gt;} “homestead”, and ᴱQ. <i><a l="eq" v="ostar">ostar</a></i> {“walled tower” &gt;&gt;} “township” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="OSO²">OSO²</a></i> [’OSO] (QL/71). The contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME) had only the older glosses, but the forms began with <i>h</i>: ᴱQ. <i><a l="eq" v="hos(t)">hos(t)</a></i> “dwelling, hamlet”, ᴱQ. <i><a l="eq" v="hosta¹">hosta</a></i>/<i>hostar</i> “walled tower” (PME/71). Elsewhere in PME Tolkien said that <i>osta</i> was equivalent to ᴱQ. <i><a l="eq" v="irin">irin</a></i> “town” (PME/43).</p> <p><i>The Etymologies</i> of the 1930s had ᴹQ. <i><a l="mq" v="osto">osto</a></i> “city, town with wall round” under the root ᴹ√<i><a l="mp" v="OS">OS</a></i> “round, about” (Ety/OS). Notes on <i>The Feanorian Alphabet</i> from the 1940s had <i>osto</i> “fort” (PE22/50 note #183), but in the <i>Quenya Verbal System</i> of the late 1940s Tolkien glossed this word as “city” in the phrase: <i><a l="mq" v="tasse i·osto">tasse i·osto</a></i> “there (is) the city” (PE22/124).</ …
+  [3826850279] ᴹQ. osto «city, town with wall round, fort» (n)
+    источники: Ety/OS.028, EtyAC/OS.015, PE22/050.2803, PE22/124.1110
+    [1721171803] ᴱQ. os «cottage, house» (n)
+      источники: LT2A/Belegost.037, QL/071.1901, QL/071.1902, QL/071.3006
+    [2797930083] ᴱQ. osta «homestead» (n)
+      источники: LT2A/Belegost.040, PME/043.3002, QL/071.2001, QL/071.3102, QL/093.1503
+
+=== Z142 — разметка: балл 1, механизм img, мотив: доказать — показать всем; ср. лат. demonstrare; сочинено
+[3730815499] ᴺQ. iltana- «to prove, demonstrate» (vb)
+  источники: 
+  элементы: Q. il-, Q. tana-
+  [1128349837] ᴺQ. tyapta- «to prove» (vb)
+    источники: 
+    от: ᴹ✶ KYAB
+    заметка Eldamo (Пол Штрак): see https://gilruin.gitlab.io/lome-archive/posts/hgSNRCea81i
+[964582393] Q. il- «every, *all» (pref)
+  источники: WJ/372.1702-1
+  от: ✶ IL
+  заметка Eldamo (Пол Штрак): <p>A prefixal form of √<i><a l="p" v="IL">IL</a></i> “all”, appearing as an element in words like <i><a l="q" v="ilquen">ilquen</a></i> “everybody” (WJ/372), <i><a l="q" v="illumë">illumë</a></i> “always” (VT44/9), and <i><a l="q" v="ilaurëa">ilaurëa</a></i> “daily = (lit.) *of every day” (VT43/18).</p> <p><b>Conceptual Development:</b> In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948, the prefix ᴹQ. <i><a l="mq" v="il(u)-">il(u)-</a></i> meant “all the, the whole, entire” (PE23/101), while ᴹQ. <i><a l="mq" v="qa(qe)-">qa(qe)-</a></i> meant “all, each, every”. However, in Tolkien’s later writings √<i><a l="p" v="KWA">KWA</a></i> was glossed “whole, complete, all”, so it seems the meanings of the roots were reversed (VT47/7, 17).</p>
+  [1801282809] ᴹQ. il(u)- «all the, the whole, the entire; all, any» (pref)
+    источники: PE23/101.0113, PE23/101.0114, PE23/101.2002, PE23/101.2003, PE23/101.3811, PE23/101.3812
+    от: ᴹ✶ IL
+  [360272307] ᴹQ. qa(qe)- «all, all the (with plurals), every; each, every» (pref)
+    источники: PE23/101.0306, PE23/101.0307, PE23/101.0309, PE23/101.1806, PE23/101.2103, PE23/101.3907, PE23/101.3908, PE23/101.3912
+[3630401887] Q. tana- «to show, indicate» (vb)
+  источники: MR/471.3501
+  от: ✶ TAN²
+
+=== Z143 — разметка: балл 1, механизм img, мотив: межсеть — калька internet, сеть связей; сочинено
+[4040020785] ᴺQ. imbenatsë «internet» (n)
+  источники: 
+  элементы: Q. imbë¹, ᴹQ. natse
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “internet” from the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of <i><a l="q" v="imbë¹">imbë</a></i> “between” and [ᴹQ.] <i><a l="mq" v="natse">natse</a></i> “web”. The same site also had ᴺQ. <i><a l="nq" v="imberaima">imberaima</a></i> where the second element was <i><a l="q" v="raima">raima</a></i> “net”, but I prefer <i>imbenatsë</i>.</p>
+  [1213271943] ᴺQ. imberaima «internet» (n)
+    источники: 
+    элементы: Q. imbë¹, Q. raima
+[1250473367] Q. imbë¹ «between, among» (prep adv)
+  источники: LotR/0377.4003, PE17/073.1402, PE17/091.1102, PE17/091.1112, PE17/091.1212-1, PE17/092.3702, PE17/092.3906, PE17/092.4002, PE17/135.2704, PE23/134.1005, RGEO/58.1703, RGEO/59.1104 …
+  заметка Eldamo (Пол Штрак): <p>The basic Quenya word for “between” as given in the Q. <i><a l="q" v="Namárië">Namárië</a></i> poem (LotR/377). It has a plural variant <i>imbi</i> “among” used with plural nouns (PE17/92). In ordinary use its singular <i>imbe</i> is “between” two objects, and when those objects are not named it can itself be dualized as <i>imbit</i> (PE17/92). More exactly, it “referred to a gap, space, barrier, or any­ thing intervening between two other things like or unlike one another” (VT47/11). In reference to the gap, it could also mean “a deep valley or wide ravine between high mountain sides (as Rivendell): sc. = tween-land” (PE17/92). See <i><a l="q" v="imbë²">imbë²</a></i> for further discussion.</p> <p><b>Conceptual Development:</b> <i>The Etymologies</i> of the 1930s had ᴹQ. {<i>imba</i> &gt;&gt;} <i><a l="mq" v="imbe¹">imbe</a></i> “in(wards)” under the root ᴹ√<i><a l="mp" v="MĪ/IMI">IMÍ</a></i> “in” (EtyAC/IMÍ). This was likely a later iteration of ᴱQ. <i><a l="eq" v="int">int</a></i> “inwards” from the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="IMI²">IMI²</a></i> “in, into” (QL/42).</p>
+  [3253139007] ᴹQ. imbe¹ «in(wards)» (adv)
+    источники: EtyAC/IMÍ.003, EtyAC/IMÍ.018
+    [3168336841] ᴱQ. int «inwards» (adv)
+      источники: QL/042.6001
+[1330677629] ᴹQ. natse «web, net» (n)
+  источники: Ety/NAT.008
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “web, net” under the root ᴹ√<i><a l="mp" v="NAT">NAT</a></i> “lace, weave, tie” (Ety/NAT).</p> <p><b>Neo-Quenya:</b> There are later words for “[spider’s] web” (<i><a l="q" v="ungwë">ungwë</a></i>) and “[physical] net” (<i><a l="q" v="raima">raima</a></i> or <i><a l="q" v="rembë">rembë</a></i>), but I would retain <i>natse</i> for a more general sense “web, net[work]” applying to any interlacing of connected things (physical or metaphorical). This allows the retention of several early neologisms having to do with the internet.</p>
+
+=== Z144 — разметка: балл 1, механизм img, мотив: интернет — сеть между; калька англ. internet; сочинено
+[1213271943] ᴺQ. imberaima «internet» (n)
+  источники: 
+  элементы: Q. imbë¹, Q. raima
+[1250473367] Q. imbë¹ «between, among» (prep adv)
+  источники: LotR/0377.4003, PE17/073.1402, PE17/091.1102, PE17/091.1112, PE17/091.1212-1, PE17/092.3702, PE17/092.3906, PE17/092.4002, PE17/135.2704, PE23/134.1005, RGEO/58.1703, RGEO/59.1104 …
+  заметка Eldamo (Пол Штрак): <p>The basic Quenya word for “between” as given in the Q. <i><a l="q" v="Namárië">Namárië</a></i> poem (LotR/377). It has a plural variant <i>imbi</i> “among” used with plural nouns (PE17/92). In ordinary use its singular <i>imbe</i> is “between” two objects, and when those objects are not named it can itself be dualized as <i>imbit</i> (PE17/92). More exactly, it “referred to a gap, space, barrier, or any­ thing intervening between two other things like or unlike one another” (VT47/11). In reference to the gap, it could also mean “a deep valley or wide ravine between high mountain sides (as Rivendell): sc. = tween-land” (PE17/92). See <i><a l="q" v="imbë²">imbë²</a></i> for further discussion.</p> <p><b>Conceptual Development:</b> <i>The Etymologies</i> of the 1930s had ᴹQ. {<i>imba</i> &gt;&gt;} <i><a l="mq" v="imbe¹">imbe</a></i> “in(wards)” under the root ᴹ√<i><a l="mp" v="MĪ/IMI">IMÍ</a></i> “in” (EtyAC/IMÍ). This was likely a later iteration of ᴱQ. <i><a l="eq" v="int">int</a></i> “inwards” from the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="IMI²">IMI²</a></i> “in, into” (QL/42).</p>
+  [3253139007] ᴹQ. imbe¹ «in(wards)» (adv)
+    источники: EtyAC/IMÍ.003, EtyAC/IMÍ.018
+    [3168336841] ᴱQ. int «inwards» (adv)
+      источники: QL/042.6001
+[759021313] Q. raima «net» (n)
+  источники: PE22/159.0702, VT42/12.0308, VT42/28.4506
+  заметка Eldamo (Пол Штрак): <p>A word for “a net” in notes on <i>The Rivers and Beacon-hills of Gondor</i> from 1967-69, derived from the root √<i><a l="p" v="RAY¹">RAY</a></i> “net, knit, contrive network or lace” (VT42/12). Tolkien briefly changed this word to <i>raime</i> “network, lace”, but then wrote “stet [let it stand]” indicating a restoration of the original form (VT42/28 note #24), giving <i><a l="q" v="raiwë">raiwë</a></i> for “lace” instead (see that entry for discussion). This word was also contrasted with <i><a l="q" v="rembë">rembë</a></i> “net (for catching)” on the same page, so it seems <i>raima</i> applied to woven or crafted nets for any purpose, not just catching prey. The word <i>raima</i> “a net” also appeared in <i>Late Notes on Verb Structure</i> (LVS) from 1969 as a derivative of √<i><a l="p" v="RAY¹">RAY</a></i> “net, knit (contrive a network)”, but in that (probably earlier) document the root also meant “catch, involve (in a net)” (PE22/159).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="makse">makse</a></i> “net” based on the early root ᴱ√<i><a l="ep" v="MAKA²">MAKA²</a></i> [ŊʷAKA] (QL/58).</p>
+  [53654567] ᴱQ. makse «net» (n)
+    источники: QL/058.1301, QL/058.1302

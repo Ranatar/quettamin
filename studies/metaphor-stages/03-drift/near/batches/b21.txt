@@ -1,0 +1,92 @@
+D4549 [слово] раньше «good» → позже «useful, fit, good (of things)»
+D2468 [слово] раньше «both» → позже «both»
+D2469 [слово] раньше «juice» → позже «juice»
+D4054 [слово] раньше «to love» → позже «to love»
+D2425 [слово] раньше «thigh» → позже «*thigh»
+D5485 [слово] раньше «born» → позже «born»
+D5277 [слово] раньше «they» → позже «they»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D4081 [слово] раньше «gold (as metal)» → позже «gold»
+D2365 [слово] раньше «today» → позже «*this day, today»
+D4601 [слово] раньше «tale, saying» → позже «tale, story»
+D2677 [слово] раньше «to refuse, forbid» → позже «to refuse, forbid, prohibit»
+D4497 [корень] раньше «*sharp» → позже «spear, (sharp) point, thorn»
+D2261 [слово] раньше «soil, earth; Great Lands» → позже «the earth; earth»
+D3301 [слово] раньше «this» → позже «this; this fact (stated by me)»
+D5433 [имя: место] раньше «The South» → позже «The South»
+D2989 [слово] раньше «to fade» → позже «to slowly fade away»
+D3873 [слово] раньше «spark, star» → позже «spark, sparkle (of stars)»
+D4237 [слово] раньше «biped» → позже «biped»
+D4861 [слово] раньше «you» → позже «you (plural)»
+D5299 [слово] раньше «heart» → позже «heart (physical)»
+D2521 [имя: прочее] раньше «*Star-day» → позже «*Star-day, Saturday»
+D5017 [слово] раньше «foul, evil-smelling, putrid» → позже «cruel, evil, vile; stinking, foul; bad, unhealthy, ill, wretched»
+D3093 [слово] раньше «bone» → позже «bone»
+D3561 [корень] раньше «(suffer) torment, agony» → позже «suffer torment»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D4393 [слово] раньше «this» → позже «this (by me)»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D4705 [слово] раньше «door» → позже «great gate, door»
+D3457 [слово] раньше «bread» → позже «bread»
+D2885 [слово] раньше «to snarl» → позже «to growl, snarl»
+D2053 [имя: место] раньше «Lonely Hill» → позже «Lonely Hill»
+D3169 [слово] раньше «fire» → позже «fire, heat»
+D3769 [слово] раньше «small fly» → позже «small insect, fly»
+D3145 [имя: прочее] раньше «June, *Fiery» → позже «June, *Fiery»
+D3041 [слово] раньше «shadow» → позже «shadow»
+D5381 [слово] раньше «blind» → позже «blind»
+D4809 [слово] раньше «ears (of one person)» → позже «ear»
+D5537 [слово] раньше «mother» → позже «mother»
+D5849 [имя: место] раньше «Land of the Valar» → позже «land of the Gods in the West»
+D4445 [слово] раньше «word» → позже «word»
+D4914 [слово] раньше «hill» → позже «hill»
+D5693 [слово] раньше «thirsty» → позже «thirsty»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D4757 [корень] раньше «maiden, daughter, [orig.] female of any kind or age» → позже «maiden, girl, virgin; woman»
+D2105 [слово] раньше «rising, (esp.) sunrise» → позже «uprising, sunrise, Orient, east»
+D4133 [корень] раньше «fill» → позже «fill; full»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D3197 [имя: человек] раньше «Heavy-hand» → позже «Heavy Hand»
+D4700 [корень] раньше «sit (down)» → позже «sit»
+D5173 [имя: прочее] раньше «Foam-flower» → позже «Foam-flower»
+D3405 [имя: прочее] раньше «Cleaver of Throngs» → позже «Throng-cleaver»
+D4029 [слово] раньше «eighteen» → позже «eighteen»
+D4341 [слово] раньше «hollow, cavernous» → позже «hollow, cavernous»
+D3432 [слово] раньше «mouth, lips» → позже «lip, mouth»
+D1226 [слово] раньше «at» → позже «at, in»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D2729 [имя: прочее] раньше «Sea-day, *Thursday» → позже «Sea-day, *Thursday»
+D3613 [слово] раньше «to wax, grow, flourish» → позже «to grow»
+D3665 [слово] раньше «the west, sinking» → позже «west»
+D3821 [корень] раньше «across, beyond» → позже «*across, beyond»
+D2625 [слово] раньше «to walk» → позже «to walk»
+D2209 [слово] раньше «tooth, fang» → позже «fang»
+D3353 [слово] раньше «to excavate, hollow out» → позже «to hollow out, excavate»
+D5121 [слово] раньше «tear» → позже «tear»
+D2833 [слово] раньше «flat of hand, palm of hand» → позже «flat of the hand»
+D3977 [слово] раньше «to blaze, shine (suddenly and) brilliantly» → позже «to blaze, shine (suddenly and) brilliantly»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D2157 [слово] раньше «to eat» → позже «to eat»
+D5589 [слово] раньше «hearthgrate, fireplace» → позже «fireplace, hearth»
+D2573 [имя: человек] раньше «Sun-maiden» → позже «Sun-maiden»
+D5329 [слово] раньше «ice» → позже «ice»
+D2937 [слово] раньше «lion» → позже «lion»
+D3925 [слово] раньше «shape, frame; shaped» → позже «shape, framework»
+D2313 [слово] раньше «silver» → позже «silver»
+D0153 [корень] раньше «support» → позже «foot»
+D4965 [корень] раньше «*freeze» → позже «freeze»
+D4653 [слово] раньше «half» → позже «one half»
+D5225 [имя: место] раньше «Twilit Mist, Land of Mist» → позже «Land of Mist»
+D5797 [слово] раньше «so, in this way, like this» → позже «like this»
+D5069 [слово] раньше «father» → позже «father»
+D3249 [имя: человек] раньше «Lord of Forests» → позже «Lord of Forests»
+D4913 [имя: место] раньше «Heart of Hidden Rock» → позже «Hidden Rock, (originally) Singing Stone»
+D5641 [слово] раньше «today» → позже «*this day, today»
+D4185 [слово] раньше «mouth» → позже «(closed) mouth; lip»
+D2417 [слово] раньше «to rain» → позже «to rain»
+D2781 [имя: прочее] раньше «White Tree of Valinor» → позже «White Tree»
+D3717 [слово] раньше «innumerable, without number, countless, numberless» → позже «without reckoning, numberless, innumerable, countless, endless»
+D5745 [слово] раньше «bread» → позже «bread, cake, loaf»
+D4289 [слово] раньше «one seventh» → позже «one seventh»
+D3509 [слово] раньше «to sit down» → позже «to sit down, take a seat»

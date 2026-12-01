@@ -1,0 +1,227 @@
+=== Z025 — разметка: балл 2, механизм img, мотив: нарвал — ледяной копейщик; сочинено
+[2369213625] ᴺQ. helcehtyar «narwhal, (lit.) ice-spearman» (n)
+  источники: 
+  элементы: ᴹQ. helke, ᴹQ. ehtyar
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Valerie posted on 2024-06-03 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴹQ.] <i><a l="mq" v="helke">helke</a></i> “ice” and <i><a l="mq" v="ehtyar">ehtyar</a></i> “spearman”.</p>
+[2898800039] ᴹQ. helke «ice» (n)
+  источники: Ety/KHEL.017
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “ice” derived from the root ᴹ√<i><a l="mp" v="KHELEK">KHELEK</a></i> of the same meaning (Ety/KHELEK).</p> <p><b>Conceptual Development:</b> ᴱQ. <i><a l="eq" v="helke">helke</a></i> “ice” also appeared in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="HELE">HELE</a></i> (QL/39).</p>
+  [2282583343] ᴱQ. helke «ice» (n)
+    источники: LT1A/Helkar.007, QL/039.6801
+[1726258315] ᴹQ. ehtyar «spearman» (n)
+  источники: Ety/EK.007, Ety/EK.033, EtyAC/EK.034, PE22/127.3508
+  элементы: ᴹQ. -ro¹
+  [2931639317] ᴱQ. ehtar «swordsman, warrior; sword» (n)
+    источники: PE13/158.5703, PE14/044.3001, PE14/044.3003, PE14/044.3005, PE14/072.1514, PE14/072.1603, PE14/072.1606, PE14/072.4103, PE14/074.1609, PE14/074.2201, PE14/074.2202, PE14/074.2203 …
+    от: ᴱ✶ EKE
+    [2753454709] ᴱQ. ektar¹ «swordsman» (n)
+      источники: LT1A/Telimektar.034, PME/035.2405, QL/035.1101, QL/035.1102
+      [2319111245] ᴱQ. mektar «» (n)
+        источники: 
+        см.: ᴱQ. ektar¹
+
+=== Z026 — разметка: балл 2, механизм mph-q, мотив: безумный — с водоворотом в голове; сочинено
+[1102274685] ᴺQ. hwinda «mad, crazy» (adj)
+  источники: 
+  элементы: ᴹQ. hwinde
+[439198369] ᴹQ. hwinde «eddy, whirlpool» (n)
+  источники: Ety/SWIN.010, EtyAC/SWES.008, EtyAC/SWIN.007, PE22/022.1711
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “eddy, whirlpool” derived from the root ᴹ√<i><a l="mp" v="SWIN">SWIN</a></i> “whirl, eddy” (Ety/SWIN) and the name of the tengwa <span class="tengwar">o</span> (EtyAC/SWES, SWIN). This tengwa also had the name <i>hwinde</i> “eddy” in <i>The Feanorian Alphabet</i> of the 1930s (PE22/22). In <i>The Lord of the Rings</i> Appendix E, it was called <i>hwesta sindarinwa</i> (LotR/1123).</p>
+
+=== Z027 — разметка: балл 2, механизм img, мотив: винодельня — забота о вине; сочинено
+[948571127] ᴺQ. hyerundurië «winery, (lit.) the wine servants’ place» (n)
+  источники: 
+  элементы: Q. hyero, ✶ (N)DUR
+  заметка Eldamo (Пол Штрак): <p>A neologism for “winery” coined by Arael posted on 2025-08-06 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="hyero">hyero</a></i> “wine” and an abstract noun form of √<i><a l="p" v="(N)DUR">(N)DUR</a></i> “serve”.</p>
+[697977835] Q. hyero «wine» (n)
+  источники: PE23/139.2309
+  заметка Eldamo (Пол Штрак): <p>A word for “wine” appearing in notes on the <i>Common Eldarin Article</i> (CEA) from 1969, derived from primitive ✶<i><a l="p" v="syeru">syeru</a></i> (PE23/139).</p>
+[3684699955] √(N)DUR «love, feeling of special concern with, care for, or interest in things» (root)
+  источники: NM/020.3501, PE17/151.3501, PE17/151.3601, PE17/152.1513, PE17/167.3101
+  заметка Eldamo (Пол Штрак): <p>Counterpart to the root √<i><a l="p" v="N(D)IL">N(D)IL</a></i>, this root first appeared in a marginal note from <i>The Etymologies</i> of the 1930s as ᴹ√<i><a l="mp" v="N(D)UR">NDUR</a></i> or ᴹ√<i>DUR</i> “bow down, bend (down), obey, serve”, an elaboration of ᴹ√<i><a l="mp" v="NDŪ">NDŪ</a></i> “go down, sink, set (of Sun, etc.)” (Ety/NDŪ; EtyAC/NDŪ). In the <i>Quenya Verbal System</i> (QVS) from 1948, ᴹ√<i>NDUR</i> was glossed “grow, be dark”, no doubt in connection to N./S. <i><a l="s" v="dûr">dûr</a></i> “dark” (PE22/103), but later this “dark” word was connected more directly to √<i>NDU</i> “under, down”. Indeed, in a 1955 letter to David Masson, Tolkien gave √<i>(N)DUR</i> an origin distinct from √<i>N(D)U</i>, basing it on an independent root √<i>DUR</i> “to show special interest in things” (PE17/152); there was also an unglossed and deleted root ᴹ√<i><a l="mp" v="DUR">DUR</a></i> in <i>The Etymologies</i> of the 1930s (EtyAC/DUR). However, in a 1967 letter to Mr. Rang, <i>-(n)dur</i> again meant “to serve” (Let/386).</p> <p><b>Neo-Eldarin:</b> For purposes of Neo-Eldarin, I think it is best to keep the connection between √<i>NDUR</i> “bow down = serve” and √<i>NDU</i> “descend”. As for the semantic distinctions between <i>-(n)dil</i> and <i>-(n)dur</i>, see the entry on the root √<i><a l="p" v="N(D)IL">N(D)IL</a></i> for details.</p>
+  [1177829771] ᴹ√DUR «» (root)
+    источники: EtyAC/DUR.001
+    заметка Eldamo (Пол Штрак): <p>A deleted root in <i>The Etymologies</i> of the 1930s with no glosses or derivatives and no clear function (EtyAC/DUR).</p>
+  [133290863] ᴹ√N(D)UR «bow down, bend (low), obey, serve; grow/be dark» (root)
+    источники: Ety/NDŪ.068, Ety/NDŪ.069, EtyAC/NDŪ.046, EtyAC/NDŪ.047, PE22/103.1810
+
+=== Z028 — разметка: балл 2, механизм img, мотив: вопреки всему — через всякую преграду; сочинено
+[2875124709] ᴺQ. illangiéla «nevertheless, (lit.) all-having-been-bypassed» (adv)
+  источники: 
+  элементы: Q. il-, Q. langa
+  заметка Eldamo (Пол Штрак): <p>A neologism for “nevertheless” by Arael posted on 2023-05-08 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="il-">il-</a></i> “all” and the past active participle of a verb *<i>langa-</i> “to (by)pass” based on <i><a l="q" v="langa">langa</a></i> “thing that crosses”.</p>
+[964582393] Q. il- «every, *all» (pref)
+  источники: WJ/372.1702-1
+  от: ✶ IL
+  заметка Eldamo (Пол Штрак): <p>A prefixal form of √<i><a l="p" v="IL">IL</a></i> “all”, appearing as an element in words like <i><a l="q" v="ilquen">ilquen</a></i> “everybody” (WJ/372), <i><a l="q" v="illumë">illumë</a></i> “always” (VT44/9), and <i><a l="q" v="ilaurëa">ilaurëa</a></i> “daily = (lit.) *of every day” (VT43/18).</p> <p><b>Conceptual Development:</b> In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948, the prefix ᴹQ. <i><a l="mq" v="il(u)-">il(u)-</a></i> meant “all the, the whole, entire” (PE23/101), while ᴹQ. <i><a l="mq" v="qa(qe)-">qa(qe)-</a></i> meant “all, each, every”. However, in Tolkien’s later writings √<i><a l="p" v="KWA">KWA</a></i> was glossed “whole, complete, all”, so it seems the meanings of the roots were reversed (VT47/7, 17).</p>
+  [1801282809] ᴹQ. il(u)- «all the, the whole, the entire; all, any» (pref)
+    источники: PE23/101.0113, PE23/101.0114, PE23/101.2002, PE23/101.2003, PE23/101.3811, PE23/101.3812
+    от: ᴹ✶ IL
+  [360272307] ᴹQ. qa(qe)- «all, all the (with plurals), every; each, every» (pref)
+    источники: PE23/101.0306, PE23/101.0307, PE23/101.0309, PE23/101.1806, PE23/101.2103, PE23/101.3907, PE23/101.3908, PE23/101.3912
+[3303637545] Q. langa «thing that crosses, ferry, ford, crossway, bridge, cross-bar» (n)
+  источники: PE17/065.2506
+  заметка Eldamo (Пол Штрак): <p>A word in notes from 1965 for “a thing that crosses” derived from √<i><a l="p" v="LAƷ">LAŊ</a></i>, and thus applicable to things like a “ferry, ford, crossway, bridge, cross-bar” (PE17/65).</p>
+
+=== Z029 — разметка: балл 2, механизм img, мотив: лицемер — приукрашивающий самого себя; сочинено
+[3631481693] ᴺQ. imnetyala «hypocritical, (lit.) self-adorning» (adj)
+  источники: 
+  элементы: Q. im-, Q. netya-
+[2707392759] Q. im- «same, self» (pref)
+  источники: VT47/37.2106
+  от: ✶ IM
+  заметка Eldamo (Пол Штрак): <p>A prefix for “same” appearing in notes from around 1969 as in the adjective <i><a l="q" v="imya">imya</a></i> “same, identical, selfsame”, also used in reflexive pronouns like <i><a l="q" v="imni">imni</a></i> “myself” (VT47/37).</p> <p><b>Conceptual Development:</b> In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948, Tolkien used ᴹQ. <i><a l="mq" v="on-">on-</a></i> “the same (oneness, uniqueness), identical” in various correlative forms (PE23/100).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would update the <i>on-</i>correlatives from 1948 to be <i>im-</i>correlatives.</p>
+  [67066341] ᴹQ. on- «the same (oneness, uniqueness), identical» (pref)
+    источники: PE23/100.1002, PE23/101.2607, PE23/102.3403, PE23/111.1708-1, PE23/111.2411-1, PE23/111.2910-1, PE23/112.0706-1
+[2971302431] Q. netya- «to trim, adorn» (vb)
+  источники: VT47/33.1114
+  заметка Eldamo (Пол Штрак): <p>A verb for “to trim, adorn” derived from √<i><a l="p" v="NET">NET</a></i> “trim, pretty, dainty” in notes from the late 1960s associated with one of the etymologies for <i><a l="q" v="nettë">nettë</a></i> “(little) girl” (VT47/33).</p>
+
+=== Z030 — разметка: балл 2, механизм img, мотив: лицемерие — самоукрашательство; сочинено
+[712652669] ᴺQ. imnetyalë «hypocrisy, (lit.) self-adornment» (n)
+  источники: 
+  элементы: Q. im-, Q. netya-
+  заметка Eldamo (Пол Штрак): also imnatyalë, imnetië
+[2707392759] Q. im- «same, self» (pref)
+  источники: VT47/37.2106
+  от: ✶ IM
+  заметка Eldamo (Пол Штрак): <p>A prefix for “same” appearing in notes from around 1969 as in the adjective <i><a l="q" v="imya">imya</a></i> “same, identical, selfsame”, also used in reflexive pronouns like <i><a l="q" v="imni">imni</a></i> “myself” (VT47/37).</p> <p><b>Conceptual Development:</b> In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948, Tolkien used ᴹQ. <i><a l="mq" v="on-">on-</a></i> “the same (oneness, uniqueness), identical” in various correlative forms (PE23/100).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would update the <i>on-</i>correlatives from 1948 to be <i>im-</i>correlatives.</p>
+  [67066341] ᴹQ. on- «the same (oneness, uniqueness), identical» (pref)
+    источники: PE23/100.1002, PE23/101.2607, PE23/102.3403, PE23/111.1708-1, PE23/111.2411-1, PE23/111.2910-1, PE23/112.0706-1
+[2971302431] Q. netya- «to trim, adorn» (vb)
+  источники: VT47/33.1114
+  заметка Eldamo (Пол Штрак): <p>A verb for “to trim, adorn” derived from √<i><a l="p" v="NET">NET</a></i> “trim, pretty, dainty” in notes from the late 1960s associated with one of the etymologies for <i><a l="q" v="nettë">nettë</a></i> “(little) girl” (VT47/33).</p>
+
+=== Z031 — разметка: балл 2, механизм mtn, мотив: бериллий — по зелёному свету берилла; сочинено
+[887240719] ᴺQ. lailinquë «beryllium, (lit.) fresh-liquid light» (n)
+  источники: 
+  элементы: ✶ LAY, Q. linquë²
+  заметка Eldamo (Пол Штрак): <p>A neologism for “beryllium” coined by Arael on 2022-07-05 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of √<i><a l="p" v="LAY">LAY</a></i> and <i><a l="q" v="linquë²">linquë</a></i> “liquid light”, so “(lit.) fresh liquid light”.</p>
+[553486517] √LAY «*be alive, flourish» (root)
+  источники: Let/282.2505, PE17/145.4210, PE17/159.2901, PE18/097.2414
+  заметка Eldamo (Пол Штрак): <p>This root was primarily used as the basis for Elvish words for summer and, via its extended root √<i>LAYAK</i>, freshness and greenness. Its earliest appearance was as ᴱ√<i><a l="ep" v="LAẎA">LAẎA</a></i> “be alive, flourish” in the <i>Qenya Lexicon</i> of the 1910s (QL/52) where the <i>Ẏ</i> indicated an ancient palatal spirant, [c] or [ɟ]. In this period it had derivatives like ᴱQ. <i><a l="eq" v="laiqa">laiqa</a></i>/G. <i><a l="g" v="laib">laib</a></i> “green” and ᴱQ. <i><a l="eq" v="laire">laire</a></i>/G. <i><a l="g" v="glair">glair</a></i> “meadow” (QL/52; GL/39, 52).</p> <p>In <i>The Etymologies</i> of the 1930s ᴹ√<i><a l="mp" v="LAY">LAYA</a></i> was unglossed with a single derivative ᴹQ. <i><a l="mq" v="laire¹">laire</a></i> “summer”, appearing in a marginal note next to more detailed ᴹ√<i><a l="mp" v="LAYAK">LAYAK</a></i> (EtyAC/LAYA). In this document, Tolkien gave the derivatives of ᴹ√<i>LAYAK</i> as ᴹQ. <i><a l="mq" v="laiqa">laiqa</a></i> “green” vs. N. <i><a l="n" v="lhoeb">lhoeb</a></i> “fresh” (Ety/LAYAK). The Ilkorin form <i><a l="ilk" v="laig">laig</a></i> “fresh, lively; keen, sharp” was said to be blended with ᴹ√<i><a l="mp" v="LAIK">LAIK</a></i> “keen, sharp, acute” (Ety/LAIK), so “*fresh” was probably the original meaning of ᴹ√<i>LAYAK</i>.</p> <p>The root √<i>LAY</i> appeared quite regularly in Tolkien’s later writings, but was never glossed. It was mentioned in the second version of <i>Tengwesta Qenderinwa</i> from around 1950 as an example of a bi-consonantal root (PE18/97). It appeared in 1957 etymological notes as the basis for “summer” and “green”: the former still Q. <i><a l="q" v="lairë">lairë</a></i> but the latter now Q. <i><a l="q" v="laica">laika</a></i> (PE17/145, 159). It was mentioned again in a 1958 letter to Rhona Beare as the …
+  [706897615] ᴹ√LAY «*be alive, flourish» (root)
+    источники: EtyAC/LAYA.001
+    [3564632873] ᴱ√LAẎA «be alive, flourish» (root)
+      источники: LT1A/Tári-Laisi.012, PME/052.5609, QL/052.4601
+[4085198861] Q. linquë² «light-substance; liquid light, *photons» (n adj)
+  источники: NM/280.1802, NM/283.1704, NM/284.0911, NM/285.1101
+  заметка Eldamo (Пол Штрак): <p>A word appearing in notes from the late 1960s described as “light-substance” (NM/280), “light as an ethereal substance” (NM/283), or “liquid light” (NM/285), derived from the root √<i><a l="p" v="LIK">LIK</a></i> “glide, slip, slide, drip” (NM/285). As Tolkien described it:</p> <blockquote>Q. <i>linque</i> (n., adj.) “(bright/clear/gleaming) liquid”. This was applied (in Quenya) to dew (or to fine rain in sunshine); in Sindarin to pools or rills of clear clean water. It was probably in origin a “mythological” word - referring to the primitive Elvish conception of “light” as an actual substance (emitted by light-givers, but then independent), though ethereally fine and delicate (NM/285).</blockquote> <p>As such, it could apply to light itself envisioned as an insubstantial liquid or ethereal substance flowing through the air (photons), or other liquids glistening in the light such as dew or fine rain. This rippling, liquid-like nature of light is surprising compatible with the modern quantum physics behavior of photons as both a particle and a wave, but whether Tolkien intended this is unclear.</p>
+
+=== Z032 — разметка: балл 2, механизм feat, мотив: кабачок — живая, свежая тыква; сочинено
+[1797615843] ᴺQ. laivelyávë «zucchini» (n)
+  источники: 
+  элементы: ✶ LAY, ᴺQ. velyávë
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “zucchini” coined by Luinyelle posted on 2025-11-23 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="q" v="laica">lai(ca)</a></i> “green” with [ᴺQ.] <i><a l="nq" v="velyávë">velyávë</a></i> “gourd”. Earlier versions of this lexicon used this word for “(water)melon”.</p>
+[553486517] √LAY «*be alive, flourish» (root)
+  источники: Let/282.2505, PE17/145.4210, PE17/159.2901, PE18/097.2414
+  заметка Eldamo (Пол Штрак): <p>This root was primarily used as the basis for Elvish words for summer and, via its extended root √<i>LAYAK</i>, freshness and greenness. Its earliest appearance was as ᴱ√<i><a l="ep" v="LAẎA">LAẎA</a></i> “be alive, flourish” in the <i>Qenya Lexicon</i> of the 1910s (QL/52) where the <i>Ẏ</i> indicated an ancient palatal spirant, [c] or [ɟ]. In this period it had derivatives like ᴱQ. <i><a l="eq" v="laiqa">laiqa</a></i>/G. <i><a l="g" v="laib">laib</a></i> “green” and ᴱQ. <i><a l="eq" v="laire">laire</a></i>/G. <i><a l="g" v="glair">glair</a></i> “meadow” (QL/52; GL/39, 52).</p> <p>In <i>The Etymologies</i> of the 1930s ᴹ√<i><a l="mp" v="LAY">LAYA</a></i> was unglossed with a single derivative ᴹQ. <i><a l="mq" v="laire¹">laire</a></i> “summer”, appearing in a marginal note next to more detailed ᴹ√<i><a l="mp" v="LAYAK">LAYAK</a></i> (EtyAC/LAYA). In this document, Tolkien gave the derivatives of ᴹ√<i>LAYAK</i> as ᴹQ. <i><a l="mq" v="laiqa">laiqa</a></i> “green” vs. N. <i><a l="n" v="lhoeb">lhoeb</a></i> “fresh” (Ety/LAYAK). The Ilkorin form <i><a l="ilk" v="laig">laig</a></i> “fresh, lively; keen, sharp” was said to be blended with ᴹ√<i><a l="mp" v="LAIK">LAIK</a></i> “keen, sharp, acute” (Ety/LAIK), so “*fresh” was probably the original meaning of ᴹ√<i>LAYAK</i>.</p> <p>The root √<i>LAY</i> appeared quite regularly in Tolkien’s later writings, but was never glossed. It was mentioned in the second version of <i>Tengwesta Qenderinwa</i> from around 1950 as an example of a bi-consonantal root (PE18/97). It appeared in 1957 etymological notes as the basis for “summer” and “green”: the former still Q. <i><a l="q" v="lairë">lairë</a></i> but the latter now Q. <i><a l="q" v="laica">laika</a></i> (PE17/145, 159). It was mentioned again in a 1958 letter to Rhona Beare as the …
+  [706897615] ᴹ√LAY «*be alive, flourish» (root)
+    источники: EtyAC/LAYA.001
+    [3564632873] ᴱ√LAẎA «be alive, flourish» (root)
+      источники: LT1A/Tári-Laisi.012, PME/052.5609, QL/052.4601
+[1846621537] ᴺQ. velyávë «gourd, Cucurbitaceae, the gourd family» (n)
+  источники: 
+  элементы: ᴺ✶ WEL, Q. yávë
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “gourd”, or more generally fruits of the gourd family Cucurbitaceae, coined by Orondil in 2021 on the Vinyë Lambengolmor Discord Server (VLDS) as a combination of the Neo-Root ᴺ√<i><a l="np" v="WEL">WEL</a></i> “bubble” with <i><a l="q" v="yávë">yávë</a></i> “fruit”.</p>
+
+=== Z033 — разметка: балл 2, механизм img, мотив: нарцисс — смеющийся жёлтый цветок; неологизировано с новой этимологией
+[1633715209] ᴺQ. lalië-malina «daffodil, (lit.) yellow laughter» (n)
+  источники: 
+  элементы: ᴺQ. lalië, Q. malina
+  [3277535253] ᴱQ. kankale-malina «daffodil, (lit.) yellow laughter» (n)
+    источники: PME/044.1001, QL/044.0701
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="kankale-malina">kankale-malina</a></i> “daffodil” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s, a combination of ᴱQ. <i><a l="eq" v="kankale">kankale</a></i> “laughter” and ᴱQ. <i><a l="eq" v="malina">malina</a></i> “yellow” (QL/44; PME/44).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would update this word to ᴺQ. <i><a l="nq" v="lalië-malina">lalië-malina</a></i> “daffodil, (lit.) yellow laughter” using a later form [ᴺQ.] <i><a l="nq" v="lalië">lalië</a></i> for “laughter”.</p>
+[652229961] ᴺQ. lalië «laughter, laughing» (n)
+  источники: 
+  элементы: Q. lala-
+  [3617888819] ᴱQ. kankale «laughter» (n)
+    источники: PME/044.0905, QL/044.0601
+[2783018231] Q. malina «yellow, of golden colour» (adj)
+  источники: Let/308.0305, PE17/051.0202, PE17/051.0205, PE17/080.3002
+  [3057018061] ᴹQ. malina «yellow» (adj)
+    источники: Ety/SMAL.004
+    [1915327607] ᴱQ. malina «yellow» (adj)
+      источники: PME/058.4208, QL/044.0701-2, QL/058.3601, QL/058.3701, VT40/08.0803
+      [2882906695] ᴱQ. malin(d) «yellow» (adj)
+        источники: 
+        см.: ᴱQ. malina
+  [3905199127] Q. malda¹ «yellow, of golden colour» (adj)
+    источники: 
+    см.: Q. malina
+
+=== Z034 — разметка: балл 2, механизм mph-f, мотив: образ жизни — то, как растёшь и цветёшь; неологизировано с новой этимологией
+[804037693] ᴺQ. laulë «mode of life, *lifestyle» (n)
+  источники: 
+  от: ✶ LAW
+  [1543826839] ᴱQ. laule «life, mode of life» (n)
+    источники: PME/052.3507, QL/052.1101, QL/052.1401, QL/052.1402, QL/052.2301
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as {<i>laume</i> &gt;&gt;} ᴱQ. <i><a l="eq" v="lauste">lauste</a></i> “life, mode of life” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="LAWA">LAWA</a></i> “*life (of plants)” (QL/52). Tolkien also gave <i>laule</i> = <i>laume</i>, so presumably this was also equivalent to <i>lauste</i>. The word <i>laume</i> “life” also appeared (undeleted) in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/52).</p> <p><b>Neo-Quenya:</b> Since √<i><a l="p" v="LAW">LAW</a></i> had a similar meaning in Tolkien’s later writings, I’d retain ᴺQ. <i><a l="nq" v="laulë">laulë</a></i> “mode of life” for purposes of Neo-Quenya, along with other words derived from it. In the “Neologism of the Day” (NotD) series on the Vinyë Lambengolmor Discord Server (VLDS) posted at 2023-06-18, Valerie suggested this word might mean “*lifestyle” as well.</p>
+    [3864092145] ᴱQ. laume² «life» (n)
+      источники: 
+      см.: ᴱQ. laule
+    [671369757] ᴱQ. lauste «life, mode of life» (n)
+      источники: 
+      см.: ᴱQ. laule
+[3073446389] √LAW «flourish (green), grow» (root)
+  источники: PE17/159.1601, PE22/156.0715
+  заметка Eldamo (Пол Штрак): <p>This root was variously connected to life and warmth throughout Tolkien’s life. The earliest iteration of the root was ᴱ√<i><a l="ep" v="LAWA">LAWA</a></i> from the <i>Qenya Lexicon</i> of the 1910s whose meaning was described as “much same as <a l="ep" v="KOẎO">KOẎO</a> [have life], but used of a vegetable”; it had derivatives like ᴱQ. <i><a l="eq" v="laule">laule</a></i> “life, mode of life”, ᴱQ. <i><a l="eq" v="laute">laute</a></i> “living thing, (esp.) vegetable”, and ᴱQ. <i><a l="eq" v="lauke">lauke</a></i> “vegetable, plant (species)” (QL/52). In the contemporaneous <i>Gnomish Lexicon</i> it had derivatives like G. <i><a l="g" v="lauth">lauth</a></i> “a plant, herb” and G. <i><a l="g" v="laug">laug</a></i> “(of plants) alive, having sap, green, vigorous” (GL/53).</p> <p>In <i>The Etymologies</i> of the 1930s it was glossed “warm” with derivatives ᴹQ. <i><a l="mq" v="lauka">lauka</a></i> and N. <i><a l="n" v="lhaug">lhaug</a></i> of the same meaning (Ety/LAW). In the <i>Quenya Verbal System</i> (QVS) from 1948 it was glossed “abound” with a Quenya verb ᴹQ. <i><a l="mq" v="lauta-">lauta-</a></i> of the same meaning (PE22/103).</p> <p>The root √<i>LAW</i> appeared in notes from the late 1950s serving as the basis for Q. <i><a l="q" v="löa">loa</a></i> “sun-year”, originally with the sense ✶<i><a l="p" v="lawā">lawā</a></i> “growing, blooming”; it was also explicitly connected to its extended form √<i><a l="p" v="(G)LAWAR">LAWAR</a></i> with the sense “golden colour” (PE17/159). Its final appearance in currently published materials was in some Late Notes on Verbs from 1969, where it was given as √<i>LAW</i> “flourish (green), grow” with derivative Q. <i><a l="q" v="lauya-">lauya-</a></i> of the same meaning (PE22/156).</p> <p>Despite all these minor variations, the …
+  [1516242319] ᴹ√LAW «warm; abound» (root)
+    источники: Ety/LAW.001, PE22/103.2306
+    [3178149759] ᴱ√LAWA «*life (esp. plants)» (root)
+      источники: QL/052.0901, QL/052.2901
+
+=== Z035 — разметка: балл 2, механизм img, мотив: альбом — земля, удел песен; сочинено
+[2234909365] ᴺQ. lindista «music album» (n)
+  источники: 
+  элементы: Q. lindë, Q. -sta¹
+  заметка Eldamo (Пол Штрак): @@@ Discord 2022-03-26
+[403686503] Q. lindë «singing, song, musical sound» (n)
+  источники: Let/308.0212, Let/308.0213, NM/351.1311-2, PE17/080.1802, PE17/163.0807-1, SA/gond.031
+  от: ✶ LIN²
+  [3007800759] ᴹQ. linde¹ «air, tune» (n)
+    источники: Ety/GLIN.008, Ety/LIN².006, Ety/TIN.149-2
+    от: ᴹ✶ lindē
+    [60355713] ᴱQ. lin¹ «melody, air, tune, musical voice» (n)
+      источники: LT1A/Lindelos.002, LT1A/Lindelos.014, PE15/25.3606, PME/054.8104, PME/054.8105, QL/054.6901, QL/054.6902
+      [2446154307] ᴱQ. linde «» (n)
+        источники: 
+        см.: ᴱQ. lin¹
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+
+=== Z036 — разметка: балл 2, механизм img, мотив: пончик — хлеб-кораблик, скользящий в масле; сочинено
+[1407780433] ᴺQ. liscornë «any sweet fried bread, doughnut» (n)
+  источники: 
+  элементы: Q. cirya¹, ᴺQ. cornë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “doughnut” or any “sweet fried bread irrespective of shape” coined by Orondil posted on 2024-05-03 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="lissë¹">lissë¹</a></i> “sweet” and [ᴱQ.] <i><a l="nq" v="cornë">cornë</a></i> “loaf”. This word also could mean “cake”, but for that we have a different neologism <i><a l="nq" v="lissimbas">lissimbas</a></i>.</p>
+[2977430193] Q. cirya¹ «(sharp-prowed) ship; swift gliding» (n)
+  источники: Let/427.2015, MC/221.3904, MC/222.0304, MC/222.2904, PE17/058.1704, PE17/074.1009, PE17/147.1806-1, PE17/147.1901, PE21/80.0911, PE21/80.1009, PE21/80.1113, PE22/150.1905 …
+  от: ✶ kiryā
+  заметка Eldamo (Пол Штрак): <p><i>Cirya</i> has been the Quenya word for “ship” for much of Tolkien’s life, and is very well-attested with this meaning. ᴱQ. <i><a l="eq" v="kirya">kirya</a></i> “ship” first appeared in the <i>Early Qenya Grammar</i> of the 1920s (PE14/46, 79) and in the <i>English-Qenya Dictionary</i> of this same period, where Tolkien described it as the “general term” for a ship, as opposed to ᴱQ. <i><a l="eq" v="lunte">lunte</a></i> “boat” (PE15/77).</p> <p>Tolkien regularly used ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” in lists of noun declensions from the late 1920s and early 1930s (PE16/112-115; PE21/4, 46, 53). In one of these it was glossed “boat” rather than “ship” (PE21/53). ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” appeared in <i>The Etymologies</i> from around 1937 under the root ᴹ√<i><a l="mp" v="KIR">KIR</a></i> (Ety/KIR), and it was derived from the root √<i><a l="p" v="KIR">KIR</a></i> in later notes as well (PE22/150). It continued to be used in declension examples all the way up to the famous <a ref="Plotz">Plotz letter</a> of 1966-7 (VT6/14).</p> <p>The second version of <i>Tengwesta Qenderinwa</i> (TQ2) from around 1950 specified that its primitive antecedent had two variants: noun ✶<i><a l="p" v="kiryā">kíryā</a></i> “small swift sailing ship” and adjective <i>kiryā́</i> “swift (especially of things that pass easily through obstacles)”, distinguished only by ancient patterns of stress (PE18/106). Hints of this second adjectival meaning can be seen in <i>Late Notes on Verb Structure</i> (LVS) from 1969, where Tolkien glossed <i>kirya</i> as an adjective meaning “swift gliding” in a note where he tried to distinguish the meaning of the roots √<i><a l="p" v="KIR">KIR</a></i> and √<i>KER</i> (PE22/150).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Qu …
+  [3243851509] ᴹQ. kirya «ship, boat» (n)
+    источники: Ety/KIR.003, PE19/060.1511, PE19/060.1512, PE19/060.1703, PE21/04.0403, PE21/04.0505, PE21/04.0604, PE21/04.0704, PE21/04.0804, PE21/04.0904, PE21/04.1004, PE21/04.1104 …
+    от: ᴹ✶ kiryā
+    [2514072513] ᴱQ. kirya «ship, boat» (n)
+      источники: MC/213.1903, MC/213.2303, MC/214.1204, MC/216.1201, MC/220.3502, MC/220.4101, MC/221.0801, PE14/046.2502, PE14/046.2504, PE14/046.2508, PE14/046.2510, PE14/046.2906 …
+      от: ᴱ✶ KIÐI
+[3394382045] ᴺQ. cornë «loaf» (n)
+  источники: 
+  от: ✶ KOR
+  [1811178099] ᴱQ. korne «loaf» (n)
+    источники: LT1A/korin.032, QL/048.1901, QL/059.5702
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="korne">korne</a></i> “loaf” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="KORO">KORO</a></i> “be round, roll” (QL/48), likely referring to the round or cylindrical shape of a loaf.</p> <p><b>Neo-Quenya:</b> Since √<i><a l="p" v="KOR">KOR</a></i> “round” survived in Tolkien’s later writings, I would retain ᴺQ. <i><a l="nq" v="cornë">cornë</a></i> “loaf” as well.</p>

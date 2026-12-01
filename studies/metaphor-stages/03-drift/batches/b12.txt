@@ -1,0 +1,98 @@
+D1773 [имя: человек] раньше «Constant One» → позже «*Endurance»
+D0652 [слово] раньше «to surge, make a sound like surf» → позже «to foam, surge»
+D0230 [слово] раньше «flower» → позже «*rose»
+D1852 [корень] раньше «honey» → позже «*sweet»
+D1531 [слово] раньше «and» → позже «both ... and»
+D1385 [слово] раньше «he» → позже «that»
+D0674 [слово] раньше «towards the top» → позже «to the head»
+D1517 [слово] раньше «to place, lie down» → позже «*to lay (something down)»
+D0333 [слово] раньше «overcast» → позже «shady»
+D1152 [слово] раньше «hill» → позже «mountain»
+D2018 [слово] раньше «child [f.]» → позже «daughter»
+D1221 [слово] раньше «course, river-bed» → позже «street»
+D1185 [слово] раньше «of bone» → позже «bony»
+D1090 [слово] раньше «rabbit» → позже «rabbit»
+D0940 [слово] раньше «mother» → позже «mother»
+D1364 [корень] раньше «slay» → позже «sword; fight (with a sword), cleave»
+D0116 [корень] раньше «shadow» → позже «*great»
+D0401 [слово] раньше «to possess» → позже «to have»
+D1117 [имя: человек] раньше «Radiant Sun» → позже «Spirit of Fire»
+D1001 [слово] раньше «*at this time» → позже «now»
+D1917 [слово] раньше «inner thought, meaning, heart» → позже «some particular purpose or intention of an individual; heart»
+D0425 [слово] раньше «history» → позже «historical account»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D0403 [корень] раньше «repeat» → позже «back»
+D1749 [слово] раньше «poplar-tree» → позже «poplar-tree»
+D0665 [корень] раньше «*small» → позже «*tiny»
+D1407 [слово] раньше «as, like» → позже «with»
+D1120 [слово] раньше «merchant» → позже «tradesman»
+D1072 [имя: место] раньше «Land of the Dark Idols» → позже «Vale of Black Horror»
+D1266 [слово] раньше «cave, tunnel» → позже «large excavation, delving, underground dwelling»
+D0559 [слово] раньше «sloping, tilted, leaning» → позже «tottering, unsteady»
+D1487 [корень] раньше «puff, blow» → позже «blow, cause an air movement»
+D0172 [слово] раньше «to mark; to write on, write» → позже «to write»
+D0303 [слово] раньше «ferocity, horror» → позже «fierceness»
+D1153 [слово] раньше «the whole, all the (with article); full» → позже «full»
+D1876 [слово] раньше «beautiful, fair» → позже «fair, beautiful, unmarred; fair-haired (yellow to golden)»
+D0115 [корень] раньше «*twist» → позже «jerk, sudden move, flirt»
+D1209 [слово] раньше «it» → позже «that»
+D0351 [слово] раньше «to say» → позже «to speak»
+D0093 [слово] раньше «dawn» → позже «light»
+D0673 [слово] раньше «breeze» → позже «air (as a region)»
+D1142 [слово] раньше «river» → позже «river, stream»
+D1744 [слово] раньше «similar, like» → позже «seeming, apparent»
+D0310 [имя: место] раньше «Castle Amroth» → позже «*Hill of Amroth»
+D1384 [имя: человек] раньше «Nightingale» → позже «Daughter of Twilight»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D1006 [корень] раньше «keep, guard‽» → позже «*harbour, bay»
+D1571 [слово] раньше «radiant, glorious» → позже «glorious, brilliant»
+D0741 [корень] раньше «*little» → позже «small»
+D0449 [слово] раньше «harbour, haven, bay» → позже «haven, harbour, small landlocked bay»
+D1595 [слово] раньше «man, warrior» → позже «living creature»
+D1301 [слово] раньше «beech» → позже «silver birch»
+D0252 [корень] раньше «*holy» → позже «blessed; treat with awe/reverence»
+D0431 [слово] раньше «stunt or jest» → позже «sport, play»
+D1721 [слово] раньше «glare, blaze, splendour» → позже «radiance»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D1020 [имя: человек] раньше «Knife-fang» → позже «Knife-fang»
+D1701 [слово] раньше «Spouse of Manwe» → позже «queen»
+D1516 [слово] раньше «ogre, monster, demon, giant» → позже «goblin»
+D0112 [имя: человек] раньше «Vault of Heaven» → позже «Star-dome»
+D0380 [имя: место] раньше «Vale of Sleep» → позже «*Land of the Followers»
+D0936 [имя: прочее] раньше «Annals of Valinor» → позже «Annals of Valinor»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D1361 [слово] раньше «of» → позже «to, for»
+D0516 [слово] раньше «dreadful» → позже «awful, fearful»
+D1013 [слово] раньше «to slay; to die» → позже «to hew with a sword»
+D0882 [корень] раньше «beech» → позже «*rowan»
+D1717 [слово] раньше «to perish; to fade» → позже «†to fail»
+D0926 [слово] раньше «magic, wizardry» → позже «skill»
+D0772 [слово] раньше «spring» → позже «issue of water, spring, well, fountain»
+D0546 [слово] раньше «*long» → позже «long, at great length»
+D1906 [слово] раньше «determinant vowel, vocalic determinant» → позже «determinant vowel, root-vowel»
+D1892 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D0949 [слово] раньше «blowing of horns» → позже «loud sound, trumpet-sound»
+D0980 [корень] раньше «use, handle» → позже «good (physically); to thrive, be in a good state»
+D0935 [корень] раньше «elm-tree» → позже «flower»
+D0178 [слово] раньше «building» → позже «building, house»
+D0831 [слово] раньше «a crowd, crush, herd» → позже «compulsion, duress, need, oppression»
+D1111 [слово] раньше «way, path» → позже «beaten track, pathway»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D0091 [слово] раньше «woman, female» → позже «maiden»
+D0174 [слово] раньше «no, not» → позже «primitive negative interjection»
+D0715 [слово] раньше «clothes» → позже «garment»
+D0414 [слово] раньше «eye» → позже «eye»
+D0592 [имя: человек] раньше «Pale-glitter» → позже «*Shapely and Red-haired»
+D2010 [имя: прочее] раньше «Outermost Airs» → позже «Outer Sea, Enfolding Ocean»
+D0763 [слово] раньше «broad» → позже «wide; shire»
+D0224 [слово] раньше «dragon» → позже «reptile, snake, serpent, worm»
+D0703 [слово] раньше «honey comb» → позже «honeycomb»
+D0450 [корень] раньше «*babble» → позже «laugh»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D0307 [слово] раньше «shelf» → позже «flat of the hand»
+D1735 [слово] раньше «pale blue‽» → позже «*mineral»
+D1688 [корень] раньше «lean against» → позже «force, press(ure), thrust; will»
+D0479 [слово] раньше «of» → позже «with, by; of»
+D1759 [корень] раньше «*saw» → позже «across, beyond»
+D0888 [слово] раньше «and» → позже «and; †by, near, beside»

@@ -1,0 +1,99 @@
+D5314 [слово] раньше «blossom (of flowers), (flower) cluster, bunch» → позже «inflorescence, mass of flowers»
+D3546 [корень] раньше «*feather; arrow» → позже «*arrow»
+D3234 [корень] раньше «plough through» → позже «shear through, cleave (through)»
+D4390 [слово] раньше «mountain-top» → позже «mount, mountain, hill»
+D4258 [имя: прочее] раньше «Battle under Stars» → позже «Battle-under-Stars»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D2298 [слово] раньше «a ball» → позже «*ball»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D5106 [слово] раньше «everywhere about» → позже «everywhere»
+D5210 [слово] раньше «mark (in writing), sign, diacritic» → позже «(written) mark, sign, symbol, †written letter»
+D3286 [имя: прочее] раньше «winter» → позже «Winter»
+D2870 [корень] раньше «daughter» → позже «daughter»
+D3598 [корень] раньше «uplift, erect, lift from ground, (make) stand up» → позже «raise; lift up or extend upwards»
+D2350 [слово] раньше «head» → позже «head, hill»
+D2714 [имя: место] раньше «Land of Willows» → позже «Land of Willows»
+D0401 [слово] раньше «to possess» → позже «to have»
+D2558 [слово] раньше «existent, real, true; fact» → позже «existing, actual (true)»
+D4482 [корень] раньше «see, perceive, look at, observe, direct gaze» → позже «see, perceive, note»
+D5782 [слово] раньше «to fall, drop» → позже «to fall»
+D2288 [корень] раньше «new, fresh, young» → позже «young»
+D5626 [слово] раньше «long» → позже «long»
+D5470 [имя: прочее] раньше «Saturday» → позже «Saturday, *Star-day»
+D5522 [слово] раньше «mother» → позже «mother»
+D3650 [имя: человек] раньше «Silverfoot» → позже «Silverfoot»
+D3806 [слово] раньше «tomorrow» → позже «former; yesterday; tomorrow»
+D4950 [слово] раньше «to lie» → позже «to lie (down)»
+D1909 [слово] раньше «fire» → позже «flame»
+D2974 [корень] раньше «abound» → позже «abound; teem, throng; large»
+D5418 [имя: место] раньше «Mountains of Lindon, (earlier) Blue Mountains» → позже «Mountains of Lindon»
+D2454 [слово] раньше «able to be made, feasible» → позже «feasible, possible (to do), able to be done»
+D4222 [слово] раньше «water» → позже «water»
+D2818 [слово] раньше «sport, play, game; jest, mockery» → позже «sport, play»
+D4638 [слово] раньше «five» → позже «five»
+D5071 [корень] раньше «*blessed» → позже «good (physically), blessed, fortunate, prosperous, health(y)»
+D2090 [имя: народ] раньше «Tree-folk» → позже «Tree-people»
+D2038 [имя: человек] раньше «World Smith» → позже «Earth-smith, Earthbuilder»
+D4794 [слово] раньше «sown field» → позже «‘sown’, sown field, acre»
+D2246 [слово] раньше «hedge, hedged field» → позже «fenced field»
+D4742 [имя: человек] раньше «One-handed» → позже «One-handed»
+D2610 [корень] раньше «demonstrative pointing back» → позже «there, over there; (of time) back, ago»
+D5158 [слово] раньше «mighty» → позже «(very) mighty, masterful; vast, of unmeasured might or size»
+D5197 [слово] раньше «holy place, fane, sanctuary» → позже «hallow, fane»
+D4014 [слово] раньше «three» → позже «three»
+D3702 [слово] раньше «ray, radiance» → позже «radiance»
+D3690 [слово] раньше «to sing» → позже «to sing»
+D3338 [корень] раньше «join» → позже «*join»
+D5834 [слово] раньше «hole» → позже «hole»
+D4901 [слово] раньше «flower, lily» → позже «flower(s)»
+D5574 [слово] раньше «world, earth» → позже «Earth»
+D4118 [слово] раньше «?before» → позже «?before»
+D5366 [слово] раньше «to fill, complete» → позже «to fill»
+D2766 [слово] раньше «naked, stripped» → позже «naked»
+D5054 [слово] раньше «mother» → позже «mother»
+D0031 [слово] раньше «mother» → позже «mother»
+D4534 [корень] раньше «flow» → позже «flow»
+D4326 [слово] раньше «juice» → позже «juice»
+D3754 [слово] раньше «where [relative]» → позже «where [relative], in which place»
+D4043 [имя: место] раньше «Isle of Werewolves» → позже «Isle of Werewolves»
+D4586 [слово] раньше «can» → позже «can, to be (physically) able to»
+D3026 [слово] раньше «time» → позже «time, occasion»
+D2662 [корень] раньше «*dwarf» → позже «dwarf, stunted»
+D3390 [слово] раньше «first» → позже «first; eminent, prominent»
+D0288 [имя: человек] раньше «The Fluter» → позже «Starbeard»
+D3910 [слово] раньше «field» → позже «‘sown’, sown field, acre»
+D4170 [слово] раньше «home, dwelling» → позже «home; earth»
+D4274 [слово] раньше «that by you» → позже «*that by you»
+D2922 [слово] раньше «totter, keep on slipping» → позже «totter, keep on slipping»
+D4898 [слово] раньше «metal» → позже «metal»
+D4846 [слово] раньше «smith» → позже «craftsman, smith»
+D3078 [имя: место] раньше «Ash Mountains» → позже «Ashen Mountains»
+D3442 [имя: человек] раньше «Empty-hand(ed)» → позже «Empty-handed»
+D3962 [слово] раньше «to not be, to not do» → позже «to not be, to not do»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D2194 [слово] раньше «*to fade» → позже «to die, fade, †expire, breathe forth»
+D4128 [слово] раньше «to diminish, fade, lessen, vanish» → позже «to lessen, dwindle, wane»
+D5730 [имя: место] раньше «Land of Shade» → позже «*Echoing-land»
+D2413 [слово] раньше «larch» → позже «larch»
+D4690 [корень] раньше «cleave, hew» → позже «cleave, hew»
+D3494 [корень] раньше «enfold, wind about» → позже «enfold»
+D2142 [слово] раньше «good» → позже «useful, fit, good (of things)»
+D4066 [слово] раньше «tiny drop» → позже «drop»
+D2402 [слово] раньше «year» → позже «year»
+D4378 [имя: прочее] раньше «Unnumbered Tears» → позже «Unnumbered Tears»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D4430 [слово] раньше «rainbow» → позже «rainbow»
+D4731 [слово] раньше «like a butterfly» → позже «butterfly»
+D3858 [корень] раньше «stretch forward» → позже «stretch out, reach»
+D5002 [слово] раньше «fur, fell» → позже «skin, fell»
+D5579 [слово] раньше «she; 3rd sg. fem. pronoun» → позже «he, she, it»
+D5262 [слово] раньше «stink, stench» → позже «stench»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D2210 [слово] раньше «look out for, expect, wait for» → позже «to look out for, watch for, await»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D5678 [слово] раньше «rainbow» → позже «rainbow»
+D3244 [слово] раньше «east» → позже «east[ern]»
+D2506 [слово] раньше «scorn» → позже «mocking, scorn»
+D3182 [имя: прочее] раньше «History of the Elves» → позже «History of the Elves»
+D3130 [имя: место] раньше «†river» → позже «Great River»
+D3557 [слово] раньше «to rise» → позже «to rise, ascend»

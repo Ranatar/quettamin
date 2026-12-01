@@ -1,0 +1,190 @@
+=== Z049 — разметка: балл 2, механизм mph-q, мотив: россыпь цветов — белая, как снег; сочинено
+[3173774935] ᴺQ. olotsë «collection of flowers» (n)
+  источники: 
+  от: ✶ (G)LOS
+  заметка Eldamo (Пол Штрак): <p>A neologism for “collection of flowers” created by Boris Shapiro in <i><a ref="PPQ">Parma Penyanë Quettaron</a></i> (PPQ) from the early 2000s. There were words of similar meaning created by Tolkien that appeared in later publications, so I would use one of those instead of this neologism.</p>
+[1664305583] √(G)LOS «snow, whiteness» (root)
+  источники: PE17/026.1603, PE17/069.2905, PE17/160.2701, PE17/160.2803, PE17/160.3107, PE17/161.0402, PE17/161.1601, RGEO/61.6605, SA/los.001, VT42/18.2107
+  заметка Eldamo (Пол Штрак): <p>In Tolkien’s writing the root √<i>(G)LOS</i> is mostly used for “snow” but also for “white”. The earliest indications of this root are words from the <i>Gnomish Lexicon</i> of the 1910s such as G. <i><a l="g" v="gloss">gloss</a></i> “white, clear white”, G. <i><a l="g" v="glost">glost</a></i> “whiteness” and (possibly) G. <i><a l="g" v="glui">glui</a></i> “snow” (GL/40), indicating an (unattested) early root *ᴱ√<i><a l="ep" v="LOSO">LOSO</a></i> of similar meaning. The (plural) adjective ᴱQ. <i><a l="eq" v="lossa">losse</a></i> “white” appears in the ᴱQ. <i><a l="eq" v="Oilima Markirya">Oilima Markirya</a></i> poem of the late 1920s (MC/213), indicating this root spread to other branches of the Elvish languages.</p> <p>The first clear mention of this root is in <i>The Etymologies</i> of the 1930s where ᴹ√<i><a l="mp" v="GOLOS">GOLOS</a></i> is given as the basis for ᴹQ. <i><a l="mq" v="olos(se)">olos(se)</a></i> and N. <i><a l="n" v="gloss">gloss</a></i> “snow, fallen snow” (Ety/GOLÓS). In later writings the root √<i>LOS</i> appears several times as the basis for snow words (PE17/26, 69, 160-161; RGEO/61). The last mention of this root is in notes on <i>The Rivers and Beacon-hills of Gondor</i> from 1967-69, where Tolkien gave the root as √<i>(G)LOS</i> with the underlying meaning “white”, with two distinct Sindarin derivatives S. <i><a l="s" v="loss">loss</a></i> “snow” [noun] and S. <i><a l="s" v="gloss">gloss</a></i> “snow white” [adj.] (VT42/18). Given this <i>l/gl</i> variation in Sindarin, likely the strengthened form √<i>GLOS</i> was a sporadic, Sindarin-only innovation.</p>
+  [4090566891] ᴹ√GOLOS «*snow, white» (root)
+    источники: Ety/GOLÓS.001, Ety/LOT(H).023
+    [1075098011] ᴱ√LOSO «» (root)
+      источники: 
+  [2448270335] √LOS «» (root)
+    источники: 
+    см.: ✶ (G)LOS
+
+=== Z050 — разметка: балл 2, механизм mtn, мотив: вереск — растение высоких пустошей; неологизировано с новой этимологией
+[852150533] ᴺQ. oricon «heather» (n)
+  источники: 
+  от: ✶ RŌ/ORO
+  [1289110423] ᴱQ. orikon «heather» (n)
+    источники: PME/070.7204, QL/070.6401
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="orikon">orikon</a></i> “heather” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s based on the early root ᴱ√<i><a l="ep" v="ORO¹">ORO¹</a></i> having to do with steep and rising things (QL/70; PME/70).</p> <p><b>Neo-Quenya:</b> Since √<i><a l="p" v="RŌ/ORO">ORO</a></i> “rise” survives in Tolkien’s later writings, I would retain ᴺQ. <i><a l="nq" v="oricon">oricon</a></i> “heather” for purposes of Neo-Quenya.</p>
+[471662883] √RŌ/ORO «up(wards); rise (up), go high, mount» (root)
+  источники: Let/426.3409, NM/176.1107, PE17/063.3903, PE17/063.3905, PE17/064.3608, PE17/112.4308, PE17/171.0401, PE17/182.3101, PE18/088.1904, PE18/089.1203, PE18/106.1112, PE22/129.2205 …
+  заметка Eldamo (Пол Штрак): <p>This invertible root had a long history in Tolkien’s writings. Its earliest iteration was as a pair of roots in the <i>Qenya Lexicon</i> of the 1910s: ᴱ√<i><a l="ep" v="OÐO">OŘO</a></i> [OÐO] with derivatives having to do with the “dawn”, which it was much confused with ᴱ√<i><a l="ep" v="ORO¹">ORO¹</a></i> whose derivatives were rising things (QL/70). The latter had derivatives like ᴱQ. <i><a l="eq" v="orme¹">orme</a></i> “summit, crest, hilltop” and ᴱQ. <i><a l="eq" v="orto-">orto-</a></i> “raise” (QL/70), and Tolkien mentioned an inverted variant ᴱ√<i><a l="ep" v="RŌ">RŌ</a></i> or ᴱ√<i>ROHO</i> with derivatives like ᴱQ. <i><a l="eq" v="róna-">róna-</a></i> “arise, rise, ascend” (QL/80). The contemporaneous <i>Gnomish Lexicon</i> also gave it as in an invertible root ᴱ√<i>rō-, oro</i> with derivatives like G. <i><a l="g" v="oros">oros</a></i> “rising” and G. <i><a l="g" v="ront">ront</a></i> “high, steep” (GL/63, 66).</p> <p>The root reappeared in <i>The Etymologies</i> of the 1930s as ᴹ√<i><a l="mp" v="RŌ/ORO">ORO</a></i> “up, rise, high” and ᴹ√<i>RŌ</i> “rise” (Ety/ORO, RŌ). The root was mentioned very frequently in his writings from the 1930s, 40s, 50s and 60s, generally glossed “rise” or “up(wards)”. Thus √<i>RŌ/ORO</i> “rise” was very well established in Tolkien’s mind, but distinct ᴱ√<i><a l="ep" v="OÐO">OŘO</a></i> “*dawn” seems to have been abandoned very early.</p>
+  [124470579] ᴹ√RŌ/ORO «rise, up, high» (root)
+    источники: Ety/ORO.001, Ety/ORO.007, Ety/RŌ.001, Ety/RŌ.004, EtyAC/ORO.015, EtyAC/RŌ.001, PE18/039.0310, PE22/098.1412
+    [3158671873] ᴱ√OÐO «*dawn» (root)
+      источники: LT1A/Oromë.013, QL/070.8401
+      [2158000913] ᴱ√OŘO «*dawn» (root)
+        источники: 
+        см.: ᴱ✶ OÐO
+    [2921863187] ᴱ√ORO¹ «steepness, rising» (root)
+      источники: GL/66.1501, LT1A/Kalormë.030, LT1A/Oromë.026, LT1A/Orossi.028, LT1A/Tavrobel.073, QL/070.5701, QL/080.4905
+    [3830426003] ᴱ√RŌ «*rise» (root)
+      источники: QL/080.4901, QL/080.4902
+    [3515147371] ᴹ√ORO «rise, up, high» (root)
+      источники: 
+      см.: ᴹ✶ RŌ/ORO
+  [2999379865] √ORO «up(wards); rise (up), go high, mount» (root)
+    источники: 
+    см.: ✶ RŌ/ORO
+
+=== Z051 — разметка: балл 2, механизм mph-f, мотив: евангелие — сеть, улавливающая людей; сочинено
+[404694877] ᴺQ. raitando «gospel» (n)
+  источники: 
+  элементы: Q. raita-¹
+[2463173891] Q. raita-¹ «to make network or lace; to catch in a net» (vb)
+  источники: PE22/159.0515, PE22/159.0517, PE22/159.0602, PE22/159.0603, PE22/159.0710, VT42/12.0311, VT42/12.0312, VT42/12.0404
+  заметка Eldamo (Пол Штрак): <p>A verb appearing as <i>rea</i> or <i>raita</i> in notes on <i>The Rivers and Beacon-hills of Gondor</i> from 1967-69, with glosses “make network or lace” and “catch in a net” as derivatives of the root √<i><a l="p" v="RAY¹">RAY</a></i> “net, knit, contrive network or lace; involve in a network, enlace” (VT42/11). In a draft of this etymology appearing in <i>Late Notes on Verb Structure</i> (LVS) from 1969, the verb was simply glossed “to net” and the root was glossed “net; knit (contrive a network); catch, involve (in a net)”, while the verb’s present form †<i>rea</i> was marked as archaic beside modern[?] <i>ráya</i>, along with a strong past <i>raine</i> (PE22/159).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would use the easier-to-conjugate verb form <i>raita</i> with strong-past <i>raine</i> and (modernized) present <i>raitea</i>, and would assume <i>rea</i> was archaic. Compare its homonym <i><a l="q" v="raita-²">raita-</a></i> “smile” which has a half-strong past <i>reante</i> “smiled” (PE17/182).</p>
+  [2875913343] Q. rëa- «to make network or lace» (vb)
+    источники: 
+    см.: Q. raita-¹
+
+=== Z052 — разметка: балл 2, механизм feat, мотив: печень — плотный орган; неологизировано с новой этимологией
+[1313624043] ᴺS. rôn «liver» (n)
+  источники: 
+  от: ✶ RON²
+  [2700941727] G. rôn² «liver» (n)
+    источники: GL/65.8401
+    заметка Eldamo (Пол Штрак): <p>The word G. <i><a l="g" v="rôn²">rôn⁽²⁾</a></i> “liver” appeared in the <i>Gnomish Lexicon</i> of the 1910s, but its etymology is unclear (GL/65). Q. <i><a l="q" v="Rána">rāna</a></i> “moon” was written in pencil nearby, but this seems to be from an earlier layer of the lexicon, and may be unrelated.</p> <p><b>Neo-Sindarin:</b> I’d retain ᴺS. <i><a l="ns" v="rôn">rôn</a></i> “liver” for purposes of Neo-Sindarin, perhaps as a derivative of the later root √<i><a l="p" v="RON²">RON</a></i> “solid, firm”, since (a) there are no later words for “liver” and (b) the word <i>rôn</i> does not appear with any other meaning in later writings.</p>
+[4158663553] √RON² «solid, tangible, firm» (root)
+  источники: PE17/145.4609, PE17/183.0101
+  заметка Eldamo (Пол Штрак): <p>A root in Quenya Notes (QN) from 1957 glossed “solid, tangible, firm” with derivative Q. <i><a l="q" v="ronda">ronda</a></i> “solid, firm” (PE17/183). It had a couple variants: √<i><a l="p" v="GRON">GRON</a></i> &gt; S. <i><a l="s" v="grond">grond</a></i> “solid, tangible, firm”, also the name of Melkor’s hammer, as well as √<i><a l="p" v="SRON">SRON</a></i> &gt; Q. <i><a l="q" v="hrón">hrón</a></i>/S. <i><a l="s" v="rhû²">rhû</a></i> “matter” and Q. <i><a l="q" v="hrondo">hrondo</a></i>/S. <i><a l="s" v="rhond">rhond</a></i> “body”. The root √<i><a l="p" v="SRON">SRON</a></i> appeared again with the gloss “flesh, substance, matter” in etymological notes associated with the essay <i>Of Death and the Severance of Fëa and Hrondo</i> from the late 1950s, along with both Q. <i><a l="q" v="hrón">hrón</a></i> “matter” and Q. <i><a l="q" v="hrondo">hrondo</a></i> “physical body” (MR/231 note #26). However, in the title of this essay <i>hrondo</i> was revised to Q. <i><a l="q" v="hröa">hröa</a></i> (MR/217), elsewhere derived from primitive ✶<i><a l="p" v="srawā">srawā</a></i> (MR/350); see the entry on √<i><a l="p" v="SRAW">SRAW</a></i> for further discussion (MR/330).</p> <p>Regarding S. <i><a l="s" v="grond">grond</a></i>: in <i>The Etymologies</i> of the 1930s this word was derived instead from the unglossed root ᴹ√<i><a l="mp" v="RUD">RUD</a></i>, which had derivatives ᴹQ. <i><a l="mq" v="runda">runda</a></i> “rough piece of wood” and ON. <i><a l="on" v="runda">runda</a></i> &gt; N. <i><a l="n" v="grond">grond</a></i> “club” (Ety/RUD); it also had strengthened variant ᴹ√<i>G-RUD</i> (EtyAC/G-RUD).</p> <p><b>Neo-Eldarin:</b> Despite the change of Q. <i><a l="q" v="hrondo">hrondo</a></i> &gt;&gt; Q. <i><a l="q" v="hröa">hröa</a></i>, I think √<i>SRON</i> might be retained …
+
+=== Z053 — разметка: балл 2, механизм mtn, мотив: мочиться — по горькой влаге; сочинено
+[3432496583] ᴺS. saera- «to urinate» (vb)
+  источники: 
+  элементы: N. saer
+  [3187787495] G. pigla- «to make urine» (vb)
+    источники: GL/64.1401, GL/64.1402
+    от: ᴱ✶ PIQI
+    заметка Eldamo (Пол Штрак): <p>A verb appearing as G. <i><a l="g" v="pigla-">pigla-</a></i> or <i>pictha-</i> “make urine” in the <i>Gnomish Lexicon</i> of the 1910s (GL/64), probably based on the early root ᴱ√<i><a l="ep" v="PIQI">PIQI</a></i> which had Quenya derivatives having to do with bitterness (QL/74).</p> <p><b>Neo-Sindarin:</b> I would update this verb to ᴺS. <i><a l="ns" v="saera-">saera-</a></i> “to urinate” based on the later word [N.] <i><a l="n" v="saer">saer</a></i> “bitter” (Ety/SAG).</p>
+    [2188881503] G. pictha- «to make urine» (vb)
+      источники: 
+      см.: G. pigla-
+[3988422785] N. saer «bitter» (adj)
+  источники: Ety/SAG.007
+
+=== Z054 — разметка: балл 2, механизм spec, мотив: пахать — давить, вжимать плуг в землю; сочинено
+[2118069007] ᴺQ. sahyasta- «to till» (vb)
+  источники: 
+  от: ✶ SYAD
+  заметка Eldamo (Пол Штрак): <p>A neologism for “to till” coined by Luinyelle posted on 2025-01-25 in the Vinyë Lambengolmor Discord Server (VLDS), based on an ancient frequentative form of √<i><a l="p" v="SYAD">SYAD</a></i> “shear through”.</p>
+[3970706861] √SYAD «compress» (root)
+  источники: PE18/101.1512, PE19/092.1405
+  заметка Eldamo (Пол Штрак): <p>The most notable use of this root was in the derivation of the name Q. <i><a l="q" v="Sangahyando">Sangahyando</a></i> “Throng-cleaver”, the name of a sword in Tolkien’s earlier writings back in the 1910s (QL/81) but ultimately becoming the name of a warrior of Umbar in <i>The Lord of the Rings</i> appendices (LotR/1048). The first iteration of this root was as ᴱ√<i><a l="ep" v="HYAÐA">HYAÐA</a></i> “plough through” in the <i>Qenya Lexicon</i> of the 1910s, with derivatives like ᴱQ. <i><a l="eq" v="hyanda¹">hyanda</a></i> “a blade, share” and ᴱQ. <i><a l="eq" v="hyar">hyar</a></i> “a plough” (QL/41). In the contemporaneous <i>Gnomish Lexicon</i> it had derivatives like G. <i><a l="g" v="hanna-">hanna-</a></i> “mow, cleave” (GL/48). In <i>The Etymologies</i> of the 1930s, it appeared as ᴹ√<i><a l="mp" v="SYAD¹">SYAD</a></i> “shear through, cleave (through)” with derivatives like ᴹQ. <i><a l="mq" v="hyar-">hyar-</a></i> “cleave”, ᴹQ. <i><a l="mq" v="hyatse">hyatse</a></i> “cleft, gash” and N. <i><a l="n" v="hast">hast</a></i> “axe-stroke” (Ety/SYAD); it replaced a deleted variant ᴹ√<i>KHYAD</i> “cleave” (EtyAC/KHYAD).</p> <p>However, in the first version of <i>Tengwesta Qenderinwa</i> (TQ1), also from the 1930s, Tolkien gave ᴹ√<i><a l="mp" v="SYAD²">SYAD</a></i> the gloss “compress” (PE18/51), and in the <i>Outline of Phonetic Development</i> (OP1) from the 1940s {ᴹ√<i>KHYAD</i> &gt;&gt;} ᴹ√<i>SYAD</i> had the derivative ᴹQ. <i><a l="mq" v="hyarna">hyarna</a></i> “compact, compressed” (PE19/45). Similar forms appeared in the second version of <i>Tengwesta Qenderinwa</i> (TQ2) and <i>Outline of Phonology</i> (OP2) from the early 1950s (PE18/101; PE19/92). However, in between these two sets of documents, in the <i>Quenya Verbal System</i> (QVS) from 1948, Tolkien gave ᴹ√ …
+  [726874591] ᴹ√SYAD¹ «shear through, cleave (through)» (root)
+    источники: Ety/STAG.035, Ety/SYAD.001, EtyAC/KHAM.075, EtyAC/KHYAD.001, PE22/102.0811
+    [925339581] ᴱ√HYAÐA «plough through» (root)
+      источники: GL/48.0803, LT2A/Gurtholfin.062, QL/041.5201, QL/081.7101
+      [1353090765] ᴱ√HYAŘA «plough through» (root)
+        источники: 
+        см.: ᴱ✶ HYAÐA
+  [2102469119] ᴹ√SYAD² «compress» (root)
+    источники: PE18/051.3007, PE19/045.3708, PE19/045.4606
+
+=== Z055 — разметка: балл 2, механизм feat, мотив: скамеечка — тугая набитая подушка; сочинено
+[431953339] ᴺQ. sarassë «hassock, footstool» (n)
+  источники: 
+  от: ᴹ✶ STAR
+  заметка Eldamo (Пол Штрак): <p>A neologism for “hassock, footstool” created by Boris Shapiro in <i><a ref="PPQ">Parma Penyanë Quettaron</a></i> (PPQ) from the early 2000s, based to N. <i><a l="n" v="tharas">tharas</a></i> of the same meaning.</p>
+[3892365993] ᴹ√STAR «stiff» (root)
+  источники: Ety/BEL.116, Ety/DING.016, Ety/STAR.001, Ety/WŌ.058, PE22/112.2712
+
+=== Z056 — разметка: балл 2, механизм img, мотив: корунд — твёрдое солнце, сияющий камень; сочинено
+[3289515269] ᴺQ. sardanar «corundum, (lit.) hard sun» (n)
+  источники: 
+  элементы: Q. sarda, Q. Anar
+  заметка Eldamo (Пол Штрак): <p>A neologism for “corundum” coined by Valerie on 2022-05-12 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="sarda">sarda</a></i> “hard” and <i><a l="q" v="Anar">Anar</a></i> “sun”.</p>
+[3241401725] Q. sarda «hard (*as stone)» (adj)
+  источники: VT39/17.0404
+  от: ᴹ✶ SAR
+[2475504767] Q. Anar «Sun» (n)
+  источники: Let/425.3805, MC/222.3201, MR/044.0903, MRI/Anar.001, NM/280.2109, NM/281.2107, PE17/038.1815, PE17/148.1011, PE17/152.2508, PE21/86.1015, S/099.3005, SA/nár.055 …
+  заметка Eldamo (Пол Штрак): <p><i>Anar</i> is the most common Quenya name for the Sun and was derived from primitive ✶<i><a l="p" v="Anār">Anār</a></i>, an augmented form of the root √<i><a l="p" v="NAR">NAR</a></i> “fire” (Let/425; PE17/38; Ety/ANÁR; SD/302, 306). In the uninflected form the <a l="q" v="long final vowels were shortened">long vowel shortens as usual in final syllables</a>, but its stem form is probably <i>Anár-</i> as with the name <i><a l="q" v="Anárion">Anárion</a></i> (LotR/1044) and the plural <i>coranári</i> of <i><a l="q" v="coranar">coranar</a></i> “sun-round” (PM/126). When suffixes with consonant clusters are added, however, the <i>á</i> shortens such as with <i>Anarinya</i> “my Sun” (LR/72).</p> <p><b>Conceptual Development:</b> This term appeared in <i>Silmarillion</i> drafts of the 1930s with the gloss “Heart of Flame” (LR/240) and as ᴹQ. <i><a l="mq" v="Anar">Anar</a></i> “sun” in <i>The Etymologies</i> of the 1930s, already with the derivation given above (Ety/ANÁR, NAR¹).</p>
+  [3912520739] ᴹQ. Anar «Sun» (n)
+    источники: Ety/ANÁR.008, Ety/NAR¹.010, EtyAC/ANÁR.007, LR/041.3601, LR/072.2206, LR/240.2211, LRI/Anar.001, PE22/019.1906, PE22/023.1804, SD/306.0809, SDI2/Anar.001
+
+=== Z057 — разметка: балл 2, механизм mtn, мотив: банкир — считающий камешками (лат. calculus); сочинено
+[2861663233] ᴺQ. sarnomo «banker» (n)
+  источники: 
+  элементы: Q. sar
+  заметка Eldamo (Пол Штрак): <p>A neologism for “banker” coined by Helge Fauskanger for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT). It might be an agental formation based on <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>) “small stone”, which could sometimes refer to precious stones.</p>
+[3855390275] Q. sar «stone (small)» (n)
+  источники: LotR/0375.1514-2
+  заметка Eldamo (Пол Штрак): <p>A word for “stone”, most notably in the name Q. <i><a l="q" v="Elessar">Elessar</a></i> “Elfstone” (LotR/375). The genitive for that name was given as <i>Elesarno</i> (PE22/158; VT49/28), so the stem for this word is probably <i>sarn-</i>, especially given its better-attested Sindarin cognate S. <i><a l="s" v="sarn">sarn</a></i>. It is a derivative of the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, and referred to a small (individual) stone (Ety/SAR), as opposed to Q. <i><a l="q" v="ondo">ondo</a></i> which is stone as a material or large rocks or bodies of stone.</p> <p><b>Conceptual Development:</b> The earliest hint of this word was ᴱQ. <i><a l="eq" v="sar">sar</a></i> “earth, soil” in Early Qenya Word-lists of the 1920s, but this was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139). ᴹQ. <i><a l="mq" v="sar">sar</a></i> “(small) stone” appeared in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, but there it had a plural <i>sardi</i> and hence a stem form of <i>sard-</i> (Ety/KEM). In that document, N. <i><a l="n" v="sarn">sarn</a></i> was “stone as material” and hence not directly related. But later S. <i><a l="s" v="sarn">sarn</a></i> was used for individual stones, and thus was probably a direct cognate of Q. <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>), as discussed above.</p>
+  [4281546245] ᴹQ. sar «stone (small)» (n)
+    источники: Ety/SAR.003, Ety/SAR.005
+    [4030809621] ᴱQ. sar «earth, soil» (n)
+      источники: PE16/139.0401
+      заметка Eldamo (Пол Штрак): <p>A word for “earth, soil” in Early Qenya Word-lists of the 1920s, but it was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139).</p>
+
+=== Z058 — разметка: балл 2, механизм mph-s, мотив: горчица — мелкие круглые зёрна-ягодки; сочинено
+[2570342329] ᴺQ. sinapio «mustard» (n)
+  источники: 
+  элементы: ᴺQ. pio
+  заметка Eldamo (Пол Штрак): <p>A neologism for “mustard” coined by Helge Fauskanger in his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT). Its second element is [ᴱQ.] <i><a l="nq" v="pio">pio</a></i> “berry”, but I’m not sure what the first element is intended to be.</p>
+[1864746583] ᴺQ. pio «berry, plum, cherry» (n)
+  источники: 
+  [2115963873] ᴱQ. pio «berry, plum, cherry» (n)
+    источники: LT2A/Silpion.019, PE16/143.4001, QL/061.0507, QL/074.2001, VT40/08.2002
+    заметка Eldamo (Пол Штрак): <p>A word appearing as pseudo-root ᴱQ. <i><a l="eq" v="pio">PIO</a></i> “plum, (berry), cherry” in the <i>Qenya Lexicon</i> of the 1910s, which Tolkien indicated was possibly connected to the early roots ᴱ√<i><a l="ep" v="PIẆI">PIẆI</a></i> or ᴱ√<i><a l="ep" v="PINI">PINI</a></i> (QL/74). Elsewhere in the document Tolkien said <i>pio</i> was a type of fruit “like cherries, plums, etc.” (QL/61). In Early Qenya Word-lists of the 1920s, Tolkien instead had ᴱQ. <i>pie</i> “berry” (PE16/143).</p> <p><b>Neo-Quenya:</b> I’d retain ᴺQ. <i><a l="nq" v="pio">pio</a></i> for purposes of Neo-Quenya for small fruits with seeds like plums, cherries and berries.</p>
+    [1867604777] ᴱQ. pie «berry» (n)
+      источники: 
+      см.: ᴱQ. pio
+
+=== Z059 — разметка: балл 2, механизм img, мотив: алоэ — дерево пикирующего орла (eaglewood); сочинено
+[501425665] ᴺQ. sortöa «aloe, (lit.) eaglewood» (n)
+  источники: 
+  элементы: ᴹ✶ THOR(ON), Q. töa
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Helge Fauskanger for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), apparently a combination of ᴹ√<i><a l="mp" v="THOR(ON)">THOR(ON)</a></i> which was the basis of eagle words with <i><a l="q" v="töa">töa</a></i>.</p>
+[3408200903] ᴹ√THOR(ON) «come swooping down» (root)
+  источники: Ety/THOR.001, Ety/THOR.002, Ety/THOR.071, EtyAC/THOR.005
+  заметка Eldamo (Пол Штрак): <p>Tolkien used similar Elvish words for “eagle” for much of this life. The first appearance of its root was ᴱ√<i><a l="ep" v="ÞORO">ŠORO⁽²⁾</a></i> “eagle” from the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="sor(ne)">sorne</a></i> “eagle” and ᴱQ. <i><a l="eq" v="sornion">sornion</a></i> “eyrie” (QL/86). Gilson, Hostetter, Wynne and Smith suggested that the <i>Š</i> may represent more ancient <i>Þ</i>, and Gnomish derivatives from the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="thorn">thorn</a></i> “eagle” and G. <i><a l="g" v="thrond">thrond</a></i> “eyrie, pinnacle” confirm that the actual early root was *ᴱ√<i>ÞORO</i> (GL/73). In <i>The Etymologies</i> of the 1930s Tolkien gave the root as ᴹ√<i><a l="mp" v="THOR(ON)">THOR</a></i> or ᴹ√<i>THÓRON</i> “come swooping down” with derivatives like ᴹQ. <i><a l="mq" v="soron">soron</a></i>/N. <i><a l="n" v="thoron">thoron</a></i> “eagle” and N. <i><a l="n" v="thôr¹">thôr</a></i> “swooping, leaping down” (Ety/THOR). In a 1972 letter to Richard Jeffery, Tolkien gave primitive form ✶<i><a l="p" v="thorono">thorono</a></i> “eagle” as the basis for Q. <i><a l="q" v="soron">sorno</a></i>/S. <i><a l="s" v="thoron">thoron</a></i>, testifying to the enduring nature of this root (Let/427).</p>
+  [3023813881] ᴱ√ÞORO «eagle» (root)
+    источники: LT1A/Sorontur.006, QL/086.1601
+    [2624698297] ᴱ√ŠORO «» (root)
+      источники: 
+      см.: ᴱ✶ ÞORO
+[2769781381] Q. töa «wood (as material)» (n)
+  источники: PE17/115.2110, VT39/06.1711
+  заметка Eldamo (Пол Штрак): <p>A word for “wood” mentioned in passing in notes on the <i>Quendi and Eldar</i> essay from 1959-60 (VT39/6), also appearing in a list of “large &amp; small” roots from around 1968 with the gloss “wood as material” and derived from the root √<i><a l="p" v="TAW">TAW</a></i> “wood” (PE17/115).</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s Tolkien instead had ᴹQ. <i><a l="mq" v="tavar">tavar</a></i> “wood (material)” derived from primitive ᴹ✶<i><a l="mp" v="tawar">tawar</a></i> of the same meaning, from the extended root ᴹ√<i><a l="mp" v="TAWAR">TÁWAR</a></i> “wood, forest” (Ety/TÁWAR). In this earlier conception, the <i>awa</i> became <i>ava</i> rather than <a l="aq" v="[j], [w] often reduced between vowels">reducing to <i>oa</i></a> because the initial <i>a</i> was stressed. Stress alone was probably not enough to preserve ancient <i>áwa</i> in Tolkien’s later conception of the language’s phonetic development.</p>
+  [2461710201] ᴹQ. tavar «wood (material)» (n)
+    источники: Ety/TÁWAR.031
+    [2837657007] ᴱQ. aldare «wood» (n)
+      источники: PE14/007.3003
+      от: ᴱ✶ ALA²
+      элементы: ᴱQ. alda, ᴱQ. -re
+      заметка Eldamo (Пол Штрак): <p>A word glossed “wood” in the margins of Tolkien’s notes on <i>The Creatures of the Earth</i> from the 1910s, clearly an elaboration ᴱQ. <i><a l="eq" v="alda">alda</a></i> “tree” as suggested by Patrick Wynne and Christopher Gilson (PE14/7).</p>
+
+=== Z060 — разметка: балл 2, механизм mtn, мотив: бронза — металл ремесла, изделий; неологизировано с новой этимологией
+[526150623] ᴺQ. tambë «bronze, ⚠️copper» (n)
+  источники: 
+  от: ✶ TAM
+  [1465212759] ᴱQ. tambe «copper, bronze» (n)
+    источники: LT1/100.4105, LT1A/Aulë.078, LT1A/Tilkal.021, PME/088.8705, PME/088.8706, QL/088.7701, QL/088.7702
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="tambe">tambe</a></i> “copper, bronze” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> based on the early root ᴱ√<i><a l="ep" v="TAMA">TAMA</a></i> “beat; smelt, forge” (QL/88).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would retain ᴺQ. <i><a l="nq" v="tambë">tambë</a></i> for “bronze”, but would use the later word Q. <i><a l="q" v="urus">urus</a></i> for “copper”.</p>
+[1213611223] √TAM «construct» (root)
+  источники: PE17/107.4010, PE17/186.3201
+  заметка Eldamo (Пол Штрак): <p>There were two roots in competition for “construction” words in Tolkien’s later writing: √<i>TAM</i> and √<i><a l="p" v="TAN¹">TAN</a></i>. The first appearance of these was ᴱ√<i><a l="ep" v="TAMA">TAMA</a></i> “(beat) smelt, forge” in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="tambe">tambe</a></i> “copper” and ᴱQ. <i><a l="eq" v="tamin">tamin</a></i> “forge” (QL/88). In the contemporaneous <i>Gnomish Lexicon</i> it had derivatives like G. <i><a l="g" v="tam">tăm</a></i> “copper” and G. <i><a l="g" v="tambos">tambos</a></i> “cauldron” (GL/69).</p> <p>In <i>The Etymologies</i> of the 1930s the early root reappeared as ᴹ√<i><a l="mp" v="TAM">TAM</a></i> “knock” with derivatives like ᴹQ. <i><a l="mq" v="tamba-">tamba-</a></i>/N. <i><a l="n" v="tamma-">tamma-</a></i> “knock” and ᴹQ. <i><a l="mq" v="tambaro">tambaro</a></i>/N. <i><a l="n" v="tavor">tavor</a></i> “woodpecker, knocker” (Ety/TAM; EtyAC/TAM). However, for “construction” words Tolkien introduced a new root ᴹ√<i><a l="mp" v="TAN¹">TAN</a></i> “make, fashion” with derivatives like ᴹQ. <i><a l="mq" v="tano">tano</a></i> “craftsman, smith”, ᴹQ. <i><a l="mq" v="tanwe">tanwe</a></i> “craft, thing made, device, construction” and ᴹQ. <i><a l="mq" v="kentano">kentano</a></i>/N. <i><a l="n" v="cennan">cennan</a></i> “potter” (Ety/TAN). The root ᴹ√<i>TAN</i> was the basis for several names: ᴹQ. <i><a l="mq" v="Martan(o)">Martan(o)</a></i> “Earth-smith”, ᴹQ. <i><a l="mq" v="Tintánie">Tintánie</a></i> “Star-maker”, and ᴹQ. <i><a l="n" v="Cirdan">Cirdan</a></i> “Shipbuilder” (Ety/TAN).</p> <p>The root √<i>TAN</i> appeared several times in Tolkien’s later writings with the glosses “make with tools” (PE17/96) and “construct” (PE17/106). But the names ᴹQ. <i><a l="mq" v="Martan(o)">Martan(o …
+  [3990894317] ᴹ√TAM «knock» (root)
+    источники: Ety/PEL(ES).043, Ety/TAM.001
+    [1881006173] ᴱ√TAMA «beat; smelt, forge» (root)
+      источники: LT1A/Aulë.074, QL/088.7601, QL/089.6605
+  [2618686727] √TAN¹ «construct, make with tools» (root)
+    источники: PE17/069.1904, PE17/096.2309, PE17/107.2109, PE17/108.0504, PE17/108.0601, PE17/186.3501
+    [4056221833] ᴹ√TAN¹ «make, fashion» (root)
+      источники: Ety/GAWA.036, Ety/KIR.010, Ety/MBAR.027, Ety/TAN.001

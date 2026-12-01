@@ -1,0 +1,106 @@
+D1642	mtn	1	EM	BP	y	3	горе → слёзы, его внешнее проявление
+D0914	mtn	1	SR	MO	y	2	вверх → подниматься: направление в движение
+D0994	spec	0	GR	GR	-	2	
+D0231	spec	0	QN	QN	-	2	
+D0122	same	0	QN	QN	-	3	
+D1921	mtn	1	SR	SR	y	1	около, вокруг → касаясь, на (англ. about)
+D1787	same	0	SP	SP	-	3	
+D1912	same	0	SR	SR	-	3	
+D1855	mtn	2	PA	PA	n	1	резать ножницами → сжимать лезвиями
+D0620	same	0	SO	SO	-	3	
+D0367	mph	1	SR	SR	y	1	«чем» в сравнении → «сверх, за» (лат. praeter)
+D1136	mtn	2	AV	TM	n	1	тенистый от деревьев → день Древ (Два Древа)
+D0391	same	0	QN	QN	-	3	
+D0815	mph	1	SR	PW	y	3	путь → жила в породе (англ. lode)
+D0736	same	0	PW	PW	-	3	
+D1333	gen	0	MK	MK	-	3	
+D1190	mph	1	SP	EM	y	3	чёрный → мрачный, угрюмый
+D0393	same	0	MT	MT	-	3	
+D0706	gen	0	AV	AV	-	2	
+D0607	same	0	MK	MK	-	3	
+D1990	gen	0	MO	MO	-	3	
+D1965	same	0	SP	SP	-	3	
+D0648	same	0	SR	SR	-	3	
+D1019	gen	1	PW	DF	y	2	пещера → любая подземная выработка, жильё
+D0628	gen	1	SR	SR	y	1	«то у тебя» → «то вдали» (лат. iste)
+D1773	same	0	MT	MT	-	2	
+D1383	mtn	1	SP	PW	y	3	белый → снег, белое по преимуществу
+D0396	same	0	SR	SR	-	3	
+D1405	same	0	QN	QN	-	3	
+D1234	spec	1	QN	AN	y	2	мелочь → мошка (англ. mite)
+D1230	mtn	1	PA	PT	y	3	связать → удерживать, хранить
+D0466	mtn	1	PW	PW	y	3	облако → небо (др.-сканд. ský → sky)
+D1833	gen	1	TM	TM	y	3	сутки → раз, случай (рус. «в другой день»)
+D0567	mph	1	AN	AN	y	2	змей → червь (др.-англ. wyrm)
+D0110	mtn	1	MO	SR	y	3	раскинуться в стороны → в стороне
+D1861	same	0	TM	TM	-	3	
+D1590	mtn	1	MT	PA	n	2	умелый мастер → деятельный, занятой
+D0771	same	0	TM	TM	-	3	
+D0835	mph	1	EM	PA	y	2	суровый, трудный → жёсткий (англ. tough)
+D0257	gen	0	SP	SP	-	3	
+D1648	same	0	MK	MK	-	3	
+D1931	spec	0	MO	MO	-	3	
+D1208	mtn	1	CA	CA	y	2	кисть → бахрома, кайма из кистей
+D0062	spec	0	BP	BP	-	3	
+D0090	mtn	1	PA	SO	y	3	отпустить → позволить (англ. let)
+D1692	same	0	RB	RB	-	3	
+D0609	same	0	SP	SP	-	3	
+D1083	mtn	1	MO	SR	y	3	идти → путь, по которому идут
+D1315	mph	1	RB	LJ	y	2	ад → заточение, темница
+D0920	gen	0	SP	SP	-	2	
+D1548	mph	1	PW	CA	y	3	облако → покров, завеса
+D0212	gen	0	FD	FD	-	2	
+D0770	same	0	BP	BP	-	3	
+D1110	ref	0	SR	SR	-	3	
+D0817	mtn	1	AV	AV	y	2	процветать → растить, сажать
+D1397	repl	-	RB	MO	-	2	
+D1994	same	0	AN	AN	-	3	
+D0224	gen	0	AN	AN	-	3	
+D0749	mph	1	GR	GR	y	2	«что» → «кто»: смена класса местоимения
+D1395	gen	0	SO	SO	-	3	
+D1450	mtn	1	PW	DF	y	2	бухта → гавань, укрытие для судов
+D1784	same	0	SP	SP	-	3	
+D1963	same	0	MK	MK	-	3	
+D1141	mph	1	BP	SR	y	3	горло → узкий проход (рус. горловина)
+D0898	same	0	LM	LM	-	3	
+D0218	same	0	GR	GR	-	3	
+D0692	gen	0	SR	SR	-	3	
+D1503	same	0	SO	SO	-	3	
+D1021	same	0	PA	PA	-	3	
+D0386	same	0	PA	PA	-	3	
+D0776	mtn	2	TM	TM	n	1	старейший → вечно старый и юный (Бомбадил)
+D1460	same	0	QN	QN	-	2	
+D0899	same	0	PW	PW	-	3	
+D1686	same	0	MO	MO	-	3	
+D1399	mph	2	PW	PA	n	1	остров → корабль (плавучий Тол Эрессеа)
+D0884	mtn	1	BP	BP	y	2	грызть → кусать: соседние действия зубов
+D0156	mtn	1	SO	SO	y	2	править → высокий, благородный
+D1154	same	0	SR	SR	-	3	
+D1618	mtn	1	PW	PW	y	3	солнце → его огонь
+D0671	spec	0	MT	MT	-	2	
+D1343	mtn	1	EM	MO	y	2	спугнуть → заставить вспорхнуть, разбежаться
+D0790	same	0	BP	BP	-	3	
+D0452	same	0	QN	QN	-	3	
+D1027	gen	1	SO	SR	y	2	царство → область, край
+D0432	same	0	TM	TM	-	3	
+D0082	mtn	1	SR	SR	y	2	конец → нижний конец, основание
+D1594	mtn	1	PW	SP	y	3	дуть → шум ветра
+D1856	gen	0	GR	GR	-	2	
+D1100	opp	2	MO	MO	n	2	движение от места → к месту
+D1515	mtn	1	TM	SP	y	3	ночь → глубокая тень
+D1191	spec	0	GR	GR	-	3	
+D1049	spec	0	GR	GR	-	3	
+D1453	repl	-	QN	SP	-	3	
+D1326	mtn	1	AV	SP	y	3	дуб → твёрдый (рус. «дубовый»)
+D1858	mtn	1	BP	MO	y	2	жизнь → шевеление, признак жизни
+D1177	same	0	PW	PW	-	3	
+D1980	same	0	PA	PA	-	3	
+D0946	repl	-	PW	PW	-	1	
+D1212	mtn	2	PA	FD	n	1	капля → вино, сочащийся сок
+D0943	ref	0	SR	SR	-	3	
+D1119	same	0	PW	PW	-	3	
+D1218	same	0	TM	TM	-	3	
+D1895	same	0	AN	AN	-	3	
+D1168	same	0	PA	PA	-	3	
+D1605	gen	0	GR	GR	-	2	
+D1402	mtn	1	PW	TM	y	3	ветер → ветреный месяц (фр. ventôse)

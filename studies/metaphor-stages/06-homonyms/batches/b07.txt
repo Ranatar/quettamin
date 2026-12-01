@@ -1,0 +1,94 @@
+H0605 [слово ~ слово] «seat» ~ «million; (vaguely) a very great number»
+H1086 [слово ~ слово] «to cross, go athwart, cross rivers» ~ «lofty, high, tall»
+H0101 [слово ~ слово] «to look (at)» ~ «master, lord, possessor»
+H1410 [слово ~ слово] «exiled» ~ «*your (emphatic possessive familiar)»
+H1228 [слово ~ слово] «contract» ~ «to wed»
+H0673 [слово ~ слово] «crooked finger; little finger» (от √«*finger») ~ «half»
+H0046 [слово ~ слово] «to appear, seem» (от √«*dream») ~ «height, stature»
+H1025 [слово ~ слово] «board» (от √«arrange») ~ «to open, unfold, spread»
+H1303 [слово ~ слово] «to split» ~ «it is hot»
+H0745 [слово ~ слово] «I, me» ~ «we, us (inclusive)»
+H1165 [слово ~ слово] «time, the course of time; (properly) lapse» (от √«*flow of time») ~ «*lost» (от √«*flow of time»)
+H1253 [слово ~ слово] «but; and» ~ «dry sand, grit»
+H1043 [имя ~ слово] «Hammer of the Underworld» ~ «weighty, ponderous»
+H1195 [слово ~ слово] «then» ~ «them, they  (inanimate)»
+H1260 [слово ~ слово] «that which, what» ~ «them, they (inanimate)»
+H0432 [корень ~ корень] «day» ~ «have, hold»
+H1284 [слово ~ слово] «bolster, cushion» ~ «bruised, scarred, hurt»
+H0364 [корень ~ корень] «*name» ~ «*idea, invention, devise»
+H0236 [слово ~ слово] «thousand» ~ «maple»
+H0134 [имя ~ слово] «Nessa» ~ «bride»
+H0728 [слово ~ слово] «tongue» ~ «hammer»
+H0812 [имя ~ слово] «Singer» ~ «beautiful (of sound), sweet, melodious; soft, gentle, light»
+H0031 [слово ~ слово] «wild, untamed» ~ «bank (especially of a river)»
+H1117 [имя ~ слово] «Moon» ~ «silver light, starlight»
+H1200 [слово ~ слово] «that, there» (от √«that, there, then; demonstrative») ~ «them, they  (inanimate)»
+H0969 [слово ~ слово] «to rise» ~ «*to raise»
+H0480 [слово ~ слово] «jaw» ~ «to give, present; †to add to»
+H1340 [слово ~ слово] «to refuse, forbid» ~ «strong or curt refusal»
+H0898 [слово ~ слово] «worse» ~ «secret, dark; hoarded»
+H1022 [слово ~ слово] «this by us» ~ «to stand»
+H1201 [корень ~ корень] «sit (down)» ~ «call to, summon, name by name»
+H1119 [слово ~ слово] «male (of any kind)» (от √«beget») ~ «thigh»
+H0534 [корень, раньше → позже] «honour, revere» → «other, different (of larger numbers)»
+H0241 [слово ~ слово] «hollow» ~ «*mouth (including tongue, lips and teeth), speech apparatus»
+H0404 [слово ~ слово] «hot, red» ~ «[stead]fast» (от √«endure»)
+H0749 [имя ~ слово] «(Dread) Imprisoner» ~ «doomsman, judge»
+H0055 [слово ~ слово] «ear, handle (of a jar)» ~ «ourselves»
+H1485 [слово ~ слово] «southern» ~ «wounded»
+H1421 [слово ~ слово] «flesh, living flesh, body» ~ «elder [tree]»
+H0731 [слово ~ слово] «cooked, done; overdone» (от √«cook, bake») ~ «bow (for shooting)»
+H0672 [слово ~ слово] «to rise» ~ «to raise»
+H0209 [слово ~ слово] «young» ~ «evening»
+H1071 [слово ~ слово] «then» ~ «that, there» (от √«that, there, then; demonstrative»)
+H0958 [слово ~ слово] «to build, fashion, construct, make» ~ «form, shape»
+H0684 [слово ~ слово] «ray of sun» ~ «necklace»
+H1185 [слово ~ слово] «full, whole, all» ~ «to fill, complete»
+H0465 [корень ~ корень] «pour, flow fast» ~ «*negative»
+H0112 [слово ~ слово] «flash» ~ «very, extremely»
+H0655 [слово ~ слово] «one, only, alone, a single» ~ «to remain»
+H0512 [слово ~ слово] «*to dwell» ~ «to watch (all senses), guard»
+H0165 [слово ~ слово] «first, ?primary» ~ «in place, local»
+H0362 [корень ~ корень] «*slow; left» ~ «long»
+H0256 [слово ~ слово] «under» ~ «thigh»
+H0688 [корень, раньше → позже] «*fringe» → «point out, indicate»
+H0821 [слово ~ слово] «to grow» ~ «day»
+H0350 [корень ~ корень] «mother» ~ «depict, portray»
+H0027 [слово ~ слово] «high; king or queen (in compounds)» ~ «thither, beyond»
+H1138 [слово ~ слово] «sea» ~ «adult, manly, vigorous»
+H0371 [слово ~ слово] «beautiful (of sound), sweet, melodious; soft, gentle, light» ~ «*to sing, make music» (от √«sing, make a musical sound»)
+H0830 [слово ~ слово] «hole, opening» (от √«open, begin») ~ «ye»
+H1255 [слово ~ слово] «crook, hook» ~ «ten»
+H0570 [имя ~ имя] «Sun-maiden» ~ «Summer»
+H1075 [слово ~ слово] «expectation, hope» (от √«cleave, remain») ~ «folk, people, †army»
+H0849 [корень ~ корень] «fade, die away, grow faint» ~ «revolve»
+H0564 [имя ~ слово] «*Christ» ~ «son»
+H1388 [слово ~ слово] «southern» ~ «helmet»
+H0199 [слово ~ слово] «upwards, towards the top» ~ «case, vessel»
+H0946 [слово ~ слово] «sinking, going down; west» ~ «mind, thought»
+H0217 [слово ~ слово] «to slay» ~ «eighteen»
+H0028 [слово ~ слово] «lion» ~ «bank (especially of a river)»
+H1233 [слово ~ слово] «who» ~ «lo!, what a ..., what is more»
+H0068 [слово ~ слово] «or, otherwise» ~ «to alter, change»
+H0584 [слово ~ слово] «dusk» ~ «to hiss»
+H1401 [слово ~ слово] «clever» ~ «to do/make a thing (with fine work)»
+H0549 [слово ~ слово] «then, at that time» ~ «hall, dwelling, house»
+H0349 [слово ~ слово] «bread» ~ «to tarry, linger»
+H1036 [слово ~ слово] «damp, wet» ~ «rain»
+H0560 [слово ~ слово] «high; high above, high up» ~ «they; 3rd pl. neut. pronoun»
+H0107 [слово ~ слово] «that (there)» ~ «hush, be silent»
+H1457 [корень ~ корень] «*soon» ~ «solid, tangible, firm»
+H1387 [слово ~ слово] «saint (f.)» ~ «old»
+H0115 [слово ~ слово] «but» ~ «before (of time); at back (of place)»
+H1385 [корень ~ корень] «bare, nude» ~ «*free»
+H0057 [слово ~ слово] «up(wards)» ~ «more»
+H0037 [слово ~ слово] «as, like, in manner of» ~ «eye, eyeball, pupil»
+H0301 [слово ~ слово] «woman» ~ «grief, sorrow»
+H0842 [слово ~ слово] «spark, sparkle, twinkle of stars» (от √«sparkle, spark») ~ «his»
+H1103 [корень ~ корень] «be, exist» ~ «to, towards»
+H0038 [корень, раньше → позже] «juice» → «believe (that statements, reports, traditions, etc. are) true, accept as fact»
+H0407 [слово ~ слово] «closed, shut, private» ~ «speech»
+H0205 [слово ~ слово] «to beat» ~ «board» (от √«arrange»)
+H0032 [имя ~ слово] «Aule» ~ «wolfhowl»
+H0034 [слово ~ слово] «then» ~ «them, they (inanimate)»
+H0763 [слово ~ слово] «flat isle on a river» ~ «ten»

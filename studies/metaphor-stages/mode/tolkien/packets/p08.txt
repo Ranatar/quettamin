@@ -1,0 +1,138 @@
+=== K085 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: перворождённые → народ звёзд: одни и те же эльфы (ᴹ✶ edēlā → ✶ eledā); разметка: mtn 2, мотив: мост: эльфы — перворождённые и звёздный народ (ᴹ✶ ednōno → ✶ eledā)
+[1234785859] ✶ eledā «star-folk, of the stars» (n)
+  источники: Let/281.2111, Let/386.3203, PE17/140.1706, PE17/141.0602, PE17/141.1901, PE17/142.1001, PE21/73.3213, PE21/73.3214, PE21/77.1203, PE21/81.1904, PE23/141.1106, PE23/141.1107 …
+  [2611912093] ᴹ✶ eledā «Star-folk, Elf» (n)
+    источники: PE21/64.0208, PE21/64.0214, PE21/64.3701, PE21/64.3904, PE21/64.3905, SD/358.3804, SD/401.3410, SDI2/Eledâi.001
+    от: ᴹ✶ ELED
+    [1257433683] ᴹ✶ edel- «Star-folk, Elf» (n)
+      источники: Ety/ELED.083
+    [165518329] ᴹ✶ edēlā «firstborn, eldest» (n)
+      источники: EtyAC/EDE.007, EtyAC/EDE.018
+    [1353382305] ᴹ✶ ednōno «firstborn» (n)
+      источники: EtyAC/NŌ.041
+
+=== K086 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: стоять напротив → переходить на ту сторону (ᴱN. athra- → S. athra-¹)
+[2801522269] S. athra-¹ «to cross (to and fro)» (vb)
+  источники: PE17/014.3402, PE17/014.3801, PE17/014.4001
+  заметка Eldamo (Пол Штрак): <p>A verb for “to cross (to and fro)” based on the root √<i><a l="p" v="THAR¹">THAR</a></i>, also used as a prefix (PE17/14).</p> <p><b>Conceptual Development:</b> The Early Noldorin Dictionary of the 1920s had ᴱN. <i><a l="en" v="athra-">athra-</a></i> “to face, look in a certain direction, oppose” &lt; ᴱON. <i>anthra-</i> based on ᴱN. <i><a l="en" v="ant">ant</a></i> “face, front”.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would assume this verb (and prefix) is used for either crossing back and forth as in <i><a l="s" v="athrabeth">athrabeth</a></i> “conversation”, or a static crossing such as <i>i iant athra i hîr</i> “the bridge crosses the river”. For crossing in a single direction, I would use [N.] <i><a l="n" v="athrada-">athrada-</a></i> “to cross, traverse”, as in <i>i adan athrada i eryd</i> “the man crosses the mountains [one way]”. For the Early Noldorin sense “to face” I would use ᴺS. <i><a l="ns" v="nevra-">nevra-</a></i>.</p>
+  [405874769] ᴱN. athra- «to face, look in a certain direction, oppose» (vb)
+    источники: PE13/160.1701, PE13/160.1703, PE13/160.1901, PE13/160.1903, PE13/160.1905, PE13/160.2001, PE13/160.2003, PE13/160.2005
+
+=== K087 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: вне Валинора → тьма: мост — Свет Древ (ᴹQ. Arvalin → Q. Avathar)
+[3715859017] Q. Avathar «Shadows» (place-name)
+  источники: LT1/082.2605, LT1I/Avathar.001, MR/284.0503, MR/291.4106, MRI/Arvalin.015, MRI/Avathar.001, MRI/Vastuman.001, SI/Avathar.001, SMI/Arvalin.014, SMI/Avathar.001, WJ/404.0508, WJI/Avathar.001
+  от: ✶ WATHAR
+  заметка Eldamo (Пол Штрак): <p>A region in the far south of Aman where <i><a l="s" v="Ungoliant"/></i> dwelled before she was recruited by <i><a l="s" v="Morgoth"/></i> to destroy the Two Trees (S/73-4). Its meaning is uncertain. In one place (MR/284) Tolkien declared that it was ancient Quenya with the meaning “Shadows”. Elsewhere (WJ/404) he said it was not an Elvish word at all and was probably adapted from <a href="../language-pages/lang-val.html">Valarin</a>. Its use of “th” [θ] means this name must have been archaic or from the <a href="../language-pages/lang-van.html">Vanyarin</a> dialect, since <a l="q" v="[θ] became [s]"/> by the time of the Noldorin exile.</p> <p>Likely it is derived from the root √<i><a l="p" v="WATHAR"/></i> as originally suggested by Carl Hostetter (VT42/28 note #17), and pointed out to me by Lokyt.</p> <p><b>Conceptual Development:</b> The earliest mention of this region was perhaps the name ᴱQ. <i><a l="eq" v="Harwalin"/></i> “Near the Valar” (QL/39), though this form had many variations. The issue is confused in Tolkien’s very early writing, because this name was often interchanged with ᴱQ. <i><a l="eq" v="Eruman"/></i> (later Q. <i><a l="q" v="Araman"/></i>). In the <i>Lost Tales</i>, Tolkien eventually settled on the name ᴱQ. <i><a l="eq" v="Arvalin"/></i> “Nigh Valinor” (LT1/22), and the region retained this name for a long time, appearing in <i>The Etymologies</i> from the 1930s as ᴹQ. <i><a l="mq" v="Arvalin"/></i> “Outside Valinor” (Ety/AR²). It wasn’t until Tolkien’s <i>Silmarillion</i> revisions from the 1950s-60s that the name changed to its final form, first (briefly) <i><a l="q" v="Vastuman"/></i> of unclear meaning, then <i>Avathar</i> (MR/291).</p>
+  [825792407] Q. Vastuman «» (place-name)
+    источники: MR/291.4312, MRI/Arvalin.014
+    [914349023] ᴹQ. Arvalin «Outside Valinor» (place-name)
+      источники: Ety/AR².011, LRI/Arvalin.001, MR/291.4201, MRI/Arvalin.001, SMI/Arvalin.001, SMI/Avathar.008
+      элементы: ᴹQ. ar-, ᴹQ. Valinor
+      [697071749] ᴱQ. Arvalin «Nigh Valinor» (place-name)
+        источники: GL/20.4007, GL/20.4205, GL/20.5904, GL/31.9303, GL/31.9305, GL/48.2801, LT1/022.1601, LT1/079.0603, LT1/082.2510, LT1/131.0901, LT1/155.3501, LT1/170.2901 …
+        [4004526593] ᴱQ. Harwalin «Near the Valar» (place-name)
+          источники: GL/48.3303, LT1/022.1602, LT1/022.1603, LT1/079.0703, LT1/085.1401, LT1/131.1302, LT1/155.3402, LT1/155.3502, LT1/155.3507, LT1A/Eruman.209, LT1I/Eruman.029, LT1I/Eruman.030 …
+
+=== K088 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: гномы-нолдор — знатоки преданий (ᴹ✶ ñgolodō → ✶ ñgolodō)
+[2395762935] ✶ ñgolodō «lore-master, sage» (n)
+  источники: MR/350.1607, MR/470.3304, PE17/139.2904, PE17/139.3201, PE17/140.1708, PE17/141.2001, PE17/153.0701, PE19/076.1905, PE21/81.1711, PM/360.0608, WJ/364.3511, WJ/379.0909 …
+  от: ✶ ÑGOLOD
+  [2386956293] ᴹ✶ ñgolodō «gnome» (n)
+    источники: PE19/036.0305, PE19/058.2401, PE21/33.0901, PE21/33.0909
+    от: ᴹ✶ ÑGOLOD
+    [253754151] ᴱ✶ Ngol(o)dō- «» (n)
+      источники: PE13/145.2503
+      от: ᴱ✶ ŊOLO
+      [3414889169] ᴱ✶ ŋolđō «» (n)
+        источники: GL/41.1102
+        от: ᴱ✶ ŊOLO
+
+=== K089 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: внутри → под: соседние положения (ᴹ√(N)DI → ✶ ndī)
+[1791652041] ✶ ndī «beneath, not touching, under» (prep)
+  источники: PE17/095.0201
+  [2343378117] ᴹ√(N)DI «in» (root)
+    источники: EtyAC/NDI.001
+
+=== K090 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: в → как: место в образ (G. avin → S. be); разметка: mph 2, мотив: внутри → в качестве, подобно (G. bi → S. be)
+[1296856217] S. be «in; ?as, like» (prep)
+  источники: AotM/062.5803, SD/129.0205
+  от: ✶ bē
+  заметка Eldamo (Пол Штрак): <p>A preposition in the <i>King’s Letter</i> appearing as <i>ben</i> “in the”. Carl Hostetter’s suggested it is connected to the root √<i><a l="p" v="MI/IMI"/></i> “in” via the strengthened form <i>MBI</i> that appears in Q. <i><a l="q" v="imbë¹"/></i> “between” (VT31/19-20). David Salo instead proposed that it may be a cognate of Q. <i><a l="q" v="ve¹"/></i> “as, like” derived from primitive ✶<i><a l="p" v="bē"/></i>, suffixed with a form of the definite article <i>-n</i> and having the sense “as in the [Shire-reckoning]” (SG/226). This second option seems more likely to me; the primitive form ✶<i>bē</i> was not published when Carl Hostetter made his analysis.</p> <p><b>Conceptual Development:</b> There are some words in the <i>Gnomish Lexicon</i> of the 1910s that have similar forms and the meaning “in”; see G. <i><a l="g" v="ba">ba</a></i> “in” for discussion (GL/21). The <i>Gnomish Lexicon</i> also had G. <i><a l="g" v="fel">fel</a></i> “like (as av.); as, like”, apparently meaning it was both an adverb and a preposition (GL/34). It might have been related to the early root ᴱ√<i><a l="ep" v="VĪ">VĪ</a></i> “as” that was the basis for ᴱQ. <i><a l="eq" v="ve">ve</a></i> “as, like” (QL/101), though why the Gnomish form has a voiceless spirant <i>f</i> rather than voiced <i>v</i> is unclear.</p> <p>The <a l="en" v="Nebrachar poem">Nebrachar poem</a> from around 1930 has ᴱN. <i><a l="en" v="a">a</a></i> “like” in the phrase <i><a l="en" v="dir avosaith a gwaew hinar">dir avosaith a gwaew hinar</a></i> “like a wind, dark through gloomy places” (MC/217).</p>
+  [3540500607] G. ba «in» (prep)
+    источники: GL/21.0301, GL/21.0305, GL/21.0308, GL/21.0310
+    заметка Eldamo (Пол Штрак): <p>A preposition for “in” in the <i>Gnomish Lexicon</i> of the 1910s (GL/21). With the article it has the form <i>bi-</i> and without the article <i>b’-</i> or <i>ba</i>, presumably pre-vocalic and pre-consonantal. It was equivalent to ᴱQ. <i><a l="eq" v="ve"/></i> “as, like”, which in the contemporaneous <i>Qenya Lexicon</i> was derived from the early root ᴱ√<i><a l="ep" v="VĪ">VĪ</a></i> “as” (QL/101). On other pages of the <i>Gnomish Lexicon</i> Tolkien previously had G. <i><a l="g" v="avin"/></i> “into”, G. <i><a l="g" v="bi"/></i> “in”, G. <i><a l="g" v="bin"/></i> “into”, and G. <i><a l="g" v="bir"/></i> “in, within, inside”, all deleted but more in keeping with the <i>Qenya Lexicon</i> root (GL/20, 22).</p>
+    [3769534933] G. bi «in» (prep)
+      источники: GL/20.8604, GL/22.8601
+      [69833001] G. avin «into» (prep)
+        источники: GL/20.8601
+      [734103849] G. bin «into» (prep)
+        источники: GL/20.8605, GL/22.8801
+      [4284118577] G. bir «in, within, inside» (prep)
+        источники: GL/22.8701
+
+=== K091 — кандидат в раздел «смена значения»; разметка: opp 2, мотив: после → до: смена точки отсчёта (G. ob → N. eb)
+[323464029] S. ab «after [of time]» (prep)
+  источники: WJ/387.3001-1
+  от: ✶ PĀ/APA
+  заметка Eldamo (Пол Штрак): <p>A prefix for “after” seen in words like <i><a l="s" v="Abonnen">Abonnen</a></i> “After-born” and <i><a l="s" v="aphad-">aphad-</a></i> “follow” = <i>ab</i> + <i><a l="s" v="pad-">pad-</a></i> “*After-walk” (WJ/387). S. <i>ab</i> is the equivalent of Q. <i><a l="q" v="apa¹">apa</a></i> of the same meaning.</p> <p><b>Conceptual Development:</b> A likely precursor is G. <i><a l="g" v="ob">ob</a></i> “after, close behind (time and place)” from the <i>Gnomish Lexicon</i> of the 1910s (GL/61), probably based on some form of the early root ᴱ√<i><a l="ep" v="POT-I">POT-I</a></i> having to do with behind and after (QL/75). Drafts of the <i>Lord of the Rings</i> appendixes had a prefix <i><a l="s" v="eb">eb</a></i> probably meaning “*before” in the month names <i><a l="n" v="Ebloer">Ebloer</a></i> &gt;&gt; <i><a l="s" v="Eblaer">Eblaer</a></i> “*Before-summer” as opposed to <i><a l="n" v="Cadloer">Cadloer</a></i> &gt;&gt; <i><a l="s" v="Cadlaer">Cadlaer</a></i> “*After-summer” (PM/135-136).</p> <p><b>Neo-Sindarin:</b> In Tolkien’s later writings, the Quenya equivalent <i><a l="q" v="epë">epë</a></i> was usually used for “after (of time)”, so I would not use S. <i>eb</i> for “before”. I would, however, use <i>ab</i> for “after” as both a prefix and preposition. Based on Quenya usage, S. <i>ab</i> is probably limited to “after” of time, not place.</p>
+  [3873479807] S. eb «?before» (prep)
+    источники: PM/136.1606-1
+    от: ✶ epe
+    [561080031] N. eb «?before» (prep)
+      источники: PM/136.0103-1
+      от: ᴹ✶ epe
+      [2221776847] G. ob «after, close behind (time and place)» (prep)
+        источники: GL/61.8501
+        от: ᴱ✶ POT-I
+
+=== K092 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: граница → предел меры, довольно (G. farn → N. farn)
+[1175638055] N. farn «enough» (adj pron)
+  источники: Ety/PHAR.024, EtyAC/PHAR.056
+  заметка Eldamo (Пол Штрак): <p>A word in <i>The Etymologies</i> of the 1930s glossed “enough” derived from the root ᴹ√<i><a l="mp" v="PHAR">PHAR</a></i> “reach, go all the way, suffice” (Ety/PHAR; EtyAC/PHAR). It might function as either an adjective or a pronoun, for example: <i>sa nen farn</i> “that [is] enough water” vs. <i>sa farn</i> “that [is] enough”.</p> <p><b>Conceptual Development:</b> The <i>Gnomish Lexicon</i> of the 1910s had G. <i><a l="g" v="farn">farn</a></i> “mark, boundary; shore” (GL/34). Early Noldorin word-lists had ᴱN. <i><a l="en" v="farn">farn</a></i> without any translation (PE13/143).</p>
+  [2059535183] ᴱN. farn «[unglossed]» (?)
+    источники: PE13/143.3701
+    [419574407] G. farn «mark, boundary; shore» (n)
+      источники: GL/34.2001
+      от: ᴱ✶ VARA
+
+=== K093 — кандидат в раздел «смена значения»; разметка: opp 2, мотив: разъединять → соединять; англ. cleave (G. er(e)tha- → S. ertha-)
+[117181755] S. ertha- «to unite» (vb)
+  источники: S/113.2012-2
+  от: ✶ ER
+  заметка Eldamo (Пол Штрак): <p>A verb implied by <i><a l="s" v="aderthad">aderthad</a></i> “reuniting” (S/113), probably a causative form of √<i><a l="p" v="ER">ER</a></i> “one”, hence = “*make one”.</p> <p><b>Conceptual Development:</b> A similar verb G. <i><a l="g" v="er(e)tha-">ertha-</a></i> or <i>eretha-</i> appeared in the <i>Gnomish Lexicon</i> of the 1910s, but with a different meaning: “to isolate; [by extension] rob, deprive” (GL/33). This earlier verb was likely based on G. <i><a l="g" v="ereth">ereth</a></i> “solitude” (GL/32).</p>
+  [4234762415] G. er(e)tha- «to isolate; to rob, deprive» (vb)
+    источники: GL/33.0401, GL/33.0402
+
+=== K094 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: пена озера → брызги звёзд: мерцающие капли (G. Elwing → N. Elwing); разметка: mph 2, мотив: пена озера → брызги звёзд: россыпь (G. Ailwing → N. Elwing)
+[330095655] S. Elwing «Star-spray» (fem-name)
+  источники: Let/282.0405, Let/448.1204, LotRI/Elwing.001, MRI/Elwing.001, PM/349.0504, PM/365.2407, PM/369.1903, PM/376.1909, PMI/Elwing.001, S/235.0107, SA/wing.005, SI/Elwing.001 …
+  элементы: S. êl, S. gwing
+  заметка Eldamo (Пол Штрак): <p>Granddaughter of <i><a l="s" v="Lúthien"/></i>, beloved of Q. <i><a l="q" v="Eärendil"/></i> and mother of <i><a l="s" v="Elrond"/></i> and <i><a l="s" v="Elros"/></i>, her name is translated “Star-spray” (S/235, Let/448). This name is a combination of <i><a l="s" v="êl"/></i> “star” and the lenited form of <i><a l="s" v="gwing"/></i> “spray” (SA/wing; PM/365 note #55, 376 note #24).</p> <p><b>Conceptual Development:</b> Her name appeared as G. <i><a l="g" v="Elwing"/></i> in the earliest <i>Lost Tales</i> (LT2/241), but in the <i>Gnomish Lexicon</i> from this period her name was translated “Lake Foam”, a variant of the name G. <i><a l="g" v="Ailwing"/></i> (GL/17, 32). In <i>The Etymologies</i> from the 1930s, Tolkien revised the meaning of the initial element of N. <i><a l="n" v="Elwing"/></i>, first deriving it from ᴹ√<i><a l="mp" v="ƷEL"/></i> “sky” (Ety/ƷEL), then from ᴹ√<i><a l="mp" v="EL"/></i> “star” (Ety/EL). Thereafter, her name remained “Star-spray”, but Tolkien did at times consider that the second element <i>-wing</i> might be borrowed from a non-Sindarin language, either from the language of the Green Elves (PM/349) or from Bëorian (PM/369).</p>
+  [1020489969] N. Elwing «Star-spray» (fem-name)
+    источники: Ety/EL.015, Ety/EL.040, Ety/ƷEL.041, LRI/Elwing.001, RSI/Elwing.001, SDI2/Elwing.001, SMI/Elwing.001, TII/Elwing.001, WRI/Elwing.001
+    элементы: N. el, N. gwing
+    [321478267] G. Ailwing «Lake Foam» (fem-name)
+      источники: GL/17.7901, GL/32.7303, PE13/108.4801, PE13/108.4802, PE13/108.5001
+      элементы: G. ail, G. gwing
+    [3703090807] G. Elwing «Lake Foam» (fem-name)
+      источники: GL/17.7905, GL/32.7301, LT2A/Elwing.001, LT2I/Elwing.001
+
+=== K095 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: заставить быть → станет, будет (ᴱN. tha- → S. tho-)
+[2539317313] S. tho- «*will be» (vb)
+  источники: VT50/23.1302
+  от: ✶ thā
+  заметка Eldamo (Пол Штрак): <p>The word {<i>natho</i> &gt;&gt;} <i>thor</i> “*will be” appeared in the so-called “Túrin Wrapper” from the late 1950s as a future form of the verb <i><a l="s" v="na-"/></i> “is”; see that entry for discussion.</p> <p><b>Conceptual Development:</b> There was a similar verb ᴱN. <i><a l="en" v="tha-">tha-</a></i> “to make, cause to be” in Early Noldorin Word-lists derived from primitive ᴱ✶<i><a l="ep" v="s’ta-">s’ta-</a></i> (PE13/153). The later verb[?] <i>tho-</i> “will be” could be related, but was more likely inspired by the Sindarin <a l="s" v="future">future</a> suffix <i>-ath</i>, which was based on primitive ✶<i><a l="p" v="thā">thā</a></i> “then, next” in notes from the late 1940s and early 1950s (PE22/97, 131). In Sindarin phonetic development, *<i>thā</i> would <a l="s" v="[au], [ae] became [o], [e] in polysyllables">become <i>tho</i> in an unstressed position</a>; compare imperative <i>no</i> “be!” (VT44/24) clearly derived from primitive ✶<i>nā</i>.</p>
+  [2437156613] ᴱN. tha- «to make, cause to be» (vb)
+    источники: PE13/128.0201, PE13/153.7201, PE13/153.7208, PE13/153.7210, PE13/153.7303, PE13/153.7305, PE13/153.7306, PE13/153.7308, PE13/153.7402, PE13/153.7404, PE13/153.7406, PE13/153.8003 …
+
+=== K096 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: грозный → клык: острое как страшное (N. Gorgos → S. Carchost)
+[914046723] S. Carchost «Fang Fort» (place-name)
+  источники: LotRI/Carchost.001, LotRI/Towers of the Teeth.005, RC/601.2912, SA/carak.022
+  заметка Eldamo (Пол Штрак): <p>One of the Towers of the Teeth along with its companion <i><a l="s" v="Narchost"/></i> (LotR/900), translated “Fang Fort” in Tolkien’s “Unfinished Index” of <i>The Lord of the Rings</i> (RC/601). This name is a combination of <i><a l="s" v="carch"/></i> “fang” and <i><a l="s" v="ost"/></i> “fort(ress)” (SA/carak).</p> <p><b>Conceptual Development:</b> When it was first named specifically in <i>Lord of the Rings</i> drafts from the 1940s, this fort was already called N. <i><a l="n" v="Carchost"/></i> (SD/23), though the earlier names N. <i><a l="n" v="Gorgos"/></i> “Dire-castle” (TI/344) and N. <i><a l="n" v="Kirith Naglath"/></i> “Cleft of the Teeth” (WR/137) may have been precursors to this name.</p>
+  [2513379721] N. Carchost «» (place-name)
+    источники: SD/023.0211, SDI1/Carchost.001
+    элементы: N. carch, N. ost
+    [1352369311] N. Gorgos «Dire-castle» (place-name)
+      источники: SDI1/Gorgos.001, TI/344.1704, TII/Gorgos.001, WRI/Gorgos.001
+      элементы: N. goroth, N. ost
+      заметка Eldamo (Пол Штрак): <p>Name of a tower near Cirith Ungol glossed “Dire-castle” in <i>Lord of the Rings</i> drafts from the 1940s, along with its companion <i><a l="n" v="Nargos"/></i> (TI/344). It seems to be a combination of some form of <i><a l="n" v="goroth"/></i> “horror” and <i><a l="n" v="ost"/></i> “(walled) city”. It might be a precursor to later <i><a l="s" v="Carchost"/></i>, one of the towers at the entrance to the Gates of Mordor in the published version of <i>The Lord of the Rings</i>.</p>

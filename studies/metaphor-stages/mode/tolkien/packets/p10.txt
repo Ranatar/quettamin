@@ -1,0 +1,124 @@
+=== K109 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: избыток → ограничение, противопоставление (G. ach → S. ach²)
+[2091206437] S. ach² «*but» (conj)
+  источники: VT50/15.0501
+  [3939509697] G. ach «too, *excessively» (adv)
+    источники: GL/17.3201, PE13/108.0401
+
+=== K110 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: книга → письменный штрих: часть написанного (ᴱQ. tekka → ᴹQ. tekko)
+[3502421423] ᴹQ. tekko «stroke (of pen or brush), accent [´]» (n)
+  источники: Ety/TEK.061, PE22/021.1203, PE22/049.2402
+  [1912860543] ᴱQ. tekka «book» (n)
+    источники: QL/090.5801
+
+=== K111 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: листва → дерево с приметной листвой (ᴹQ. farne → Q. farnë)
+[479841379] Q. farnë «ash, rowan» (n)
+  источники: PE17/083.1105, PE17/083.1602
+  заметка Eldamo (Пол Штрак): <p>A Quenya noun for the rowan-tree, appearing in an explanation of the name <i><a l="q" v="Orofarnë">Orofarnë</a></i> “Mountain Ash” in notes from the 1950s, though Tolkien marked it with a “?” as uncertain (PE17/83). Its older form was either <i>fărnĭ</i> or primitive ✶<i><a l="p" v="pharne">pharne</a></i>; if the former, its stem form would be <i>farni-</i>.</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> from the 1930s, a similar word ᴹQ. <i><a l="mq" v="feren">feren/ferne</a></i> appears as the Quenya word for “beech-tree” under the root ᴹ√<i><a l="mp" v="PHER(EN)">PHER(EN)</a></i> (Ety/PHER). Conversely, ᴹQ. <i><a l="mq" v="farne">farne</a></i> appeared with the gloss “foliage” as a derivative of {ᴹ√<i><a l="mp" v="PHARAN">PHARAN</a></i> &gt;&gt;} ᴹ√<i><a l="mp" v="PHAS">PHAS</a></i> (EtyAC/PHARAN, PHAS). As names of trees, it is possible that Tolkien intended to replace <i>ferne</i> &lt; ᴹ√<i><a l="mp" v="PHER(EN)">PHER(EN)</a></i> with <i>farnë</i> &lt; √<i><a l="p" v="PHAR(AN)">PHAR(AN)</a></i>.</p> <p><b>Neo-Quenya:</b> For the purpose of Neo-Quenya writing, I think it is worth retaining both ᴹQ. <i><a l="mq" v="feren">feren</a></i> “beech” and Q. <i>farnë</i> “ash, rowan” (along with its Sindarin cognate S. <i><a l="s" v="faran">faran</a></i>) as etymological variants referring to two distinct species of trees. For the sense “foliage”, it is probably better to use the later word <i><a l="q" v="olass(i)ë">olass(i)ë</a></i>.</p>
+  [1210338713] ᴹQ. farne «foliage» (n)
+    источники: EtyAC/PHARAN.002, EtyAC/PHARAN.019, EtyAC/PHAS.004
+
+=== K112 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: срок жизни → годовой срок (ᴱQ. loa → ᴹQ. loa)
+[49544953] Q. löa «(seasonal) year, (lit.) (time of) growth, blooming» (n)
+  источники: CPT/1296.3301, CPT/1296.3403, CPT/1298.0101, CPT/1298.0302, LotR/1107.3504, LotR/1112.0305, MR/426.3705, MR/471.1501, MR/471.1505, NM/006.1808, NM/006.1813, NM/010.2008 …
+  заметка Eldamo (Пол Штрак): <p>The usual word for a “(seasonal) year” as a period of 365 days reflecting the turn of the seasons (LotR/1107; UT/327; MR/471). An Elvish <i>löa</i> begins in the spring (LotR/1107; PE17/159). It refers to the year “when the seasonal changes in vegetation were considered” (LotR/1107) may be contrasted with a <i><a l="q" v="coranar">coranar</a></i> “sun-round” which is year in the astronomical terms. More accurately it means a “(time of) growth, blooming”, and is derived from the root √<i><a l="p" v="LAW">LAW</a></i> “flourish [of plants]” (PM/126; PE17/159; VT42/10).</p> <p>A <i>löa</i> may also be contrasted with a <i><a l="q" v="yén">yén</a></i>, which is an Elvish long year of 144 years. For an Elf, a single solar year would not be a great length of time, and the age of an Elf is only measured in <i>löa</i> during childhood. An adult Elf (of a few centuries in age) would count their age in <i>yén</i>, and when saying “for years” in the sense of “for a long time”, an Elf would say <i>ýeni</i> instead of <i>löar</i>.</p> <p><b>Conceptual Development:</b> In the <i>Qenya Lexicon</i> of the 1910s, ᴱQ. <i><a l="eq" v="loa">loa</a></i> was derived from the early root ᴱ√<i><a l="ep" v="LAWA">LAWA</a></i> also having to do with the growth of plants, but it meant “life” and was an alternate name of ᴱQ. <i><a l="eq" v="Vána">Vána</a></i> (QL/52). Its use for “year” did not emerge until notes from 1948 in words like <i><a l="mq" v="elloa">elloa</a></i> “next year” and <i><a l="mq" v="nóloa">nóloa</a></i> “yesteryear” (PE22/124). See the entry for <i><a l="q" v="yén">yén</a></i> for earlier words that meant “(solar) year”.</p>
+  [2264576425] ᴹQ. loa «year» (n)
+    источники: PE22/124.1117-2
+    от: ᴹ✶ LAW
+    [2013868631] ᴱQ. loa «life» (n)
+      источники: QL/052.3001
+      заметка Eldamo (Пол Штрак): <p>A noun for “life” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="LAWA">LAWA</a></i>, apparently an alternate name of ᴱQ. <i><a l="eq" v="Vána">Vána</a></i> (QL/52).</p>
+
+=== K113 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: подобие → сопутствие: «как» → «с» (ᴱQ. ve → ᴹQ. ve)
+[3992639495] Q. ve¹ «as, like, similar, after the manner [of]» (prep)
+  источники: LotR/0377.2903, LotR/0377.3002, LotR/0377.3701, MC/222.0201, MC/222.1201, MC/222.1701, PE17/036.2904, PE17/063.0502, PE17/063.0505, PE17/063.0508, PE17/063.3212, PE17/069.3402 …
+  заметка Eldamo (Пол Штрак): <p>This was the Quenya preposition for “as, like” for much of Tolkien’s life. Its first appearance was all the way back in the <i>Qenya Lexicon</i> of the 1910s where ᴱQ. <i><a l="eq" v="ve">ve</a></i> “as, like” appeared under the early root ᴱ√<i><a l="ep" v="VĪ">VĪ</a></i> “as” (QL/101), though in that document there was another preposition ᴱQ. <i><a l="eq" v="se">se</a></i> or <i>sen</i> “as, like, in manner of” under the root ᴱ√<i><a l="ep" v="SĒ">SĒ</a></i> (QL/82). The preposition ᴱQ. <i>ve</i> was used for “like” in the <i><a l="eq" v="Oilima Markirya">Oilima Markirya</a></i> poem from around 1930 (MC/213), but in the <i>Quenya Verbal System</i> (QVS) from 1948 was translated as “with” (PE22/119).</p> <p>In the 1950s and 60s, <i>ve</i> appeared often with the translation “like” or “as”, most notably in the <i><a l="q" v="Namárië">Namárië</a></i> poem from <i>The Lord of the Rings</i> (LotR/377), the 1960s version of the <i><a l="q" v="Markirya">Markirya</a></i> poem (MC/222), and the <a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a> from 1969 (VT49/6-8). In this period <i>ve</i> was given several different derivations, from ✶<i>wē</i> in 1957 (VT49/10), ✶<i><a l="p" v="bē">bē</a></i> in notes from the late 1950s or early 1960s (VT49/32), and ✶<i>vai</i> in notes from 1968 (VT49/32).</p>
+  [2528452447] ᴹQ. ve «with» (prep)
+    источники: PE22/119.1304
+    [1495783007] ᴱQ. ve «as, like» (prep)
+      источники: GL/21.0402, MC/213.2201, MC/214.0201, PE15/69.5406, QL/101.2401, VT40/08.0701, VT40/08.1201
+      [562319295] ᴱQ. se «as, like, in manner of» (prep)
+        источники: QL/082.6301, QL/082.6302, QL/082.7306
+        [2718343487] ᴱQ. sen «as, like, in manner of» (prep)
+          источники: 
+          см.: ᴱQ. se
+
+=== K114 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: рост растений требует тепла, даёт обилие (ᴱ√LAWA → ᴹ√LAW)
+[3073446389] √LAW «flourish (green), grow» (root)
+  источники: PE17/159.1601, PE22/156.0715
+  заметка Eldamo (Пол Штрак): <p>This root was variously connected to life and warmth throughout Tolkien’s life. The earliest iteration of the root was ᴱ√<i><a l="ep" v="LAWA">LAWA</a></i> from the <i>Qenya Lexicon</i> of the 1910s whose meaning was described as “much same as <a l="ep" v="KOẎO">KOẎO</a> [have life], but used of a vegetable”; it had derivatives like ᴱQ. <i><a l="eq" v="laule">laule</a></i> “life, mode of life”, ᴱQ. <i><a l="eq" v="laute">laute</a></i> “living thing, (esp.) vegetable”, and ᴱQ. <i><a l="eq" v="lauke">lauke</a></i> “vegetable, plant (species)” (QL/52). In the contemporaneous <i>Gnomish Lexicon</i> it had derivatives like G. <i><a l="g" v="lauth">lauth</a></i> “a plant, herb” and G. <i><a l="g" v="laug">laug</a></i> “(of plants) alive, having sap, green, vigorous” (GL/53).</p> <p>In <i>The Etymologies</i> of the 1930s it was glossed “warm” with derivatives ᴹQ. <i><a l="mq" v="lauka">lauka</a></i> and N. <i><a l="n" v="lhaug">lhaug</a></i> of the same meaning (Ety/LAW). In the <i>Quenya Verbal System</i> (QVS) from 1948 it was glossed “abound” with a Quenya verb ᴹQ. <i><a l="mq" v="lauta-">lauta-</a></i> of the same meaning (PE22/103).</p> <p>The root √<i>LAW</i> appeared in notes from the late 1950s serving as the basis for Q. <i><a l="q" v="löa">loa</a></i> “sun-year”, originally with the sense ✶<i><a l="p" v="lawā">lawā</a></i> “growing, blooming”; it was also explicitly connected to its extended form √<i><a l="p" v="(G)LAWAR">LAWAR</a></i> with the sense “golden colour” (PE17/159). Its final appearance in currently published materials was in some Late Notes on Verbs from 1969, where it was given as √<i>LAW</i> “flourish (green), grow” with derivative Q. <i><a l="q" v="lauya-">lauya-</a></i> of the same meaning (PE22/156).</p> <p>Despite all these minor variations, the …
+  [1516242319] ᴹ√LAW «warm; abound» (root)
+    источники: Ety/LAW.001, PE22/103.2306
+    [3178149759] ᴱ√LAWA «*life (esp. plants)» (root)
+      источники: QL/052.0901, QL/052.2901
+
+=== K115 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: рядом, снаружи → вне (G. ed → S. ed¹)
+[3169907981] S. ed¹ «out, out of» (prep pref)
+  источники: PE17/051.3808-2, PE17/141.1102-2, WJ/367.0305
+  заметка Eldamo (Пол Штрак): <p>The basic Sindarin word for “out”. In <i>The Etymologies</i> of the 1930s it appeared in prefixal form N. <i><a l="n" v="ed-">ed-</a></i> under the root ᴹ√<i><a l="mp" v="ET">ET</a></i> “forth, out” (Ety/ET). In the <i>Quendi and Eldar</i> essay from 1959-60, Tolkien said <i>ed</i> “out, out of” was a derivative of primitive ✶<i><a l="p" v="et">et</a></i> (WJ/367), with hints that this preposition cause <a l="s" v="stop mutation">stop mutation</a>; see that entry for details.</p> <p><b>Conceptual Development:</b> The <i>Gnomish Lexicon</i> of the 1910s had G. {<i>ed</i> “close by” &gt;&gt;} <i><a l="g" v="edh">edh</a></i> “outside, on borders of, near, hard by, beside” with specialized mutations, probably an early version of stop mutation (GL/31). At this early stage it was likely derived from the root ᴱ√<i><a l="ep" v="EÐE">ERE</a></i> [EÐE] “out” (QL/36).</p>
+  [2454598975] N. ed- «forth, out» (pref)
+    источники: Ety/ET.008, Ety/ONO.027-1, Ety/REG.011-1, EtyAC/REG.029-1
+    [2747560771] G. edh «outside, near borders of, near, hard by, beside» (prep)
+      источники: GL/31.7701, GL/31.7804, GL/31.7808, GL/32.1901
+      от: ᴱ✶ EÐE¹
+      [1993934783] G. ed «close by» (prep)
+        источники: GL/31.7601, GL/31.8002
+        от: ᴱ✶ ETE
+
+=== K116 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: стержень-ось → вбитые колья ограды (ᴹQ. peltas → Q. peltas)
+[874080201] Q. peltas «fence of fixed stakes, a ‘pale’» (n)
+  источники: PE17/065.0407
+  [4006680025] ᴹQ. peltas «pivot» (n)
+    источники: Ety/PEL.014, Ety/PEL.016, Ety/TAK.058, Ety/TAK.059, PE19/057.4616, PE21/33.2504, PE21/37.1601, PE21/37.1602, PE21/37.1603, PE21/37.1604, PE21/37.1605, PE21/37.1606 …
+    [2780978951] ᴱQ. peltas «pivot» (n)
+      источники: PE14/042.1401, PE14/042.1403, PE14/042.1405, PE14/043.2202, PE14/044.0902, PE14/044.0903, PE14/044.0904, PE14/044.0905, PE14/044.1002, PE14/044.1003, PE14/044.1004, PE14/044.1005 …
+
+=== K117 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: вершина → орёл, гнездящийся на ней (ᴱQ. soron² → ᴹQ. soron)
+[1250275655] Q. soron «eagle» (n)
+  источники: Let/427.3106, PE22/159.0308, SA/thoron.006-1
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “eagle”, appearing in a number of compounds, derived from primitive ✶<i><a l="p" v="thorono">thorono</a></i> and the root ᴹ√<i><a l="mp" v="THOR(ON)">THOR(ON)</a></i> “come swooping down” (PE22/159; Let/427; Ety/THOR; PE21/33). It had couple variants such as <i>sorno</i> (Let/427) and <i>sorne</i> (Ety/THOR), but consistently appeared as <i>soron-</i> in compounds. Its stem form isn’t entirely clear: its most common plural form was <i>sorni</i> (Ety/THOR; SD/290), which is the expected result from the <a l="aq" v="second short vowel of same quality lost">Quenya syncope</a>, but in one place it had the plural <i>soroni</i> and the presence of the variant <i>sorne</i> muddies the waters.</p> <p><b>Conceptual Development:</b> This word appeared as ᴱQ. <i><a l="eq" v="sor(ne)">sorne</a></i> or <i>sor</i> (<i>sorn-</i>) “eagle” in the <i>Qenya Lexicon</i> of the 1910s derived from the early root ᴱ√<i><a l="ep" v="ÞORO">ŠORO²</a></i> [ÞORO] (QL/86). The form <i>sorn-</i> “eagle” also appeared in the <i>Poetic and Mythological Words of Eldarissa</i> where Tolkien indicated the primitive form was <i>sorni-</i> (PME/86). The form ᴱQ. <i><a l="eq" v="soron¹">soron</a></i> appeared in Early Noldorin Word-lists of the 1920s as a cognate of ᴱN. <i><a l="en" v="thorn">thorn</a></i> “eagle” (PE13/154), and Tolkien mostly stuck with that form thereafter, though he occasionally used variants like <i>sorne</i> and <i>sorno</i> as noted above.</p> <p>In the <i>Declension of Nouns</i> from the early 1930s, Tolkien listed a large number of declined forms for ᴹQ. <i><a l="mq" v="soron">soron</a></i> “eagle”, and those declensions used <i>soron-</i> (or <i>sorun-</i>) as their base. In <i>The Etymologies</i> of the 1930s, however, Tolkien gave plural <i>sorni</i> and ge …
+  [2175909599] ᴹQ. soron «eagle» (n)
+    источники: Ety/THOR.004, Ety/THOR.006, Ety/THOR.008, Ety/THOR.026, PE21/33.1705, PE21/34.2201, PE21/34.2203, PE21/34.2204, PE21/34.2205, PE21/34.2206, PE21/34.2207, PE21/34.2209 …
+    [387185887] ᴱQ. soron¹ «eagle» (n)
+      источники: PE13/154.2106
+      [1910512763] ᴱQ. sor(ne) «eagle» (n)
+        источники: LT1A/Sorontur.008, LT1A/Sorontur.009, PME/086.2907, PME/086.2908, QL/086.1701, QL/086.1801, QL/086.1802
+      [80943505] ᴱQ. soron² «pinnacle, high peak, crag» (n)
+        источники: PME/086.3002, QL/086.2001
+        заметка Eldamo (Пол Штрак): <p>A word in the <i>Qenya Lexicon</i> of the 1910s glossed “a high peak, a pinnacle or crag” given as a derivative of ᴱ√<i><a l="ep" v="ÞORO">ŠORO²</a></i> [ÞORO] “eagle” (QL/86). It was glossed “pinnacle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/86). In later writings, Q. <i><a l="q" v="soron">soron</a></i> was a word for “eagle” itself as opposed to a place where eagles roosted.</p>
+    [2906867679] ᴹQ. sorne «eagle» (n)
+      источники: 
+      см.: ᴹQ. soron
+  [3934301993] Q. sorno «eagle» (n)
+    источники: 
+    см.: Q. soron
+
+=== K118 — кандидат в раздел «смена значения»; разметка: mph 2, мотив: дух леса → обитатель гор: житель глуши (ᴱQ. oroman → Q. oroman)
+[813828803] Q. oroman «mountain dweller» (n)
+  источники: PE16/096.0602, PE16/096.1501
+  элементы: Q. oro, Q. ?
+  заметка Eldamo (Пол Штрак): <p>A word appearing only in its plural form <i>oromandi</i> in the 1950s verion of the Q. <i><a l="q" v="Nieninquë">Nieninquë</a></i> poem where Tolkien translated it as “mountain dweller” (PE16/96). In the versions of the poem from 1921-1931, ᴱQ. <i><a l="eq" v="oroman">oromandi(n)</a></i> was translated “wood-elves” (PE16/90, 92) or “wood-spirits” (MC/215).</p>
+  [2577666015] ᴱQ. oroman «wood-spirit» (n)
+    источники: MC/215.3302, PE16/090.0502, PE16/092.2502
+
+=== K119 — кандидат в раздел «смена значения»; разметка: opp 1, мотив: весна → осень: пора перемен (ᴹQ. Koirear → Q. yáviérë)
+[794710155] Q. yáviérë «*autumn-day» (n)
+  источники: LotR/1109.0508
+  элементы: Q. yávië, Q. ré
+  заметка Eldamo (Пол Штрак): <p>A holiday inserted between <i><a l="q" v="Yavannië">Yavannië</a></i> (September) and <i><a l="q" v="Narquelië">Narquelië</a></i> (October) in the Steward’s Reckoning to help bring the calendar up to 365 days, since months in that calendar are always 30 days (LotR/1109). It is a combination of <i><a l="q" v="yávië">yávië</a></i> “autumn” and <i><a l="q" v="ré">ré</a></i> “day”.</p> <p><b>Conceptual Development:</b> In drafts of <i>The Lord of the Rings</i> appendices there were two extra days called ᴹQ. <i><a l="mq" v="Koirear">Koirear</a></i> “Stirring-days” at the end of the year (PM/133-134), apparently a compound of <i><a l="mq" v="koire"/></i> “stirring” and <i><a l="mq" v="are"/></i> “day”.</p>
+  [3841069743] ᴹQ. Koirear «Stirringdays» (n)
+    источники: PM/134.2401
+    элементы: ᴹQ. koire, ᴹQ. are
+
+=== K120 — кандидат в раздел «смена значения»; разметка: mtn 2, мотив: резать ножницами → сжимать лезвиями (ᴹ√SYAD¹ → √SYAD)
+[3970706861] √SYAD «compress» (root)
+  источники: PE18/101.1512, PE19/092.1405
+  заметка Eldamo (Пол Штрак): <p>The most notable use of this root was in the derivation of the name Q. <i><a l="q" v="Sangahyando">Sangahyando</a></i> “Throng-cleaver”, the name of a sword in Tolkien’s earlier writings back in the 1910s (QL/81) but ultimately becoming the name of a warrior of Umbar in <i>The Lord of the Rings</i> appendices (LotR/1048). The first iteration of this root was as ᴱ√<i><a l="ep" v="HYAÐA">HYAÐA</a></i> “plough through” in the <i>Qenya Lexicon</i> of the 1910s, with derivatives like ᴱQ. <i><a l="eq" v="hyanda¹">hyanda</a></i> “a blade, share” and ᴱQ. <i><a l="eq" v="hyar">hyar</a></i> “a plough” (QL/41). In the contemporaneous <i>Gnomish Lexicon</i> it had derivatives like G. <i><a l="g" v="hanna-">hanna-</a></i> “mow, cleave” (GL/48). In <i>The Etymologies</i> of the 1930s, it appeared as ᴹ√<i><a l="mp" v="SYAD¹">SYAD</a></i> “shear through, cleave (through)” with derivatives like ᴹQ. <i><a l="mq" v="hyar-">hyar-</a></i> “cleave”, ᴹQ. <i><a l="mq" v="hyatse">hyatse</a></i> “cleft, gash” and N. <i><a l="n" v="hast">hast</a></i> “axe-stroke” (Ety/SYAD); it replaced a deleted variant ᴹ√<i>KHYAD</i> “cleave” (EtyAC/KHYAD).</p> <p>However, in the first version of <i>Tengwesta Qenderinwa</i> (TQ1), also from the 1930s, Tolkien gave ᴹ√<i><a l="mp" v="SYAD²">SYAD</a></i> the gloss “compress” (PE18/51), and in the <i>Outline of Phonetic Development</i> (OP1) from the 1940s {ᴹ√<i>KHYAD</i> &gt;&gt;} ᴹ√<i>SYAD</i> had the derivative ᴹQ. <i><a l="mq" v="hyarna">hyarna</a></i> “compact, compressed” (PE19/45). Similar forms appeared in the second version of <i>Tengwesta Qenderinwa</i> (TQ2) and <i>Outline of Phonology</i> (OP2) from the early 1950s (PE18/101; PE19/92). However, in between these two sets of documents, in the <i>Quenya Verbal System</i> (QVS) from 1948, Tolkien gave ᴹ√ …
+  [726874591] ᴹ√SYAD¹ «shear through, cleave (through)» (root)
+    источники: Ety/STAG.035, Ety/SYAD.001, EtyAC/KHAM.075, EtyAC/KHYAD.001, PE22/102.0811
+    [925339581] ᴱ√HYAÐA «plough through» (root)
+      источники: GL/48.0803, LT2A/Gurtholfin.062, QL/041.5201, QL/081.7101
+      [1353090765] ᴱ√HYAŘA «plough through» (root)
+        источники: 
+        см.: ᴱ✶ HYAÐA
+  [2102469119] ᴹ√SYAD² «compress» (root)
+    источники: PE18/051.3007, PE19/045.3708, PE19/045.4606

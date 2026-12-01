@@ -1,0 +1,102 @@
+D0587 [слово] раньше «unguent» → позже «ointment»
+D2028 [слово] раньше «lump, knob» → позже «hump»
+D0293 [слово] раньше «mist, drizzle» → позже «fine rain»
+D0508 [слово] раньше «honeycomb» → позже «juice»
+D1094 [слово] раньше «*on» → позже «above»
+D1738 [слово] раньше «radiant» → позже «glorious»
+D0767 [слово] раньше «a cry of pain or woe» → позже «alas»
+D1583 [слово] раньше «king, chieftain, lord or king of a specified region» → позже «king»
+D0618 [слово] раньше «swift, agile» → позже «hasty»
+D1567 [слово] раньше «realm» → позже «realm»
+D1336 [слово] раньше «foot; bottom» → позже «foot»
+D0247 [слово] раньше «plank» → позже «piece of shaped wood»
+D0408 [корень] раньше «forward» → позже «ease, comfort, heal; be helpful; be willing to assist (in any work, etc.), agree, consent»
+D0370 [слово] раньше «ether» → позже «universe, world»
+D1001 [слово] раньше «*at this time» → позже «now»
+D0739 [корень] раньше «shape, cut out, scoop» → позже «corner (from inside), angle from inside»
+D1198 [слово] раньше «maidenhood» → позже «virginity»
+D0737 [имя: место] раньше «Near the Valar» → позже «Outside Valinor»
+D1010 [корень] раньше «*gore, triangle» → позже «narrow»
+D1613 [имя: место] раньше «Haven of the Gods» → позже «Outer Isle»
+D0552 [слово] раньше «to make, cause to be» → позже «*will be»
+D1187 [корень] раньше «*gather» → позже «abound; large number»
+D0435 [слово] раньше «stench» → позже «horrible darkness, black mist»
+D1444 [слово] раньше «who» → позже «what»
+D0467 [слово] раньше «snow» → позже «cold»
+D0273 [слово] раньше «yester-, *after» → позже «before (of time); at back (of place)»
+D1682 [слово] раньше «grey, pale» → позже «grey, pale or silvery grey»
+D0909 [слово] раньше «up» → позже «up(wards)»
+D0169 [корень] раньше «bow, bend down; stoop, sink» → позже «*down, under»
+D0571 [слово] раньше «get hence!» → позже «be gone!, stand aside!»
+D1500 [слово] раньше «in» → позже «beneath (not touching), under»
+D0200 [имя: место] раньше «Angle» → позже «Gore, Triangle»
+D1944 [слово] раньше «that» → позже «that»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D1275 [корень] раньше «first, foremost» → позже «*highest, top»
+D0754 [слово] раньше «glass, a glass» → позже «glass»
+D1910 [слово] раньше «city, town with wall round, fort» → позже «fortress, stronghold, strong place»
+D0129 [слово] раньше «gone forth, away» → позже «away»
+D0977 [слово] раньше «finished» → позже «made»
+D1513 [слово] раньше «cave, grot» → позже «cave, tunnel»
+D1203 [имя: место] раньше «?White Source» → позже «Green Sward»
+D1987 [имя: место] раньше «Queen of Trees» → позже «*Tree of the Lady»
+D0706 [слово] раньше «grass, long mowing grass» → позже «herb»
+D1683 [корень] раньше «round, (?rim)» → позже «bear, carry, wear»
+D0709 [имя: место] раньше «Elfhome, Elfland» → позже «Elvenhome»
+D0084 [слово] раньше «mist» → позже «drizzle»
+D1410 [имя: народ] раньше «Shore Piper» → позже «*Surf Singers»
+D0532 [слово] раньше «being» → позже «true, real, actual»
+D1067 [слово] раньше «to wish, desire, want» → позже «to hope»
+D1059 [слово] раньше «always, ever, continuously, {perpetual}» → позже «old (has long endured, been established, or been in use)»
+D0949 [слово] раньше «blowing of horns» → позже «loud sound, trumpet-sound»
+D1515 [слово] раньше «night» → позже «deep shadow, nightshade»
+D0298 [имя: прочее] раньше «Star-folk, Elf» → позже «exile»
+D1580 [слово] раньше «chair» → позже «seat»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D1274 [корень] раньше «swallow» → позже «cross, pass over, go beyond»
+D1330 [слово] раньше «mist» → позже «fine rain»
+D1579 [слово] раньше «point» → позже «thorn»
+D0186 [слово] раньше «diphthong» → позже «diphthong»
+D1043 [слово] раньше «hoard, treasure» → позже «breath, puff of breath»
+D0748 [слово] раньше «might (have), would (have)» → позже «if only»
+D0817 [слово] раньше «to thrive» → позже «to plant, grow»
+D0807 [корень] раньше «flatness» → позже «wide (open)»
+D1309 [имя: место] раньше «Entwash» → позже «Entwash»
+D0929 [слово] раньше «closed hand, grip» → позже «fist»
+D0132 [слово] раньше «(narrow) path, strait, pass» → позже «(land-locked) haven»
+D1433 [корень] раньше «cut» → позже «slash, rip»
+D0633 [корень] раньше «be quiet, still, calm» → позже «*haven, harbour»
+D0395 [корень] раньше «support» → позже «foot»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D1670 [корень] раньше «precede (forward)» → позже «beginning»
+D1155 [слово] раньше «mother» → позже «mummy, mother (familiar/family)»
+D1060 [слово] раньше «to run» → позже «to run (or leap, of animals or men)»
+D1200 [слово] раньше «goblin» → позже «Orc»
+D0541 [имя: место] раньше «Horn of Cloud» → позже «Cloudyhead»
+D1752 [имя: место] раньше «Fenced Realm, Hidden Realm» → позже «Hidden Realm»
+D1355 [корень] раньше «*point» → позже «round, (?rim)»
+D0557 [слово] раньше «tribe» → позже «crowd, assembly»
+D1970 [слово] раньше «jaw, row of teeth» → позже «jaws, (animal’s) mouth»
+D0979 [корень] раньше «cry» → позже «*sound»
+D1748 [слово] раньше «cleft, split» → позже «forked»
+D0441 [слово] раньше «biting, gnashing of teeth» → позже «woe»
+D1889 [слово] раньше «free» → позже «erratic wandering»
+D0850 [слово] раньше «snowdrop» → позже «white flower (similar to a snowdrop)»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D1242 [слово] раньше «considering a matter (with a view to decision)» → позже «pondering, consideration»
+D1641 [слово] раньше «indefinite subject» → позже «indefinite subject»
+D0991 [слово] раньше «to kiss» → позже «to kiss»
+D0747 [слово] раньше «to send rolling, speed» → позже «to make run»
+D0646 [слово] раньше «magical» → позже «wise»
+D1270 [слово] раньше «mighty, great; violent, excessive, exceeding, very» → позже «abundant»
+D1933 [корень] раньше «*negative» → позже «*hideous, deformed»
+D1032 [слово] раньше «all, everyone, every person/thing» → позже «everybody»
+D0885 [слово] раньше «we; 1st pl. exclusive pronoun» → позже «we, us»
+D1378 [слово] раньше «pool, lake» → позже «flood»
+D0119 [слово] раньше «wisdom» → позже «magic»
+D0608 [слово] раньше «to plan, arrange, intend, mean» → позже «to fix, set»
+D0098 [слово] раньше «wave-crest, crest, foam» → позже «spindrift, flying spray»
+D0712 [корень] раньше «fashion» → позже «fix, make fast; make»
+D0449 [слово] раньше «harbour, haven, bay» → позже «haven, harbour, small landlocked bay»
+D1131 [слово] раньше «swordsman» → позже «spearman»

@@ -1,0 +1,261 @@
+=== R001 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: voiced stops became spirants after vowels (две пары — одна в нолдорине, другая в синдарине; можно одной записью)
+[3100110347] S. galad «radiance, glittering reflection; light, fire, brightness, shining; bliss» (n)
+  источники: Let/425.2312, NM/346.1701, PE17/084.1005, PE23/136.3401, PE23/136.3405, PM/347.3207, SA/kal.060
+  заметка Eldamo (Пол Штрак): <p>A word for “radiance, glittering reflection” derived from primitive ✶<i><a l="p" v="ñ(g)alatā">ñ(g)alatā</a></i> and the root √<i><a l="p" v="Ñ(G)AL">Ñ(G)AL</a></i> “shine by reflection” (PM/347). Most notably it was an element in the names <i><a l="s" v="Galadriel">Galadriel</a></i> and <i><a l="s" v="Gil-galad">Gil-galad</a></i>. In the latter name, since the ancient form began with <i>ñg-</i>, its mutated form was <i>-galad</i> rather than the more usual <i>’alad</i>.</p> <p><b>Conceptual Development:</b> This word had a long and intricate history, and was intertwined with the shifting conceptions of various roots and names. It’s earliest iteration was G. {<i>gâl(a)</i> &gt;&gt;} <i><a l="g" v="gal(a)">gala</a></i> “light, daylight” (GL/37), cognate to ᴱQ. <i><a l="eq" v="kala¹">kala</a></i> of similar meaning, derived from the early root ᴱ√<i><a l="ep" v="KALA¹">KALA</a></i> “shine golden” (QL/44). Since <a l="eq" v="initial voiced stops were unvoiced">ancient initial <i>g-</i> became <i>k-</i></a> in Early Qenya, is very likely the early root was actually *ᴱ√<i>GALA</i>. In early notes, Tolkien experimented with various alternate forms for this word such as <i>gâl</i> or <i>gaul</i> (GL/37; PE13/114), and in Early Noldorin Word-lists of the 1920s Tolkien had the word ᴱN. <i><a l="en" v="galad">galad</a></i> with the gloss “dawn” (PE13/144).</p> <p>By the 1930s, Tolkien had revised the phonology of Quenya so that primitive initial <a l="maq" v="voiced stops became spirants except after nasals and liquids"><i>g</i> became <i>ʒ</i></a> and then <a l="mq" v="[ɣ] from [g] vanished">vanished</a>, but he wished to retain the <i>kal-/gal-</i> variation in “light” words, and so introduced a Noldorin-only variant ᴹ√<i><a l="mp" v="GAL¹">GAL</a></i> of the root ᴹ√<i><a l=" …
+  [1357813931] N. galad «light» (n)
+    источники: EtyAC/GAL.007
+    [1517402043] ᴱN. galad «dawn» (n)
+      источники: PE13/144.0301
+      [1147647749] G. gal(a) «daylight, light» (n)
+        источники: GL/37.4001, GL/37.4007, GL/38.5806, GL/38.5901, GL/41.0204, PE13/114.2501, PE13/114.2504, PE13/114.3101
+        [240352577] G. gaul² «light» (n)
+          источники: 
+          см.: G. gal(a)
+[3005081253] S. galadh «tree» (n)
+  источники: LB/354.3004, Let/426.3506, LotR/1113.2606, MR/182.4410, MR/470.3001, NM/349.3707, NM/352.0306, PE17/025.3702, PE17/050.0806, PE17/060.0609, PE17/060.0711, PE17/063.0806 …
+  заметка Eldamo (Пол Штрак): <p>The basic Sindarin word for “tree” (LotR/1113), derived from primitive ✶<i><a l="p" v="galadā">galadā</a></i> and very well attested. This word dates back at least to <i>The Etymologies</i> of the 1930s, where N. <i><a l="n" v="galadh">galadh</a></i> “tree” appeared under the root ᴹ√<i><a l="mp" v="GALAD">GALAD</a></i> (Ety/GALAD). See also <i><a l="s" v="orn">orn</a></i> “(tall) tree” of similar meaning.</p> <p><b>Conceptual Development:</b> Gnomish of the 1910s had some earlier version of this “tree” word: G. <i><a l="g" v="galdon">galdon</a></i> &gt;&gt; <i><a l="g" v="alwen">alwen</a></i> “tree” in the <i>Name-list to the Fall of Gondolin</i> (PE15/24) and archaic/poetic G. †<i><a l="g" v="alwen">alwen</a></i> “tree” in the <i>Gnomish Lexicon</i> of the 1910s (GL/19), the latter probably from the early root ᴱ√<i><a l="ep" v="ALA²">ALA²</a></i> “spread” that was the basis for ᴱQ. <i><a l="eq" v="alda">alda</a></i> “tree” (QL/29).</p>
+  [3695475717] N. galadh «tree» (n)
+    источники: Ety/GALAD.006, Ety/GALAD.079, LR/041.3414, PE22/047.1209, SD/302.4002, TI/249.2402
+    [3848344223] G. alwen «tree» (n)
+      источники: GL/19.1301, LT2/215.4409, LT2A/Duilin.163, LT2A/Galdor.037, PE13/109.7401, PE15/24.6303
+      [3090248177] G. galdon «tree» (n)
+        источники: LT2/215.4301, LT2A/Duilin.160, LT2A/Galdor.015, PE13/104.2007, PE15/24.6902
+[1357813931] N. galad «light» (n)
+  источники: EtyAC/GAL.007
+  [1517402043] ᴱN. galad «dawn» (n)
+    источники: PE13/144.0301
+    [1147647749] G. gal(a) «daylight, light» (n)
+      источники: GL/37.4001, GL/37.4007, GL/38.5806, GL/38.5901, GL/41.0204, PE13/114.2501, PE13/114.2504, PE13/114.3101
+      [240352577] G. gaul² «light» (n)
+        источники: 
+        см.: G. gal(a)
+[3695475717] N. galadh «tree» (n)
+  источники: Ety/GALAD.006, Ety/GALAD.079, LR/041.3414, PE22/047.1209, SD/302.4002, TI/249.2402
+  [3848344223] G. alwen «tree» (n)
+    источники: GL/19.1301, LT2/215.4409, LT2A/Duilin.163, LT2A/Galdor.037, PE13/109.7401, PE15/24.6303
+    [3090248177] G. galdon «tree» (n)
+      источники: LT2/215.4301, LT2A/Duilin.160, LT2A/Galdor.015, PE13/104.2007, PE15/24.6902
+
+=== R002 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ai], [oi] became [ae], [oe]
+[778130225] S. dael «horror» (n)
+  источники: PE17/151.0208, PE17/151.0708
+  от: ✶ NDAY
+[2138250809] S. dail «beautiful, fine, delicate, lovely» (adj)
+  источники: PE17/139.1808, PE17/139.1809, PE17/151.1218, PE17/151.1512
+  [1354997143] S. deil «beautiful, fine, delicate, lovely» (adj)
+    источники: 
+    см.: S. dail
+
+=== R003 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [a], [u] became [o] in final unstressed closed syllable
+[575080693] G. gal- «to shine (golden, as the Sun)» (vb)
+  источники: GL/37.3501, GL/37.3502, LT1A/Galmir.022
+[2119037823] G. gol- «to stink» (vb)
+  источники: GL/41.0301, GL/41.0302
+  от: ᴱ✶ YOLO
+
+=== R004 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ē], [ō] became [ī], [ū] (две пары — одна в нолдорине, другая в синдарине; можно одной записью)
+[3950740861] S. dôr «land» (n)
+  источники: Let/417.0804-1, Let/427.0109, MR/200.2607-1, PE17/133.0412-1, PE17/164.4103, PE23/139.1606, PE23/139.1608, PE23/139.1713, PE23/139.4011, PE23/139.4013, RC/384.3201, S/121.3304-1 …
+  [3305323391] N. dôr «land, dwelling-place, region where certain people live» (n)
+    источники: Ety/NDOR.034, Ety/PHAU.015-1, Ety/THŌN.047-1, EtyAC/NDOR.007, LR/265.2406-1, PE22/033.1112, PE22/033.1203, PE22/033.1209, PE22/036.0612, PE22/036.0701, PE22/038.3104, PE22/038.3105
+    [4158688021] ᴱN. dôr «land, country» (n)
+      источники: LB/275.2401-1, PE13/120.2901, PE13/120.2904, PE13/120.2906, PE13/120.2908, PE13/142.3601, PE13/155.4301-2, PE13/156.2701-2, PE13/161.4601, PE13/161.4605, PE13/161.4701, PE13/161.4702 …
+      [2401737631] G. dôr «land, country (inhabited), people of the land» (n)
+        источники: GG/08.0701, GG/08.0703, GG/09.2507, GG/09.2603, GL/30.4401, GL/30.4701, LT1A/Dor Faidwen.004, LT1A/Valinor.088, LT2A/Dor-na-Dhaideloth.001-1, PE13/112.8901, PE13/112.8903, PE13/112.8904 …
+[3265511325] S. dûr «dark (with evil implications), gloomy, hellish» (adj)
+  источники: PE17/022.4112, PE17/031.2108, PE17/085.4012, PE17/125.2612, PE17/152.2601, RC/274.2703, SA/dûr.001, UT/280.4403
+  заметка Eldamo (Пол Штрак): <p>The basic Sindarin adjective for “dark” derived from primitive ✶<i><a l="p" v="(n)dūrā">(n)dūrā</a></i> from the root √<i><a l="p" v="NDU">NDU</a></i> “under, down” (PE17/152), but it acquired an “evil” sense by association with names like <i><a l="s" v="Barad-dûr">Barad-dûr</a></i> and words like <i><a l="s" v="guldur">guldur</a></i> “sorcery” (PE17/31), hence also “gloomy, hellish”. A more neutral word is <i><a l="s" v="morn">morn</a></i>, but strictly speaking that is the colour “black” rather than “dark”.</p> <p><b>Conceptual Development:</b> The earliest precursor of this word seems to be ᴱN. <i><a l="en" v="drú">drú</a></i> “dark” from Early Noldorin Word-lists of the 1920s (PE13/142). N. <i><a l="n" v="dûr">dûr</a></i> appeared in <i>The Etymologies</i> of the 1930s, but as a derivative of ᴹ√<i><a l="mp" v="DOƷ">DOƷ</a></i> “night” rather than ᴹ√<i><a l="mp" v="NDŪ">NDŪ</a></i> “go down” (Ety/DOƷ). Later on, S. <i>dûr</i> was only influenced by <i><a l="s" v="dû">dû</a></i> “night” rather than being directly related to it (PE17/152).</p>
+  [2620093855] N. dûr «dark» (adj)
+    источники: Ety/DOƷ.042, WR/113.1006
+    [1151414257] ᴱN. drú «dark» (adj)
+      источники: PE13/142.6601
+[3305323391] N. dôr «land, dwelling-place, region where certain people live» (n)
+  источники: Ety/NDOR.034, Ety/PHAU.015-1, Ety/THŌN.047-1, EtyAC/NDOR.007, LR/265.2406-1, PE22/033.1112, PE22/033.1203, PE22/033.1209, PE22/036.0612, PE22/036.0701, PE22/038.3104, PE22/038.3105
+  [4158688021] ᴱN. dôr «land, country» (n)
+    источники: LB/275.2401-1, PE13/120.2901, PE13/120.2904, PE13/120.2906, PE13/120.2908, PE13/142.3601, PE13/155.4301-2, PE13/156.2701-2, PE13/161.4601, PE13/161.4605, PE13/161.4701, PE13/161.4702 …
+    [2401737631] G. dôr «land, country (inhabited), people of the land» (n)
+      источники: GG/08.0701, GG/08.0703, GG/09.2507, GG/09.2603, GL/30.4401, GL/30.4701, LT1A/Dor Faidwen.004, LT1A/Valinor.088, LT2A/Dor-na-Dhaideloth.001-1, PE13/112.8901, PE13/112.8903, PE13/112.8904 …
+[2620093855] N. dûr «dark» (adj)
+  источники: Ety/DOƷ.042, WR/113.1006
+  [1151414257] ᴱN. drú «dark» (adj)
+    источники: PE13/142.6601
+
+=== R005 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: short [u] often became [o]
+[1234770203] N. ongol «stench» (n)
+  источники: Ety/ÑOL.012, EtyAC/N.094, EtyAC/ÑOL.032, EtyAC/ÑOL.049
+  [714537831] ᴱN. golw «stink, stench» (n)
+    источники: PE13/145.3501, PE13/145.3508, PE13/145.3804, PE13/162.3701, PE13/162.3702, PE13/162.3706
+    [34479459] ᴱN. golu «stench» (n)
+      источники: 
+      см.: ᴱN. golw
+    [4079045017] G. golod «stink, stench» (n)
+      источники: GL/41.0601, GL/41.0602
+      [432025727] G. golc «stink, stench» (n)
+        источники: 
+        см.: G. golod
+  [1268548799] N. angol² «stench» (n)
+    источники: 
+    см.: N. ongol
+[3769319463] N. ungol «spider» (n)
+  источники: WR/202.3013
+  [2598613087] G. ungwi «spider» (n)
+    источники: GL/75.1201
+    от: ᴱ✶ GUŊU
+    [2612971263] G. gung «spider» (n)
+      источники: GL/43.4501, GL/46.6603, QL/098.3603
+      [676165865] G. ging «spider» (n)
+        источники: 
+        см.: G. gung
+
+=== R006 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ē], [ō] became [ī], [ū]
+[156157575] N. tôr «brother» (n)
+  источники: Ety/TOR.033, Ety/TOR.034
+  заметка Eldamo (Пол Штрак): <p>An (archaic) word for “brother” in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="TOR">TOR</a></i> of the same meaning, with an irregular plural <i>terein</i> (Ety/TOR). In ordinary speech, it was replaced by <i><a l="n" v="muindor">muindor</a></i>, with an initial element <i><a l="n" v="muin¹">muin</a></i> “dear”.</p> <p><b>Neo-Sindarin:</b> In notes from the late 1960s, Tolkien introduced a new word <i><a l="s" v="hanar">hanar</a></i> for “brother” (VT47/14). However, I think †<i>tôr</i> and related words might be retained to mean a “metaphorical brother”, a close male associate who may or may not be related by blood, as with such words as <i><a l="n" v="gwador">gwador</a></i> “(sworn) brother, associate”. In this paradigm, I would assume <i><a l="n" v="muindor">muindor</a></i> still refers to a brother by blood, with an added connotation of strong affection.</p>
+  [1196563285] N. muindor «brother» (n)
+    источники: Ety/TOR.040, Ety/TOR.044
+    [3398963313] G. hethos «brother» (n)
+      источники: GL/49.0101, GL/49.0103, GL/49.0104, GL/49.0105, GL/49.0202
+      заметка Eldamo (Пол Штрак): <p>A word for “brother” in the <i>Gnomish Lexicon</i> of the 1910s, a masculinized form of G. <i><a l="g" v="heth¹">heth¹</a></i> “brother or sister, *sibling”, along with several (archaic?) variant forms {<i>hethweg</i> &gt;&gt;} <i>hethwig</i>, <i>hestron</i>, and <i>hethron</i> (GL/48-49). It was ultimately derived from the early root ᴱ√<i><a l="ep" v="HESE¹">HESE¹</a></i> [HEÞE?] (QL/40).</p>
+[3765895335] N. tûr «mastery, victory» (n)
+  источники: Ety/TUR.012, Ety/TUR.034, EtyAC/TUR.006
+  [1248388141] ᴱN. tûr «power» (n)
+    источники: PE13/154.8301, PE13/154.8401
+
+=== R007 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ai], [oi] became [ae], [oe]
+[669292895] S. aer «*hallowed, holy» (adj)
+  источники: VT44/24.1601
+  от: ✶ AYA(N)
+  заметка Eldamo (Пол Штрак): <p>This word appears in the phrase <i><a l="s" v="no aer i eneth lín"/></i> “hallowed by thy name”, the second line of <i><a l="s" v="Ae Adar Nín"/></i>, Tolkien’s Sindarin translation of the Lord’s Prayer. It is untranslated, but in context clearly means “*hallowed, holy”. It is apparently the Sindarin cognate of Q. <i><a l="q" v="airë¹"/></i> of similar meaning, which appears in the Quenya translation of the same prayer: Q. <i><a l="q" v="Átaremma"/></i>.</p> <p><b>Possible Etymology:</b> David Salo suggested that <i>aer</i> may be a lenited form of the Sindarin adjective <i><a l="s" v="gaer¹"/></i> (<a ref="GS"/>/231). Although N. <i><a l="n" v="gaer"/></i> was glossed “dreadful” in <i>The Etymologies</i> (Ety/GÁYAS), in later writings Tolkien derived Q. <i>airë</i> “holy” from a similar root √<i><a l="p" v="GAY(AR)"/></i> “awe, dread” (PM/363). The sense “dread” did not necessarily connote terribleness, but could also imply awe and respect. It was from this meaning of the root that words with the connotation “holy” arose, at least in Quenya (PM/363).</p> <p>Bill Welden instead connected S. <i>aer</i> “holy” with the word <i><a l="s" v="aerlinn"/></i> in the phrase <i><a l="s" v="Aerlinn in Edhil o Imladris"/></i> (RGEO/62). This phrase is untranslated, but it is widely believed that <i>aerlinn</i> means “*holy song” (VT44/24). Since <i>aer</i> cannot be lenited in <i>aerlinn</i>, this indicates that <i>aer</i> is the normal form of the word. In other writings, Tolkien derived Q. <i>airë</i> from primitive ✶<i><a l="p" v="airē"/></i> “holiness, sanctity” (PE17/149), which could also be the origin of S. <i>aer</i>. That is the theory used here.</p> <p>It is possible that this word appears in the name <i><a l="s" v="Aerandir"/></i>, but that is rather speculative.</p>  …
+  [1292227465] G. air(in) «holy, sacred» (adj)
+    источники: GL/18.0401, GL/18.0405, PE13/093.1507, PE13/113.5501, PE13/113.5503, PE13/113.5704
+    [2012672561] G. eirin «holy» (adj)
+      источники: 
+      см.: G. air(in)
+[3345570783] S. air «lonely» (adj)
+  источники: PE17/028.1806
+  заметка Eldamo (Пол Штрак): <p>A word for “lonely” in notes probably from the early 1960s related to the initial element of <i><a l="s" v="Eriador">Eriador</a></i> “Lonely Land”, which in this document was called a “Silvan” name (PE17/28). It was derived from ✶<i><a l="p" v="eryā">eryā</a></i>, with *<i>eri(a)</i> &gt; <i>eir</i> via <a l="s" v="final [i] intruded into preceding syllable"><i>i</i>-intrusion</a> and then <a l="s" v="later [ei] became [ai] in final syllables"><i>ei</i> &gt; <i>ai</i> in the final syllable</a> as was usual for Sindarin. See S. <i><a l="s" v="îr">îr</a></i> for an alternate phonetic development from the 1950s.</p>
+
+=== R008 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ai], [oi] became [ae], [oe]
+[3346153159] S. faer «spirit (in general)» (n)
+  источники: MR/349.4302, MR/470.2406
+  от: ✶ phairi
+[411335277] S. fair «quick, ready, prompt» (adj)
+  источники: PE17/181.0605, PE17/181.0801
+  заметка Eldamo (Пол Штрак): <p>A word for “quick, ready, prompt” in <i>Definitive Linguistic Notes</i> (DLN) from 1959 based on primitive ✶<i><a l="p" v="pheryā">pheryā</a></i> and the root √<i><a l="p" v="PHER">PHERE</a></i> (PE17/181). It had a prefixal variant <i>fer-</i>, presumably based directly on the root.</p>
+
+=== R009 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ai], [oi] became [ae], [oe]
+[976128093] S. maen «a treasure» (n)
+  источники: PE17/163.1810
+  заметка Eldamo (Пол Штрак): <p>A noun for “a treasure” in <i>Definitive Linguistic Notes</i> (DLN) from 1959, based on the root √<i><a l="p" v="MAY">MAY</a></i> “excellent, admirable” (PE17/163).</p>
+[2336363997] S. main «prime, chief, pre-eminent» (adj)
+  источники: VT42/25.1806
+  заметка Eldamo (Пол Штрак): <p>A word for “prime, chief, pre-eminent” appearing in notes from the late 1960s derived originally from <i><a l="s" v="mein">mein</a></i> &lt; ✶<i><a l="p" v="minya">minya</a></i> “first” but drifting in meaning (VT42/25). The word for “first” became <i><a l="s" v="minui">minui</a></i>.</p> <p><b>Conceptual Development:</b> The <i>Gnomish Lexicon</i> of the 1910s had adjective G. <i><a l="g" v="thegin">thegin</a></i> “leading, chief” related to the noun G. <i><a l="g" v="thegor">thegor</a></i> “chief” (GL/72).</p>
+  [1648479401] G. thegin «leading, chief» (adj)
+    источники: GL/72.6401
+
+=== R010 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [w] became [v] in Cortirion
+[1754043749] ᴱQ. wanwa «great gale» (n)
+  источники: LT1A/Súlimo.136, QL/102.7701
+[2259602343] ᴱQ. vanwa «gone, on the road, past, over, lost» (adj)
+  источники: LT1A/Mar Vanwa Tyaliéva.010, LT1A/Qalvanda.028, PE14/047.1502, PE15/70.0203, PE15/70.0204, PE15/76.2001, QL/099.3201
+
+=== R011 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: initial voiced stops were unvoiced
+[4224839255] ᴱQ. die «yesterday» (n)
+  источники: QL/105.6401
+  заметка Eldamo (Пол Штрак): <p>A word for “yesterday” in the <i>Qenya Lexicon</i> of the 1910s derived from primitive ᴱ✶<i><a l="ep" v="dyeye">dyeye</a></i> under the early root ᴱ√<i><a l="ep" v="DYĒ²">DYĒ</a></i>, along with more elaborate variant ᴱQ. <i><a l="eq" v="yenye(n)">’yenye(n)</a></i> derived from primitive ᴱ✶<i><a l="ep" v="dyen(d)ye(n)">dyen(d)ye(n)</a></i> (QL/105).</p>
+  [185750221] ᴱQ. yenye(n) «yesterday» (n)
+    источники: QL/105.6301
+[1081550791] ᴱQ. tie «line, direction, route, road, path» (n)
+  источники: PE12/008.4308, PE16/143.3101, PE16/143.3201, QL/090.4101
+  [2850172147] ᴱQ. kie «path» (n)
+    источники: 
+    см.: ᴱQ. tie
+
+=== R012 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [mb], [nd] became [mm], [nn]
+[562402801] N. gwenn «maiden» (n)
+  источники: Ety/WEN.009
+  [270794015] ᴱN. uin «woman» (n)
+    источники: PE13/123.2401, PE13/123.2403, PE13/123.2404, PE13/146.8801, PE13/146.8802, PE13/146.8909, PE13/155.2501, PE13/155.2504, PE13/155.2601, PE13/155.2705
+    [1982054357] G. gwin «woman, female» (n)
+      источники: GG/09.1605, GL/39.0706, GL/45.7901, GL/45.8001, GL/45.8004, PE13/118.0302, PE13/118.0304, PE13/118.0402, PE13/118.0702, PE13/118.0704, PE13/118.0802, PE13/118.0803 …
+      [2375081365] G. guin «*woman» (n)
+        источники: 
+        см.: G. gwin
+      [823528927] G. gwein «*woman» (n)
+        источники: 
+        см.: G. gwin
+  [747822111] G. gwennin «girl» (n)
+    источники: GL/45.1701, GL/45.1703
+[1426393517] N. gwend «bond, friendship» (n)
+  источники: Ety/WEN.056
+
+=== R013 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ē], [ō] became [ī], [ū]
+[4294284489] G. lûm «time» (n)
+  источники: GL/55.1101, GL/55.1303, LT1A/Lúmin.011
+  от: ᴱ✶ LUHU
+[684546729] G. lôm «gloom, shade» (n)
+  источники: GL/54.7301, GL/54.7305, LT1A/Gwerlum.077, LT1A/Hisilómë.056, QL/051.6301
+
+=== R014 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ā] became [ō]
+[314197917] G. glâs «brilliance, clarity» (n)
+  источники: 
+  см.: G. glass
+[2139755969] G. glôs «flower, best of anything; blooming time, acme, floruit» (n)
+  источники: GL/40.2601
+  от: ᴱ✶ LASA
+  заметка Eldamo (Пол Штрак): <p>A word in the <i>Gnomish Lexicon</i> of the 1910s that archaically meant the same as G. <i><a l="g" v="lôs">lôs</a></i> “flower”, but came to also have the meaning “best of anything” and from this the sense “blooming time, acme [the point at which something is best], floruit [the time in which a person flourished]” (GL/40).</p>
+
+=== R015 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [a], [u] became [o] in final unstressed closed syllable
+[3490488287] G. mug- «to keep silent, say nothing (about)» (vb)
+  источники: GL/57.1104, GL/58.4401
+  от: ᴱ✶ MUKU²
+  заметка Eldamo (Пол Штрак): <p>A verb in the <i>Gnomish Lexicon</i> of the 1910s glossed “keep silent, say nothing (about)” (GL/58).</p>
+[374602015] G. mog- «to detest, hate» (vb)
+  источники: GL/57.8101, GL/57.8102, LT2/067.1702, LT2A/Gothmog.012
+
+=== R016 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ē], [ō] became [ī], [ū]
+[1131879647] G. gôm «shout, call; name, nickname» (n)
+  источники: GL/37.5001, GL/37.5102, GL/41.2801
+  от: ᴱ✶ YAMA
+[446650111] G. gûm «burden» (n)
+  источники: GL/43.3701
+  от: ᴱ✶ KUMU
+
+=== R017 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: [ē], [ō] became [ī], [ū]
+[3619393441] G. hôm «ground, base, bottom, seabed» (n)
+  источники: GL/48.0301, GL/49.5001, GL/49.7904
+  от: ᴱ✶ HAMA
+  заметка Eldamo (Пол Штрак): <p>A noun in the <i>Gnomish Lexicon</i> of the 1910s glossed “ground, base, bottom, seabed” (GL/49), linked to G. <i><a l="g" v="ham">ham</a></i> “ground” (GL/48) and so probably derived from the early root ᴱ√<i><a l="ep" v="HAMA">HAMA</a></i> (QL/39).</p>
+[2934163905] G. hûm «sleep, slumber» (n)
+  источники: GL/49.8401
+  от: ᴱ✶ FUMU
+  заметка Eldamo (Пол Штрак): <p>A noun in the <i>Gnomish Lexicon</i> of the 1910s glossed “sleep, slumber” (GL/49), likely based on the early root {ᴱ√<i>HUMU</i> &gt;&gt;} ᴱ√<i><a l="ep" v="FUMU">FUMU</a></i> “sleep” (QL/39).</p>
+
+=== R018 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: voiced stops became spirants after vowels
+[4247578113] N. barad¹ «fort, tower, fortress» (n)
+  источники: Ety/BARAT.003, EtyAC/BARAT.006, WR/326.3203, WR/340.1306-1
+[2985296873] N. baradh «steep» (adj)
+  источники: Ety/BARÁD.015
+  заметка Eldamo (Пол Штрак): <p>An adjective in <i>The Etymologies</i> of the 1930s glossed “steep”, derived from primitive ᴹ✶<i><a l="mp" v="Baradā">baradā</a></i> “lofty, sublime” that was also the basis for the name ᴹQ. <i><a l="mq" v="Varda">Varda</a></i> (Ety/BARÁD).</p>
+
+=== R019 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: short [u] often became [o]
+[175808031] S. rost «rainy» (adj)
+  источники: S/220.0104-2
+  элементы: ✶ ROS
+  заметка Eldamo (Пол Штрак): <p>A word for “rainy” appearing as an element in the name <i><a l="s" v="Dimrost">Dimrost</a></i> “Rainy Stair” (S/220; WJ/151), apparently an adjectival form of <i><a l="s" v="ross¹">ross</a></i> “rain”.</p>
+[3294494683] S. rust «copper» (n)
+  источники: VT41/10.0302
+  заметка Eldamo (Пол Штрак): <p>A noun for “copper” in notes from the late 1960s based on the root √<i><a l="p" v="RUS">(u)rus</a></i> (VT41/10).</p> <p><b>Conceptual Development:</b> The <i>Gnomish Lexicon</i> of the 1910s had G. <i><a l="g" v="tam">tăm</a></i> “copper” (GL/69), clearly the cognate of ᴱQ. <i><a l="eq" v="tambe">tambe</a></i> “copper, bronze” under the early root ᴱ√<i><a l="ep" v="TAMA">TAMA</a></i> “beat; smelt, forge” in the contemporaneous <i>Qenya Lexicon</i> (QL/88).</p>
+  [614547749] G. tam «copper» (n)
+    источники: GL/69.1101, LT1A/Aulë.094
+
+=== R020 — кандидат в раздел созвучий (homophone): слова одного языка, различающиеся одним звуком; закон, связывающий звуки: voiced stops became spirants after vowels
+[1003570751] N. nîd «damp, wet; tearful» (adj)
+  источники: Ety/NEI.031, EtyAC/NEI.049, EtyAC/NEI̯(ET).010
+  [3796732587] ᴱN. nûd «wet» (adj)
+    источники: PE13/122.1701, PE13/122.1704, PE13/122.4804, PE13/151.3001
+    от: ᴱ✶ NOSO
+[4006724791] N. nîdh «honeycomb» (n)
+  источники: EtyAC/NEG.008, EtyAC/NEG.024
+  [1364910881] G. nectha «honey comb» (n)
+    источники: GL/60.0101, GL/60.6302

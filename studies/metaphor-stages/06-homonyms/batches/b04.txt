@@ -1,0 +1,100 @@
+H1265 [слово ~ слово] «dream, vision» ~ «inflorescence, mass of flowers (on one plant)»
+H0836 [слово ~ слово] «privative prefix, without, -less» ~ «sun»
+H1313 [корень ~ корень] «go free, stray, wander» ~ «*wet»
+H1437 [слово ~ слово] «to fix, stick in, set up, establish» ~ «strong» (от √«*steady, firm»)
+H0407 [слово ~ слово] «closed, shut, private» ~ «speech»
+H0442 [слово ~ слово] «beneath (not touching), under» ~ «with»
+H0619 [слово ~ слово] «helm» ~ «tool, implement, means, weapon»
+H1476 [слово ~ слово] «to stir, stir round, make spin» (от √«*stir, spin») ~ «cream» (от √«*stir, spin»)
+H1008 [корень ~ корень] «lump» ~ «bend»
+H1495 [слово ~ слово] «ourselves (emphatic dual)» ~ «?the same person»
+H0045 [корень, раньше → позже] «strew, spread, ?scatter» → «hunt»
+H0038 [корень, раньше → позже] «juice» → «believe (that statements, reports, traditions, etc. are) true, accept as fact»
+H0925 [слово ~ слово] «to hate» ~ «blood»
+H0355 [слово ~ слово] «cliff, seaward precipice» ~ «height, stature»
+H0057 [слово ~ слово] «up(wards)» ~ «more»
+H1172 [слово ~ слово] «flight, power of flight; having power of flight, fledged» ~ «swallow»
+H0103 [слово ~ слово] «voice» (от √«cry») ~ «lowlying» (от √«under»)
+H1078 [слово ~ слово] «pleased» ~ «to please»
+H1484 [корень, раньше → позже] «gaze‽» → «no, not; to be not»
+H0213 [слово ~ слово] «veiled, hidden, shadowed, shady» ~ «exalted, high»
+H1215 [слово ~ слово] «sloping, tilted, leaning» ~ «incline»
+H1219 [слово ~ слово] «from; with» ~ «gone forth, away»
+H0368 [корень, раньше → позже] «*sow» → «up(wards); rise (up), go high, mount»
+H0493 [слово ~ слово] «life» ~ «awakening»
+H0904 [слово ~ слово] «ear» ~ «fat, riches [richness?]»
+H0262 [слово ~ слово] «seamew» ~ «sky, skies» (от √«enfold, wind about»)
+H0487 [слово ~ слово] «to sparkle» ~ «flash»
+H1029 [слово ~ слово] «in home, to its house/its right place» ~ «way, path, track»
+H0044 [слово ~ слово] «rend, jab» ~ «hate, fierce hatred»
+H0321 [слово ~ слово] «to depart, go away, disappear, be lost» ~ «to refuse, forbid»
+H1280 [корень, раньше → позже] «?hawk» → «skill, dexterity»
+H0947 [слово ~ слово] «summer» ~ «poem»
+H1362 [слово ~ слово] «to depart, go away, disappear, be lost» ~ «*outer» (от √«away (from); go (away), depart, pass away, move (from speaker); before (of time), ago»)
+H1383 [слово ~ слово] «rill, stream, runlet» (от √«flow, run; ooze, trickle») ~ «to trickle» (от √«flow, run; ooze, trickle»)
+H0897 [слово ~ слово] «to ravish, seize and carry off forcibly» ~ «ravishment, seizure, (usually =) rape»
+H1005 [слово ~ слово] «aid, support, help» ~ «kinship»
+H1229 [слово ~ слово] «I, 1st-singular pronoun» ~ «without (both senses)»
+H1259 [корень, раньше → позже] «bite» → «?»
+H1318 [корень ~ корень] «precede, come forward, hence» ~ «*star-folk»
+H1106 [корень, раньше → позже] «give» → «wide, extensive, large, vast, huge; extend»
+H0894 [слово ~ слово] «at» ~ «eye»
+H0809 [слово ~ слово] «to aim at» ~ «heart; centre»
+H0041 [слово ~ слово] «head» ~ «upwards, towards the top»
+H0414 [корень, раньше → позже] «live, pass one’s days» → «ever, continual, unceasing»
+H0028 [слово ~ слово] «lion» ~ «bank (especially of a river)»
+H0473 [корень ~ корень] «*great» ~ «?wonder»
+H0164 [слово ~ слово] «stripe, line; border, fringe» (от √«*border») ~ «peace, quietness, calm»
+H0601 [слово ~ слово] «1st sg pronoun» ~ «?»
+H0470 [слово ~ слово] «that which, what» ~ «to sparkle»
+H0448 [имя ~ слово] «Sauron» ~ «wizard»
+H0352 [слово ~ слово] «to be born, become» ~ «then, next (of time); upon»
+H0714 [слово ~ слово] «that [anaphoric]» ~ «them, they (inanimate)»
+H0378 [слово ~ слово] «queen» ~ «feast, festival»
+H1330 [слово ~ слово] «wet, moist, damp» (от √«wet») ~ «no, none» (от √«not»)
+H0046 [слово ~ слово] «to appear, seem» (от √«*dream») ~ «height, stature»
+H0985 [слово ~ слово] «sedge, reed» ~ «rustle, noise of leaves»
+H0939 [слово ~ слово] «they, 3rd pl. pronoun» ~ «two» (от √«dual»)
+H0915 [корень ~ корень] «fence in» ~ «*revolve»
+H1252 [слово ~ слово] «would [that]» ~ «pain»
+H1297 [слово ~ слово] «difficult, laborious» ~ «deep thought»
+H0043 [слово ~ слово] «great hammer» ~ «of iron»
+H0173 [имя ~ слово] «Eldest» ~ «former days»
+H0559 [слово ~ слово] «with (accompaniment)» ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H0405 [слово ~ слово] «one» ~ «peak» (от √«one, first of a series»)
+H1102 [корень, раньше → позже] «lie open; be extended, stretch, be situated (of an area)» → «fall (to the ground)»
+H0116 [корень, раньше → позже] «smoulder» → «drink»
+H0926 [слово ~ слово] «veiled, hidden, shadowed, shady» ~ «tall»
+H0312 [слово ~ слово] «to bear fruit» ~ «to hold»
+H1176 [слово ~ слово] «to cross» ~ «thread, warp»
+H0522 [слово ~ слово] «here by us» ~ «to stand»
+H1323 [слово ~ слово] «five» ~ «ten»
+H0170 [слово ~ слово] «to lead a life, gain a living» ~ «to roar, rush [making a rushing sound]»
+H0570 [имя ~ имя] «Sun-maiden» ~ «Summer»
+H1062 [слово ~ слово] «liquid» (от √«flow, water; clear, transparent») ~ «drop of water» (от √«*drip, drop»)
+H1440 [слово ~ слово] «to shatter» (от √«pile up; *break») ~ «breach» (от √«pile up; *break»)
+H0924 [слово ~ слово] «to stretch out, reach» ~ «to pile, hoard, amass, collect»
+H0141 [слово ~ слово] «to plant, grow» (от √«grow (like plants), flourish, be healthy, be vigorous, bloom») ~ «to deny; *to not be» (от √«no, not; negative; not to be»)
+H1266 [слово ~ слово] «something, a thing; anything» ~ «interrogative particle» (от √«interrogative base»)
+H1175 [слово ~ слово] «male (of any kind)» (от √«beget») ~ «conception, idea»
+H0624 [корень ~ корень] «go down slowly» ~ «(come to an) end, cease, run out»
+H0146 [слово ~ слово] «to sail, float, fly» (от √«*fly») ~ «cessation, quiescence, leaving off; quiet, rest, peace»
+H0766 [слово ~ слово] «red-brown» ~ «wroth»
+H0604 [слово ~ слово] «honorific, sir, madam» (от √«high») ~ «to stand» (от √«stand»)
+H1272 [корень ~ корень] «shear through, cleave (through)» ~ «compress»
+H0047 [слово ~ слово] «polished metal» ~ «rain»
+H0832 [слово ~ слово] «middle» ~ «at some distant time, that far away»
+H0029 [слово ~ слово] «up(wards)» ~ «to raise»
+H0825 [слово ~ слово] «after (of place), behind; after (only of time); than» ~ «under»
+H1125 [слово ~ слово] «this» ~ «fly» (от √«peck, bite (of flies), annoy»)
+H1493 [корень, раньше → позже] «friend» → «daughter»
+H0387 [корень ~ корень] «*grass, mow» ~ «rich, lush»
+H0986 [слово ~ слово] «I, me» ~ «woman, female»
+H1042 [слово ~ слово] «cliff, seaward precipice» ~ «forearm; bough» (от √«spread‽»)
+H0532 [слово ~ слово] «sea» ~ «gold»
+H0263 [слово ~ слово] «having hair, -haired» ~ «fine and delicately made»
+H0075 [корень ~ корень] «indicate, name» ~ «*place»
+H0289 [слово ~ слово] «yester-, *after» ~ «under»
+H0279 [слово ~ слово] «hip» ~ «terror, horror; (evil) phantom, ghost»
+H0746 [слово ~ слово] «berry» (от √«drop, fall») ~ «to fall down, drop» (от √«drop, fall»)
+H0454 [слово ~ слово] «to curl (intr.), bend (intr.), wind (twine round anything), twine» (от √«twine, twist, curl») ~ «fuel, firewood» (от √«*pick (up)»)

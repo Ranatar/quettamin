@@ -1,0 +1,101 @@
+D2474 [слово] раньше «of the day, opposite to night; daily» → позже «*daily»
+D1177 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D0663 [слово] раньше «hence!, begone, be off; (as av.) away, hence, off» → позже «be off!»
+D4294 [слово] раньше «anything very small, a bit, mote» → позже «dot, small spot»
+D3924 [слово] раньше «like a snowdrop» → позже «like a snowdrop»
+D4710 [слово] раньше «prop, support» → позже «support, prop»
+D4918 [слово] раньше «fence» → позже «fence, enclosure»
+D0248 [слово] раньше «slave, thrall, servant» → позже «slave, thrall»
+D4242 [слово] раньше «cloud; white» → позже «white»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D4748 [корень] раньше «*keen, sharp» → позже «keen, sharp, acute»
+D2058 [слово] раньше «I (emphatic)» → позже «I (emphatic)»
+D3395 [слово] раньше «finch» → позже «finch»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D3358 [слово] раньше «breast» → позже «breast»
+D2682 [слово] раньше «isolated, solitary, lonely» → позже «isolated»
+D3826 [слово] раньше «gold (as metal)» → позже «gold»
+D3618 [слово] раньше «to ask» → позже «to ask»
+D5087 [слово] раньше «six» → позже «six»
+D3150 [имя: человек] раньше «Fantur of Dreams» → позже «Lord of Dream-cloud»
+D2180 [корень] раньше «(full grown) woman» → позже «woman»
+D3566 [корень] раньше «strip» → позже «*strip»
+D3306 [имя: человек] раньше «rest» → позже «Rest, Repose, Peace»
+D2346 [слово] раньше «lion» → позже «lion»
+D2110 [слово] раньше «yoke» → позже «yoke»
+D5646 [корень] раньше «one of the wise folk, Gnome» → позже «*one of the wise folk, Gnome»
+D5551 [слово] раньше «revenge» → позже «vengeance, (an act of) revenge»
+D5802 [слово] раньше «water, stream; flowing, wet» → позже «wet»
+D2162 [имя: место] раньше «Redhorn» → позже «Redhorn»
+D4866 [слово] раньше «shout» → позже «shout»
+D2994 [слово] раньше «to return» → позже «to come back, return»
+D5469 [слово] раньше «nightingale» → позже «nightingale»
+D5698 [корень] раньше «bite» → позже «bite»
+D2630 [слово] раньше «row of spikes or teeth» → позже «jagged hedge of spikes»
+D2370 [корень] раньше «five» → позже «five»
+D5334 [слово] раньше «snow, snow-white» → позже «(dazzling) white»
+D2578 [имя: человек] раньше «Sun-maiden» → позже «Maiden of the Sun»
+D5126 [слово] раньше «idea, notion» → позже «thought, notion, idea»
+D4450 [слово] раньше «pile, heap; load, burden» → позже «mound, heap»
+D3514 [слово] раньше «long» → позже «long, far»
+D2422 [слово] раньше «further, beyond, over; on other side» → позже «beyond»
+D4502 [слово] раньше «*earth» → позже «earth»
+D4406 [слово] раньше «baby» → позже «baby»
+D2942 [слово] раньше «bridge» → позже «bridge»
+D4580 [слово] раньше «thorn, †sword» → позже «thorn»
+D3462 [корень] раньше «*slay» → позже «slay»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D1226 [слово] раньше «at» → позже «at, in»
+D2214 [слово] раньше «to not be» → позже «to not be»
+D3670 [имя: прочее] раньше «December, *Coldness» → позже «December, *Coldness»
+D5074 [слово] раньше «song» → позже «song, poem, lay»
+D4190 [слово] раньше «muscle» → позже «muscle, sinew; vigour, physical strength»
+D4346 [имя: место] раньше «Waters of Awakening» → позже «Water of Awakening»
+D5260 [корень] раньше «go away, depart, leave» → позже «away, forth; out»
+D2890 [слово] раньше «wooden» → позже «wood (of material), ?wooden (of make)»
+D3722 [имя: место] раньше «Land of Willows» → позже «Land of Willows»
+D5854 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D2734 [слово] раньше «begetter, parent» → позже «parent, begetter»
+D4762 [слово] раньше «thither, beyond» → позже «thither»
+D4554 [слово] раньше «thigh» → позже «thigh»
+D2838 [слово] раньше «bow (for shooting)» → позже «bow (for shooting)»
+D4606 [слово] раньше «forest» → позже «great wood, forest»
+D4970 [слово] раньше «dream» → позже «dream, vision»
+D2526 [слово] раньше «scorn» → позже «mocking, scorn»
+D3982 [корень] раньше «grow, thrive» → позже «grow (like plants), flourish, be healthy, be vigorous, bloom»
+D3098 [корень] раньше «*be alive, flourish» → позже «*be alive, flourish»
+D5230 [слово] раньше «they (emphatic); 3rd sg. masc. pronoun» → позже «they (emphatic)»
+D5750 [слово] раньше «handy, skilled (with hands)» → позже «handy, skilled»
+D5438 [слово] раньше «island» → позже «island»
+D2741 [корень] раньше «*fish» → позже «*fish»
+D5542 [слово] раньше «enclosure, yard; town» → позже «city, town (with wall round)»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D3878 [имя: прочее] раньше «Wand of Death» → позже «Iron of Death»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D2870 [корень] раньше «daughter» → позже «daughter»
+D5637 [слово] раньше «row, series, line» → позже «series»
+D5178 [слово] раньше «cleft, cut, slash; pass» → позже «cleft»
+D3930 [слово] раньше «slender» → позже «fine, very slender»
+D3254 [слово] раньше «birch» → позже «birch»
+D2318 [корень] раньше «be hot» → позже «heat, be hot»
+D3707 [слово] раньше «daily» → позже «*daily»
+D3046 [корень] раньше «sing» → позже «sing, trill»
+D5490 [слово] раньше «friend» → позже «friend, comrade»
+D4086 [имя: человек] раньше «Lady of the Wide Earth, Bosom of the Earth» → позже «Queen of the Earth»
+D4138 [слово] раньше «slip down» → позже «slip (down), collapse, fall in ruin»
+D4398 [слово] раньше «silver» → позже «silver»
+D3774 [слово] раньше «straight; line» → позже «line, row»
+D5386 [слово] раньше «cave» → позже «roof, cave»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D5594 [имя: место] раньше «Misty Mountains» → позже «Misty Mountains»
+D5022 [имя: место] раньше «Hells of Iron, Iron-hell» → позже «Iron Prison, Hells of Iron»
+D2266 [слово] раньше «dusk, gloom, darkness; shadow, cloud» → позже «night, night-time, shades of night, gloom»
+D5282 [слово] раньше «to do, make, build» → позже «to do, make»
+D3202 [имя: прочее] раньше «Holy Cherry of Valinor» → позже «White Tree of Valinor»
+D4446 [слово] раньше «red» → позже «red, scarlet»
+D5381 [слово] раньше «blind» → позже «blind»
+D4814 [слово] раньше «to pack tight, compress, press; to gather» → позже «*to press»
+D3410 [имя: место] раньше «Cottage of the Lost Play» → позже «Cottage of the Lost Play»
+D2786 [имя: народ] раньше «Elf-friends» → позже «Elf-friends»
+D4658 [слово] раньше «word» → позже «word»
+D4034 [имя: прочее] раньше «Account of Sounds» → позже «Account of Sounds»

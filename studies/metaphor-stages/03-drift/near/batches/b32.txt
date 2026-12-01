@@ -1,0 +1,103 @@
+D4716 [слово] раньше «radiance, splendour» → позже «radiance, brilliance, glory»
+D5028 [слово] раньше «exiled» → позже «exiled»
+D3156 [корень] раньше «dwell, stay, rest, abide» → позже «land; hard, firm; [ᴹ√] dwell, stay, rest, abide»
+D5184 [корень] раньше «scatter‽» → позже «*scatter»
+D0031 [слово] раньше «mother» → позже «mother»
+D4768 [слово] раньше «fated» → позже «doomed, *fated»
+D5386 [слово] раньше «cave» → позже «roof, cave»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D2658 [имя: человек] раньше «Grey Wanderer/Pilgrim» → позже «Grey Pilgrim, Grey Wanderer»
+D2966 [слово] раньше «brooch, clasp, pin» → позже «brooch, clasp, fastener, pin»
+D3936 [слово] раньше «thorn» → позже «spine, thorn, point»
+D2324 [слово] раньше «sticky substance, mire» → позже «sticky substance»
+D4451 [слово] раньше «having many poplars» → позже «having many poplars»
+D3799 [корень] раньше «fade (away), die away, grow faint; wither» → позже «fade, die away, grow faint»
+D4921 [слово] раньше «hammer» → позже «hammer»
+D3000 [корень] раньше «lay hold of with hand, seize» → позже «take away, take hold of, grasp»
+D3572 [слово] раньше «head, hill» → позже «head, hill»
+D4107 [слово] раньше «of iron» → позже «of iron»
+D5051 [имя: место] раньше «Vale of Morghul» → позже «Morgul Vale»
+D4456 [корень] раньше «compose, put together, arrange» → позже «learn; arrange, [ᴹ√] compose, put together»
+D3988 [слово] раньше «magic, spell» → позже «spell, charm»
+D2584 [слово] раньше «half» → позже «one half»
+D2428 [слово] раньше «dead» → позже «dead (of elves)»
+D5652 [слово] раньше «abhorrence, detestation, loathing» → позже «abhorrence»
+D4144 [слово] раньше «blessed» → позже «blessing, good thing»
+D4872 [слово] раньше «to cross, go athwart, cross rivers» → позже «to cross, pass over, go over; to surpass, excel»
+D5392 [слово] раньше «they; 3rd pl. masc. pronoun» → позже «they»
+D5600 [корень] раньше «flow, run; ooze, trickle» → позже «flow, flow away (downhill), run (of water or rivers), run away especially downwards or at end»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D3676 [слово] раньше «a trick, notion» → позже «trick»
+D5236 [корень] раньше «*finger» → позже «*finger»
+D4560 [слово] раньше «awakening» → позже «awakening»
+D2272 [имя: прочее] раньше «Battle of Sudden Fire» → позже «Battle of Sudden Flame»
+D2792 [слово] раньше «we (emphatic exclusive dual)» → позже «we (emphatic exclusive dual)»
+D5860 [слово] раньше «dear, beloved» → позже «dear»
+D3416 [слово] раньше «alphabet» → позже «alphabet»
+D2636 [корень] раньше «all» → позже «all»
+D1380 [слово] раньше «as, like, in manner of» → позже «with»
+D5756 [слово] раньше «mast» → позже «mast»
+D3884 [корень] раньше «write or draw (signs or letters), make a mark» → позже «make a written mark, sign, write»
+D3260 [корень] раньше «*shadow» → позже «shadow, darkness»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D4352 [слово] раньше «gleaming» → позже «to gleam (white)»
+D3364 [слово] раньше «sword» → позже «sword, longsword»
+D3780 [слово] раньше «ready» → позже «ready to hand, (quickly) available»
+D0605 [слово] раньше «*and» → позже «and»
+D5178 [слово] раньше «cleft, cut, slash; pass» → позже «cleft»
+D4404 [слово] раньше «eleven» → позже «eleven»
+D3535 [имя: место] раньше «Rainbow Cleft» → позже «Rainbow Cleft»
+D2310 [слово] раньше «haven, quiet water, anchorage, harbour» → позже «(land-locked) haven»
+D5132 [слово] раньше «spring, issue of water» → позже «spring, issue of water»
+D5496 [корень] раньше «live, have life» → позже «*live, have life»
+D2948 [слово] раньше «yellow» → позже «yellow, of golden colour»
+D3268 [слово] раньше «sickle» → позже «sickle»
+D2688 [корень] раньше «seven» → позже «seven»
+D2896 [слово] раньше «to open» → позже «to open (out)»
+D4612 [корень] раньше «*sick» → позже «*sick»
+D3468 [слово] раньше «*healing herb» → позже «healing herb, athelas»
+D5220 [слово] раньше «heart» → позже «heart (physical)»
+D2116 [имя: место] раньше «*South Water» → позже «*South Water»
+D4092 [имя: человек] раньше «*Steadfast-intelligence» → позже «*Steadfast-intelligence»
+D4543 [имя: место] раньше «South Haven» → позже «South Haven»
+D5080 [имя: человек] раньше «Windlord» → позже «Windlord»
+D3104 [корень] раньше «*shine (pale)» → позже «shine (white or pale)»
+D2220 [слово] раньше «tree» → позже «tree»
+D4795 [слово] раньше «stream; fountain, spring» → позже «stream, flow»
+D4670 [имя: прочее] раньше «gnome» → позже «one of the wise folk, Gnome»
+D3832 [слово] раньше «you (emphatic plural familiar)» → позже «you (emphatic plural familiar)»
+D4508 [слово] раньше «radiance» → позже «spirit (disembodied), phantom; †radiance»
+D3728 [слово] раньше «also, as well, besides, too» → позже «*also»
+D2064 [слово] раньше «a brace, a couple of, both» → позже «both»
+D3520 [слово] раньше «keen, sharp, piercing» → позже «keen, sharp, acute»
+D2480 [имя: прочее] раньше «Account of Tongues, Linguistic History» → позже «Account of Tongues»
+D2844 [слово] раньше «path» → позже «path, road, way, line»
+D1909 [слово] раньше «fire» → позже «flame»
+D5444 [имя: прочее] раньше «Sirius, Blue bee» → позже «?Ice or Sky Blue»
+D4976 [слово] раньше «lord, master» → позже «lord, master»
+D2376 [имя: прочее] раньше «Hanging Flame» → позже «Hanging Flame»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D0344 [корень] раньше «turn» → позже «revolve»
+D4300 [корень] раньше «shine» → позже «light; shine, be bright»
+D3624 [слово] раньше «poem, lay, written poem» → позже «poem»
+D2168 [имя: прочее] раньше «Tuesday» → позже «*Tuesday»
+D4040 [слово] раньше «day» → позже «day»
+D2266 [слово] раньше «dusk, gloom, darkness; shadow, cloud» → позже «night, night-time, shades of night, gloom»
+D4248 [слово] раньше «spring, fount, source» → позже «spring, issue of water»
+D4664 [слово] раньше «nine» → позже «nine»
+D5858 [слово] раньше «mighty, great» → позже «great, large»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D4924 [слово] раньше «today» → позже «today, nowadays, this morning, this very day»
+D4196 [слово] раньше «journey» → позже «journey»
+D4820 [слово] раньше «mound (especially grave), burial mound» → позже «mound, heap»
+D3208 [слово] раньше «man, husband; warrior» → позже «man, adult male (of any kindred: elf, human or dwarf)»
+D3312 [слово] раньше «bowed, bent, concave» → позже «bowed, bow-shaped, bent»
+D4881 [слово] раньше «brown, swart, dark brown» → позже «brown, golden-brown»
+D3052 [имя: прочее] раньше «July» → позже «July»
+D5288 [слово] раньше «pillar» → позже «post, wooden pillar»
+D2740 [слово] раньше «to float, sail» → позже «to float»
+D5340 [слово] раньше «ear» → позже «ear»
+D5548 [имя: прочее] раньше «Moon» → позже «Moon»
+D2532 [слово] раньше «tenth» → позже «tenth»
+D5704 [слово] раньше «to sail, fly, float» → позже «to fly»
+D5808 [слово] раньше «awry, twisted, distorted, perverse, wrong, leering (of face)» → позже «wrong»

@@ -1,0 +1,105 @@
+D4230	same	0	MO	MO	-	3	
+D3034	same	0	QN	QN	-	3	
+D2982	same	0	MO	MO	-	3	
+D3206	gen	0	EM	EM	-	3	
+D2410	spec	0	SR	SR	-	3	
+D4092	same	0	MK	MK	-	3	
+D2670	same	0	MO	MO	-	3	
+D4612	same	0	BP	BP	-	3	
+D5585	same	0	PW	PW	-	3	
+D0333	mtn	1	PW	PW	y	3	пасмурно → тень; англ. overcast/shady
+D4480	spec	0	FD	FD	-	3	
+D3086	same	0	MK	MK	-	3	
+D2722	gen	0	AN	AN	-	3	
+D5738	gen	0	CA	CA	-	3	
+D2878	same	0	PW	PW	-	3	
+D3826	same	0	PA	PA	-	3	
+D4906	gen	1	PW	PW	y	2	почва → земля как мир; англ. earth
+D2046	same	0	SR	SR	-	3	
+D3502	gen	0	LM	LM	-	3	
+D5270	spec	0	PW	PW	-	3	
+D2216	gen	0	PW	PW	-	3	
+D2376	same	0	PW	PW	-	3	
+D3190	same	0	QN	QN	-	3	
+D4022	same	0	MK	MK	-	3	
+D4007	spec	0	MK	MK	-	3	
+D5322	same	0	PW	PW	-	3	
+D3918	same	0	BP	BP	-	3	
+D1514	repl	-	MO	SR	-	3	
+D3346	same	0	SR	SR	-	3	
+D1146	same	0	LM	LM	-	3	
+D4282	gen	0	SP	SP	-	3	
+D2826	mph	1	SP	EM	y	2	тяжёлый → чреватый, полный угрозы; англ. heavy
+D4824	mtn	1	MT	SP	y	2	ловкий → ладный; ср. англ. handsome от hand
+D3915	same	0	AV	AV	-	3	
+D5062	same	0	BP	BP	-	3	
+D5333	same	0	EM	EM	-	3	
+D4958	same	0	BP	BP	-	3	
+D3450	mtn	1	MO	SR	y	2	цель движения → край, область; ср. англ. quarter
+D1278	repl	-	WH	MK	-	2	
+D2618	same	0	SR	SR	-	3	
+D4490	same	0	QN	QN	-	3	
+D3242	spec	0	MK	MK	-	3	
+D4074	same	0	MO	MO	-	3	
+D5582	same	0	PW	PW	-	3	
+D3814	mtn	1	BP	BP	y	2	леворукий → левая рука; лат. laevus
+D3870	same	0	PW	PW	-	3	
+D5010	gen	0	PA	PA	-	3	
+D5166	spec	0	TM	TM	-	3	
+D3554	same	0	FD	FD	-	3	
+D4527	same	0	RB	RB	-	3	
+D2930	spec	0	SO	SO	-	3	
+D5374	gen	0	WH	WH	-	2	
+D3606	same	0	MK	MK	-	3	
+D1460	spec	0	QN	QN	-	2	
+D4646	same	0	QN	QN	-	3	
+D3866	same	0	AV	AV	-	3	
+D4126	same	0	WH	WH	-	3	
+D1685	same	0	SP	SP	-	2	
+D0846	gen	0	PW	PW	-	3	
+D3710	same	0	BP	BP	-	3	
+D4542	same	0	FD	FD	-	2	
+D5842	gen	0	MK	MK	-	3	
+D2771	same	0	SP	SP	-	3	
+D3138	spec	0	SP	SP	-	2	
+D4854	repl	-	RB	RB	-	2	
+D4334	gen	0	PW	PW	-	3	
+D4655	same	0	DF	DF	-	3	
+D4310	spec	0	MK	MK	-	3	
+D3518	spec	0	PA	PA	-	3	
+D1501	mtn	1	PA	PW	y	2	капать → брызги, водяная пыль
+D4594	spec	0	MO	MO	-	3	
+D2505	same	0	MO	MO	-	3	
+D4802	same	0	AN	AN	-	3	
+D3294	same	0	MK	MK	-	3	
+D4386	same	0	GR	GR	-	3	
+D2358	spec	0	SP	SP	-	3	
+D2098	gen	0	DF	DF	-	3	
+D5478	spec	0	AV	AV	-	3	
+D2306	same	0	BP	BP	-	3	
+D4178	same	0	AV	AV	-	3	
+D2254	same	0	SP	SP	-	3	
+D5218	same	0	PA	PA	-	3	
+D2566	same	0	TM	TM	-	3	
+D2150	gen	0	SR	SR	-	2	
+D5426	same	0	PA	PA	-	3	
+D2202	same	0	TM	TM	-	3	
+D4438	same	0	AN	AN	-	3	
+D5114	same	0	SP	SP	-	3	
+D4750	same	0	PW	PW	-	3	
+D3398	same	0	MK	MK	-	3	
+D2774	gen	0	MO	MO	-	3	
+D2514	same	0	PW	PW	-	3	
+D5530	same	0	PW	PW	-	3	
+D5634	same	0	PW	PW	-	3	
+D4698	mtn	1	PA	PA	y	2	твёрдый → опора; англ. stay
+D3033	same	0	AV	AV	-	3	
+D0999	mtn	1	TM	PW	n	2	день → дневной жар, солнечная пора
+D3970	same	0	MK	MK	-	3	
+D3762	same	0	PA	PA	-	3	
+D3658	spec	0	SP	SP	-	3	
+D5790	same	0	SP	SP	-	3	
+D5686	same	0	MK	MK	-	3	
+D0820	same	0	PW	PW	-	3	
+D2462	spec	0	SP	SP	-	3	
+D3078	same	0	PW	PW	-	3	

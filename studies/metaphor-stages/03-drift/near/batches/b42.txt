@@ -1,0 +1,94 @@
+D4934 [имя: человек] раньше «King of Eagles» → позже «King of Eagles»
+D5766 [имя: место] раньше «*Ship-foam» → позже «Ship of Long Foam»
+D5818 [слово] раньше «year» → позже «year»
+D2906 [слово] раньше «tenth» → позже «tenth»
+D3530 [имя: человек] раньше «Conqueror of Fate» → позже «Master of Fate, Conqueror of Fate»
+D4050 [корень] раньше «*fruit» → позже «fruit»
+D4803 [корень] раньше «Star-Folk, Elves» → позже «*Star-Folk, Elf»
+D4622 [корень] раньше «back, return» → позже «*back, return»
+D5649 [корень] раньше «?reed» → позже «?reed»
+D5142 [слово] раньше «far» → позже «*far»
+D5506 [слово] раньше «wood (material)» → позже «wood as material»
+D0085 [слово] раньше «would [that]» → позже «*may it be»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D2646 [слово] раньше «heap, ‘piled mound’» → позже «(funeral) mound, grave; heap, piled mound»
+D5246 [слово] раньше «eighth» → позже «eighth»
+D5714 [слово] раньше «to play» → позже «to play»
+D5350 [слово] раньше «door, opening» → позже «great gate, door»
+D4206 [слово] раньше «to prick» → позже «to prick»
+D5870 [корень] раньше «pack tight, press» → позже «press, compress»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D2069 [слово] раньше «of silver» → позже «of silver, like silver»
+D2490 [слово] раньше «to finish, make» → позже «to do, make»
+D2151 [слово] раньше «to taste; (impersonal) to taste of, reminds one of» → позже «to taste»
+D4518 [имя: прочее] раньше «May» → позже «May»
+D3218 [слово] раньше «to love» → позже «to love (as friend)»
+D3998 [слово] раньше «to flow, well up» → позже «to well up, flow (out swiftly), well forth»
+D3842 [слово] раньше «bow, crescent; the waxing or waning moon» → позже «arch, crescent»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D2958 [слово] раньше «to be; to exist, have being, be found extant in the real world» → позже «to be, exist»
+D3270 [слово] раньше «golden» → позже «flame-coloured, golden-red»
+D2528 [слово] раньше «shade, shadow» → позже «gloom, shadow»
+D2178 [слово] раньше «holly-tree» → позже «holly, thorn»
+D1316 [имя: место] раньше «Thirst» → позже «Thirsty Sand»
+D4846 [слово] раньше «smith» → позже «craftsman, smith»
+D3634 [слово] раньше «(green) snowdrop» → позже «white flower (similar to a snowdrop)»
+D3738 [слово] раньше «great hammer» → позже «hammer»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D5662 [слово] раньше «*now» → позже «now, here»
+D3062 [слово] раньше «fall» → позже «fall; falling»
+D4674 [слово] раньше «today» → позже «*this day, today»
+D2230 [имя: человек] раньше «King of Eagles» → позже «King of Eagles»
+D4570 [слово] раньше «grey» → позже «grey, light grey, pale grey»
+D4362 [корень] раньше «love» → позже «love (as friend)»
+D2542 [слово] раньше «bald» → позже «bald»
+D3166 [слово] раньше «everywhere» → позже «everywhere»
+D5298 [слово] раньше «deep shadow, nightshade» → позже «gloom, (unrelieved) darkness, deep shadow, night shade; dark (as a substance)»
+D4291 [слово] раньше «nail, pin» → позже «*nail»
+D2074 [корень] раньше «*branch» → позже «branch»
+D2594 [слово] раньше «young» → позже «young»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D3010 [слово] раньше «to smell sweetly» → позже «*to smell sweetly»
+D2666 [слово] раньше «prop, support» → позже «support, prop»
+D5610 [имя: прочее] раньше «Half-elven» → позже «Half-elf»
+D5194 [имя: человек] раньше «*Lord of the Heavens» → позже «*Lord of the Heavens»
+D3894 [слово] раньше «great, large» → позже «great, large»
+D5090 [слово] раньше «to shine» → позже «to shine»
+D4726 [имя: место] раньше «Sunset(land)» → позже «Sunset»
+D2334 [слово] раньше «princess» → позже «princess»
+D4414 [слово] раньше «to rain» → позже «to rain»
+D4986 [слово] раньше «tall tower, turret, minaret» → позже «watch-tower, tower»
+D3582 [имя: место] раньше «Battle Plain» → позже «Battle-plain»
+D4154 [слово] раньше «support, prop, base, basis, pediment (column)» → позже «support, prop»
+D5454 [слово] раньше «southern» → позже «southern»
+D4258 [имя: прочее] раньше «Battle under Stars» → позже «Battle-under-Stars»
+D4778 [корень] раньше «wool» → позже «*wool»
+D4102 [слово] раньше «letter» → позже «letter»
+D3374 [слово] раньше «blue» → позже «blue»
+D3426 [слово] раньше «inner thought, meaning, heart» → позже «some particular purpose or intention of an individual; heart»
+D2126 [слово] раньше «*here» → позже «here, in this place (of speaker)»
+D5402 [слово] раньше «whole» → позже «entire, whole, complete, altogether»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D3790 [слово] раньше «they; 3rd pl. neut. pronoun» → позже «they»
+D3478 [слово] раньше «seat» → позже «seat»
+D3114 [слово] раньше «letter, symbol, writing» → позже «writing, grammar»
+D4830 [имя: прочее] раньше «October» → позже «October, Sun-fading»
+D5185 [слово] раньше «sea-marge, surf, coast, line, beach; margin, fringe, edge» → позже «beach, shore»
+D2438 [слово] раньше «spring(time)» → позже «spring»
+D2386 [слово] раньше «swan» → позже «swan»
+D4466 [имя: прочее] раньше «Gate-stream» → позже «Gate-stream»
+D0582 [слово] раньше «a plain» → позже «force»
+D3946 [слово] раньше «to bud, burst, burgeon, grow» → позже «to bud, open (of flowers and leaves)»
+D2698 [слово] раньше «fate» → позже «fate, doom»
+D2750 [имя: место] раньше «Ivrin’s Well» → позже «Ivrin’s Well»
+D3686 [слово] раньше «glass» → позже «glass»
+D3322 [корень] раньше «place, set, fix in place (especially of wood)» → позже «arrange, set in order»
+D5558 [слово] раньше «shore, beach, surf» → позже «beach»
+D2854 [слово] раньше «glorious» → позже «glorious, brilliant»
+D5038 [слово] раньше «wizard» → позже «a man of craft, wizard»
+D2802 [слово] раньше «line, row» → позже «line, road»
+D3099 [слово] раньше «wound» → позже «wound»
+D4310 [корень] раньше «son, young man, [orig.] male creature of any kind or age» → позже «son»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D2282 [слово] раньше «*true-silver» → позже «Moria-silver, true-silver»
+D4882 [слово] раньше «crow» → позже «crow»

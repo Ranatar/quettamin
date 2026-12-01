@@ -1,0 +1,95 @@
+D4089	same	0	AN	AN	-	3	
+D3550	same	0	FD	FD	-	3	
+D4330	gen	0	SO	SO	-	3	
+D4652	same	0	BP	BP	-	3	
+D0401	same	0	PT	PT	-	3	
+D2926	same	0	QN	QN	-	3	
+D2822	gen	0	SO	SO	-	3	
+D3291	same	0	TM	TM	-	3	
+D3602	same	0	SP	SP	-	3	
+D0233	mtn	2	AN	BP	n	1	верблюд → его горб, ком
+D0248	spec	0	SO	SO	-	3	
+D2614	gen	0	AV	AV	-	3	
+D2666	same	0	PA	PA	-	3	
+D3290	same	0	MO	MO	-	3	
+D5630	gen	0	GR	GR	-	3	
+D2354	mtn	1	SP	SP	y	2	голый → бритый, гладкий (англ. bare/bald)
+D3706	same	0	BP	BP	-	3	
+D2041	same	0	BP	BP	-	3	
+D2094	same	0	BP	BP	-	3	
+D4018	same	0	AN	AN	-	3	
+D3758	same	0	CA	CA	-	3	
+D2302	same	0	AN	AN	-	3	
+D4954	same	0	PW	PW	-	3	
+D5734	same	0	QN	QN	-	3	
+D5422	same	0	AN	AN	-	3	
+D2562	same	0	SP	SP	-	3	
+D3342	spec	0	BP	BP	-	3	
+D5539	same	0	MO	MO	-	3	
+D3914	spec	0	PW	PW	-	3	
+D2458	mtn	1	LM	LM	y	2	голос → гласный звук (лат. vox → vocalis)
+D1685	mtn	1	PW	SP	y	2	искра, звёздочка → искрение, мерцание звёзд
+D5006	same	0	DF	DF	-	3	
+D4798	same	0	LM	LM	-	3	
+D5370	same	0	MK	MK	-	3	
+D3498	same	0	MK	MK	-	3	
+D3654	spec	0	TM	TM	-	3	
+D1518	same	0	MK	MK	-	2	
+D2718	same	0	RB	RB	-	3	
+D4486	same	0	SP	SP	-	3	
+D3082	gen	0	PT	PT	-	2	
+D2406	same	0	MO	MO	-	3	
+D4382	same	0	TM	TM	-	2	
+D5266	same	0	AV	AV	-	3	
+D5331	same	0	TM	TM	-	3	
+D5526	spec	0	PW	PW	-	2	
+D3608	same	0	SP	SP	-	3	
+D3966	same	0	FD	FD	-	3	
+D4434	same	0	SR	SR	-	3	
+D1899	repl	-	AN	PW	-	3	
+D5474	spec	1	MK	WH	y	2	мужчина → воин (др.-англ. guma, лат. vir)
+D4070	spec	0	EM	EM	-	3	
+D2510	same	0	PA	PA	-	3	
+D3134	same	0	AN	AN	-	2	
+D2250	same	0	MK	MK	-	3	
+D5214	mtn	1	PW	MO	y	2	дуть → развеваться, нестись по ветру
+D5318	same	0	TM	TM	-	3	
+D4538	same	0	AN	AN	-	3	
+D2978	same	0	TM	TM	-	3	
+D5838	spec	0	SO	SO	-	3	
+D4590	gen	0	PA	PA	-	3	
+D2770	spec	0	PW	PW	-	3	
+D4174	same	0	PA	PA	-	3	
+D1098	gen	0	LM	LM	-	2	
+D5162	same	0	PW	PW	-	3	
+D2874	gen	0	WH	WH	-	3	
+D3186	gen	0	SO	SO	-	3	
+D4746	same	0	LM	LM	-	3	
+D3238	same	0	DF	DF	-	3	
+D2198	spec	0	SR	SR	-	3	
+D2146	same	0	SR	SR	-	3	
+D4850	same	0	PW	PW	-	3	
+D2726	same	0	BP	BP	-	3	
+D5786	mtn	1	FD	PA	y	2	выпить → осушить (англ. drain a cup)
+D2042	gen	0	AN	AN	-	2	
+D1662	same	0	RB	RB	-	3	
+D4392	same	0	SP	SP	-	3	
+D0282	same	0	EM	EM	-	3	
+D4642	same	0	AN	AN	-	2	
+D4902	same	0	QN	QN	-	3	
+D1568	mph	1	SR	GR	y	2	«в» → «как, в качестве» (рус. в качестве)
+D3446	mtn	1	TM	TM	y	2	до сих пор → ещё (лат. adhuc)
+D4433	same	0	BP	BP	-	3	
+D5058	same	0	PW	PW	-	2	
+D3394	spec	0	SO	SO	-	2	
+D5110	gen	0	LM	LM	-	3	
+D4122	mtn	2	SR	QN	n	1	середина → три: средний из трёх
+D3862	same	0	SR	SR	-	3	
+D4694	gen	0	FD	FD	-	3	
+D2252	same	0	AN	AN	-	3	
+D3810	mtn	2	TM	PW	n	1	начало зимы → туманы этой поры
+D4278	spec	0	PW	PW	-	3	
+D4226	same	0	MO	MO	-	3	
+D5578	same	0	PW	PW	-	3	
+D3030	same	0	SR	SR	-	3	
+D5682	ref	0	TM	TM	-	3	

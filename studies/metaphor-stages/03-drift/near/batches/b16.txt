@@ -1,0 +1,98 @@
+D3088 [слово] раньше «to play, amuse» → позже «to play»
+D3295 [слово] раньше «summer» → позже «summer»
+D3400 [корень] раньше «ruddy, red» → позже «blaze (red)»
+D3556 [слово] раньше «thirteen» → позже «*thirteen»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D5428 [слово] раньше «alien, strange, any other, of another sort, other» → позже «other»
+D5586 [слово] раньше «they» → позже «them, they (inanimate)»
+D5844 [слово] раньше «*love, loving» → позже «*love, loving»
+D5116 [имя: место] раньше «Haven of the Swanships» → позже «Swan-haven»
+D4388 [слово] раньше «lofty» → позже «high, lofty»
+D4752 [корень] раньше «crush, pound» → позже «?crush, pound»
+D2880 [слово] раньше «one sixth» → позже «one sixth»
+D2360 [слово] раньше «hound» → позже «great dog, hound»
+D5688 [корень] раньше «*mist, dimness» → позже «mist, fog»
+D2412 [слово] раньше «forked, split, bifurcated» → позже «cleft, split»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D5220 [слово] раньше «heart» → позже «heart (physical)»
+D3244 [слово] раньше «east» → позже «east[ern]»
+D4284 [слово] раньше «lofty» → позже «high, lofty»
+D4179 [слово] раньше «folk, host, people» → позже «people (of one kind or origin)»
+D2672 [слово] раньше «blue» → позже «blue»
+D3504 [слово] раньше «to stink» → позже «to stink»
+D2308 [имя: прочее] раньше «biconsonantal» → позже «biconsonantal»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D2256 [слово] раньше «lump, knob» → позже «hump, lump»
+D4336 [имя: прочее] раньше «female god» → позже «Female Vala»
+D2464 [слово] раньше «eight» → позже «eight»
+D0382 [имя: место] раньше «King Stones» → позже «Pillars of the Kings»
+D5272 [слово] раньше «a letter, mark, sign» → позже «mark, stroke»
+D2907 [слово] раньше «pen, nib» → позже «pen»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D5480 [слово] раньше «annals» → позже «annals»
+D3868 [имя: прочее] раньше «High Man» → позже «High Man, Númenórean»
+D5532 [слово] раньше «dying, fading» → позже «*fading»
+D3816 [слово] раньше «seventh» → позже «seventh»
+D3452 [слово] раньше «to, towards» → позже «to, towards»
+D4438 [слово] раньше «worm» → позже «worm»
+D5740 [слово] раньше «breath, breathing» → позже «breath»
+D4180 [имя: прочее] раньше «*Heavens-day» → позже «*Heavens-day, Wednesday»
+D4908 [имя: место] раньше «Lonely Mountain» → позже «Lonely Mountain»
+D5636 [слово] раньше «to brood on, ponder» → позже «to ponder, make up one’s mind»
+D2828 [слово] раньше «iron» → позже «iron»
+D4856 [слово] раньше «cleaver, hewer (sword)» → позже «cleaver»
+D3764 [слово] раньше «bark, skin, peel» → позже «skin, fell»
+D0401 [слово] раньше «to possess» → позже «to have»
+D5792 [имя: прочее] раньше «Battle of Sudden Fire» → позже «Battle of Sudden Flame»
+D5324 [слово] раньше «heap, pile, (piled) mound» → позже «pile, (artificial) mound»
+D2724 [имя: место] раньше «Dimrill-dale» → позже «Dimrill Dale»
+D5168 [слово] раньше «night, twilight, gloom» → позже «night, twilight»
+D3036 [слово] раньше «lamentation, dropping of tears» → позже «lamentation»
+D4232 [слово] раньше «window» → позже «window»
+D5012 [корень] раньше «*know» → позже «*know»
+D4700 [корень] раньше «sit (down)» → позже «sit»
+D3296 [слово] раньше «tongue» → позже «(physical) tongue»
+D2377 [корень] раньше «stiff» → позже «*stiff»
+D3348 [слово] раньше «clothes, garments, dress» → позже «clothing»
+D2100 [слово] раньше «lake, pool» → позже «pool, lake»
+D2776 [слово] раньше «night» → позже «night, dead of night»
+D4960 [слово] раньше «*together» → позже «together (plural)»
+D4613 [слово] раньше «when, whenever, at the time mentioned [relative]» → позже «when»
+D2048 [слово] раньше «arm» → позже «arm»
+D2932 [слово] раньше «pillar» → позже «pillar»
+D3192 [имя: место] раньше «Outer Sea, Enfolding Ocean» → позже «Outer Sea»
+D4544 [корень] раньше «shine golden» → позже «shine»
+D2152 [слово] раньше «spear» → позже «spear-point»
+D2620 [слово] раньше «dream» → позже «dream»
+D2819 [слово] раньше «guarded» → позже «guarded»
+D3140 [корень] раньше «*hair» → позже «*hair»
+D5064 [слово] раньше «traveller; pedlar» → позже «pedlar»
+D0538 [слово] раньше «creature» → позже «child»
+D4656 [слово] раньше «thither» → позже «thither»
+D4024 [слово] раньше «king» → позже «king (of a whole tribe)»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D3712 [корень] раньше «*mist, grey» → позже «grey»
+D5376 [слово] раньше «man, adult male; agental suffix» → позже «man»
+D3608 [слово] раньше «far-seer» → позже «far-gazer, far-seer»
+D4648 [слово] раньше «feast, festival» → позже «feast»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D2204 [слово] раньше «full» → позже «full, filled»
+D4492 [имя: народ] раньше «Horse-lords, Horse-masters» → позже «Horse-lords»
+D4804 [имя: прочее] раньше «Unnumbered Tears» → позже «Tears Unnumbered»
+D4128 [слово] раньше «to diminish, fade, lessen, vanish» → позже «to lessen, dwindle, wane»
+D2516 [слово] раньше «howl» → позже «wolvish howling»
+D3916 [слово] раньше «they (emphatic); 3rd sg. fem. pronoun» → позже «they (emphatic)»
+D4739 [слово] раньше «flower, bloom, blossom» → позже «(large single) flower»
+D5584 [слово] раньше «crooked finger; little finger» → позже «little finger»
+D3972 [слово] раньше «violent, sudden, *fierce» → позже «quick, sudden»
+D3660 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D5078 [слово] раньше «foot» → позже «foot; (lower) end»
+D3429 [корень] раньше «taste» → позже «taste, select, choose»
+D4596 [слово] раньше «throat» → позже «throat»
+D2996 [слово] раньше «*under» → позже «under, beneath»
+D3920 [слово] раньше «glorious» → позже «glorious»
+D2984 [имя: место] раньше «Glittering Torrent» → позже «Glittering Torrent»
+D4076 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D4440 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D2568 [имя: человек] раньше «Gold-cleaver» → позже «*Forging Gold»

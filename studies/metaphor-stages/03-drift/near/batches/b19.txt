@@ -1,0 +1,99 @@
+D4053 [слово] раньше «stone, rock» → позже «stone (as a material)»
+D5376 [слово] раньше «man, adult male; agental suffix» → позже «man»
+D2831 [имя: прочее] раньше «November, *Misty-one» → позже «November, *Misty-one»
+D5691 [имя: место] раньше «Land of the Dead that Live» → позже «Land of the Dead that Live»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D5275 [слово] раньше «height» → позже «height»
+D5587 [слово] раньше «companion, associate, fellow (f.); nun» → позже «[sworn] sister, associate [f.]»
+D2415 [слово] раньше «broken» → позже «broken»
+D1990 [слово] раньше «to get low (of the Sun), go down in the west» → позже «to sink»
+D5223 [имя: человек] раньше «Crown-gift» → позже «Crown-gift»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D4235 [слово] раньше «brooch, clasp, pin; fastener» → позже «brooch, clasp»
+D4079 [слово] раньше «to go back» → позже «to return, go/come back»
+D4339 [слово] раньше «swallow» → позже «swallow»
+D3663 [слово] раньше «brook» → позже «brook»
+D2623 [слово] раньше «year, circle» → позже «year»
+D2155 [слово] раньше «grace, blessing» → позже «grace»
+D4651 [слово] раньше «lock of hair» → позже «lock of hair»
+D3614 [имя: место] раньше «Elvenhome» → позже «Elvenhome»
+D3611 [корень] раньше «heart (physical)» → позже «heart (physical organ)»
+D2311 [корень] раньше «*death» → позже «death; to die»
+D4011 [имя: место] раньше «Crowned with Stars» → позже «Crowned with Stars»
+D3559 [слово] раньше «shoe» → позже «shoe»
+D4599 [слово] раньше «slave» → позже «slave, thrall»
+D5535 [слово] раньше «to grow» → позже «to grow (of plants)»
+D3039 [слово] раньше «crooked» → позже «crooked, bent, wrong»
+D2675 [слово] раньше «one sixth» → позже «one sixth»
+D4443 [слово] раньше «mother» → позже «mother»
+D3299 [имя: место] раньше «High White Horn» → позже «High White Peak»
+D5379 [слово] раньше «west» → позже «west»
+D2727 [слово] раньше «bowed, bent, concave» → позже «bowed, bow-shaped, bent»
+D1854 [слово] раньше «small» → позже «small»
+D4181 [имя: место] раньше «Musical Land» → позже «Land of Music»
+D4287 [слово] раньше «ten» → позже «ten»
+D4703 [имя: прочее] раньше «all that is, the World» → позже «Creation, the (Material) Universe, Cosmos, World; it is, let it be»
+D3455 [слово] раньше «earth, soil» → позже «soil»
+D4911 [слово] раньше «dear, beloved» → позже «dear»
+D3819 [слово] раньше «to fall» → позже «to fall»
+D5795 [слово] раньше «loaf (of bread)» → позже «loaf»
+D4391 [слово] раньше «strong» → позже «firm, immovable, steadfast; strong»
+D3247 [слово] раньше «living thing, being, animal» → позже «animal»
+D4183 [имя: человек] раньше «Queen of Stars» → позже «Queen of Stars»
+D2571 [слово] раньше «one sixth» → позже «one sixth»
+D3431 [слово] раньше «son» → позже «son»
+D3351 [слово] раньше «to cut» → позже «*to cut»
+D4027 [слово] раньше «maiden, maid» → позже «maiden, *virgin»
+D3715 [слово] раньше «nut» → позже «nut»
+D5171 [имя: место] раньше «Elfland» → позже «Elfland»
+D2987 [слово] раньше «city, town (with wall round)» → позже «fort, fortress, stronghold, citadel; fortified town; enclosure»
+D3767 [имя: место] раньше «Border Hills» → позже «Drear Hills»
+D4095 [имя: прочее] раньше «Elf» → позже «Elf»
+D2103 [имя: человек] раньше «Elf-friend» → позже «Elf-friend, Star-lover»
+D5431 [имя: прочее] раньше «Thursday» → позже «Sea-day, *Thursday»
+D3091 [имя: место] раньше «Golden-bed, Bed of Gold» → позже «Golden-bed»
+D3507 [слово] раньше «flame» → позже «(leaping) flame»
+D5639 [слово] раньше «mortal man» → позже «mortal man, mortal»
+D5743 [имя: место] раньше «land of the Gods in the West» → позже «Land of the Valar»
+D2259 [слово] раньше «I (emphatic); 1st sg. pronoun» → позже «I (emphatic)»
+D2207 [слово] раньше «night, deep shadow, nightshade» → позже «deep shadow, night shade, dark substance, vapour-like darkness»
+D4963 [слово] раньше «hot, raging; heat, rage» → позже «hot, red»
+D4859 [слово] раньше «hearth, fireplace» → позже «fireplace, hearth»
+D5298 [слово] раньше «deep shadow, nightshade» → позже «gloom, (unrelieved) darkness, deep shadow, night shade; dark (as a substance)»
+D2779 [корень] раньше «*foam» → позже «*foam»
+D5327 [слово] раньше «summer» → позже «summer»
+D4547 [слово] раньше «a letter» → позже «a letter (epistola)»
+D2935 [имя: прочее] раньше «(Evil) Demon» → позже «*Torment Demon»
+D5254 [слово] раньше «tear» → позже «tear»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D1098 [слово] раньше «fable, story, legend» → позже «tale, saga, history»
+D3975 [корень] раньше «rise, up, high» → позже «up(wards); rise (up), go high, mount»
+D3143 [имя: прочее] раньше «Moon; Rose» → позже «Moon»
+D3403 [слово] раньше «friend» → позже «friend»
+D5847 [слово] раньше «wanderer, pilgrim» → позже «wanderer, wandering man, pilgrim»
+D4755 [слово] раньше «dark, black» → позже «black»
+D3923 [слово] раньше «enmity, enemy» → позже «enemy, foe»
+D2220 [слово] раньше «tree» → позже «tree»
+D2519 [имя: место] раньше «Valley of Willows» → позже «Land of Willows»
+D3210 [слово] раньше «here» → позже «here»
+D4495 [слово] раньше «leg» → позже «leg; stem»
+D4131 [слово] раньше «rain» → позже «rain»
+D2051 [слово] раньше «sword» → позже «sword, longsword»
+D2467 [слово] раньше «elm-tree» → позже «elm»
+D5067 [слово] раньше «skin, bark; parchment; book, writings» → позже «book»
+D5715 [слово] раньше «woman» → позже «woman, bride, lady»
+D4440 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D0639 [имя: человек] раньше «Saviour of the Dani» → позже «lithe-and-lank»
+D3874 [слово] раньше «without number, numberless» → позже «numberless, innumerable, countless, hard/difficult/impossible to count»
+D2363 [слово] раньше «bow» → позже «bow (for shooting)»
+D5119 [слово] раньше «well» → позже «well»
+D2883 [слово] раньше «having many poplars» → позже «having many poplars»
+D4807 [слово] раньше «gravel» → позже «gravel»
+D5483 [слово] раньше «arrow, arrow-feather» → позже «feather»
+D5015 [имя: прочее] раньше «December, *After-winter» → позже «December, *Coldness»
+D3195 [слово] раньше «wife» → позже «woman; †wife»
+D3871 [слово] раньше «mast» → позже «mast»
+D2690 [имя: человек] раньше «Starlight» → позже «Starlight»

@@ -1,0 +1,97 @@
+D3587 [корень] раньше «round» → позже «round»
+D3223 [слово] раньше «to strengthen» → позже «*to strengthen»
+D5355 [корень] раньше «clutching hand, fist» → позже «press together, squeeze, wring, clench; clenched hand, fist»
+D2703 [имя: место] раньше «Iron Prison, Hells of Iron» → позже «Iron Prison»
+D3548 [слово] раньше «an ancient, old man» → позже «old man»
+D2859 [слово] раньше «rainbow» → позже «rainbow»
+D2073 [слово] раньше «quiet, rest, hush» → позже «quiet»
+D3171 [имя: народ] раньше «Dark Elves» → позже «Elves of the Darkness»
+D5511 [слово] раньше «gift» → позже «gift»
+D3067 [слово] раньше «a city (built above ground)» → позже «city, fort or dwelling surrounded by bulwarks, circular earthwall with dike»
+D4107 [слово] раньше «of iron» → позже «of iron»
+D5043 [слово] раньше «blackness, dark, night» → позже «dark, black; darkness, night»
+D4835 [слово] раньше «everyone» → позже «all, everyone, every person/thing»
+D5615 [имя: место] раньше «White Mountains» → позже «White Mountains»
+D3275 [слово] раньше «having knowledge, wise, learned» → позже «wise (in sense knowing very much), knowledgeable, very well informed, learned»
+D5771 [слово] раньше «(sea) nymph» → позже «nymph, mermaid, foam-maid»
+D5095 [слово] раньше «one eighth» → позже «one eighth»
+D2844 [слово] раньше «path» → позже «path, road, way, line»
+D3015 [слово] раньше «*now» → позже «now, here»
+D4523 [слово] раньше «?beautiful» → позже «fair, beautiful»
+D5487 [имя: народ] раньше «People of Gondolin» → позже «People of Gondolin»
+D2807 [слово] раньше «bridge» → позже «bridge»
+D5251 [слово] раньше «second» → позже «second»
+D2599 [слово] раньше «to go, depart; to come» → позже «to come»
+D4679 [слово] раньше «forest, wooded land» → позже «wood (material), *forest»
+D2154 [слово] раньше «basis, foundation, ground floor» → позже «base, foundation, root»
+D2531 [слово] раньше «light, lamp» → позже «lamp, (device for shining) light»
+D4471 [слово] раньше «polished, burnished, shining» → позже «smoothed by polishing»
+D5303 [слово] раньше «round loaf, cake» → позже «loaf»
+D3847 [слово] раньше «root, foundation» → позже «root»
+D3639 [слово] раньше «release from bondage» → позже «release from bondage»
+D2911 [слово] раньше «ice-cold, icy, cold» → позже «bitter cold»
+D3281 [слово] раньше «thirsty, parched» → позже «thirsty»
+D5823 [слово] раньше «desire, longing» → позже «desire»
+D3691 [слово] раньше «to finish, end, close, complete; to cover, roof» → позже «to end, cease»
+D3483 [слово] раньше «house, home, dwelling (of men); -land, the Earth» → позже «home, dwelling, house, habitation; earth»
+D3431 [слово] раньше «son» → позже «son»
+D2079 [имя: место] раньше «Grinding Ice» → позже «Grinding Ice»
+D4003 [слово] раньше «pine-tree» → позже «pine-tree»
+D3795 [имя: место] раньше «Waters of Awakening» → позже «Water of Awakening»
+D3951 [слово] раньше «alive» → позже «alive»
+D2391 [слово] раньше «to taste (used of the thing)» → позже «to taste»
+D0738 [слово] раньше «lofty (of living things, trees, men)» → позже «wholesome»
+D4367 [слово] раньше «tree» → позже «(high isolated) tree»
+D1307 [имя: человек] раньше «Stephen» → позже «Broideress, Needlewoman»
+D4575 [корень] раньше «*shoe» → позже «*shoe»
+D2755 [слово] раньше «to jerk» → позже «to jerk, give quick twist or move, twitch»
+D0273 [слово] раньше «yester-, *after» → позже «before (of time); at back (of place)»
+D5407 [слово] раньше «spring, issue of water» → позже «spring, issue of water»
+D5199 [слово] раньше «fort, tower, fortress» → позже «tower, great towering building»
+D2547 [слово] раньше «about, concerning» → позже «*about»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D2287 [слово] раньше «wailing» → позже «wailing»
+D2443 [слово] раньше «mother» → позже «mother»
+D1524 [слово] раньше «and» → позже «and»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D4055 [слово] раньше «spider» → позже «spider»
+D2131 [слово] раньше «to raise» → позже «to raise, lift»
+D5399 [слово] раньше «one sixth» → позже «one sixth»
+D5780 [слово] раньше «support, prop» → позже «prop, support»
+D2651 [слово] раньше «bird» → позже «bird»
+D4263 [слово] раньше «wounded» → позже «wounded»
+D4419 [имя: место] раньше «Black Gulf» → позже «Black Chasm, Black Pit»
+D5459 [слово] раньше «q-series» → позже «kw-series»
+D5667 [имя: человек] раньше «Earth-lady, Mother Earth» → позже «Lady of the Wide Earth, Bosom of the Earth»
+D5563 [слово] раньше «narrator, reciter, minstrel» → позже «speaker, reciter, narrator, minstrel»
+D2495 [корень] раньше «*blue» → позже «blue»
+D3379 [слово] раньше «six» → позже «six»
+D3743 [слово] раньше «never, at no time» → позже «never»
+D2963 [слово] раньше «where [relative]» → позже «where [relative], in which place»
+D0233 [корень] раньше «*camel» → позже «lump»
+D4783 [имя: место] раньше «Northmen, Northland» → позже «North-region, Northmen»
+D4211 [слово] раньше «dark» → позже «dark»
+D3119 [слово] раньше «artificer, maker, wright» → позже «artificer»
+D2183 [слово] раньше «tale, saga» → позже «long epic tale, story, legend»
+D0562 [слово] раньше «crown» → позже «wreath, garland»
+D3327 [слово] раньше «prince» → позже «*prince»
+D4887 [корень] раньше «*willow» → позже «*willow»
+D3502 [слово] раньше «to relate, tell» → позже «to relate, tell, recite (in sing-song voice), talk»
+D4939 [слово] раньше «track, path, way» → позже «path, track»
+D4682 [имя: место] раньше «Silver Foam, Silver Rain» → позже «Silver Foam, Silver Rain»
+D5147 [слово] раньше «countless, innumerable» → позже «without reckoning, numberless, innumerable, countless, endless»
+D3535 [имя: место] раньше «Rainbow Cleft» → позже «Rainbow Cleft»
+D2339 [имя: место] раньше «Dead that Live» → позже «Land of the Dead that Live»
+D1469 [корень] раньше «again, back» → позже «two»
+D2241 [корень] раньше «*air» → позже «fly, float in air»
+D5719 [слово] раньше «jerk» → позже «twitch, jerk, trick, sudden move»
+D4159 [слово] раньше «oak» → позже «oak»
+D4731 [слово] раньше «like a butterfly» → позже «butterfly»
+D2235 [слово] раньше «tress, braid of hair» → позже «hair (especially of the head), tress or plait of hair»
+D4627 [слово] раньше «elm» → позже «elm-tree»
+D4991 [слово] раньше «bony» → позже «bony»
+D4315 [слово] раньше «height, summit; height, loftiness, sublimity» → позже «height, summit of high mountain»
+D3899 [слово] раньше «face, front, forward surface» → позже «front, face»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D3147 [имя: человек] раньше «Master of Fate, Conqueror of Fate» → позже «Master of Doom»
+D5875 [слово] раньше «lament, lamentation, weeping» → позже «lament, sorrow»

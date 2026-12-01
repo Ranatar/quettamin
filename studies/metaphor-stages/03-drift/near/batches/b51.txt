@@ -1,0 +1,99 @@
+D3279 [корень] раньше «shine» → позже «light; shine, be bright»
+D2135 [слово] раньше «light» → позже «light»
+D2119 [слово] раньше «to rule, govern, wield control, hold» → позже «to handle, wield, use, manage, treat, deal with»
+D5151 [слово] раньше «in, into, inwards» → позже «inwards, (?into)»
+D3435 [имя: прочее] раньше «male god» → позже «Power, God (m.)»
+D3643 [слово] раньше «away» → позже «(away) from»
+D4891 [слово] раньше «finger» → позже «finger»
+D4995 [слово] раньше «sea» → позже «ocean, great sea»
+D5307 [корень] раньше «*intensive, excessive» → позже «intensive prefix»
+D0663 [слово] раньше «hence!, begone, be off; (as av.) away, hence, off» → позже «be off!»
+D4683 [слово] раньше «to flap» → позже «to flap, beat (wings etc.)»
+D4007 [имя: человек] раньше «Constrainer, Terrible» → позже «Constrainer»
+D5411 [корень] раньше «many» → позже «many; large people»
+D1226 [слово] раньше «at» → позже «at, in»
+D3487 [слово] раньше «demon» → позже «demon, powerful hostile and terrible creature»
+D3799 [корень] раньше «fade (away), die away, grow faint; wither» → позже «fade, die away, grow faint»
+D3383 [слово] раньше «we (exclusive)» → позже «we (exclusive)»
+D5152 [корень] раньше «*finger» → позже «pick up/out (with the fingers); finger»
+D5723 [слово] раньше «death» → позже «death»
+D2759 [имя: человек] раньше «Steadfast(ness), Faithful» → позже «Steadfast(ness), Faithful»
+D5671 [корень] раньше «this, here, now» → позже «this»
+D4475 [имя: место] раньше «Fenced Realm» → позже «Hidden Realm»
+D3903 [слово] раньше «*like that (relative)» → позже «as, like, [lit.] in the same way as»
+D5099 [слово] раньше «tall» → позже «tall»
+D3227 [корень] раньше «*silver» → позже «silver»
+D3019 [слово] раньше «wild, untamed» → позже «wild; wild beast»
+D5567 [имя: место] раньше «North Haven» → позже «North Haven»
+D0719 [слово] раньше «free» → позже «erratic wandering»
+D2915 [имя: прочее] раньше «Wednesday» → позже «*Wednesday, Heavens-day»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D2893 [имя: прочее] раньше «Necklace of the Dwarves» → позже «Necklace of the Dwarves»
+D2811 [слово] раньше «young» → позже «young»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D2967 [имя: место] раньше «Redhorn» → позже «Redhorn»
+D4371 [слово] раньше «hand» → позже «(cupped) hand, holding hand; handful»
+D2982 [слово] раньше «to fall» → позже «to fall»
+D4839 [имя: место] раньше «Ever-cold» → позже «Ever-cold»
+D4735 [слово] раньше «one fifth» → позже «one fifth»
+D3726 [слово] раньше «river, water» → позже «water»
+D3747 [слово] раньше «ship» → позже «ship»
+D3551 [корень] раньше «wind, weave» → позже «weave, twine, weaving with cross-threads or withes»
+D5515 [слово] раньше «dripping wet» → позже «wet»
+D2239 [слово] раньше «to hang (intr.)» → позже «to hang, dangle»
+D5203 [слово] раньше «helmet» → позже «helmet»
+D4810 [слово] раньше «wind» → позже «wind»
+D4854 [имя: прочее] раньше «*Torment Demon» → позже «Demon of Might»
+D2187 [слово] раньше «thousand» → позже «thousand»
+D3695 [слово] раньше «butterfly» → позже «butterfly»
+D5359 [слово] раньше «leaf» → позже «leaf»
+D4787 [слово] раньше «*to taste» → позже «to taste»
+D2499 [слово] раньше «roof» → позже «roofing, roof»
+D3955 [слово] раньше «high, steep» → позже «tall, steep»
+D4425 [слово] раньше «a throng, crowd» → позже «pressed mass, crowd»
+D2291 [слово] раньше «to love» → позже «to love»
+D4163 [слово] раньше «princess» → позже «princess»
+D5255 [слово] раньше «*thing» → позже «thing»
+D4423 [слово] раньше «hillside, slope» → позже «incline, slope»
+D2603 [имя: прочее] раньше «*Light Elf» → позже «*Light Elf»
+D4685 [слово] раньше «very much alike» → позже «*alike, having a likeness or similarity»
+D1909 [слово] раньше «fire» → позже «flame»
+D4319 [имя: народ] раньше «Dark-elves» → позже «Elves of the Darkness»
+D2707 [слово] раньше «mist» → позже «mist»
+D4631 [слово] раньше «fate» → позже «fate, doom»
+D5463 [слово] раньше «to write» → позже «to write, draw»
+D3071 [слово] раньше «to lie» → позже «to lie»
+D5532 [слово] раньше «dying, fading» → позже «*fading»
+D1134 [имя: прочее] раньше «mid-summer’s day» → позже «Midyear (week)»
+D3539 [слово] раньше «west» → позже «west»
+D2551 [слово] раньше «great age, age, period» → позже «cycle, age (100 Valian Years)»
+D5619 [слово] раньше «song» → позже «song, poem, lay»
+D4527 [слово] раньше «fate» → позже «fate, doom»
+D4579 [корень] раньше «fall down» → позже «fall down, fall to ground»
+D4267 [имя: место] раньше «Twilight Meres, Veiled Pool» → позже «Meres of Twilight»
+D2447 [слово] раньше «flint-hearted» → позже «flint-hearted»
+D4897 [слово] раньше «kinsman†; friend, chum» → позже «friend»
+D2863 [слово] раньше «rest» → позже «rest»
+D3175 [слово] раньше «*their (emphatic possessive fem.)» → позже «*their (emphatic possessive)»
+D5065 [слово] раньше «flood» → позже «flood, fenland»
+D3284 [слово] раньше «occasion, time» → позже «time, occasion»
+D5775 [слово] раньше «to blaze» → позже «to blaze, shine (suddenly and) brilliantly»
+D4059 [имя: прочее] раньше «High Speech, High Language» → позже «High Speech, High Language»
+D4111 [слово] раньше «Seventh» → позже «seventh»
+D3123 [слово] раньше «to roof, put lid on, put hat on, cover» → позже «to cover»
+D0538 [слово] раньше «creature» → позже «child»
+D3598 [корень] раньше «uplift, erect, lift from ground, (make) stand up» → позже «raise; lift up or extend upwards»
+D3591 [слово] раньше «*five» → позже «five»
+D3851 [корень] раньше «sharp fang, spike, tooth» → позже «*sharp fang, spike, tooth»
+D3858 [корень] раньше «stretch forward» → позже «stretch out, reach»
+D4943 [слово] раньше «to speed» → позже «to send flying, speed, urge»
+D2655 [корень] раньше «*red» → позже «red»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D2395 [слово] раньше «breeze, breath, puff of air» → позже «breeze»
+D5047 [имя: место] раньше «Black Country» → позже «Black Land»
+D3331 [слово] раньше «home, dwelling, house, habitation; earth» → позже «home, dwelling, habitation»
+D2343 [слово] раньше «large fly» → позже «large fly»
+D4215 [слово] раньше «wise» → позже «wise»
+D5827 [имя: прочее] раньше «June, *First-summer» → позже «June, *Fire-ness»
+D2083 [слово] раньше «seat» → позже «seat»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»

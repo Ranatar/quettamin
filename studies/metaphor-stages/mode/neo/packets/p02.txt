@@ -1,0 +1,209 @@
+=== Z013 — разметка: балл 2, механизм mtn, мотив: гордость — следствие могущества; неологизировано с новой этимологией
+[4230239909] ᴺS. blaud «pride» (n)
+  источники: 
+  от: ✶ BAL
+  [2142164691] ᴱN. blaud «pride» (n)
+    источники: PE13/160.7101
+[2795505985] √BAL «power; powerful, mighty; have power» (root)
+  источники: PE17/048.1207, PE17/048.1506, PE17/149.3101, PE17/154.2604, SA/val.014
+  заметка Eldamo (Пол Штрак): <p>The root √<i>BAL</i> had to do with “power”, and in particular divine power. Its best known derivatives are <i><a l="q" v="Vala">Vala</a></i> and <i><a l="q" v="Valië">Valië</a></i>, the greatest of the <i><a l="q" v="Ainu">Ainur</a></i> and divine rulers of Arda. In Tolkien’s earliest writings, he describe the <i>Valar</i> as gods, but later he treated them more like “archangels” under the divine patronage of the one god <i><a l="q" v="Eru">Eru</a></i>.</p> <p>The earliest forms of this root were VALA in the <i>Qenya Lexicon</i> of the 1910s (QL/99) and GWAL in the contemporaneous <i>Gnomish Lexicon</i> (GL/44), so very likely the true early form of this root was *ᴱ√<i><a l="ep" v="WALA">WALA</a></i>. The Quenya form of this root VALA was unglossed, but the Gnomish form GWAL had the glosses “fortune, happiness”. At this early stage the root had additional derivatives like ᴱQ. <i><a l="eq" v="valin">valin</a></i> “happy” and G. <i><a l="g" v="gwaltha">gwaltha</a></i> “fortunate, happy” (QL/99; GL/44).</p> <p>By the time of <i>The Etymologies</i> of the 1930s, these “happy” derivatives had fallen away, and the new form of this root was ᴹ√<i><a l="mp" v="BAL">BAL</a></i> with new Noldorin forms like N. <i><a l="n" v="Balan">Balan</a></i> “Power, God” (Ety/BAL). The root √<i>BAL</i> reappeared in the 1950s and 60s with various glosses like “powerful, mighty” or “have power” (PE17/48, 154). One relatively late development was the transfer of the word S. <i><a l="s" v="Balrog">Balrog</a></i> “mighty demon” to this root (PE17/48; S/31); in earlier conceptions this word was tied to “torture” roots like ᴹ√<i><a l="mp" v="(Ñ)GWAL">ÑGWAL</a></i> “torment” or ᴱ√<i><a l="ep" v="MBALA">MBALA</a></i> “hurt, pain” (Ety/ÑGWAL; QL/63).</p>
+  [1490024387] ᴹ√BAL «*power» (root)
+    источники: Ety/BAL.001, Ety/BEL.004, Ety/KIRIK.012, Ety/SIL.057
+    [2464740927] ᴱ√WALA «fortune, happiness; *power» (root)
+      источники: GL/44.0101, LT1A/Valar.011, LT1A/Valar.075, QL/099.4701
+      [2777630347] ᴱ√GWALA² «» (root)
+        источники: 
+        см.: ᴱ✶ WALA
+      [2335657247] ᴱ√VALA «» (root)
+        источники: 
+        см.: ᴱ✶ WALA
+
+=== Z014 — разметка: балл 2, механизм mtn, мотив: оптический — относящийся к свету лампы; сочинено
+[1907701195] ᴺQ. calarwa «optical» (adj)
+  источники: 
+  элементы: Q. calar
+[1465239895] Q. calar «lamp» (n)
+  источники: VT47/13.1609
+  заметка Eldamo (Пол Штрак): <p>A word for “lamp” in notes from the late 1960s derived from √<i><a l="p" v="KALAR">kalar-</a></i> (VT47/13). This word is less well-known than Q. <i><a l="q" v="calma">calma</a></i> “lamp” (LotR/1121).</p>
+
+=== Z015 — разметка: балл 2, механизм feat, мотив: плющ — то, что ползёт наружу; неологизировано с новой этимологией
+[3773065511] ᴺS. edol «ivy» (n)
+  источники: 
+  от: ✶ ET
+  [2559016055] G. ethl(in) «ivy» (n)
+    источники: GL/33.1101
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as G. <i><a l="g" v="ethl(in)">ethl(in)</a></i> “ivy” in the <i>Gnomish Lexicon</i> of the 1910s derived from primitive ᴱ✶<i><a l="ep" v="etḷ-">etḷ-</a></i>, where <a l="g" v="[s] became [θ] before [l], [r], [w]"><i>tl</i> became <i>thl</i></a> in Gnomish of the 1910s (GL/33).</p> <p><b>Neo-Sindarin:</b> There is no sign of <i>tl</i> &gt; <i>thl</i> in later Sindarin, so I would adapt this word as ᴺS. <i><a l="ns" v="edol">edol</a></i> “ivy” for purposes of Neo-Sindarin.</p>
+[1431869793] √ET «out, forth» (root)
+  источники: PE17/152.4301, PE17/167.0903, PE18/088.1401, PE21/70.1605, VT48/25.2808
+  заметка Eldamo (Пол Штрак): <p>The various roots for “out” retained similar forms in Tolkien’s development of the Elvish languages. The earliest such roots were ᴱ√<i><a l="ep" v="EÐE¹">ERE</a></i> and ᴱ√<i>ESE</i> “out” from the <i>Qenya Lexicon</i> of the 1910s (QL/36). Tolkien wrote a <i>Ð</i> above ᴱ√<i>ERE</i> indicating its true form was ᴱ√<i>EÐE</i>, as confirmed by Gnomish derivatives like G. <i><a l="g" v="edh">edh</a></i> “outside, near borders of, near, hard by, beside” (GL/31). This root became ᴹ√<i><a l="mp" v="ET">ET</a></i> “out, forth” in <i>The Etymologies</i> of the 1930s (Ety/ET) and it continued to appear with this form and meaning in Tolkien’s later writings (PE17/152, 167; PE18/88; PE21/70; VT48/25).</p>
+  [2623405155] ᴹ√ET «out, forth» (root)
+    источники: Ety/ET.001, Ety/ETER.003, PE18/038.1005, PE18/038.4506
+    [1134104361] ᴱ√EÐE¹ «out» (root)
+      источники: LT1A/Eruman.038, LT1A/Neni Erúmëar.044, QL/036.2301, QL/036.2303
+      [3865368677] ᴱ√EŘE «out» (root)
+        источники: 
+        см.: ᴱ✶ EÐE¹
+      [3164563089] ᴱ√ESE «out» (root)
+        источники: 
+        см.: ᴱ✶ EÐE¹
+
+=== Z016 — разметка: балл 2, механизм feat, мотив: плющ — то, что тянется наружу; неологизировано с новой этимологией
+[3282915549] ᴺQ. etil «ivy» (n)
+  источники: 
+  от: ✶ ET
+  [641896797] ᴱQ. etl «ivy» (n)
+    источники: PME/036.7503, QL/036.6901, QL/036.6903
+    от: ᴱ✶ etḷ-
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="etl">etl</a></i> “ivy” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s derived from the early root ᴱ√<i><a l="ep" v="ETE">ETE</a></i> “cling together” (QL/36). In the <i>Qenya Lexicon</i> it had an alternate form <i>etil</i>.</p> <p><b>Neo-Quenya:</b> In Tolkien’s later writing, √<i><a l="p" v="ET">ET</a></i> meant “out(side)”, but I think this ivy word can still be based on this root in the sense of “*a thing clinging to the outside”; I would thus use ᴺQ. <i><a l="nq" v="etil">etil</a></i> “ivy” for purposes of Neo-Quenya.</p>
+    [3578970467] ᴱQ. etil «ivy» (n)
+      источники: 
+      см.: ᴱQ. etl
+[1431869793] √ET «out, forth» (root)
+  источники: PE17/152.4301, PE17/167.0903, PE18/088.1401, PE21/70.1605, VT48/25.2808
+  заметка Eldamo (Пол Штрак): <p>The various roots for “out” retained similar forms in Tolkien’s development of the Elvish languages. The earliest such roots were ᴱ√<i><a l="ep" v="EÐE¹">ERE</a></i> and ᴱ√<i>ESE</i> “out” from the <i>Qenya Lexicon</i> of the 1910s (QL/36). Tolkien wrote a <i>Ð</i> above ᴱ√<i>ERE</i> indicating its true form was ᴱ√<i>EÐE</i>, as confirmed by Gnomish derivatives like G. <i><a l="g" v="edh">edh</a></i> “outside, near borders of, near, hard by, beside” (GL/31). This root became ᴹ√<i><a l="mp" v="ET">ET</a></i> “out, forth” in <i>The Etymologies</i> of the 1930s (Ety/ET) and it continued to appear with this form and meaning in Tolkien’s later writings (PE17/152, 167; PE18/88; PE21/70; VT48/25).</p>
+  [2623405155] ᴹ√ET «out, forth» (root)
+    источники: Ety/ET.001, Ety/ETER.003, PE18/038.1005, PE18/038.4506
+    [1134104361] ᴱ√EÐE¹ «out» (root)
+      источники: LT1A/Eruman.038, LT1A/Neni Erúmëar.044, QL/036.2301, QL/036.2303
+      [3865368677] ᴱ√EŘE «out» (root)
+        источники: 
+        см.: ᴱ✶ EÐE¹
+      [3164563089] ᴱ√ESE «out» (root)
+        источники: 
+        см.: ᴱ✶ EÐE¹
+
+=== Z017 — разметка: балл 2, механизм mtn, мотив: свойство — то, что составляет лицо; сочинено
+[3085184145] ᴺQ. eumë «quality, attribute, feature, trait, property, characteristic» (n)
+  источники: 
+  от: ✶ WĒ/EWE
+  заметка Eldamo (Пол Штрак): <p>A neologism for “quality, attribute, feature, trait, property, characteristic” coined by Luinyelle posted on 2026-04-18 in the Vinyë Lambengolmor Discord Server (VLDS), a noun formation from √<i><a l="p" v="WĒ/EWE">EW</a></i> “being”.</p>
+[2956196449] √WĒ/EWE «person, being, individual» (root)
+  источники: PE17/189.2201, PE17/189.2202, PE17/189.3014, PE17/190.0903, PM/340.2105
+  заметка Eldamo (Пол Штрак): <p>This root served as the basis for the suffix Q. <i><a l="q" v="-wë">-wë</a></i> common in ancient Quenya names. In <i>The Etymologies</i> of the 1930s, this suffix had two variants: masculine ᴹQ. <i><a l="mq" v="-we¹">-we¹</a></i> derived from root ᴹ√<i><a l="mp" v="WEG">WEG</a></i> “(manly) vigour”, but also abstract ᴹQ. <i><a l="mq" v="-we²">-we²</a></i> derived from unrelated ᴹ✶<i><a l="mp" v="-wē">-wē</a></i> (Ety/WEG). In the first version of Quenya Personal Pronouns (QPP1) from the late 1940s where Tolkien said “<i>Manwe</i> etc. contain a stem or suffix √EWE, WĒ originally abstract” (PE23/87).</p> <p>The suffix <i>-we</i> was sometimes specifically masculine in some later notes as well (circa 1959), where Tolkien said “√WEG, WEƷ, √NES, NETH- referred to masculinity and femininity apart from sex and so could refer to the Valar and Maiar” (PE17/190), but this etymology was rejected and in its place Tolkien wrote: “√WE ? WEƷ ‘person’, individual (only used of Elves and Men), thus origin of <i>-we</i> in Quenya names as <i>Manwe, Voronwe</i>” (PE17/189). In Quenya Notes (QN) from 1957 Tolkien wrote:</p> <blockquote><i>-we</i> in Quenya names (<i>Manwe</i>, etc.). This is in origin a separate word √WĒ (WE’E ?), from its form an ancient element of Eldarin vocabulary. Probably related to Q <i>ve</i> “as, like”; <i>vëa</i> “seeming, apparent”; <i>vávea</i>, <i>ovéa</i> “(con)similar, alike”. In Sindarin adoption of Quenya names (as <i>Voronwe</i> &gt; <i>Bronweg</i>) <i>-we</i> was sometimes used to represent <i>-we</i>, which historically had become <i>w</i> or <i>u</i> (as in <i>Elu</i> = <i>Elwe</i>). But this S <i>-we</i> is of distinct origin, √WEG- “live, be active”. Hence *<i>wego(n)</i> “living creature”: Q <i>weo</i>, <i>vëo</i>, S <i>gwê</i> (PE17/189).</blo …
+  [4130568833] ᴹ√WĒ/EWE «person, being, individual» (root)
+    источники: PE23/087.0608
+  [3732762811] √EWE «» (root)
+    источники: 
+    см.: ✶ WĒ/EWE
+
+=== Z018 — разметка: балл 2, механизм mph-q, мотив: бирюза — цвет пенной волны; ср. аквамарин; сочинено
+[1117584629] ᴺQ. falwa «turquoise, (lit.) pale surf colour» (adj)
+  источники: 
+  от: ✶ PHAL
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Valerie posted on 2024-01-14 in the Vinyë Lambengolmor Discord Server (VLDS), an adjectival form of √<i><a l="p" v="PHAL">PHAL</a></i> “foam”.</p>
+[875081585] √PHAL «foam, splash» (root)
+  источники: PE17/062.2001, PE17/073.0503, PE17/173.1801
+  заметка Eldamo (Пол Штрак): <p>This root was connected to Elvish words for foaming waves for much of Tolkien’s life. It first appeared as unglossed ᴱ√<i><a l="ep" v="FALA²">FALA²</a></i> in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="falas(se)">falas</a></i> “shore, beach”, ᴱQ. <i><a l="eq" v="falmar">falmar</a></i> “wave as it breaks” and ᴱQ. <i><a l="eq" v="falmo">falmo</a></i> “foam” (QL/37). It had a similar set of derivatives in the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="falm">falm</a></i> “a breaker, a wave” and G. <i><a l="g" v="falos">falos</a></i> “sea-marge, surf, coast, line, beach; margin, fringe, edge” (GL/33).</p> <p>In <i>The Etymologies</i> of the 1930s the root appeared as ᴹ√<i><a l="mp" v="PHAL">PHAL</a></i> “foam” with extended form ᴹ√<i>PHÁLAS</i> and derivatives like ᴹQ. <i><a l="mq" v="falasse">falasse</a></i>/N. <i><a l="n" v="falas">falas</a></i> “beach” and ᴹQ. <i><a l="mq" v="falma">falma</a></i>/N. <i><a l="n" v="falf">falf</a></i> “(crested) wave, breaker” (Ety/PHAL). The root appeared a couple of times in Tolkien’s later writings with glosses like “foam” (PE17/62) and “splash” (PE17/73).</p>
+  [1544074963] ᴹ√PHAL «foam» (root)
+    источники: Ety/NYEL.018, Ety/PHAL.001, Ety/SPAL.005, EtyAC/SPAL.005
+    [340686953] ᴱ√FALA² «*foam, wave» (root)
+      источники: GL/33.8101, LT1A/Falman.006, QL/037.2101
+    [1303813313] ᴹ√PHALAS «» (root)
+      источники: 
+      см.: ᴹ✶ PHAL
+
+=== Z019 — разметка: балл 2, механизм mtn, мотив: жажда — разинутый рот (ср. лат. inhiare); сочинено
+[393636397] ᴺS. faul² «thirst» (n)
+  источники: 
+  от: ᴹ✶ PHAW
+  заметка Eldamo (Пол Штрак): <p>A neologism for “thirst” coined by Fiona Jallings (FJNS/343). I prefer to use [ᴱN.] <i><a l="ns" v="faus(t)">faus(t)</a></i> for “thirst”.</p>
+[3137038241] ᴹ√PHAW «gape» (root)
+  источники: Ety/LIT.012, Ety/PHAU.001, EtyAC/PHAU.003
+  [1252708107] ᴱ√FAGA «*blow» (root)
+    источники: LT1A/Vilna.106, QL/037.0501
+  [3184481009] ᴱ√FOƷO «hide, hoard, store up, lay up in secret» (root)
+    источники: GL/36.4003, LT2A/Foalókë.005, QL/038.7001, QL/038.7701
+    заметка Eldamo (Пол Штрак): <p>A root in the <i>Qenya Lexicon</i> of the 1910s glossed “hide, hoard, store up, lay up in secret” with derivatives like ᴱQ. <i><a l="eq" v="foina">foina</a></i> “hidden, secret” and ᴱQ. <i><a l="eq" v="foa">foa</a></i> “hoard, treasure” (QL/38). Gnomish derivatives also appear in the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="fuin¹">fuin</a></i> “secret, dark; hoarded” and G. <i><a l="g" v="fuis">fuis</a></i> “hoard”, though there the root was given as <i>foχo</i> (GL/36); this is not a contradiction, since in QL the ancient voiceless spirant <i>χ</i> was represented with <i>H</i> in roots. One of the Qenya derivatives of this root, ᴱQ. <i><a l="eq" v="foalóke">foalóke</a></i> “*hoard dragon” reappeared much later as Q. <i><a l="q" v="föalócë">foalóke</a></i> with a new etymology where the first element meant “breath” (PE17/181). Thus this early root was likely abandoned.</p>
+
+=== Z020 — разметка: балл 2, механизм mph-f, мотив: поле — готовность пространства к действию; сочинено
+[2758426527] ᴺQ. fermië «readiness; [physics] field» (n)
+  источники: 
+  элементы: Q. ferya-
+  заметка Eldamo (Пол Штрак): <p>A neologism for “readiness” coined by Arael posted on 2025-08-25 in the Vinyë Lambengolmor Discord Server (VLDS), based on <i><a l="q" v="ferya-">ferya-</a></i> “to make ready”. In physics <i>fermië</i> is also used for a “field” from the sense “standing readiness”, a reduction of <i>tárafermië</i>.</p>
+[87390175] Q. ferya- «to make ready (promptly)» (vb)
+  источники: PE17/181.0707, PE17/181.0715
+  заметка Eldamo (Пол Штрак): <p>A verb in <i>Definitive Linguistic Notes</i> (DLN) of 1959 based on the root √<i><a l="p" v="PHER">PHERE</a></i>, equivalent to S. <i><a l="s" v="feria-">feria-</a></i> “make ready (promptly)” (PE17/181).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="manwa-">manwa-</a></i> “prepare” based on the early root ᴱ√<i><a l="ep" v="M(B)ASA">M(B)ASA</a></i> “cook, bake” and related to ᴱQ. <i><a l="eq" v="manwa">manwa</a></i> “ready” (QL/59). Given the root, these words might only refer to readying and preparing food.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use <i>ferya-</i> to mean both “make ready” and “*prepare”, but meaning “*prepare” in its most general sense rather than just preparing food.</p>
+  [1552019763] ᴱQ. manwa- «to prepare» (vb)
+    источники: QL/059.6301
+
+=== Z021 — разметка: балл 2, механизм mph-s, мотив: лиственница — мягкая хвоя как волосы; неологизировано с новой этимологией
+[3477172143] ᴺS. finios «larch» (n)
+  источники: 
+  от: ᴹ✶ SPIN
+  [2741166617] G. fini(o)s «larch» (n)
+    источники: GL/35.2601, GL/35.2701
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as G. <i><a l="g" v="fini(o)s">finis</a></i> or <i>finios</i> “larch” in the <i>Gnomish Lexicon</i> of the 1910s (GL/35), likely a cognate to ᴱQ. <i><a l="eq" v="fine">fine</a></i> “larch” from the contemporaneous <i>Qenya Lexicon</i> (QL/38). According to the editors, there was a cross mark near this and some other related words, possibly indicating their deletion.</p> <p><b>Neo-Sindarin:</b> Since ᴹQ. <i><a l="mq" v="fine">fine</a></i> “larch” survived in Tolkien’s later writings, I would retain ᴺS. <i><a l="ns" v="finios">finios</a></i> “larch” as well for purposes of Neo-Sindarin.</p>
+[4078228143] ᴹ√SPIN «*hair» (root)
+  источники: Ety/LÁWAR.034, Ety/PHIN.052, Ety/SPIN.001
+  [1480338757] ᴱ√FIÐI «*hair» (root)
+    источники: LT2A/Glorfindel.078, QL/038.4701
+    [524305989] ᴱ√FIŘI «*hair» (root)
+      источники: 
+      см.: ᴱ✶ FIÐI
+
+=== Z022 — разметка: балл 2, механизм mtn, мотив: давить — выдавливать нарыв, пузырь; неологизировано с новой этимологией
+[2775541565] ᴺS. gweltha- «to squeeze, press» (vb)
+  источники: 
+  от: ᴺ✶ WEL
+  [1368431257] G. gweltha- «to squeeze, press» (vb)
+    источники: GL/45.0201
+    заметка Eldamo (Пол Штрак): <p>A verb appearing as G. <i><a l="g" v="gweltha-">gweltha-</a></i> “squeeze, press” in the <i>Gnomish Lexicon</i> of the 1910s, apparently based on G. <i><a l="g" v="gwel-">gwel-</a></i> “boil, bubble” (GL/44-45), perhaps originally meaning “*make bubble”. This verb was the basis for G. <i><a l="g" v="mirwelthin">mirwelthin</a></i> “vintage”, more literally “*wine-squeezing” (GL/45, 57).</p> <p><b>Neo-Sindarin:</b> Since I retain ᴺS. <i><a l="ns" v="gwel-">gwel-</a></i> “to boil, bubble” for purposes of Neo-Sindarin, I would retain ᴺS. <i><a l="ns" v="gweltha-">gweltha-</a></i> “to squeeze, press” as well. In spelling this word would have <i>lth</i>, but in pronunciation it would be long voiceless <a l="s" v="[l̥]">[l̥]</a> as with Welsh “ll”.</p>
+[1736344325] ᴺ✶ √WEL «*boil, bubble» (root)
+  источники: 
+  [2090598521] ᴱ√GWELE «*boil, bubble» (root)
+    источники: QL/103.4001, QL/103.4601
+    заметка Eldamo (Пол Штрак): <p>A root appearing in the <i>Qenya Lexicon</i> of the 1910s as {ᴱ√<i>WELE</i> &gt;&gt;} ᴱ√<i><a l="ep" v="GWELE">GWELE</a></i> with derivatives like ᴱQ. <i><a l="eq" v="wele-">wele-</a></i>/G. <i><a l="g" v="gwel-">gwel-</a></i> “to boil, bubble” and ᴱQ. <i><a l="eq" v="welbe">welbe</a></i>/G. <i><a l="g" v="gwelc">gwelc</a></i> “bubble” (QL/103; GL/44).</p> <p><b>Neo-Eldarin:</b> There are no signs of this root in Tolkien’s later writing, but I think it is worth retaining this root for the purposes of Neo-Eldarin, since there are no other good candidates for “boil” words elsewhere in the published corpus. I’d update the form to ᴺ√<i><a l="np" v="WEL">WEL</a></i>, since otherwise the (Neo) Sindarin forms would begin with <i>b-</i>.</p>
+
+=== Z023 — разметка: балл 2, механизм img, мотив: бузина — девичья ягода (ср. Бузинная матушка); неологизировано с новой этимологией
+[3104670117] ᴺS. gwendod «elder tree; elderberry, *(lit.) maiden berry» (n)
+  источники: 
+  элементы: S. gwend, ᴺS. dod
+  [2573915497] G. gwindod «elder tree; elderberry» (n)
+    источники: GL/45.9201
+    заметка Eldamo (Пол Штрак): <p>A word appearing as G. <i><a l="g" v="gwindod">gwindod</a></i> “elder tree; elderberry” in the <i>Gnomish Lexicon</i> of the 1910s, a combination of G. <i><a l="g" v="gwin">gwin</a></i> “woman” and G. <i><a l="g" v="dod">dod</a></i> “berry”, hence more literally “*woman berry” (GL/45).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would update this word to ᴺS. <i><a l="ns" v="gwendod">gwendod</a></i> “elder tree; elderberry, *(lit.) maiden berry” using the later word S. <i><a l="s" v="gwend">gwend</a></i> “maiden”.</p>
+[3168690083] S. gwend «maiden» (n)
+  источники: PE17/191.0509, PE23/136.3408, PE23/136.3413, PE23/139.2517, PE23/139.2520, PE23/139.2615, PE23/139.2701
+  от: ✶ wendē
+  заметка Eldamo (Пол Штрак): <p>A word for “maiden” or “*young woman”, frequently appearing as suffixal <i><a l="s" v="-wen">-wen</a></i> as an element in female names, derived from the root √<i><a l="p" v="WEN(ED)">WEN(ED)</a></i> (PE17/191; Ety/WEN).</p> <p><b>Conceptual Development:</b> In the <i>Gnomish Lexicon</i> of the 1910s, the word G. <i><a l="g" v="gwin">gwin</a></i> meant “woman, female” and G. {<i>gwen</i> &gt;&gt;} <i><a l="g" v="gwennin">gwennin</a></i> was “girl” (GL/45). The former was derived from the root ᴱ√<i><a l="ep" v="GIWI">giu̯i</a></i> which had to do with pregnancy, but the latter was derived from {ᴱ√<i>gw̯ene</i> &gt;&gt;} ᴱ√<i><a l="ep" v="GWENE¹">gu̯eđe</a></i>. In the contemporaneous <i>Qenya Lexicon</i> {ᴱ√<i>WENE</i> &gt;&gt;} ᴱ√<i><a l="ep" v="GWENE¹">GWENE</a></i> was the basis of words like ᴱQ. <i><a l="eq" v="wen(di)">’wen(di)</a></i> “maiden” (QL/103). In the Gnomish Lexicon Slips it seems G. <i><a l="g" v="gwin">gwin</a></i> was also reassigned to the root ᴱ√<i>(G)WENE</i> [ᴱ√<i>u̯enĭ-</i>], derived from ᴱ✶<i><a l="ep" v="u̯einā́">u̯einā́</a></i>, though possibly shifted or blended in meaning with an adjectival sense “womanly” (PE13/113).</p> <p>In the <i>Early Noldorin Grammar</i> of the 1920s, Tolkien had ᴱN. <i><a l="en" v="uin">uin</a></i> “woman” (PE13/123), a form that also appeared with this gloss in contemporaneous Early Noldorin Word-lists as a replacement for deleted {<i>gwind, gwinn</i>} (PE13/146, 155). In <i>The Etymologies</i> of the 1930s, Tolkien had N. <i>gwend, <a l="n" v="gwenn">gwenn</a></i> “maiden” under the root ᴹ√<i><a l="mp" v="WEN(ED)">WEN(ED)</a></i> which he said was “often found in feminine names” (Ety/WEN). He noted that “since the [suffixed names] show no <i>-d</i> even in archaic spelling, they probably contain a form <i>wen-</i …
+  [562402801] N. gwenn «maiden» (n)
+    источники: Ety/WEN.009
+    [270794015] ᴱN. uin «woman» (n)
+      источники: PE13/123.2401, PE13/123.2403, PE13/123.2404, PE13/146.8801, PE13/146.8802, PE13/146.8909, PE13/155.2501, PE13/155.2504, PE13/155.2601, PE13/155.2705
+      [1982054357] G. gwin «woman, female» (n)
+        источники: GG/09.1605, GL/39.0706, GL/45.7901, GL/45.8001, GL/45.8004, PE13/118.0302, PE13/118.0304, PE13/118.0402, PE13/118.0702, PE13/118.0704, PE13/118.0802, PE13/118.0803 …
+        [2375081365] G. guin «*woman» (n)
+          источники: 
+          см.: G. gwin
+        [823528927] G. gwein «*woman» (n)
+          источники: 
+          см.: G. gwin
+    [747822111] G. gwennin «girl» (n)
+      источники: GL/45.1701, GL/45.1703
+[3680316733] ᴺS. dod «berry» (n)
+  источники: 
+  от: ᴺ✶ DOT
+  [2996044057] G. dod «berry» (n)
+    источники: GL/30.2001, GL/45.9201-2
+    от: ᴱ✶ ÐOTO
+    заметка Eldamo (Пол Штрак): <p>The word G. <i><a l="g" v="dod">dod</a></i> “berry” appeared in the <i>Gnomish Lexicon</i> of the 1910s above G. <i><a l="g" v="dod-">dod-</a></i> “fall down, drop” (GL/30), so perhaps originally meaning “*a thing dropped”.</p> <p><b>Neo-Sindarin:</b> I would retain ᴺS. <i><a l="ns" v="dod">dod</a></i> “berry” for purposes of Neo-Sindarin as a derivative of the Neo-Root ᴺ√<i><a l="np" v="DOT">DOT</a></i> “drop”.</p>
+
+=== Z024 — разметка: балл 2, механизм feat, мотив: уд — живой, деятельный член; неологизировано с новой этимологией
+[1605843785] ᴺS. gwîb «penis» (n)
+  источники: 
+  от: ✶ WEG
+  [3322286431] ᴱN. gwib «teors, *penis» (n)
+    источники: PE13/146.8601, PE13/146.8605, PE13/162.9001
+    заметка Eldamo (Пол Штрак): <p>A noun ᴱN. <i><a l="en" v="gwib">gwib</a></i> “teors” (Old English = “penis”) appeared in Early Noldorin Word-lists of the 1920s derived from ᴱ✶<i><a l="ep" v="wiqē">wiqē</a></i>, along with an archaic variant ᴱN. †<i><a l="en" v="gwî">gwî</a></i> of the same meaning from primitive ᴱ✶<i><a l="ep" v="wiı̯ḗ">wiı̯ḗ</a></i> (PE13/146, 162).</p> <p><b>Neo-Sindarin:</b> I’d adapt these words as ᴺS. <i><a l="ns" v="gwîb">gwîb</a></i> “penis” for purposes of Neo-Sindarin with long <i>î</i>, derived from *<i>wēkwē</i> based on a variant of the root ᴹ√<i><a l="mp" v="WEG">WEG</a></i> having to do with vigour.</p>
+[1732547875] √WEG «live, be active» (root)
+  источники: PE17/189.3015, PE17/189.3504, PE17/190.0414, PE17/190.0516, PE17/190.0717, PE17/190.0813, PE17/190.1301, PE17/190.1401, PE17/190.1402
+  заметка Eldamo (Пол Штрак): <p>This root was connected to vigour and masculinity for much of Tolkien’s life. The earliest iteration of this root seems to be primitive ᴱ√<i><a l="ep" v="gu̯eg-">gu̯eg-</a></i> from the <i>Gnomish Lexicon</i> of the 1910s that served as the basis for various words such as G. <i><a l="g" v="gweg">gweg</a></i> “man”, G. <i><a l="g" v="gwectha-">gwectha-</a></i> “impregnate; generate”, and G. <i><a l="g" v="gwionert">gwionert</a></i> “deed of valour” (GL/44). Tolkien mentioned a few Qenya cognates like ᴱQ. <i><a l="eq" v="wie">wie</a></i> and ᴱQ. <i><a l="eq" v="wenga">wenga</a></i>, but they were unglossed (GL/44). In the <i>Gnomish Lexicon Slips</i> Tolkien gave {ᴱ√<i>we</i> &gt;&gt;} ᴱ√<i><a l="ep" v="WAIK">waik</a></i> as the primitive form beside {ᴱ✶<i>u̯ē+kĕ</i> &gt;&gt; ᴱ✶<i>u̯ĕ+kĕ</i> &gt;&gt;} ᴱ✶<i>u̯ǝkḗ</i> (PE13/117).</p> <p>In the Early Noldorin Dictionary of the 1920s Tolkien gave ᴱ✶<i><a l="ep" v="wikā">wikā</a></i> &gt; ᴱN. <i><a l="en" v="gweg">gweg</a></i> “man” vs. ᴱQ. <i><a l="eq" v="vika">vika</a></i> “valiant”; the Qenya form indicates this 1920s primitive was not specifically masculine, and it also had a primitive feminine variant ᴱ✶<i>wiktā</i> (PE13/162). It was nonetheless related to other words likes ᴱ✶<i><a l="ep" v="wiqē">wiqē</a></i> &gt; ᴱN. <i><a l="en" v="gwib">gwib</a></i> “teors”, which is Old English = “penis” (PE13/162). Some similar forms like ᴱQ. <i><a l="eq" v="via">via</a></i> “male” and ᴱQ. <i><a l="eq" v="vie">vie</a></i> “teors” appeared in Early Qenya Word-list of the 1920s as well (PE16/135). These 1920s forms seem to be based on primitive *ᴱ√<i><a l="ep" v="WI²">WI</a></i> instead of ᴱ√<i>(g)weg</i>.</p> <p>In the <i>Declension of Nouns</i> from the early 1930s Tolkien gave primitive <i>weʒ-</i> as the basis for N. <i><a l=" …
+  [2898061345] ᴹ√WEG «(manly) vigour» (root)
+    источники: Ety/BORÓN.033, Ety/ING.046, Ety/MAN.032, Ety/PHI.013, Ety/PHIN.026, Ety/PHOR.034, Ety/WEG.001, Ety/ƷEL.036
+    [2166964373] ᴱ√WAIK «*man, male» (root)
+      источники: PE13/117.2001, PE13/117.3201
+      от: ᴱ✶ WI²
+    [1724074261] ᴱ√WI² «» (root)
+      источники: 
+  [1916404465] √WEƷ «masculinity apart from sex» (root)
+    источники: 
+    см.: ✶ WEG

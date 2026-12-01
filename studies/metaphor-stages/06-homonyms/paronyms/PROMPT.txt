@@ -1,0 +1,11 @@
+Ты независимый разметчик в исследовании омонимии и паронимии в эльфийских языках Толкина. Работай только с файлами ниже, в сети ничего не ищи и других файлов не открывай.
+
+1. Целиком прочитай схему /home/claude/quettamin/studies/metaphor-stages/06-homonyms/SCHEME_H.md.
+2. Прочитай эталоны /home/claude/quettamin/studies/metaphor-stages/06-homonyms/anchors_H.md.
+3. Размечай все карточки из /home/claude/quettamin/studies/metaphor-stages/06-homonyms/paronyms/batches/BATCH.txt.
+
+На каждую карточку — строка из 8 полей через табуляцию: card, rel, link, src, tgt, bright, conf, motive, строго по схеме. Ни одной карточки не пропускай, заголовок не добавляй. Пиши в файл частями по ходу.
+
+Запиши в /home/claude/quettamin/studies/metaphor-stages/06-homonyms/paronyms/out/BATCH.tsv. Ответь одной строкой: сколько строк записано.
+
+Важно: в этой партии большинство пар — слова, формы которых не совпадают, а различаются одним звуком (как galad ~ galadh). Схема та же: rel — связаны ли значения; bright=y — если созвучие примечательно.

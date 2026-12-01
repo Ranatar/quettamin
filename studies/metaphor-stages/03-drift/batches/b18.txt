@@ -1,0 +1,103 @@
+D1065 [корень] раньше «*gloom» → позже «spider»
+D1887 [корень] раньше «precious» → позже «*desire, ?thought»
+D0895 [корень] раньше «Elf» → позже «spoken, articulate»
+D2023 [имя: место] раньше «Beechen Queen» → позже «*Tree of the Lady»
+D0266 [слово] раньше «windy» → позже «windy»
+D0301 [слово] раньше «again, back again, in return» → позже «*against»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D0828 [слово] раньше «superior, eminent» → позже «tall»
+D0701 [слово] раньше «mountain» → позже «height, summit of high mountain»
+D0532 [слово] раньше «being» → позже «true, real, actual»
+D1929 [слово] раньше «mark, line; track; path» → позже «line, way»
+D0938 [слово] раньше «it; 3rd sg. neut. pronoun» → позже «he, she, it»
+D0942 [слово] раньше «that there (emphatic)» → позже «that yonder, then (fut.), next»
+D0517 [имя: человек] раньше «*Young» → позже «she that has manlike valour or strength»
+D0239 [слово] раньше «dread» → позже «terror, great fear»
+D2029 [слово] раньше «to twinkle» → позже «to shine (frequentative)»
+D0512 [имя: прочее] раньше «Pleiades» → позже «Netted Jewels»
+D1576 [имя: человек] раньше «Steadfast» → позже «hero, dauntless man»
+D1122 [слово] раньше «fog, mist» → позже «smoke»
+D0490 [слово] раньше «*us» → позже «us»
+D0278 [слово] раньше «with, by; of» → позже «of; with, along with, accompanied by, provided with or by, associated with, marked with»
+D1505 [слово] раньше «grief» → позже «tear, weeping»
+D1381 [корень] раньше «*magic» → позже «craft»
+D1573 [имя: человек] раньше «the Blue Spirit of the Woods» → позже «Lord of Forests»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D0689 [корень] раньше «fix, make fast; make» → позже «fasten, fix»
+D1245 [слово] раньше «one» → позже «one»
+D0759 [слово] раньше «at no time» → позже «never»
+D0867 [слово] раньше «gentle or soft kisses» → позже «kiss»
+D0669 [слово] раньше «*that» → позже «that»
+D1903 [имя: место] раньше «deadly nightshade» → позже «Deadly Nightshade»
+D1643 [слово] раньше «lying athwart; situated on far side» → позже «across, beyond»
+D1953 [корень] раньше «*goblin» → позже «anything that caused fear or horror»
+D1869 [корень] раньше «to, on» → позже «touch; after, behind of place»
+D1888 [слово] раньше «magic» → позже «black arts, sorcery, (evil) knowledge»
+D0343 [слово] раньше «sky; high» → позже «shadow (cast by an object or form), shade»
+D0541 [имя: место] раньше «Horn of Cloud» → позже «Cloudyhead»
+D0495 [корень] раньше «knead, make soft by rubbing, kneading» → позже «*sticky»
+D1139 [слово] раньше «bare» → позже «bare, naked; smooth, shaven»
+D1675 [слово] раньше «from; with» → позже «away»
+D1056 [слово] раньше «to remain» → позже «to dwell, abide, reside; to sit»
+D1022 [имя: прочее] раньше «Warrior of the Sky» → позже «Orion»
+D1524 [слово] раньше «and» → позже «and»
+D0585 [слово] раньше «host, crowd; group plural» → позже «host, horde»
+D0683 [слово] раньше «only, but, still» → позже «one, alone»
+D0119 [слово] раньше «wisdom» → позже «magic»
+D0977 [слово] раньше «finished» → позже «made»
+D0798 [корень] раньше «walk, go in a line (as a road)» → позже «to find a way»
+D0947 [слово] раньше «half» → позже «one half»
+D1438 [слово] раньше «fire» → позже «flame»
+D0500 [имя: место] раньше «Tower of Ingwë» → позже «Lofty Tower of the Eldalië»
+D1203 [имя: место] раньше «?White Source» → позже «Green Sward»
+D0681 [слово] раньше «on, above; by, beside; than [in comparisons]» → позже «in»
+D1631 [слово] раньше «lambent» → позже «swift, agile»
+D1028 [слово] раньше «*woman» → позже «maiden»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D0223 [слово] раньше «crown» → позже «crown»
+D1715 [слово] раньше «a number» → позже «crowd, host»
+D1611 [корень] раньше «*cry of joy or triumph» → позже «ringing»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D1374 [слово] раньше «there (by him)» → позже «*far»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D1089 [слово] раньше «night, darkness; black, dark» → позже «blackness, dark, night»
+D1290 [имя: место] раньше «the East» → позже «Eastern (Land)»
+D1196 [слово] раньше «to know» → позже «to know, learn»
+D1077 [слово] раньше «star» → позже «star»
+D0694 [слово] раньше «I» → позже «I, I myself; reflexive, self(same)»
+D0685 [слово] раньше «song» → позже «hidden, secret»
+D1170 [корень] раньше «die» → позже «*death»
+D1293 [корень] раньше «to slip or slide down, incline, slope, lean, tip, topple over» → позже «to slip (down), collapse, fall in ruin; slipping, sliding, falling down; ground (bottom)»
+D0841 [слово] раньше «circle of trees» → позже «round enclosure»
+D2019 [слово] раньше «queen, mistress, lady» → позже «queen»
+D0282 [слово] раньше «dreadful» → позже «extreme horror, terror, haunting fear»
+D1429 [слово] раньше «to hear» → позже «to listen»
+D0309 [корень] раньше «know, understand» → позже «indicate, signify, show, represent, betoken, mark, to point at»
+D1621 [слово] раньше «you (emphatic plural familiar)» → позже «you (emphatic plural familiar)»
+D1803 [имя: место] раньше «[Land of] Heaven Roof» → позже «Land of (the Shadow of) Dread, Loathly Land»
+D1926 [имя: прочее] раньше «*Elvish» → позже «*of Quenya»
+D0043 [слово] раньше «willow» → позже «willow-tree»
+D0436 [слово] раньше «daddy» → позже «father (hypocoristic)»
+D0747 [слово] раньше «to send rolling, speed» → позже «to make run»
+D1644 [слово] раньше «pinnacle, high peak, crag» → позже «eagle»
+D0101 [слово] раньше «to face, look in a certain direction, oppose» → позже «to cross (to and fro)»
+D1313 [слово] раньше «fur» → позже «skin, fell»
+D0917 [слово] раньше «fate» → позже «fate, doom»
+D0921 [слово] раньше «people» → позже «manhood; man-power, troop of able bodied men, host, regiment»
+D1453 [слово] раньше «small» → позже «grey»
+D0051 [слово] раньше «to pour, gush (intr.)» → позже «to pour, flow»
+D1623 [слово] раньше «that identical fact» → позже «same, self-same, same thing»
+D1121 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D0150 [корень] раньше «*tip, hair» → позже «point, horn»
+D0372 [слово] раньше «(bringable) worth bringing» → позже «*able to come»
+D1113 [слово] раньше «axe» → позже «broadsword-blade, axe-blade»
+D0589 [имя: человек] раньше «hero, dauntless man» → позже «Steadfast, Strong»
+D1458 [корень] раньше «stretch, extend» → позже «*long»
+D0580 [слово] раньше «copper» → позже «copper»
+D1857 [слово] раньше «to slay, kill» → позже «to fight»
+D0721 [слово] раньше «lampwright» → позже «lampwright»
+D1291 [имя: место] раньше «Evendimmer» → позже «Lake Evendim»
+D1847 [слово] раньше «mastery, victory» → позже «master»
+D1943 [слово] раньше «thread, cotton» → позже «cobweb»
+D1087 [слово] раньше «food» → позже «eaten»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»

@@ -1,0 +1,99 @@
+D4053	spec	0	PW	PW	-	3	
+D5376	spec	0	MK	MK	-	3	
+D2831	same	0	TM	TM	-	3	
+D5691	same	0	RB	RB	-	3	
+D1993	gen	0	MO	MO	-	3	
+D5275	same	0	SR	SR	-	3	
+D5587	same	0	SO	SO	-	2	
+D2415	same	0	PA	PA	-	3	
+D1990	gen	0	MO	MO	-	3	
+D5223	same	0	SO	SO	-	3	
+D1556	repl	-	MK	CA	-	3	
+D1460	same	0	QN	QN	-	2	
+D4235	spec	0	CA	CA	-	3	
+D4079	same	0	MO	MO	-	3	
+D4339	same	0	AN	AN	-	2	
+D3663	same	0	PW	PW	-	3	
+D2623	spec	0	TM	TM	-	3	
+D2155	spec	0	RB	RB	-	3	
+D4651	same	0	BP	BP	-	3	
+D3614	same	0	DF	DF	-	3	
+D3611	same	0	BP	BP	-	3	
+D2311	same	0	BP	BP	-	3	
+D4011	same	0	PW	PW	-	3	
+D3559	same	0	CA	CA	-	3	
+D4599	same	0	SO	SO	-	3	
+D5535	spec	0	AV	AV	-	3	
+D3039	mph	1	SR	LJ	y	3	кривой → неправый; англ. wrong, рус. кривда
+D2675	same	0	QN	QN	-	3	
+D4443	same	0	MK	MK	-	3	
+D3299	same	0	PW	PW	-	3	
+D5379	same	0	SR	SR	-	3	
+D2727	same	0	SR	SR	-	3	
+D1854	same	0	QN	QN	-	3	
+D4181	same	0	LM	LM	-	3	
+D4287	same	0	QN	QN	-	3	
+D4703	mtn	1	PW	GR	n	2	всё сущее → «да будет»: слово творения
+D3455	spec	0	PW	PW	-	3	
+D4911	spec	0	EM	EM	-	3	
+D3819	same	0	MO	MO	-	3	
+D5795	same	0	FD	FD	-	3	
+D4391	same	0	SP	SP	-	2	
+D3247	spec	0	AN	AN	-	3	
+D4183	same	0	RB	RB	-	3	
+D2571	same	0	QN	QN	-	3	
+D3431	same	0	MK	MK	-	3	
+D3351	same	0	PA	PA	-	3	
+D4027	same	0	MK	MK	-	3	
+D3715	same	0	AV	AV	-	3	
+D5171	same	0	DF	DF	-	3	
+D2987	gen	0	DF	DF	-	2	
+D3767	repl	-	PW	PW	-	3	
+D4095	same	0	MK	MK	-	3	
+D2103	mtn	2	SO	PW	n	2	эльфы — народ звёзд (Эльдар)
+D5431	ref	0	TM	TM	-	3	
+D3091	same	0	PW	PW	-	3	
+D3507	spec	0	PW	PW	-	3	
+D5639	same	0	MK	MK	-	3	
+D5743	same	0	RB	RB	-	3	
+D2259	spec	0	GR	GR	-	3	
+D2207	same	0	PW	PW	-	3	
+D4963	mtn	1	SP	SP	y	2	жар → красный цвет; англ. red-hot
+D4859	same	0	DF	DF	-	3	
+D5298	same	0	PW	PW	-	3	
+D2779	same	0	PW	PW	-	3	
+D5327	same	0	TM	TM	-	3	
+D4547	same	0	LM	LM	-	3	
+D2935	spec	0	RB	RB	-	2	
+D5254	same	0	BP	BP	-	3	
+D1702	mph	1	SP	EM	y	2	холод → озноб страха; рус. леденеть от ужаса
+D0562	mph	1	CA	CA	y	2	венец ~ венок; лат. corona
+D2026	mtn	1	FD	FD	n	3	мёд → соты, где он хранится
+D1098	same	0	LM	LM	-	2	
+D3975	same	0	SR	SR	-	3	
+D3143	spec	0	PW	PW	-	3	
+D3403	same	0	SO	SO	-	3	
+D5847	same	0	MK	MK	-	3	
+D4755	spec	0	SP	SP	-	3	
+D3923	spec	0	SO	SO	-	3	
+D2220	same	0	AV	AV	-	3	
+D2519	gen	0	PW	PW	-	3	
+D3210	same	0	SR	SR	-	3	
+D4495	mph	1	BP	AV	y	3	нога → стебель; рус. ножка цветка
+D4131	same	0	PW	PW	-	3	
+D2051	spec	0	WH	WH	-	3	
+D2467	same	0	AV	AV	-	3	
+D5067	spec	0	LM	LM	-	3	
+D5715	spec	0	MK	MK	-	3	
+D4440	same	0	TM	TM	-	3	
+D0639	repl	-	MK	MK	-	3	
+D3874	same	0	QN	QN	-	3	
+D2363	spec	0	WH	WH	-	3	
+D5119	same	0	PW	PW	-	2	
+D2883	same	0	AV	AV	-	3	
+D4807	same	0	PW	PW	-	3	
+D5483	gen	0	WH	AN	-	2	
+D5015	mtn	1	TM	SP	n	2	зимняя пора → её холод
+D3195	gen	0	MK	MK	-	3	
+D3871	same	0	PA	PA	-	3	
+D2690	same	0	PW	PW	-	3	

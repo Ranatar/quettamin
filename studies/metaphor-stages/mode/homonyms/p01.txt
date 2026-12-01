@@ -1,0 +1,399 @@
+=== Q001 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: герой и слеза — готовый образ
+[600379281] ᴱN. nîr² «hero, prince, warrior-elf» (n)
+  источники: PE13/164.3803, PE13/164.4701
+  от: ᴱ✶ NERE
+  [1505581165] G. drio «hero, warrior» (n)
+    источники: GL/30.8301, GL/30.8302
+[833100145] ᴱN. nîr¹ «tear» (n)
+  источники: PE13/151.1401
+  [3152781009] G. nîr¹ «grief, sorrow» (n)
+    источники: GL/59.8804, GL/60.7301, LT1A/Mornië.093
+
+=== Q002 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mph bright=-, мотив: стоять твёрдо → крепость, сила
+[3015723195] ᴹ√THAR² «stand» (root)
+  источники: PE22/126.0102
+[1109264615] √THAR² «vigour» (root)
+  источники: PE17/158.3611, PE17/187.2601
+
+=== Q003 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: холм и яма — выпуклость и впадина
+[4119142445] ᴹ✶ tundu¹ «hill, mound» (n)
+  источники: Ety/TUN.002
+[1094982943] ᴹ✶ tundu² «hole» (n)
+  источники: PE21/08.3609, PE21/31.1907
+  от: ᴱ✶ TUM(B)U
+
+=== Q004 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: любовь и одиночество — одна форма
+[3078119591] pad √IR «*love» (root)
+  источники: SD/305.4102
+  заметка Eldamo (Пол Штрак): A rejected Adûnaic root attested as <i>iri-</i> and having to do with love (SD/305), perhaps related to the Primitive Elvish root ᴹ√<i><a l="mp" v="IR"/></i> “desirable, beautiful”.
+[1232090169] pad √ʔIR «one, alone» (root)
+  источники: SD/432.1903
+  заметка Eldamo (Пол Штрак): <p>A Primitive Adûnaic root glossed “one, alone” (SD/432), likely the basis for <i><a l="ad" v="Êru"/></i> “God” (the One) and probably related to the Primitive Elvish root √<i><a l="p" v="ER"/></i> of the same meaning.</p>
+
+=== Q005 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mph bright=-, мотив: крутой — крепкий
+[1846649757] ᴹ√STAL «steep» (root)
+  источники: Ety/STAL.001
+  заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s glossed “steep” with derivatives like Ilk. <i><a l="ilk" v="thall">thall</a></i> “steep, falling steeply (of river)” and Ilk. <i><a l="ilk" v="thalos">thalos</a></i> “torrent”, the latter used for the river name Ilk. <i><a l="ilk" v="Thalos">Thalos</a></i> (Ety/STAL). Tolkien continued to use the name S. <i><a l="s" v="Thalos">Thalos</a></i> in later versions of <i>The Silmarillion</i>, but the name was translated nowhere else, making its continued connection to the 1930s root uncertain.</p>
+[1716126055] √STAL «strong» (root)
+  источники: PE17/115.0908, PE17/185.3301
+  заметка Eldamo (Пол Штрак): <p>The unglossed root ᴹ√<i><a l="mp" v="STALAG">STALAG</a></i> appeared in <i>The Etymologies</i> of the 1930s with derivatives like N. <i><a l="n" v="thala">thala</a></i> “stalwart, steady, firm” and N. <i><a l="n" v="thalion">thalion</a></i> “hero, dauntless man” (Ety/STÁLAG), the latter a sobriquet of Húrin typically translated as “Steadfast” in the narratives themselves (S/199). Similar forms appeared in Early Noldorin Word-lists from the 1920s derived from the primitive form ᴱ✶<i><a l="ep" v="stalga">stalga</a></i> (PE13/153).</p> <p>The root √<i><a l="p" v="STAL">STAL</a></i> “strong” was mentioned in passing as the basis for the adjective Q. <i><a l="q" v="astalda">astalda</a></i> in a rejected page associated with roots having to do with “large &amp; small” words, probably from the late 1960s (PE17/115; VT47/26 note #26). The name Q. <i><a l="q" v="Astaldo">Astaldo</a></i> “Valiant” appeared as a sobriquet of Tulkas in later versions of <i>The Silmarillion</i> (S/28), replacing the earlier name Q. <i><a l="q" v="Poldórëa">Poldórëa</a></i> of similar meaning (MR/146, 149; LR/206). For purposes of Neo-Eldarin, I would assume √<i><a l="np" v="STAL">STAL</a></i> (and its derivatives) means “*valiant” rather than “strong”.</p>
+  [743004317] ᴹ√STALAG «*stalwart, steady, firm» (root)
+    источники: Ety/STÁLAG.001
+
+=== Q006 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: сладкая лилия — боль: краса и мука
+[1733879207] ᴱQ. narwe¹ «(sweet) lily» (n)
+  источники: PME/068.2209, QL/068.1501
+  заметка Eldamo (Пол Штрак): <p>A word for “lily” or “sweet lily” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s derived from the early root ᴱ√<i><a l="ep" v="NṚÞṚ">NṚŘṚ</a></i> [NṚÞṚ] “smell sweet” (QL/68; PME/68).</p>
+[1427636825] ᴱQ. narwe² «pain» (n)
+  источники: PE13/150.6807
+
+=== Q007 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mph bright=-, мотив: иссякать → медленно закатываться
+[4041468429] ᴹ√KYEL «come to an end, cease, run out» (root)
+  источники: Ety/KEL.035, Ety/KYEL.001, Ety/TELES.054, PE18/058.1402, PE22/114.0413
+  [2198034755] ᴱ√TEL+U «to finish, close, end, complete» (root)
+    источники: GL/70.0204, LT1A/Teleri.048, LT1A/Teleri.093, QL/091.3501
+[285407375] √KYEL¹ «go down slowly» (root)
+  источники: PE17/157.2501
+
+=== Q008 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mph bright=-, мотив: дорога → способ, образ действия
+[79653367] ᴹ√LEN «(?road), way» (root)
+  источники: EtyAC/LEN.001
+  [3060383275] ᴹ√LĒ «go, fare» (root)
+    источники: PE21/12.0308
+    [3605272594] ᴱ√LEHE¹ «come, be sent, approach» (root)
+      источники: QL/052.8201
+[2356139855] √LEÑ «*way, method, manner» (root)
+  источники: PE17/074.0409, PE17/159.3901
+  заметка Eldamo (Пол Штрак): <p>A root appearing in notes from the late 1950s to early 1960s (PE17/74) where Tolkien was attempting to explain the origin of the adverbial suffix Q. <i><a l="q" v="-lë">-lë</a></i>. He said:</p> <blockquote><p>But adverbial forms were available especially for when far separated from verb or subject. The chief was <i>-le</i>. This is probably from √LEŊ, cf. fortified form in Q <i>lenge</i>, gesture, characteristic look, gesture or trait etc., weak verb <i>lenga</i>, behave.</p> <p><i>lé</i> as noun also is used in sense of “way”, sc. method, manner, as in “that is not A’s way”. Thus <i>oia</i>, everlasting, <i>oiale</i>, everlastingly. Cf. <i>talle</i>, like that, <i>sille</i>, like this, so, <i>yalle</i>, as (in the same way as).</p></blockquote> <p>Tolkien then crossed through the first of these paragraphs, saying: “This won’t do, since <i>le</i> is a pronominal element. It should be <i>ve</i>, <i>oiave</i>”. However, he eventually let the word Q. <i><a l="q" v="oialë">oialë</a></i> “forever” stand in the Namarië poem, so perhaps he changed his mind again. Despite their rejection, √<i>LEÑ</i> and its derivatives are extremely useful, and I would treat them as valid for purposes of Neo-Eldarin.</p>
+
+=== Q009 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «холм» и «низина» — антонимы рельефа в одной форме
+[4108312129] Ilk. dol «head, *hill» (n)
+  источники: 
+  от: ᴹ✶ NDOL
+  заметка Eldamo (Пол Штрак): <p>An Ilkorin noun for “head” attested only as an element in the name <i><a l="ilk" v="Dolmed"/></i> “Wet Head” (Ety/MIZD, NDOL). It might also appear in <i><a l="ilk" v="Dol Dúghol"/></i>, assuming that name is Ilkorin. Assuming it functions similarly to its Noldorin equivalent N. <i><a l="n" v="dôl"/></i>, it can probably also be used to refer to a hill.</p>
+[3741819873] Ilk. dôl «flat/lowlying vale» (n)
+  источники: Ety/DAL.039
+  заметка Eldamo (Пол Штрак): <p>A noun glossed “flat, lowlying vale” (Ety/DAL). Helge Fauskanger pointed out that the gloss is ambiguous, and it may be that this word can also be used as an adjective “flat” (AL-Ilkorin/dôl).</p>
+
+=== Q010 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «все» и «умирать» — всякий смертен
+[1274430911] G. gôr «each, every; all» (adj)
+  источники: GL/41.6201, GL/41.6203, GL/41.6501
+  заметка Eldamo (Пол Штрак): <p>An adjective appearing as <i>gôr</i> or <i>gwari</i> “each, all; c sing., every” in the <i>Gnomish Lexicon</i> of the 1910s, with another plural form <i>gori</i> having the glosses “all, every (cp. pl.)” (GL/41). I suspect it meant “each” in the singular and “all” in the plural, as well as “every” when the plural forms <i>gori</i> or <i>gwari</i> are added to a singular word. These were derived from ᴱ✶<i><a l="ep" v="ŋguār">ŋguār</a></i> based on ᴱ✶<i><a l="ep" v="ŋu̯a">ŋu̯a-</a></i> “together”.</p>
+[340614377] G. gor-² «to die» (vb)
+  источники: GL/41.7801, GL/43.6307
+  от: ᴱ✶ GWṚÐṚ
+
+=== Q011 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mtn bright=-, мотив: способность вместить — держать, иметь
+[713601101] ᴹ√KAB² «to be able, capable» (root)
+  источники: PE22/105.2910, PE22/127.2001
+  заметка Eldamo (Пол Штрак): <p>A root appearing as both √<i>KAV</i> and √<i>KAB</i> in verbal notes from the 1940s with glosses like “be able” and “capable” (PE22/105, 127). In this sense it was probably replaced by √<i><a l="p" v="POL">POL</a></i> in Tolkien’s later writing (PE17/181). It relationship to √<i><a l="p" v="KAB">KAB</a></i> “hold, contain, retain” is unclear.</p>
+[3423182753] √KAB «hold, contain, retain, possess, have in hand» (root)
+  источники: VT47/07.3309, VT47/20.3806, VT47/20.4514
+  заметка Eldamo (Пол Штрак): <p>This root’s most notable derivative was one of the Sindarin words for “hand”, S. <i><a l="s" v="cam">cam</a></i>, supplanting archaic S. †<i><a l="s" v="maw">maw</a></i> which survived only in compounds (VT47/6-7). This root first appeared in <i>The Etymologies</i> of the 1930s glossed “hollow” (Ety/KAB), replacing an earlier entry glossed “hold, (?contain)”. The root reappeared in the late 1960s in Tolkien’s notes on <i>Eldarin Hands, Fingers and Numerals</i>, variously glossed “hold, contain, retain” (VT47/7) or “to hold, possess, have in hand” (VT47/20).</p> <p>A later addition to these notes then made the rather surprising claim that “<i>kamba</i> is from KAM not KAB”. This seems to be supported by a Quenya verb form <i>camnelyes</i> “you received it” (VT47/21), where the past form <i>camne</i> must be from √<i>KAM</i>. However, the form <i>cambelyes</i> was written below this, possibly indicating a restoration of √<i>KAB</i>, as suggested by Patrick Wynne.</p> <p><b>Neo-Eldarin:</b> For purposes of Neo-Eldarin I think it is best to continue to assume the existence of √<i>KAB</i>.</p>
+  [946321755] ᴹ√KAB¹ «hollow» (root)
+    источники: Ety/KAB.001, Ety/KHYAR.021, Ety/KWAT.012, Ety/LUS.008, Ety/MAƷ.020, Ety/PHOR.023, EtyAC/KAB.037, EtyAC/MAƷ.149
+
+=== Q012 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: кровь и ненависть — образ кровной вражды
+[4049082049] ᴱQ. hari- «to hate» (vb)
+  источники: PE14/058.3201, PE14/058.3204, PE14/058.3206, PE14/058.3207, PE14/058.3208, PE14/058.3210
+[2992781345] ᴱQ. hari «blood» (n)
+  источники: PE14/071.2303, PE14/071.2305, PE14/071.2306, PE14/071.2307, PE14/071.2309
+  от: ᴱ✶ HARA
+
+=== Q013 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mtn bright=-, мотив: проводить дни → непрестанно
+[192756063] ᴹ√OY² «live, pass one’s days» (root)
+  источники: PE22/125.0602
+  заметка Eldamo (Пол Штрак): <p>A root in the <i>Quenya Verbal System</i> glossed “live, pass one’s days” with a Quenya verb ᴹQ. <i><a l="mq" v="oia-">oia-</a></i> of similar meaning (PE22/125). It might be a variant of √<i><a l="p" v="OY">OY</a></i> “ever”, though this root usually referred to “eternity” rather than a duration in time.</p>
+[1860127531] √OY «ever, continual, unceasing» (root)
+  источники: PE17/069.2803, PE17/069.3205, PE17/170.0101, PE17/171.1001
+  заметка Eldamo (Пол Штрак): <p>This root first appeared as ᴹ√<i><a l="mp" v="OY¹">OY</a></i> “ever, eternal” in <i>The Etymologies</i> of the 1930s (Ety/OY), replacing roots ᴹ√<i><a l="mp" v="GEY">GEY</a></i>, ᴹ√<i>EY</i>, and ᴹ√<i>ƷEI̯</i> of similar meaning (Ety/GEY, EY; EtyAC/ƷEI̯). It had derivatives like ᴹQ. <i><a l="mq" v="oi">oi</a></i>/N. <i><a l="n" v="ui¹">ui</a></i> “ever” and ᴹQ. <i><a l="mq" v="oira">oira</a></i>/N. <i><a l="n" v="uireb">uireb</a></i> “eternal” (Ety/OY). It was an element in the name ᴹQ. <i><a l="mq" v="Oiolosse">Oiolosse</a></i> “(Mount) Ever White” (LR/209), though when Tolkien first coined this name it was ᴹQ. <i><a l="mq" v="Ialasse">Ialasse</a></i> (SM/81), as reflected in Tolkien’s vacillations on the proper form of the root. After settling on √<i>OY</i>, he stuck with it thereafter, and this root and primitive form appeared a number of times in his later writings (PE17/69; Let/278).</p>
+  [3802493823] ᴹ√OY¹ «ever, eternal» (root)
+    источники: Ety/EY.057, Ety/GEY.056, Ety/OY.001
+    [3053127009] ᴹ√GEY «ever, everlasting» (root)
+      источники: Ety/EY.001, Ety/GEY.001, EtyAC/EY.003, EtyAC/ƷEI̯.001
+
+=== Q014 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: лето и песнь — поэтичное созвучие
+[1318978407] ᴹQ. laire¹ «summer» (n)
+  источники: EtyAC/LAYA.002, PE22/125.1819, PM/134.2804, PM/134.3005
+  [3275951913] ᴹQ. Úrien² «Summer» (n)
+    источники: PM/134.3007
+    [2100771927] ᴱQ. avesta² «summer» (n)
+      источники: PE13/137.7901, PE13/160.5005
+      [159730343] ᴱQ. austa «(high) summer» (n)
+        источники: PME/033.8902, QL/033.7001
+      [4028735895] ᴱQ. saiwali «summer» (n)
+        источники: PME/081.3105, QL/081.2301
+[1012736025] ᴹQ. laire² «poem» (n)
+  источники: Ety/GLIR.023, PE19/037.2003
+  [756000223] ᴱQ. lirit(ta) «poem, lay, written poem» (n)
+    источники: LT1A/Lindelos.021, PME/054.8103, QL/054.7101, QL/054.7102
+
+=== Q015 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: лист гиацинта и жидкий свет — образ
+[4053756473] Q. linquë¹ «(leaf of a) hyacinth» (n)
+  источники: PE17/062.0615, TAI/197.2603, TMME/184.0101
+  заметка Eldamo (Пол Штрак): <p>A word appearing as an element in a couple of untranslated labels for 1960s plant drawings by Tolkien: <i><a l="q" v="linquë súrissë">linquë súrissë</a></i> “?grass in the wind” and <i><a l="q" v="Ranalinquë">ranalinque</a></i> “?moon-grass” (TMME/184, 198). This word was also mentioned in a discussion of <i><a l="q" v="lassë">lassë</a></i> “leaf” in some Notes on Galadriel’s Song (NGS) from the late 1950s or early 1960s, where Tolkien said “It [<i>lasse</i>] is only applied to certain kinds of leaves, especially those of trees, and would not e.g. be used of leaf of a hyacinth (<i>linque</i>)” (PE17/62). As pointed out by Helge Fauskanger, it is not clear from this note whether <i>linque</i> refers to a “hyacinth” or a “leaf of a hyacinth”. Given the grass-like nature of the two drawings where it appears, I think <i>linque</i> likely means “*grass or grass-like leaf”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would assume <i>linque</i> applies mainly to grass and grass-like leaves but also to “hyacinth” as an example of a plant with such leaves. If you want to distinguish them, though, Tamas Ferencz proposed the neologism ᴺQ. <i><a l="nq" v="iasintë">iasintë</a></i> “hyacinth” as a loan word from Latin “jacintus”.</p>
+[4085198861] Q. linquë² «light-substance; liquid light, *photons» (n adj)
+  источники: NM/280.1802, NM/283.1704, NM/284.0911, NM/285.1101
+  заметка Eldamo (Пол Штрак): <p>A word appearing in notes from the late 1960s described as “light-substance” (NM/280), “light as an ethereal substance” (NM/283), or “liquid light” (NM/285), derived from the root √<i><a l="p" v="LIK">LIK</a></i> “glide, slip, slide, drip” (NM/285). As Tolkien described it:</p> <blockquote>Q. <i>linque</i> (n., adj.) “(bright/clear/gleaming) liquid”. This was applied (in Quenya) to dew (or to fine rain in sunshine); in Sindarin to pools or rills of clear clean water. It was probably in origin a “mythological” word - referring to the primitive Elvish conception of “light” as an actual substance (emitted by light-givers, but then independent), though ethereally fine and delicate (NM/285).</blockquote> <p>As such, it could apply to light itself envisioned as an insubstantial liquid or ethereal substance flowing through the air (photons), or other liquids glistening in the light such as dew or fine rain. This rippling, liquid-like nature of light is surprising compatible with the modern quantum physics behavior of photons as both a particle and a wave, but whether Tolkien intended this is unclear.</p>
+
+=== Q016 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: безмолвие и мерцание звёзд — образ
+[2815966649] S. tîn³ «silent, quiet» (adj)
+  источники: 
+  см.: S. dîn
+[3974564575] S. tîn¹ «spark, sparkle, twinkle of stars» (n)
+  источники: PE17/039.3612, PE17/039.4006, PE17/066.3115
+  от: ✶ tini
+  заметка Eldamo (Пол Штрак): <p>A word for “spark, sparkle, twinkle of stars” appearing as an element in S. <i><a l="s" v="ithildin">ithildin</a></i> “moon-star” (PE17/39, 66). Tolkien sometimes gave it the form <i>tĭn</i> (PE17/39) and sometimes <i>tîn</i> (PE17/66). It was derived from the root √<i><a l="p" v="TIN">TIN</a></i> “sparkle, spark” (PE17/66). Primitive ✶<i><a l="p" v="tini">tĭnĭ</a></i> “spark” from <i>Common Eldarin: Noun Structure</i> of the early 1950s may be its ancient form (PE21/80).</p> <p>In one place Tolkien gave the form <i><a l="norths" v="tim">tim</a></i> “spark” as another name for (apparent) stars, but its final <i>m</i> is hard to explain (MR/388; PE17/22). In notes associated with <i>The Shibboleth of Fëanor</i> from 1968 Tolkien said “In the Northern dialect, however, in final position only, C.E. <i>tw</i> &gt; <i>dw</i>, <i>dw</i> &gt; <i>ðw</i>, <i>thw</i> &gt; <i>þw</i>, <i>nw</i> became <i>b, v, f, m</i>” (VT41/8). Thus, <i>tim</i> may be the North Sindarin equivalent of Q. <i><a l="q" v="tinwë">tinwë</a></i>. However, in the document where it appeared, <i>tim</i> was clearly marked “S” for Sindarin. This form could also be a remnant of Gnomish or Ilkorin <i>tim</i> (see below).</p> <p><b>Conceptual Development:</b> The earliest precursor of this word was G. <i><a l="g" v="tim">tim</a></i> “spark, gleam, (star)” in the <i>Gnomish Lexicon</i> of 1910s, derived from the early root ᴱ√<i><a l="ep" v="TINI">tin-</a></i> (GL/70), cognate to ᴱQ. <i><a l="eq" v="tinwe">tinwe</a></i> (QL/92). In the Gnomish period, <a l="g" v="final [nw] became [m]">final [nw] became [m]</a>, as discussed by Roman Rausch in his <i><a href="../references/ref-HPG.html">Historical Phonology of Goldogrin</a></i> (HGP/§2.7). This was not true later, since in <i>The Etymologies</i> of the 1930s, …
+  [1663915839] N. tinw «spark, small star» (n)
+    источники: Ety/TIN.059
+    [1672309209] G. tim «spark, gleam, (star)» (n)
+      источники: GL/70.9401, LT1A/Tinwë Linto.048
+  [4108870091] S. tin «spark, sparkle, twinkle of stars» (n)
+    источники: 
+    см.: S. tîn¹
+
+=== Q017 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: мёд и сестрица — ласковое слово
+[2264058833] T. nettë² «honey» (n)
+  источники: PE19/091.1910
+[888464515] T. nettë¹ «sister (diminutive)» (n)
+  источники: VT47/14.1904, VT47/14.2306, VT47/15.1411, VT47/33.0210, VT48/06.0911
+
+=== Q018 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: чёрное знание и смрад — образ колдовства
+[4187921567] N. angol¹ «deep lore, magic» (n)
+  источники: Ety/ÑGOL.021
+[1268548799] N. angol² «stench» (n)
+  источники: 
+  см.: N. ongol
+
+=== Q019 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: сердце — гулкий удар, стук
+[3058990217] ᴱQ. londa- «to boom, bang» (vb)
+  источники: QL/056.3701
+  заметка Eldamo (Пол Штрак): <p>A verb appearing as ᴱQ. <i><a l="eq" v="londa-">londa-</a></i> “to boom, bang” in the <i>Qenya Lexicon</i> of the 1910s as a derivative of the early root ᴱ√<i><a l="ep" v="LOÐO">LOŘO</a></i> [LOÐO] (QL/56).</p> <p><b>Neo-Quenya:</b> Since the root √<i><a l="p" v="SLON">(S)LON</a></i> was used for noise words in Tolkien’s later writings, I think this verb might be adapted into Neo-Quenya as ᴺQ. <i><a l="nq" v="hlonda-">hlonda-</a></i> “to boom, bang, make (loud) noise”, a verb form of the noun ᴺQ. <i><a l="nq" v="hlondë">hlondë</a></i> “loud noise”.</p>
+[3075708713] ᴱQ. londa «heart» (n)
+  источники: 
+  см.: ᴱQ. hon²
+
+=== Q020 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: жёлтый жар и богатство складываются в золото
+[2630650401] ᴱ√AWA «burn; be parched, yellow, warm» (root)
+  источники: QL/033.6601, QL/033.7801
+  заметка Eldamo (Пол Штрак): <p>A root in the <i>Qenya Lexicon</i> of the 1910s glossed “burn; be parched, yellow, warm” with derivatives having to do with warmth, sunlight and summer (QL/33; GL/20). For the purposes of Neo-Eldarin, it is probably better to use later roots like √<i><a l="p" v="UR">UR</a></i> “heat” or √<i><a l="p" v="AS¹">AS</a></i> “warmth”.</p>
+[3847414239] ᴱ√AW̯A «*wealth» (root)
+  источники: LT2A/Ausir.022, QL/033.8101
+
+=== Q021 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «чрезмерно» ~ «водопад»: переливание через край
+[3939509697] G. ach «too, *excessively» (adv)
+  источники: GL/17.3201, PE13/108.0401
+[2706181533] G. âch «waterfall» (n)
+  источники: 
+  см.: G. acha
+
+=== Q022 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «сейчас» ~ «река»: гераклитовский образ времени-потока
+[2258828877] S. sí(r) «now» (adv)
+  источники: 
+  см.: S. hí
+[742218303] S. sîr «river, stream» (n)
+  источники: PE17/037.0309, RC/269.0606, RC/384.2307, RC/587.2901-2, SA/sîr.001, UT/263.3415
+  заметка Eldamo (Пол Штрак): <p>A common Sindarin word for “river” or “stream”, a relatively small river compared to S. <i><a l="s" v="duin">duin</a></i>. It is a derivative of √<i><a l="p" v="SIR">SIR</a></i> “flow” (SA/sîr; Ety/SIR).</p> <p><b>Conceptual Development:</b> This word dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s where G. <i><a l="g" v="sîr">sîr</a></i> “river” appeared (GL/67), a derivative of the early root ᴱ√<i><a l="ep" v="SIÐI">SIŘI</a></i> (or a variant of it) as suggested by Christopher Tolkien (LT1A/Sirion). ᴱN. <i><a l="en" v="sîr">sír</a></i> “stream” appeared in Early Noldorin Word-lists from the 1920s, though in that instance it was changed to ᴱN. <i><a l="en" v="hîr">hír</a></i> “lord” (PE13/147). N. <i><a l="n" v="sîr">sîr</a></i> “river” appeared in <i>The Etymologies</i> of the 1930s as a derivative of ᴹ√<i><a l="mp" v="SIR">SIR</a></i> “flow” (Ety/SIR). It appeared several times in Tolkien’s later writings, variously glossed “river” (RC/384) or “stream” (PE17/37; RC/269), as well as being an element in many Sindarin and Noldorin river names.</p>
+  [96684583] N. sîr «river» (n)
+    источники: Ety/SIR.014, RS/433.2110-2
+    [3466973141] ᴱN. sîr «stream» (n)
+      источники: PE13/147.6006
+      [3487864309] G. sîr «river» (n)
+        источники: GL/67.8701, LT1A/Sirion.021
+
+=== Q023 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «тонкий, изящный» ~ «густой»: противоположности в одной форме
+[3880471189] Q. lelya «delicate, beautiful and fine, slender, lovely» (adj)
+  источники: PE17/139.1801, PE17/151.1213, PE17/151.1508
+[899919561] Q. lelya-³ «?thick, thicken & congeal» (vb)
+  источники: 
+  см.: Q. nelya-
+
+=== Q024 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «да» и «не» в одной форме
+[441051823] Q. (a)lá «yes» (interj)
+  источники: PE17/158.2808, PE17/158.2810, PE17/158.3001, PE17/158.3005, VT42/33.0108
+  [3559919139] ᴹQ. lá³ «(?please)» (interj)
+    источники: EtyAC/LAƷ.003
+  [922620063] Q. lá³ «yes» (interj)
+    источники: 
+    см.: Q. (a)lá
+[2392274047] Q. ála «do not» (particle)
+  источники: VT43/22.0109, VT43/22.0113, VT43/22.0303, VT43/22.0508-1, VT44/08.1101, VT49/13.1508, VT49/13.1509
+  элементы: Q. á, Q. lá¹
+
+=== Q025 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: прах и кость — образ тленности
+[1674295359] ᴹQ. asto¹ «dust» (n)
+  источники: Ety/ÁS-AT.003, EtyAC/ÁS-AT.005, PE22/021.3205, PE22/022.0701, PE22/050.1716
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “dust” derived from the root ᴹ√<i><a l="mp" v="ASAT">ÁS-AT</a></i> (Ety/ÁS-AT). It was also mentioned in <i>The Feanorian Alphabet</i> from the late 1930s with the same form and meaning (PE22/21-22), and in the revisions of that document from the 1940s, though there it was replaced with ᴹQ. <i><a l="mq" v="osto">osto</a></i> as a name for one of the tengwar (PE22/50). This replacement may only have to do with tengwar names, and doesn’t necessarily invalidate <i>asto</i> “dust”.</p>
+[4124171555] ᴹQ. asto² «bone» (n)
+  источники: PE21/27.1506
+  [3091502115] ᴱQ. as «bone» (n)
+    источники: MC/214.1602, QL/033.0101, QL/033.0102
+
+=== Q026 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mtn bright=-, мотив: насильный напор ранит
+[3604522033] ᴹ√NID² «hurt, injure» (root)
+  источники: EtyAC/NID².001
+[833503711] √NID «force, press(ure), thrust; will» (root)
+  источники: PE22/165.0415, PE22/165.1605, VT41/13.2204, VT41/17.1107
+  заметка Eldamo (Пол Штрак): <p>This root first appeared as ᴹ√<i><a l="mp" v="NID¹">NID</a></i> “lean against” in <i>The Etymologies</i> of the 1930s with derivatives like ᴹQ. <i><a l="mq" v="nirwa">nirwa</a></i>/N. <i><a l="n" v="nedhw">nedhw</a></i> “bolster, cushion” (Ety/NID). This sense may have replaced the deleted entry ᴹ√<i><a l="mp" v="NID²">NID²</a></i> “hurt, injure” with various words of similar form but different meaning (Ety/NID²). In <i>Late Notes on Verb Structure</i> (LVS) from the late 1960s, Tolkien gave a new meaning to this root as follows:</p> <blockquote>The basic stem NID- ... meant press, thrust, force (in a given direction) and though applicable to the pressure of a person on others, by mind and “will” as well as by physical strength, could also be used of physical pressures exerted by inanimates ... In T. and S. NID became used exclusively of “rational” purpose and will (PE22/165).</blockquote> <p>In this sense its derivatives included Q. <i><a l="q" v="indo">indo</a></i> “mind in its purposing faculty, the will”, whose Sindarin equivalent S. <i><a l="s" v="ind">inn</a></i> meant “some particular purpose or intention of an individual”. In Quenya the verb form Q. <i><a l="q" v="nir-">nir-</a></i> retained the general meaning of “urge, press, force” for both physical and mental pressure, but in Sindarin the verb forms <i><a l="s" v="nídha-">nídha-</a></i> and <i><a l="s" v="nidh-">nidh-</a></i> both had to do with intent, the former very strong in meaning (“I am determined to do it”) but the latter somewhat weaker (“I will do it”).</p> <p>A different precursor to √<i>NID</i> “press, thrust, force” appeared in a list of roots composed in 1959-60: √<i><a l="p" v="NIR">NIR</a></i> “will, intention, conscious resolve to move or do” with derivatives Q. <i><a l="q" v="níra">níra< …
+  [3837242687] ᴹ√NID¹ «lean against» (root)
+    источники: Ety/NID.001
+
+=== Q027 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: мир и рок одним словом: судьба мира
+[4273482913] Q. Ambar «The World, Earth, (lit.) Habitation, Settlement» (n)
+  источники: LotR/0967.3601, MR/337.3609, MRI/Ambar.016, MRI/Imbar.016, MS/01.07, NM/226.1804, NM/228.2003, PE17/064.0503, PE17/066.0303, PE17/066.0306, PE17/074.4315, PE17/078.0911 …
+  заметка Eldamo (Пол Штрак): <p>The word <i>Ambar</i> is probably the most common Quenya word for the “World”. Its more literal meaning is “Habitation” (MR/337; NM/226) or “Settlement” (PE17/163) in the sense that it is the realm in which the children of Eru (Elves and Men) live. A clear description of this notion can be found in notes from late 1960s:</p> <blockquote><i>Ambar</i> was thus “the great settlement”. This may be translated “world” - meaning this Earth as the place (by destiny) inhabited by Elves and Men, the Children of Eru. It thus resembles ἡ οἰκουμένη [Greek = “the inhabited world”], but was not limited either to the parts of Earth actually inhabited, or to those inhabited by any special peoples such as the Elves, or among Men the Numenóreans. The decision, the fixing of the dwelling place, was thought of as proceeding from Eru and was so part of his <i>Umbar</i> [Destiny]. <i>Umbar</i>, so used, might be said to be “the history of <i>Ambar</i>”, so far as already accomplished, and its future so far as already arranged and defined (PE17/163).</blockquote> <p>This specific note was rejected, but similar descriptions appear elsewhere (NM/226-227). As noted by Tolkien here and elsewhere, the term <i>Ambar</i> was also intertwined with the notion of Destiny (<i>Umbar</i>) as willed by Eru.</p> <p>Another common term for “world” was Q. <i><a l="q" v="Arda">Arda</a></i>, more literally “Realm”, but strictly speaking this referred to the regions under the dominion of Manwë, and so included areas outside of the world such as Aman (after its removal from the world) and the remainder of the Solar System (PE17/105; MR/337; NM/227). Tolkien also sometimes used Q. <i><a l="q" v="cemen">cemen</a></i> “earth” for “the Earth” (VT44/34; MR/387), particularly in Q. <i><a l="q" v="Kementári">Kementári …
+  [2322243615] ᴹQ. Ambar «Earth, World» (n)
+    источники: Ety/MBAR.005, Ety/MBAR.006, EtyAC/MBAR.005, EtyAC/MBAR.052, EtyAC/SIL.053, LRI/Ambar.001, SD/056.3301, SM/235.0701-1, SM/236.4007, SM/241.1901, SM/241.2404, SMI/Ambar.001
+    [35512201] ᴱQ. irmin «the inhabited world» (n)
+      источники: GL/50.2709, LT2A/Idril.097, LT2A/Idril.104, PE13/104.1501, QL/043.2701
+      заметка Eldamo (Пол Штрак): <p>A word in the <i>Qenya Lexicon</i> of the 1910s glossed “the inhabited world” and derived from the root ᴱ√<i><a l="ep" v="IÐI">IŘI</a></i> [IÐI] “dwell”, with the usual change of ancient <a l="eq" v="[ð] became [z]"><i>ð</i> &gt; <i>z</i> &gt; <i>r</i></a> (QL/43). It also appeared in the phrase ᴱQ. <i><a l="eq" v="Irmina Telume">Irmina Telume</a></i> “End of the World, Great End” in a list of names from the same period (PE13/104). In later writings it seems to have been supplanted by Q. <i><a l="q" v="Ambar">Ambar</a></i> of similar meaning.</p>
+  [2155292065] Q. Imbar «Habitation» (n)
+    источники: 
+    см.: Q. Ambar
+[95686817] Q. ambar «fate, doom» (n)
+  источники: 
+  см.: Q. umbar
+  [1659583519] ᴹQ. ambar «fate» (n)
+    источники: 
+    см.: ᴹQ. umbar
+
+=== Q028 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: борода и посох — атрибуты мага
+[4282112705] ᴱQ. vanga² «beard» (n)
+  источники: 
+  см.: ᴱQ. fange
+[293387791] ᴱQ. vanga¹ «staff» (n)
+  источники: GL/21.2604
+  заметка Eldamo (Пол Штрак): <p>The <i>Qenya Lexicon</i> had ᴱQ. <i><a l="eq" v="vandl">vandl</a></i> “staff” under the early root ᴱ√<i><a l="ep" v="VAHA">VAHA</a></i> having to do with travel (QL/99), while the <i>Gnomish Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="vanga¹">vanga</a></i> “staff” as the cognate of G. <i><a l="g" v="bang">bang</a></i> (GL/21).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I prefer to retain ᴺQ. <i><a l="nq" v="vanga">vanga</a></i> for “staff”, but Helge Fauskanger used ᴺQ. <i><a l="nq" v="vandil">vandil</a></i> “staff” in his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT).</p>
+  [4261083369] ᴱQ. vandl «staff» (n)
+    источники: LT1A/Qalvanda.026, QL/099.3301
+
+=== Q029 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: женщина — благоухание
+[3076529389] Q. nis- «*to smell sweetly» (vb)
+  источники: UT/167.3607-0
+  от: ✶ NITH
+  [297779069] ᴱQ. narda- «to smell sweetly» (vb)
+    источники: QL/068.1701
+[75962847] Q. nís «woman (of any kindred: elf, human or dwarf)» (n)
+  источники: MR/213.1905, MR/213.2508, MR/226.0601, MR/229.0704, MR/229.0907, MR/471.2201, MR/471.2203, VT43/31.0101, VT43/31.0307, VT47/18.3801, VT47/33.2205
+  от: ✶ nīs
+  заметка Eldamo (Пол Штрак): <p>The usual Quenya word for “woman” or more exactly a “female person” of any kindred (PE23/87), in later writings appearing as both <i>nís</i> (MR/213, 226, 229) and <i>nisse</i> (VT47/18, 33). Even in the cases where its singular was <i>nís</i>, its plural form was given as <i>nissi</i>, indicating a stem form of <i>niss-</i>. In rough notes from 1968 Tolkien said “The monosyllabic nouns (especially those with only one stem-consonant) were a small dwindling class often replaced by strengthened forms (as <i>nis-</i> was [by] <i>nisse</i>)” (VT47/18).</p> <p>Thus it seems the ancient form was *<i>nis-</i> from the root √<i><a l="p" v="NIS">NIS</a></i>, which like its male counterpart Q. <i><a l="q" v="nér">nér</a></i> “man” inherited a long vowel from the ancient <a l="p" v="subjective">subjective</a> form *<i>nīs</i>. But the voiceless <i>s</i> was felt to be intrinsic to word, and it was thus strengthened to <i>niss-</i> in inflected forms to avoid the sound changes associated with an isolated <i>s</i>. From this a longer form <i>nisse</i> was generalized. In practice I think either form can be used, with singular <i>nís</i> being preserved by analogy with <i>nér</i>. However, I think inflected forms are probably all based on <i>nisse</i>, such as genitive <i>nisseo</i> “of a woman” rather than **<i>nisso</i>.</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s Tolkien had both ᴹQ. <i><a l="mq" v="nis">nis</a></i> and <i>nisse</i> “woman” derived from the root ᴹ√<i><a l="mp" v="NIS">NIS</a></i>, with plural <i>nissi</i> in both cases (Ety/NIS, NDIS). He explained this variation as follows: “<i>nis</i> was a blend of old <i>nīs</i> (<i>nisen</i>) and the elab[orated] form *<i>nis-sē</i>” (EtyAC/NĪ¹). Hence it is was essentially the same as the  …
+  [1144608247] ᴹQ. nis «woman (of any kindred: elf, human or dwarf)» (n)
+    источники: Ety/NDIS.017, Ety/NDIS.019, Ety/NIS.014, Ety/NIS.015, Ety/NĪ¹.022, Ety/NĪ¹.024, Ety/NĪ¹.026, Ety/NĪ¹.028, Ety/NĪ¹.052, EtyAC/NDIS.040, EtyAC/NDIS.041, EtyAC/NIS.103 …
+    [705831773] ᴱQ. qin¹ «woman, female» (n)
+      источники: PE15/79.1507, PE15/79.1601, PE15/79.1604, PE16/135.5001, PE16/135.5002, PME/077.5603, QL/040.4601-2, QL/077.3801, QL/077.3802, QL/077.5005, QL/095.8201-2
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “woman, female” derived from the root ᴱ√<i><a l="ep" v="QIMI">QIMI</a></i> (QL/77). In the <i>Poetic and Mythological Words of Eldarissa</i> it appeared in its stem form <i>qim-</i> (PME/77). The word reappeared with the gloss “woman” in the English-Qenya Dictionary and Early Qenya Word-lists of the 1920s (PE15/79; PE16/135), but seems to have been abandoned after that point.</p>
+    [2518902181] ᴹQ. nisse «woman» (n)
+      источники: 
+      см.: ᴹQ. nis
+  [917240189] Q. nissë «woman» (n)
+    источники: 
+    см.: Q. nís
+
+=== Q030 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «бремя» ~ «свет/лёгкость» — контраст тяжести и света
+[473073231] G. gaul¹ «burden» (n)
+  источники: GL/38.0501, GL/43.2704, GL/43.3003, GL/62.7604
+[240352577] G. gaul² «light» (n)
+  источники: 
+  см.: G. gal(a)
+
+=== Q031 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mtn bright=-, мотив: «то самое» → «именно, действительно»
+[3173182517] ᴱ√E «that (by you)» (root)
+  источники: QL/034.7201, QL/034.7301, QL/034.7302, QL/034.7303
+[2862017893] ᴹ√Ē¹ «indeed» (root)
+  источники: EtyAC/Ē.001
+  заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s glossed “indeed” with a single derivative ᴹQ. <i><a l="mq" v="é">é</a></i> of the same meaning (EtyAC/Ē).</p>
+
+=== Q032 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «да» совпало с «не быть»
+[922620063] Q. lá³ «yes» (interj)
+  источники: 
+  см.: Q. (a)lá
+[1882535733] Q. lá- «to not be» (vb)
+  источники: PE22/153.1719, PE22/153.1805, PE22/153.1807, PE22/153.1809, PE22/153.1811, PE22/153.1814, PE22/153.1815, PE22/154.0101, PE22/156.2602, PE22/156.2603, PE22/156.2604, PE22/156.2605 …
+  [3252710537] ᴹQ. lá- «to not be» (vb)
+    источники: PE22/106.0806, PE22/106.0815, PE22/106.0819, PE22/119.0811, PE22/119.3917, PE22/121.2505, PE22/126.1715, PE22/126.2003, PE22/126.2005, PE22/126.2008, PE22/126.2011, PE22/126.2316 …
+
+=== Q033 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: «да» и «нет» одной формой
+[922620063] Q. lá³ «yes» (interj)
+  источники: 
+  см.: Q. (a)lá
+[1952675039] Q. lá¹ «no, not» (adv)
+  источники: PE22/153.1903, PE22/153.1912, PE22/154.1103, PE22/154.1313, PE22/158.2107, PE22/158.2606, PE22/160.2004, PE22/160.2011, PE22/161.1503, PE22/162.4612, PE22/166.1404, PE22/166.1503 …
+  [1131879447] ᴹQ. lá¹ «no, not» (adv)
+    источники: Ety/LA.005, Ety/LA.006, EtyAC/LA.041, EtyAC/LA.043, PE22/119.1402, PE22/120.0720, PE22/122.0407, PE23/074.0805, PE23/078.0706, PE23/099.1603-2, PE23/103.3420-2, PE23/104.0811-2 …
+
+=== Q034 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: нетронутая — нагая: контраст целомудрия и наготы
+[3747919453] ᴱN. orvaith¹ «unravished» (adj)
+  источники: PE13/155.9801
+[1506773199] ᴱN. orvaith² «garmentless» (adj)
+  источники: PE13/155.9804
+  заметка Eldamo (Пол Штрак): <p>A word for “garmentless” in Early Noldorin Word-lists of the 1920s, a negative form of ᴱN. <i><a l="en" v="baith">baith</a></i> “garments” (PE13/155). It replaced (deleted) ᴱN. <i><a l="en" v="umaith">umaith</a></i> “naked” (PE13/155).</p>
+  [2963104419] ᴱN. umaith «naked» (adj)
+    источники: PE13/155.4801
+
+=== Q035 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: белая берёза — стройная царевна, фольклорный образ
+[3989707245] S. brethil¹ «silver birch» (n)
+  источники: PE17/019.3302, PE17/023.0304, PE17/082.3008, SA/brethil.001
+  заметка Eldamo (Пол Штрак): <p>A word for a “silver-birch”, an element in the names <i><a l="s" v="Nimbrethil">Nimbrethil</a></i> and <i><a l="s" v="Fimbrethil">Fimbrethil</a></i> (SA/brethil). According to Tolkien it was associated with <i><a l="s" v="bereth">bereth</a></i> “queen”:</p> <blockquote>... since this tree was an emblem of Elbereth, was associated by Elves with the stars, and the word by them often interpreted as “daughter of the Queen, princess”. Fuller forms <i>nimbrethil</i> “white princess” and <i>fimbrethil</i> “slender princess” were also used (PE17/23).</blockquote> <p>Tolkien went on to add that “the ordinary non-mythological word for birch was ... S <i>chwind, whinn</i>”, so it seems <i>brethil</i> was only for the specific species of birch associated with Elbereth, and the ordinary word for “birch” was <i><a l="s" v="whinn">whinn</a></i>. In this note, Tolkien also derived <i>brethil</i> from √<i><a l="p" v="BARATH">BARATH</a></i>, but he may have changed his mind later; see the entry to <i><a l="s" v="bereth">bereth</a></i> “queen” for discussion.</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s, N. <i><a l="n" v="brethil">brethil</a></i> was “beech (tree)” and it was derived from the root ᴹ√<i><a l="mp" v="BERETH">BERETH</a></i> of the same meaning (Ety/BERETH, NEL). In later writings, “beech” was S. <i><a l="s" v="neldor">neldor</a></i>; see that entry for discussion.</p>
+  [1903177157] N. brethil «beech» (n)
+    источники: Ety/BERÉTH.058, Ety/NEL.051, Ety/NEL.053, Ety/PHER.030, EtyAC/NEL.071
+    [1300035307] N. brethel «beech» (n)
+      источники: 
+      см.: N. brethil
+[3086128205] S. brethil² «princess, (lit.) queen-daughter» (n)
+  источники: PE17/019.3305, PE17/023.0416, PE17/082.3008-1
+  элементы: S. bereth, S. -il
+
+=== Q036 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: прекрасное — исчезающее: элегический мотив
+[3581410859] ᴹQ. vanya «beautiful, fair» (adj)
+  источники: Ety/BAN.035, LR/072.1503
+  [2960666923] ᴱQ. vanya «good (not evil), holy» (adj)
+    источники: PE14/081.1501, PE14/081.1504, PE14/081.1506, PE15/73.1501, PE15/73.2003, PE15/73.2004, PE15/74.1503
+[1697167947] ᴹQ. vanya- «to go, depart, disappear» (vb)
+  источники: Ety/WAN.008, Ety/WAN.013
+  [2236828055] ᴱQ. vana- «to pass, depart, vanish, go away» (vb)
+    источники: PE15/76.1202, PE15/76.1301
+    [824635881] ᴱQ. ava- «to depart» (vb)
+      источники: LT1A/Qalvanda.019, QL/033.5801, QL/033.5803, QL/099.2806, QL/099.2901
+
+=== Q037 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly gen bright=-, мотив: звон струны → пение
+[2118381369] ᴹ√LIÑ «*twang (descriptive of plucked strings)» (root)
+  источники: PE22/103.0708
+  заметка Eldamo (Пол Штрак): <p>A root appearing in the <i>Quenya Verbal System</i> (QVS) from 1948 beside ᴹ√<i><a l="mp" v="TING">TAÑ</a></i> of similar meaning, serving as the basis for the verb ᴹQ. <i><a l="mq" v="linga-²">linga-</a></i> whose past form †<i>linge</i> is glossed “ring, twang - descriptive of plucked strings” (PE22/103). It probably refers back to ᴱQ. <i><a l="eq" v="linga-">linga-</a></i> “to hum like the string of a harp” from around 1930 (PE16/100), a verb used in the <i><a l="eq" v="Earendel (Poem)">Earendel</a></i> poem (MC/216).</p>
+[3229840027] √LIN² «sing, make a musical sound» (root)
+  источники: PE17/027.0817, PE17/160.1301, SA/lin².001, UT/253.1503, WJ/382.0510, WJ/382.1402, WJ/382.1404, WJ/382.1405, WJ/411.1507
+  заметка Eldamo (Пол Штрак): <p>This root was conceptually intermingled with √<i><a l="p" v="LIR">LIR</a></i> “sing”, both of which had to do with music. The earliest iteration of this root was ᴱ√<i><a l="ep" v="LINI">LINI</a></i> “gentle” from the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="linda¹">linda</a></i> “gentle, kind; soft” and ᴱQ. <i><a l="eq" v="linta-">linta-</a></i> “soothe” (QL/54). According to Tolkien this early root was confused with ᴱ√<i><a l="ep" v="LIÐI">LIŘI</a></i> “sing” (PME/54), which itself was the earliest precursor to √<i><a l="p" v="LIR">LIR</a></i>; this early root √<i>LIŘI</i> [LIÐI] had derivatives like ᴱQ. <i><a l="eq" v="liri-">liri-</a></i> “to sing” and ᴱQ. <i><a l="eq" v="lindele">lindele</a></i> “song, music” (QL/54). The picture in the contemporaneous <i>Gnomish Lexicon</i> is more muddled, with words like G. <i><a l="g" v="lin-">lin-</a></i> “sound” (as well as <i><a l="g" v="lintha-">lintha-</a></i> “ring bell, play an instrument”) and G. <i><a l="g" v="lir-">lir-</a></i> “sing” hinting at two distinct musical roots *ᴱ√<i>LINI</i> and *ᴱ√<i>LIRI</i>.</p> <p>Indeed, in <i>The Etymologies</i> of the 1930s Tolkien reorganized the two roots into ᴹ√<i><a l="mp" v="LIN²">LIN²</a></i> “sing” and ᴹ√<i><a l="mp" v="LIR¹">LIR¹</a></i> “sing, trill”, the former taking on music words beginning with <i>lind-</i> and the latter musical words beginning with <i>lir-</i> (Ety/LIN², LIR¹). Both these had strengthened forms ᴹ√<i>GLIN</i> and ᴹ√<i>GLIR</i> used in Noldorin words like N. <i><a l="n" v="glinn¹">glinn</a></i> “song, poem, lay” and N. <i><a l="n" v="glaer">glaer</a></i> “long lay, narrative poem”, but entry for the root ᴹ√<i>GLIN</i> was struck through and its Noldorin words adapted to unstrengthened ᴹ√<i>LIN</i>, as in N. <i><a l=" …
+  [1527137863] ᴹ√LIN² «sing» (root)
+    источники: Ety/GLIN.001, Ety/GLIN.021, Ety/LIN².001, Ety/LIN².003, Ety/TIN.147, Ety/TUY.037, EtyAC/GLIR.028, EtyAC/LIND.053
+    [2117741231] ᴱ√LINI «gentle» (root)
+      источники: PME/054.3904, PME/054.8007, QL/054.3401
+  [3489618075] √GLIN(D) «sing» (root)
+    источники: 
+    см.: ✶ LIN²
+  [494554181] √LIND «sing» (root)
+    источники: 
+    см.: ✶ LIN²
+
+=== Q038 — кандидат в раздел «созвучие (homophone): две статьи одного языка одной формы, значения не связаны»; разметка: hom - bright=y, мотив: святое как «иное», совершенно другое
+[401724119] ᴹQ. aina² «other» (pron)
+  источники: 
+  см.: ᴹQ. ai(a)na
+[3166314501] ᴹQ. aina¹ «holy» (adj)
+  источники: Ety/AYAN.014, LR/072.1102
+  [2955497613] ᴱQ. aina «holy, revered, worshipful» (adj)
+    источники: PME/034.2205, QL/034.0401
+
+=== Q039 — кандидат в раздел «смена значения (drift): корень без связи в Eldamo, возможно продолжающий корень той же формы из более ранней концепции»; разметка: poly mtn bright=-, мотив: пасть наземь — лежать простёртым
+[582775727] ᴹ√LAT «lie open; be extended, stretch, be situated (of an area)» (root)
+  источники: Ety/LAD.004, Ety/LAT.001, Ety/TUB.018, PE22/126.0512
+  [1830755303] ᴱ√LAHA «*open, extend» (root)
+    источники: QL/029.7502, QL/032.2603, QL/050.4301, QL/050.4303
+    [3232516743] ᴱ√LĀ «spread‽» (root)
+      источники: 
+      см.: ᴱ✶ LAHA
+    [3251210121] ᴱ√LA’A «» (root)
+      источники: 
+      см.: ᴱ✶ LAHA
+  [3767687391] ᴱ√LATA «*level, smooth» (root)
+    источники: QL/051.4801
+[2539773479] √LAT² «fall (to the ground)» (root)
+  источники: VT47/29.3804

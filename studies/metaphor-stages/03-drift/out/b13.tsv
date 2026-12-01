@@ -1,0 +1,108 @@
+D0163	mph	1	AV	LM	y	2	корень растения → корень слова (лат. radix)
+D1483	same	0	SO	SO	-	3	
+D0925	ref	0	MK	MK	-	3	
+D1557	gen	0	LM	LM	-	2	
+D0265	same	0	MK	MK	-	3	
+D1767	mtn	1	PW	SP	n	2	сияние Лаурелин → его золотой цвет
+D1052	same	0	SP	SP	-	3	
+D0908	same	0	PW	PW	-	2	
+D0964	gen	1	GR	GR	y	2	личное местоимение → указательное «то», «тогда»
+D0462	mph	1	PW	PW	n	1	белый дождь → брызги водопада
+D1067	spec	0	EM	EM	-	2	
+D1462	mph	2	SP	RB	n	1	излучать свет → дух как сияние
+D0159	same	0	SP	SP	-	3	
+D1327	mtn	1	BP	BP	n	2	жир → плоть, тело: часть → целое
+D0308	same	0	DF	DF	-	3	
+D1931	spec	0	MO	MO	-	3	
+D0102	same	0	FD	FD	-	3	
+D1711	same	0	QN	QN	-	3	
+D0204	spec	0	TM	TM	-	3	
+D1158	ref	0	SO	SO	-	2	
+D1655	same	0	SR	SR	-	3	
+D1183	ref	0	SO	RB	-	2	
+D0565	same	0	SO	SO	-	3	
+D1764	same	0	PW	PW	-	2	
+D1272	same	0	SR	SR	-	3	
+D1962	same	0	LM	LM	-	3	
+D0620	spec	0	SO	SO	-	2	
+D1132	same	0	SR	SR	-	3	
+D1139	gen	0	SP	SP	-	2	
+D0025	same	0	AN	AN	-	3	
+D0577	same	0	MO	MO	-	3	
+D0482	mph	1	SR	WH	y	3	дуга → лук по форме (лат. arcus)
+D0304	same	0	SO	SO	-	3	
+D1303	mtn	1	AN	MO	n	2	орёл → его падение на добычу
+D0203	same	0	MK	MK	-	3	
+D1269	mtn	2	AV	AV	n	1	листва → дерево с приметной листвой
+D0986	spec	0	SO	SO	-	2	
+D1533	mtn	2	PA	PA	n	1	ткать → натягивать нити основы
+D0762	same	0	SR	SR	-	3	
+D1082	same	0	BP	BP	-	3	
+D1968	same	0	QN	QN	-	3	
+D0353	same	0	SO	SO	-	3	
+D0549	same	0	SR	SR	-	3	
+D1394	repl	-	MO	SR	-	1	
+D0411	spec	0	BP	BP	-	3	
+D0745	gen	0	SP	SP	-	3	
+D1015	mtn	1	EM	EM	n	2	ценить → желать ценимого
+D0389	same	0	MK	MK	-	2	
+D1675	same	0	SR	SR	-	2	
+D1514	repl	-	MO	SR	-	3	
+D0728	same	0	PW	PW	-	3	
+D1396	same	0	PW	PW	-	2	
+D0811	same	0	SR	SR	-	3	
+D0656	same	0	TM	TM	-	3	
+D0164	mtn	1	RB	RB	y	2	выпавший жребий → участь (лат. sors)
+D0863	repl	-	PW	PW	-	2	
+D1584	gen	0	SP	SP	-	3	
+D2032	same	0	GR	GR	-	3	
+D0768	mtn	1	PA	DF	n	2	скрыть ← оградить, загородить
+D1042	mtn	2	MK	MK	n	2	Перворождённые пробудились под звёздами: эльфы
+D0288	repl	-	MK	MK	-	3	
+D1447	mtn	1	PW	PW	y	2	поток → вода (рус. «воды» о реках)
+D1112	ref	0	RB	RB	-	3	
+D0368	same	0	TM	TM	-	2	
+D0079	same	0	DF	DF	-	3	
+D0694	gen	0	GR	GR	-	3	
+D0258	same	0	PW	PW	-	3	
+D1819	spec	0	PW	PW	-	3	
+D0350	mtn	1	PW	PW	n	2	пена → гребень волны
+D0254	same	0	BP	BP	-	3	
+D0644	mtn	1	PW	PW	n	1	почва → камешек в ней
+D0843	same	0	SR	SR	-	3	
+D0144	mtn	2	MK	MT	n	2	гномы-нолдор — знатоки преданий
+D1369	same	0	PA	PA	-	3	
+D0814	spec	0	SO	SO	-	2	
+D1482	mtn	1	TM	SR	y	2	рассвет → подъём (англ. sunrise/rise)
+D1153	spec	0	QN	QN	-	3	
+D0824	gen	0	LM	LM	-	2	
+D0829	same	0	GR	GR	-	3	
+D1841	mph	1	PA	PA	n	2	кристалл → серебро: сияющая белизна
+D1844	ref	0	SO	SO	-	2	
+D2005	mph	1	BP	PA	n	2	сустав соединяет, как звено
+D1093	same	0	AV	AV	-	3	
+D1899	repl	-	AN	PW	-	3	
+D0269	mph	1	LM	LM	n	1	возглас горя → возглас приветствия
+D0895	mtn	2	MK	LM	n	2	квенди — «говорящие»: эльфы
+D1189	mtn	2	MO	BP	n	1	дуть → разинутый рот
+D1026	same	0	BP	BP	-	3	
+D0194	same	0	BP	BP	-	3	
+D0198	ref	0	AN	AN	-	2	
+D1329	same	0	AV	AV	-	3	
+D0890	same	0	TM	TM	-	3	
+D1854	same	0	QN	QN	-	3	
+D0869	mtn	1	PT	EM	n	2	владеть → жажда обладания
+D0468	spec	0	FD	FD	-	3	
+D0984	mph	1	PW	PW	n	2	куча → горб, ком: сходство формы
+D1114	mph	1	PW	PW	n	2	лунный свет → звёздный: ночное серебро
+D0640	mtn	1	QN	SO	y	2	много → толпа (рус. «масса»)
+D1466	same	0	MK	MK	-	3	
+D0581	mph	1	SR	PW	n	2	шар → округлый холм
+D1169	mtn	1	EM	EM	n	2	горевать → оплакивать вслух
+D1220	repl	-	SP	MO	-	2	
+D2025	same	0	PW	PW	-	3	
+D0259	spec	0	GR	GR	-	3	
+D1849	mtn	1	AV	AV	n	1	говорящее дерево → дерево с духом
+D1398	mtn	2	TM	TM	n	1	срок жизни → годовой срок
+D1830	same	0	EM	EM	-	2	
+D0708	same	0	RB	RB	-	2	

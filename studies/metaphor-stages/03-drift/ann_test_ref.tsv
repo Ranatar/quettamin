@@ -1,0 +1,100 @@
+D0031	same	0	MK	MK	-	3
+D0072	spec	0	QN	QN	-	3
+D0085	same	0	GR	GR	-	2
+D0088	mph	1	MO	EM	y	2	стремительность → ярость
+D0107	same	0	PA	PA	-	3
+D0118	same	0	PW	PW	-	3
+D0153	mtn	1	PA	BP	y	2	опора → нога, на которой стоят
+D0233	mtn	1	AN	SR	n	2	верблюд → горб, комок
+D0248	same	0	SO	SO	-	3
+D0273	opp	2	TM	TM	n	2	после → до: время перевёрнуто
+D0282	same	0	EM	EM	-	3
+D0288	repl	-	MK	MK	-	3
+D0293	same	0	PW	PW	-	3
+D0313	same	0	QN	QN	-	3
+D0314	gen	0	MK	MK	-	2
+D0333	mtn	1	SP	SP	n	2	пасмурно → оттого тенисто
+D0344	same	0	MO	MO	-	3
+D0361	ref	0	MK	MK	-	3
+D0382	same	0	DF	DF	-	3
+D0389	ref	0	MK	MK	-	3
+D0401	same	0	PT	PT	-	3
+D0450	mtn	1	LM	LM	y	2	лепет → смех
+D0466	mtn	1	PW	PW	y	2	облако → небо; белый
+D0538	spec	1	MK	MK	y	2	существо → дитя
+D0562	same	0	CA	CA	-	2
+D0582	repl	-	SR	PA	-	2
+D0583	gen	0	LM	LM	-	2	
+D0587	same	0	FD	FD	-	3
+D0590	same	0	PA	PA	-	3
+D0598	mtn	1	BP	BP	y	3	горло → шея, соседняя часть
+D0605	same	0	GR	GR	-	3
+D0620	same	0	SO	SO	-	3
+D0639	repl	-	MK	MK	-	3
+D0663	same	0	GR	GR	-	3
+D0682	same	0	QN	QN	-	3
+D0713	mtn	1	MO	SR	y	2	вращаться вокруг → граница, обвод
+D0719	mtn	2	SO	MO	n	1	свободный → блуждающий без цели
+D0738	repl	-	SR	SP	-	2
+D0748	same	0	GR	GR	-	2
+D0766	same	0	GR	GR	-	3
+D0791	same	0	RB	RB	-	2
+D0817	mtn	1	AV	AV	y	2	расти → растить, сажать
+D0820	same	0	PW	PW	-	3
+D0846	gen	0	PW	PW	-	3
+D0925	ref	0	MK	MK	-	3
+D0934	same	0	DF	DF	-	3
+D0943	ref	0	PW	PW	-	3
+D0951	mtn	2	AN	SP	n	2	паук → мрак (Унголиант)
+D0999	mtn	1	TM	SP	y	2	день → дневной жар
+D1011	same	0	PW	PW	-	3
+D1083	mtn	1	MO	SR	y	3	идти → путь
+D1097	same	0	PW	PW	-	3
+D1098	same	0	LM	LM	-	3
+D1134	same	0	TM	TM	-	2
+D1138	same	0	GR	GR	-	3
+D1139	same	0	SP	SP	-	3
+D1146	same	0	MK	MK	-	3
+D1177	same	0	PW	PW	-	3
+D1226	same	0	GR	GR	-	3
+D1241	mtn	1	PA	MT	y	2	разделять → отбирать
+D1278	repl	-	WH	PW	-	2
+D1299	mtn	1	BP	SP	y	2	детородный орган → мужская сила
+D1307	repl	-	MK	MK	-	3
+D1316	same	0	PW	PW	-	3
+D1347	same	0	EM	EM	-	3
+D1373	same	0	RB	RB	-	3
+D1380	mtn	1	GR	GR	y	2	как → вместе с
+D1396	same	0	PW	PW	-	3
+D1449	gen	0	AN	AN	-	3
+D1453	repl	-	QN	SP	-	2	
+D1460	same	0	QN	QN	-	2
+D1469	mtn	1	SR	QN	y	2	снова → два: повтор
+D1471	same	0	SO	SO	-	3
+D1501	mtn	1	PA	PW	y	2	капать → брызги
+D1503	same	0	MK	MK	-	3
+D1514	repl	-	MO	SR	-	2	
+D1518	same	0	MK	MK	-	3
+D1524	same	0	GR	GR	-	3
+D1556	repl	-	AV	CA	-	2
+D1560	spec	0	PW	PW	-	3
+D1568	mph	1	SR	GR	y	2	внутри → наподобие
+D1586	same	0	PW	PW	-	3
+D1588	same	0	LM	LM	-	3
+D1622	same	0	TM	TM	-	3
+D1645	mph	2	BP	BP	n	2	ресница → кончик, палец
+D1662	same	0	RB	RB	-	3
+D1685	same	0	SP	SP	-	3
+D1702	mph	2	SP	EM	y	2	холод → омерзение
+D1711	same	0	QN	QN	-	3
+D1788	mph	1	SR	SP	y	2	крутой → острый, пронзающий
+D1827	same	0	LJ	LJ	-	3
+D1854	same	0	QN	QN	-	3
+D1881	same	0	PT	PT	-	3
+D1899	repl	-	AN	PW	-	2
+D1909	same	0	PW	PW	-	3
+D1990	gen	0	MO	MO	-	3
+D1993	gen	0	MO	MO	-	3
+D2002	mph	1	DF	PW	y	2	круглая ограда → круглый курган
+D2007	spec	0	PW	TM	-	2	
+D2026	mtn	1	FD	FD	y	2	мёд → соты

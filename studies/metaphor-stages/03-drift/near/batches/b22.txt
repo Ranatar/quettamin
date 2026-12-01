@@ -1,0 +1,94 @@
+D3770 [слово] раньше «pine-tree» → позже «pine»
+D4706 [слово] раньше «holy, revered, worshipful» → позже «holy»
+D3094 [слово] раньше «(starry) twilight, dusk, early night (without moon)» → позже «*twilight»
+D5174 [имя: человек] раньше «Tear-maiden; Tearful» → позже «Tear-maiden»
+D4654 [слово] раньше «heavy» → позже «heavy; fraught»
+D4446 [слово] раньше «red» → позже «red, scarlet»
+D5018 [имя: место] раньше «*Tree of the Lady» → позже «Tree of the Lady»
+D5694 [слово] раньше «look, face, expression, countenance» → позже «face»
+D2886 [слово] раньше «glass» → позже «glass»
+D5538 [слово] раньше «red» → позже «red»
+D1524 [слово] раньше «and» → позже «and»
+D2834 [слово] раньше «revenge» → позже «vengeance, (an act of) revenge»
+D2470 [слово] раньше «blaze, flame» → позже «fire, blaze»
+D3562 [слово] раньше «through» → позже «through»
+D1518 [имя: народ] раньше «People of Harad» → позже «Southrons»
+D5798 [слово] раньше «beech» → позже «beech»
+D3718 [корень] раньше «daughter» → позже «daughter»
+D4134 [слово] раньше «wax» → позже «wax»
+D5717 [слово] раньше «innumerable» → позже «without reckoning, numberless, innumerable, countless, endless»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D2344 [слово] раньше «making» → позже «doing, making»
+D2990 [слово] раньше «naked» → позже «naked»
+D3302 [корень] раньше «physically strong» → позже «can, have physical power and ability; large, big (strong); pound up, break up small, reduce to powder»
+D2418 [слово] раньше «*their (emphatic possessive masc.)» → позже «*their (emphatic possessive)»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D3406 [имя: человек] раньше «Queen of Stars» → позже «Queen of the Stars, Star-queen»
+D4966 [слово] раньше «to make slope, incline (tr.), decline, shake at foundations, make totter» → позже «to slope, slip (down), slide down, fall»
+D4602 [слово] раньше «one eleventh» → позже «*one eleventh»
+D2678 [слово] раньше «enclosure, garden» → позже «garden, field, yard»
+D3666 [слово] раньше «today» → позже «today, nowadays, this morning, this very day»
+D4862 [корень] раньше «*float» → позже «float, swim»
+D0943 [имя: место] раньше «musical land» → позже «Lindon»
+D1347 [слово] раньше «faithful» → позже «faithful, steadfast (in allegiance, in keeping oath or promise)»
+D5761 [слово] раньше «sharp, bitter; sharp edge of a blade» → позже «sharp, pointed, piercing»
+D3614 [имя: место] раньше «Elvenhome» → позже «Elvenhome»
+D3458 [слово] раньше «silver, shining white» → позже «crystal (white)»
+D4788 [слово] раньше «daylight, light» → позже «light»
+D3510 [корень] раньше «adhere, stick, cleave [to]» → позже «adhere»
+D1471 [слово] раньше «trader» → позже «pedlar»
+D4290 [имя: прочее] раньше «April» → позже «April, *Freshness»
+D3250 [имя: человек] раньше «She of Hidden Shadow» → позже «(Woman of) Secret Shadow»
+D4578 [слово] раньше «golden» → позже «*golden»
+D2782 [корень] раньше «not» → позже «no, not»
+D5434 [слово] раньше «to flow» → позже «to (begin to) flow, spring forth (of water)»
+D3926 [слово] раньше «fate, portion, lot» → позже «fate, doom»
+D5382 [слово] раньше «aged, ancient» → позже «ancient, old(en)»
+D2106 [имя: человек] раньше «Heavenly Father, Sky-father; Lord for Always» → позже «All-father»
+D4758 [слово] раньше «to rise» → позже «to rise (from ground)»
+D5278 [слово] раньше «(deep) valley» → позже «valley, vale»
+D5128 [имя: народ] раньше «Easterlings» → позже «*Easterlings»
+D5420 [слово] раньше «to cover» → позже «to cover, roof over»
+D2259 [слово] раньше «I (emphatic); 1st sg. pronoun» → позже «I (emphatic)»
+D4030 [слово] раньше «branch, wand, stick» → позже «branch»
+D5330 [слово] раньше «fish» → позже «fish»
+D2210 [слово] раньше «look out for, expect, wait for» → позже «to look out for, watch for, await»
+D2522 [слово] раньше «air-spirit; wind, gale» → позже «wind, breeze»
+D3392 [слово] раньше «feminine, female» → позже «*feminine»
+D5746 [слово] раньше «ring, circle» → позже «circle»
+D2938 [слово] раньше «guardian, overseer, lord, master» → позже «master, lord»
+D2626 [слово] раньше «wet» → позже «wet»
+D3354 [слово] раньше «clean, neat, tidy» → позже «clean, tidy, neat»
+D3042 [имя: место] раньше «Dimrill-dale» → позже «Dimrill Dale»
+D4238 [слово] раньше «bitter» → позже «*bitter»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D5850 [корень] раньше «pierce, boring» → позже «pierce»
+D4342 [слово] раньше «fireplace» → позже «fireplace, hearth»
+D2730 [корень] раньше «greet, welcome» → позже «welcome, be kind to»
+D5338 [имя: прочее] раньше «Foe-hammer» → позже «Foe-hammer»
+D3822 [имя: прочее] раньше «Prince of the Halflings» → позже «Prince of the Halflings»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D4914 [слово] раньше «hill» → позже «hill»
+D4394 [слово] раньше «frost» → позже «frost; ice-flake or snow-flake»
+D4810 [слово] раньше «wind» → позже «wind»
+D2314 [слово] раньше «name» → позже «name»
+D3146 [корень] раньше «be wroth, quarrel» → позже «hate; be wroth, quarrel»
+D2366 [слово] раньше «to rub» → позже «to rub, fret»
+D5486 [слово] раньше «of silver» → позже «of silver»
+D5122 [имя: человек] раньше «Knife-fang; Red Maw» → позже «Knife-fang»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D5642 [слово] раньше «they (emphatic dual)» → позже «they (emphatic dual)»
+D4498 [имя: место] раньше «Gully of the Rainbow Roof» → позже «Rainbow Cleft»
+D2054 [слово] раньше «sickness, nausea» → позже «sickness»
+D2262 [слово] раньше «knob, lump» → позже «protuberance contrived to serve a purpose, knob, short rounded handle»
+D5590 [слово] раньше «*fairy-drink» → позже «wine, drink of the Valar»
+D2574 [корень] раньше «*crown» → позже «wreathe, twine, wind about; wreath, garland, crown»
+D4550 [корень] раньше «*know» → позже «know»
+D5070 [слово] раньше «tomorrow» → позже «former; yesterday; tomorrow»
+D3978 [слово] раньше «to come back, return» → позже «to come again, return»
+D3198 [слово] раньше «today» → позже «*this day, today»
+D2158 [слово] раньше «a plank, board, shelf» → позже «plank, fixed board (especially in a floor)»
+D4186 [слово] раньше «appearance» → позже «appearance, seeming»
+D3874 [слово] раньше «without number, numberless» → позже «numberless, innumerable, countless, hard/difficult/impossible to count»
+D4082 [слово] раньше «sloping, slanting, leaning» → позже «oblique, slanted»
+D5226 [слово] раньше «father» → позже «father (hypocoristic)»

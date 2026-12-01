@@ -1,0 +1,100 @@
+R0001 «*dream»
+R0002 «maiden, girl, virgin; woman»
+R0003 «to be»
+R0004 «*sticky»
+R0005 «dwarf»
+R0006 «come to life, awake»
+R0007 «rule, govern, possess»
+R0008 «to, towards; at side of, alongside, besides; moreover, in addition, plus»
+R0009 «spindrift, spray»
+R0010 «line, direction»
+R0011 «write or draw (signs or letters), make a mark»
+R0012 «mother»
+R0013 «pierce»
+R0014 «heart (physical organ)»
+R0015 «sea»
+R0016 «bow, [ᴱ√] bend»
+R0017 «*drink»
+R0018 «cook, bake»
+R0019 «water»
+R0020 «precious; esteem, value»
+R0021 «ever, eternal»
+R0022 «*lick up»
+R0023 «eat»
+R0024 «to batter, thud, beat»
+R0025 «breathe out»
+R0026 «this, here, now»
+R0027 «sickly»
+R0028 «ring»
+R0029 «leap»
+R0030 «tell, relate»
+R0031 «*sweet»
+R0032 «glitter»
+R0033 «magic, enchantment»
+R0034 «to slip or slide down, incline, slope, lean, tip, topple over»
+R0035 «*magic»
+R0036 «*rap, tap»
+R0037 «gape»
+R0038 «*life (esp. plants)»
+R0039 «fetch, bear, bring; move, come; (originally) uphold, support, bear, carry»
+R0040 «*babble»
+R0041 «do, make, build»
+R0042 «*wealth»
+R0043 «sleep; dream»
+R0044 «cut»
+R0045 «crow, cry aloud»
+R0046 «keen, sharp, acute»
+R0047 «(full grown) woman»
+R0048 «tall»
+R0049 «shine silver»
+R0050 «*foam, splash»
+R0051 «*hindmost»
+R0052 «light; shine, be bright»
+R0053 «freeze»
+R0054 «go, fare»
+R0055 «flourish (green), grow»
+R0056 «*intensive, excessive»
+R0057 «power, control, mastery, victory»
+R0058 «refuse, forbid, prohibit, say nay (in refusal or denial)»
+R0059 «tassel»
+R0060 «scatter, sow»
+R0061 «rest, lie at ease»
+R0062 «*speak»
+R0063 «*fine rain, dew»
+R0064 «bake»
+R0065 «blow (of wind), be disturbed»
+R0066 «*tip»
+R0067 «*water»
+R0068 «lie, rest; dwell»
+R0069 «one of the wise folk, Gnome»
+R0070 «warm; abound»
+R0071 «*wine»
+R0072 «abound; teem, throng; large»
+R0073 «sword; fight (with a sword), cleave»
+R0074 «sit»
+R0075 «one, only, be alone, deprived»
+R0076 «*Star-Folk, Elf»
+R0077 «be wroth, quarrel»
+R0078 «desire (for marriage and bodily union)»
+R0079 «climb»
+R0080 «make twang; play harp»
+R0081 «*greed, lust»
+R0082 «know, understand»
+R0083 «wood»
+R0084 «*fresh, green»
+R0085 «retain, keep, do not give away or release, keep hold of»
+R0086 «horror»
+R0087 «mock»
+R0088 «again, once more, go on doing; further, beyond»
+R0089 «all; something»
+R0090 «rend, tear»
+R0091 «desire, long for»
+R0092 «flat»
+R0093 «dual»
+R0094 «metal»
+R0095 «heat, be hot»
+R0096 «three»
+R0097 «fill; full»
+R0098 «cause bitter grief or pain»
+R0099 «oppress, crush, press»
+R0100 «base, root, foundation; floor, ground»

@@ -1,0 +1,60 @@
+D0001 [слово] раньше «tobacco» → позже «pipeweed»
+D0002 [слово] раньше «flinty» → позже «*flint»
+D0003 [слово] раньше «wisdom» → позже «lore, knowledge, long study»
+D0004 [имя: человек] раньше «Radiant Sun» → позже «Spirit of Fire»
+D0005 [слово] раньше «stink» → позже «odour»
+D0006 [слово] раньше «cottage, house» → позже «city, town with wall round, fort»
+D0008 [корень] раньше «*gleam» → позже «shine silver»
+D0010 [корень] раньше «*law, bond» → позже «bind»
+D0011 [корень] раньше «delve» → позже «*head»
+D0013 [слово] раньше «manhood; man-power, troop of able bodied men, host, regiment» → позже «people; region»
+D0014 [корень] раньше «spread, extend sideways» → позже «beside, outside»
+D0015 [имя: человек] раньше «hammerer of copper» → позже «*High and Lofty»
+D0016 [имя: человек] раньше «Peregrin» → позже «Revered King, Kingly Valour»
+D0017 [корень] раньше «*bind» → позже «link, join»
+D0018 [слово] раньше «yonder» → позже «next, further, again; then in that (past) time»
+D0019 [слово] раньше «hole» → позже «pit»
+D0020 [слово] раньше «dog» → позже «hound»
+D0021 [корень] раньше «arrange» → позже «place, set, fix in place (especially of wood)»
+D0022 [имя: человек] раньше «Wanderer; Friend» → позже «Enchantress»
+D0024 [имя: место] раньше «City of the Gods» → позже «Dwelling of the Valar»
+D0027 [слово] раньше «womanly» → позже «female»
+D0028 [корень] раньше «bow down, bend (low), obey, serve; grow/be dark» → позже «love, feeling of special concern with, care for, or interest in things»
+D0029 [имя: человек] раньше «Heavyhand» → позже «Heavy-hand»
+D0030 [слово] раньше «she» → позже «that»
+D0032 [слово] раньше «gulf» → позже «chasm, pit; void, abyss»
+D0033 [имя: прочее] раньше «Balrog» → позже «Demon of Might»
+D0034 [корень] раньше «*point (of spear)» → позже «remain firm»
+D0036 [слово] раньше «universe, world» → позже «everything, all, the whole»
+D0038 [слово] раньше «snake» → позже «fish»
+D0039 [корень] раньше «pluck» → позже «?»
+D0040 [слово] раньше «to settle» → позже «to dwell, stay»
+D0041 [слово] раньше «to know, be aware, perceive, feel» → позже «to have knowledge»
+D0044 [корень] раньше «cook, bake» → позже «knead»
+D0045 [имя: прочее] раньше «Elf of Lindarin kindred» → позже «Singer»
+D0046 [слово] раньше «sharp» → позже «fell, terrible, dire»
+D0047 [имя: прочее] раньше «a Teler» → позже «Last-comer, Hindmost»
+D0048 [слово] раньше «to admire, have affection or respect for» → позже «to defend, keep»
+D0049 [корень] раньше «smile» → позже «*precious»
+D0050 [имя: прочее] раньше «Middlemarch» → позже «Middle-region, Middle-folk»
+D0052 [слово] раньше «*negative» → позже «no»
+D0054 [слово] раньше «to be» → позже «to be»
+D0055 [слово] раньше «twine» → позже «fine thread, spider filament»
+D0057 [имя: место] раньше «Cleft of the Teeth» → позже «Haunted Pass»
+D0058 [корень] раньше «scorn» → позже «mock»
+D0059 [слово] раньше «one single» → позже «one»
+D0060 [слово] раньше «*place» → позже «road, way»
+D0061 [корень] раньше «friendship» → позже «to love (as a friend or equal), be devoted to»
+D0064 [имя: человек] раньше «Lord of the Fountain» → позже «?One with Sharp Will»
+D0065 [слово] раньше «no» → позже «no, not»
+D0066 [слово] раньше «tomorrow» → позже «the next day»
+D0067 [слово] раньше «bunch, cluster» → позже «inflorescence, mass of flowers»
+D0068 [слово] раньше «Sun» → позже «fire»
+D0070 [имя: прочее] раньше «*Man (f.)» → позже «(Female) Mortal»
+D0071 [корень] раньше «swift» → позже «rushing»
+D0073 [имя: место] раньше «Deadly Fear» → позже «Valley of Terror»
+D0074 [корень] раньше «out» → позже «out, forth»
+D0076 [слово] раньше «uprising, sunrise, Orient» → позже «dawn»
+D0077 [корень] раньше «doze, slumber» → позже «sleep; dream»
+D0078 [имя: место] раньше «Brownhay» → позже «Russet Village»
+D0080 [корень] раньше «*path» → позже «walk, go in a line (as a road)»

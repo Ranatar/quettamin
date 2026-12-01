@@ -1,0 +1,101 @@
+D5475	same	0	TM	TM	-	2	
+D0590	same	0	PA	PA	-	3	
+D4279	same	0	MK	MK	-	3	
+D0538	spec	1	AN	MK	y	2	существо → дитя, малое существо
+D4262	same	0	MK	MK	-	3	
+D5631	same	0	PA	PA	-	3	
+D2615	spec	0	TM	TM	-	2	
+D2355	gen	0	GR	GR	-	3	
+D5059	mph	1	GR	TM	y	2	назад в пространстве → назад во времени (англ. back)
+D3707	same	0	TM	TM	-	3	
+D0951	mtn	2	AN	PW	n	3	паучиха Унголианта ткёт мрак
+D3395	same	0	AN	AN	-	3	
+D2459	same	0	WH	WH	-	3	
+D2214	same	0	GR	GR	-	3	
+D2251	same	0	SR	SR	-	3	
+D3187	same	0	MK	MK	-	3	
+D3915	same	0	AV	AV	-	3	
+D2127	same	0	TM	TM	-	3	
+D3551	spec	0	PA	PA	-	3	
+D4539	same	0	LM	LM	-	3	
+D2511	same	0	PW	PW	-	3	
+D5163	same	0	PA	PA	-	3	
+D4071	same	0	AV	AV	-	3	
+D4487	spec	0	PW	PW	-	3	
+D2979	same	0	SR	SR	-	3	
+D4851	same	0	BP	BP	-	3	
+D4383	same	0	MK	MK	-	3	
+D5411	mtn	1	QN	SO	y	2	многие → многочисленный народ (ср. multitude)
+D2667	same	0	BP	BP	-	3	
+D2095	spec	0	PW	PW	-	3	
+D4610	same	0	SO	SO	-	3	
+D4019	same	0	BP	BP	-	3	
+D4695	same	0	PA	PA	-	3	
+D5371	same	0	SO	SO	-	3	
+D1241	mtn	1	PA	MT	y	3	отделять → выбирать (греч. krinō)
+D5423	same	0	QN	QN	-	3	
+D5160	same	0	MK	MK	-	3	
+D5735	mtn	2	SO	SO	n	1	вождь → глашатай, говорящий от его имени
+D5527	same	0	SR	SR	-	3	
+D5683	same	0	GR	GR	-	3	
+D4331	same	0	RB	RB	-	2	
+D2927	spec	0	PA	PA	-	3	
+D3868	same	0	MK	MK	-	3	
+D2167	same	0	GR	GR	-	3	
+D4219	same	0	EM	EM	-	3	
+D5007	spec	0	TM	TM	-	3	
+D4435	same	0	PW	PW	-	3	
+D2903	mtn	1	PA	MO	y	2	рассекать → быстро проходить сквозь (англ. cut through)
+D2993	same	0	PA	PA	-	2	
+D3083	same	0	LM	LM	-	3	
+D4643	mtn	2	TM	RB	n	2	осень — время урожая, Яванны
+D5074	gen	0	LM	LM	-	3	
+D2407	mtn	1	QN	SO	y	2	многие → многочисленный народ (ср. multitude)
+D5111	mtn	1	PA	PW	y	2	заслон → тень от него (англ. shade)
+D2875	same	0	GR	GR	-	3	
+D0925	ref	0	MK	MK	-	3	
+D3291	same	0	TM	TM	-	3	
+D3655	same	0	EM	EM	-	3	
+D4799	same	0	MK	MK	-	3	
+D2147	spec	0	SR	SR	-	3	
+D5215	same	0	SO	SO	-	3	
+D2823	gen	0	PW	PW	-	3	
+D4955	mtn	1	TM	SP	y	2	ночь → её тьма
+D2043	spec	0	DF	DF	-	3	
+D3135	same	0	SR	SR	-	3	
+D4175	spec	0	AN	AN	-	3	
+D3759	same	0	FD	FD	-	3	
+D3204	same	0	QN	QN	-	3	
+D4903	same	0	BP	BP	-	3	
+D2948	same	0	SP	SP	-	3	
+D5319	same	0	PA	PA	-	3	
+D4864	same	0	MK	MK	-	3	
+D5787	same	0	PA	PA	-	3	
+D5267	same	0	TM	TM	-	3	
+D3239	spec	0	SP	SP	-	3	
+D4227	mph	1	PA	SO	y	3	давить → угнетать (лат. opprimere)
+D1662	same	0	RB	RB	-	3	
+D3343	same	0	FD	FD	-	3	
+D4591	same	0	DF	DF	-	3	
+D3447	same	0	BP	BP	-	3	
+D2303	gen	0	MO	MO	-	3	
+D3811	same	0	GR	GR	-	3	
+D3863	same	0	PW	PW	-	3	
+D5579	gen	0	GR	GR	-	3	
+D2199	same	0	QN	QN	-	3	
+D3031	mtn	1	WH	PA	n	2	мечник → кующий мечи
+D0791	ref	0	RB	RB	-	2	
+D0713	mtn	2	MO	SR	n	2	вращаться → обходить кругом → ограда
+D1645	mph	2	BP	BP	n	2	ресница → тонкий кончик, отросток
+D4123	gen	0	PW	PW	-	3	
+D3117	same	0	SP	SP	-	3	
+D2771	same	0	SP	SP	-	3	
+D3603	same	0	PA	PA	-	3	
+D1469	mtn	2	SR	QN	n	1	снова → второй раз → два
+D2719	same	0	MO	MO	-	3	
+D5839	same	0	GR	GR	-	3	
+D2563	same	0	DF	DF	-	3	
+D4747	same	0	BP	BP	-	3	
+D4047	same	0	PW	PW	-	3	
+D3967	same	0	BP	BP	-	3	
+D3499	same	0	PW	PW	-	3	

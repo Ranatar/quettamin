@@ -1,0 +1,100 @@
+D3857 [слово] раньше «echoing» → позже «echoing»
+D2401 [слово] раньше «pallor, fear» → позже «pallor»
+D2587 [слово] раньше «descent» → позже «descent»
+D3285 [корень] раньше «other» → позже «other»
+D3753 [слово] раньше «love» → позже «love»
+D5495 [слово] раньше «fragrant» → позже «fragrant»
+D4325 [слово] раньше «blue-bell» → позже «blue-bell, harebell»
+D3288 [слово] раньше «king» → позже «king, lord»
+D2245 [слово] раньше «fair, beautiful» → позже «fair, beautiful; good, wholesome, favorable; fair-haired»
+D4845 [слово] раньше «holly» → позже «holly-tree»
+D5105 [слово] раньше «wise» → позже «wise»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D5157 [слово] раньше «life» → позже «life»
+D2869 [слово] раньше «elm-tree» → позже «elm»
+D5313 [слово] раньше «mariner» → позже «mariner»
+D3181 [имя: прочее] раньше «Tuesday» → позже «*Tuesday»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D3025 [слово] раньше «gone (for good), departed, vanished, lost, past, over, dead» → позже «gone, lost, departed, vanished, past, over, no longer to be had, passed away, dead»
+D3776 [слово] раньше «spirit that has gone to the Valar» → позже «departed spirit»
+D2765 [имя: место] раньше «Beleriand» → позже «Beleriand»
+D1711 [слово] раньше «to reckon» → позже «to count»
+D5469 [слово] раньше «nightingale» → позже «nightingale»
+D3909 [имя: человек] раньше «*Sheen of Ivrin» → позже «*Gleaming of Ivrin»
+D5001 [слово] раньше «to sparkle» → позже «to twinkle, sparkle, glitter, give tremulous light, †tremble»
+D3233 [слово] раньше «lamp» → позже «lamp»
+D4949 [слово] раньше «fire» → позже «fire»
+D2453 [корень] раньше «pour, flow fast» → позже «pour, flow»
+D1469 [корень] раньше «again, back» → позже «two»
+D2898 [слово] раньше «diphthong» → позже «diphthong»
+D4065 [имя: место] раньше «Greyflood» → позже «Greyflood»
+D3337 [слово] раньше «spark, gleam, (star)» → позже «spark, small star»
+D5156 [имя: человек] раньше «Son of the Dark» → позже «the Dark One»
+D2349 [имя: место] раньше «Place of Reeds» → позже «Land of Reeds»
+D3597 [имя: место] раньше «Iron Mountains» → позже «Iron Mountains»
+D2853 [слово] раньше «outside» → позже «outside»
+D4377 [слово] раньше «oath» → позже «oath, pledge, solemn promise»
+D5365 [корень] раньше «*negative» → позже «negative stems»
+D2297 [слово] раньше «?crow» → позже «crow»
+D5625 [слово] раньше «thee, you (familiar)» → позже «you (familiar), thee»
+D4741 [слово] раньше «summer» → позже «summer»
+D5521 [слово] раньше «vigilant» → позже «watchful, vigilant»
+D5833 [слово] раньше «four» → позже «four»
+D2037 [корень] раньше «*large fly» → позже «*large fly»
+D3389 [слово] раньше «field» → позже «‘sown’, sown field, acre»
+D4689 [имя: место] раньше «Mountains of Shadow» → позже «Echoing Mountains»
+D2973 [имя: прочее] раньше «Elvish» → позже «Elvish (Tongue), Elfspeech, Elf-latin; belonging to the Qendi, Quendian»
+D1586 [имя: место] раньше «Water of Awakening» → позже «Waters of Awakening»
+D3805 [имя: место] раньше «Land of the Cave» → позже «Land of the Fence»
+D2141 [слово] раньше «to release, set free» → позже «to release»
+D2089 [слово] раньше «glass» → позже «glass»
+D0951 [слово] раньше «spider» → позже «gloom»
+D4429 [слово] раньше «fruit, produce» → позже «fruit»
+D3863 [слово] раньше «mountain» → позже «mountain»
+D4473 [слово] раньше «ointment» → позже «ointment»
+D3077 [слово] раньше «red» → позже «red»
+D2713 [слово] раньше «the Fall, Autumn» → позже «leaf-fall, autumn; October»
+D4481 [слово] раньше «leaf; petal» → позже «leaf»
+D3818 [слово] раньше «laughter, mirth, merriment» → позже «laughter»
+D4117 [слово] раньше «deep shadow» → позже «gloom, (unrelieved) darkness, deep shadow, night shade; dark (as a substance)»
+D5746 [слово] раньше «ring, circle» → позже «circle»
+D5677 [слово] раньше «branch» → позже «branch»
+D3701 [слово] раньше «surf, surge» → позже «surf»
+D5781 [слово] раньше «this» → позже «this»
+D3154 [имя: прочее] раньше «the inhabited world» → позже «Earth, World»
+D5261 [слово] раньше «hue, colour» → позже «colour»
+D3649 [слово] раньше «to whisper» → позже «to whisper»
+D3441 [слово] раньше «ford, crossing» → позже «ford, crossing»
+D2163 [корень] раньше «(be) dry» → позже «*dry»
+D5729 [слово] раньше «always, at all times, ever» → позже «*always»
+D3129 [корень] раньше «end» → позже «end, finality»
+D2609 [слово] раньше «to spread, extend, lie (of country)» → позже «to be extended, stretch; to be situated (of an area), lie (of lands or regions)»
+D5535 [слово] раньше «to grow» → позже «to grow (of plants)»
+D1662 [имя: человек] раньше «Orome» → позже «Oromë»
+D4585 [слово] раньше «decimal» → позже «decimal system»
+D2193 [слово] раньше «to know, learn» → позже «to know»
+D5209 [слово] раньше «bread» → позже «bread»
+D2661 [слово] раньше «you (plural)» → позже «you»
+D4273 [слово] раньше «gate, door» → позже «gate, [great] door; †entrances, approaches»
+D3493 [слово] раньше «brown, swart, dark brown» → позже «russet, brown»
+D2557 [слово] раньше «star» → позже «star»
+D4533 [слово] раньше «daughter» → позже «daughter»
+D5053 [слово] раньше «one ninth» → позже «one ninth»
+D4793 [слово] раньше «blossom, collection of flowers» → позже «inflorescence, *collection of flowers»
+D5789 [слово] раньше «barren, dry, desert» → позже «dry»
+D3545 [имя: прочее] раньше «Saturday, *Star-day» → позже «Saturday, *Star-day»
+D4606 [слово] раньше «forest» → позже «great wood, forest»
+D2921 [слово] раньше «five» → позже «five»
+D4013 [слово] раньше «sword» → позже «sword, forged sword blade, cutting sword»
+D2505 [слово] раньше «tripping lightly» → позже «*tripping lightly»
+D4169 [слово] раньше «hat» → позже «hat»
+D3961 [слово] раньше «red» → позже «red»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D4897 [слово] раньше «kinsman†; friend, chum» → позже «friend»
+D5573 [слово] раньше «hail!» → позже «welcome, hail»
+D5417 [слово] раньше «wall» → позже «wall»
+D1138 [слово] раньше «go!, hence, begone, away» → позже «be off!»
+D1556 [имя: человек] раньше «Tree-lady» → позже «Glittering-garland»
+D2817 [имя: народ] раньше «men» → позже «Mortal Men»
+D4637 [слово] раньше «demon, fiend» → позже «demon»
+D4221 [слово] раньше «pile, heap; load, burden» → позже «mound, heap»

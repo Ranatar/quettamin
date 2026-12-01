@@ -1,0 +1,159 @@
+R0953 «cover over, hide»
+R1055 «*spider»
+R0279 «suspect, guess, have an inkling of»
+R0167 «*show»
+R1006 «*cry of joy or triumph»
+R0206 «change, alter(nate), shift»
+R0760 «*red»
+R0692 «emit (foul breath), *breath, puff of breath»
+R0738 «drink, gulp, quaff, drain»
+R0200 «rule, have power»
+R0877 «*oak»
+R0802 «fate»
+R0998 «whirl, twirl, twist»
+R0071 «*wine»
+R0477 «*broad»
+R0102 «open, unenclosed, free to entry; low, lowlying, at ground level»
+R0041 «do, make, build»
+R0310 «heavens, firmament»
+R0763 «stick up (intr.)»
+R0730 «adult male, man»
+R0203 «*excavation»
+R0061 «rest, lie at ease»
+R0724 «fold, bend, [ᴱ√] enfold»
+R0273 «seven»
+R0431 «all, every»
+R1032 «fade (away), die away, grow faint; wither»
+R0787 «bear, carry, wear»
+R1068 «loud noise, horn blast»
+R0383 «float»
+R0213 «*live, have life»
+R0530 «*cold»
+R0196 «fall down»
+R0250 «sink (esp. in water)»
+R0487 «*arrow»
+R0625 «*stiff»
+R0298 «to find a way»
+R0619 «follow (behind)»
+R0069 «one of the wise folk, Gnome»
+R0983 «jerk, sudden move, flirt»
+R0178 «body, flesh»
+R0889 «be (the same as another), exist»
+R0499 «*plait, weave»
+R0442 «make marks»
+R0420 «*snow, white»
+R0502 «soil»
+R0851 «*giant»
+R0946 «shadow, darkness»
+R0952 «fortune, happiness; *power»
+R0737 «grow, thrive»
+R0910 «lake»
+R0226 «*silver»
+R0371 «*great»
+R0457 «beauty (due to lack of fault or blemish); fair, beautiful»
+R0715 «chance»
+R0814 «flat space»
+R0926 «*tower»
+R0427 «light on, find, come by»
+R0876 «desirable, beautiful»
+R0251 «*arch, bridge»
+R0553 «doom, fate»
+R0104 «*bind»
+R1037 «slash, rip»
+R0650 «*time»
+R0873 «make, build, construct»
+R0159 «sing, make a musical sound»
+R0190 «face»
+R0517 «take (hold), pick up, grasp, seize quickly (with fingers)»
+R0871 «cross, pass over, go beyond»
+R0615 «*dell»
+R0153 «*stand up»
+R0647 «quarrel, strive, be wroth»
+R0311 «good (physically), blessed, fortunate, prosperous, health(y)»
+R0984 «to love (as a friend or equal), be devoted to»
+R0893 «screen, hide (from light), overshadow»
+R0332 «stretch, extend»
+R0047 «(full grown) woman»
+R0300 «oak»
+R0562 «*edge, border»
+R0456 «scatter‽»
+R0770 «pour, flow fast»
+R0355 «two, double, bi-, di-; back, re-; across, over, lying from side to side»
+R0999 «in»
+R1022 «strive; angry»
+R0074 «sit»
+R0306 «to blow»
+R0059 «tassel»
+R0256 «wed»
+R0338 «foot; *flat; [ᴱ√] support»
+R0837 «young»
+R0362 «suffer torment»
+R0290 «*search»
+R0904 «wise, wisdom, be wise»
+R0044 «cut»
+R0139 «refuse, deny, say no; away, go away, depart»
+R0474 «*many»
+R0720 «*dawn»
+R0459 «this here by me»
+R0560 «grind (fine)»
+R0709 «die»
+R0713 «*smooth»
+R0440 «stoop»
+R0867 «lack, be without; miss, fail to go»
+R0675 «pool, mere, lake»
+R0536 «run (or leap) of animals or men»
+R1002 «to strain through»
+R0481 «one, single, only, alone»
+R0944 «blue»
+R0331 «*separate»
+R0417 «bite»
+R0939 «support»
+R0449 «one, first of a series»
+R0156 «rise, up, high»
+R0321 «relate, tell»
+R0533 «rub, grind, smooth, polish»
+R0664 «corner (from inside), angle from inside»
+R1003 «honey»
+R0437 «sound, (general word for) noise»
+R0391 «mark, line, limit; stretch, [ᴹ√] extend, make long(er)»
+R0483 «(suffer) torment, agony»
+R0995 «*glass»
+R0519 «*horn»
+R0320 «shout»
+R0754 «juice»
+R0812 «back, again, twice; two»
+R0340 «abound»
+R0225 «*stick up»
+R0646 «hard»
+R0967 «strike; cut, hew with a sharp edge; kill, slay; forge metal»
+R0142 «blood»
+R0265 «*loud noise»
+R0404 «divide in middle, halve»
+R1004 «person, being, individual»
+R0276 «watch, guard»
+R0384 «out»
+R0248 «pour (out), flow»
+R0637 «*plain, valley»
+R0216 «*man, male»
+R1042 «bow down, bend (low), obey, serve; grow/be dark»
+R0668 «bark, bay»
+R0712 «water-vessel»
+R0136 «demonstrative pointing back»
+R0575 «fix, fasten, stick»
+R0643 «tear, rend (tr. and intr.)»
+R0996 «white»
+R0745 «‽ooze, drip»
+R0743 «*fish»
+R0718 «press, compress»
+R0951 «mingere, *to urinate»
+R0068 «lie, rest; dwell»
+R0197 «*mist, dimness»
+R0503 «golden-red»
+R0081 «*greed, lust»
+R0887 «*holy»
+R0172 «*good (moral)»
+R0794 «say, speak, utter words»
+R0462 «stretch out, reach»
+R0677 «*burn»
+R0485 «horn (of animals)»
+R0231 «*dear»

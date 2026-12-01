@@ -1,0 +1,156 @@
+R0047 «(full grown) woman»
+R0781 «daughter»
+R1018 «great serpent, dragon»
+R0622 «*pavement»
+R0490 «of resonant sounds»
+R0222 «this»
+R0856 «*poison»
+R0998 «whirl, twirl, twist»
+R0465 «*gold»
+R0891 «lay hold of with hand, seize»
+R0086 «horror»
+R0668 «bark, bay»
+R0947 «no, not; to be not»
+R0299 «lean against»
+R0736 «end»
+R0992 «*blessed»
+R1056 «learn; arrange, [ᴹ√] compose, put together»
+R0090 «rend, tear»
+R0913 «*dream, vision»
+R0131 «bend (tr.)»
+R0202 «slay»
+R0415 «seize, grab»
+R0449 «one, first of a series»
+R0588 «kindle, set light to, fire, light»
+R0604 «give, send towards»
+R0262 «close, shut»
+R0165 «dream, vision»
+R0315 «cleave»
+R0263 «*bay»
+R0753 «night»
+R1076 «sing»
+R0540 «horn noise»
+R0395 «*search, find»
+R0140 «watch (over), look at, observe, gaze at»
+R0114 «*appearance»
+R0638 «meet, come up against; go (away)»
+R1014 «*beauty»
+R0942 «*there, over there; (of time) back, ago»
+R0983 «jerk, sudden move, flirt»
+R0175 «be alive, flourish»
+R0101 «enfold, wind about»
+R0498 «wander, stray, meander, go on an uncertain course, go aside from a course (commanded or self-chosen); err»
+R0878 «pool»
+R0348 «extended»
+R0582 «*roar»
+R0358 «play (on stringed instrument)»
+R0796 «*precious»
+R0144 «call, cry»
+R0922 «foot»
+R0589 «open, spread out, show»
+R0973 «in, into»
+R0333 «*mound, heap»
+R0334 «power; powerful, mighty; have power»
+R0725 «short»
+R0051 «*hindmost»
+R0870 «twine, twist, curl»
+R0828 «spider»
+R0132 «fragile, thin»
+R0916 «up(wards)»
+R1067 «*peel»
+R0119 «*mist, grey»
+R0905 «to, towards»
+R0732 «count, reckon»
+R0865 «shape»
+R0455 «shine»
+R0134 «(come to an) end, cease, run out»
+R0517 «take (hold), pick up, grasp, seize quickly (with fingers)»
+R0273 «seven»
+R0868 «back»
+R0859 «red»
+R0803 «take away, take hold of, grasp»
+R1059 «*fly»
+R0247 «break»
+R0260 «*lofty, noble»
+R0380 «knead, make soft by rubbing, kneading»
+R0595 «pick up/out (with the fingers); finger»
+R0669 «lofty, high, height combined with strength/size/majesty»
+R0699 «hunt»
+R1045 «not»
+R0091 «desire, long for»
+R0924 «fen, marsh»
+R0758 «to have»
+R0797 «*youth, offspring»
+R0829 «line»
+R0205 «fly, float in air»
+R0747 «end, finality»
+R1025 «knock»
+R0863 «count»
+R0994 «smile»
+R0971 «pile up; *break»
+R0148 «greet, welcome»
+R1038 «fall down, fall to ground»
+R1001 «float, swim»
+R0530 «*cold»
+R0359 «again, back»
+R0372 «love (as friend)»
+R0833 «stand»
+R0160 «glass»
+R0252 «lick»
+R0379 «right-hand»
+R0581 «*leaf»
+R0304 «walk, go in a line (as a road)»
+R1044 «strip»
+R0940 «negative stems»
+R0046 «keen, sharp, acute»
+R0377 «*death»
+R0702 «sew»
+R0417 «bite»
+R0821 «bend, loop»
+R0445 «that, there, then; demonstrative»
+R0824 «*slender»
+R0092 «flat»
+R0058 «refuse, forbid, prohibit, say nay (in refusal or denial)»
+R0641 «(properly) bite at»
+R0793 «deep, profound; warn, counsel; urge, impel, move»
+R1071 «ponder, have in mind»
+R0911 «edge, brink of»
+R0482 «die, pain»
+R1004 «person, being, individual»
+R0861 «fat, fat flesh»
+R0403 «great»
+R0682 «dark»
+R0535 «smell»
+R0795 «hate; be wroth, quarrel»
+R0534 «ice, [ᴹ√] freeze»
+R0894 «revolve»
+R0237 «*level, smooth»
+R0706 «*hillside, slope»
+R0935 «wish, intend»
+R0962 «*gate, door»
+R0772 «*back, return»
+R0529 «doze, slumber»
+R0056 «*intensive, excessive»
+R0567 «have in mind, consider, ponder; impend, be imminent, approach, draw near»
+R1078 «crush, squeeze, pulp»
+R0938 «stretch forward»
+R0469 «*bang, drum»
+R0688 «there, over there; (of time) back, ago»
+R0413 «*tiny»
+R0437 «sound, (general word for) noise»
+R0625 «*stiff»
+R0076 «*Star-Folk, Elf»
+R0201 «possess»
+R0618 «have strength»
+R0648 «small bird»
+R0261 «*enclosure»
+R0644 «away, go away»
+R0585 «terrible shapes and the fear they inspire»
+R0434 «ring(ing)»
+R0895 «anger, rage, wrath»
+R1070 «foam, splash»
+R0884 «flower»
+R0210 «come at rear, end a line or series»
+R0892 «drink, drain»
+R0162 «female»
+R0836 «*blue»

@@ -1,0 +1,102 @@
+D3148 [слово] раньше «grave» → позже «grave»
+D3002 [корень] раньше «listen» → позже «listen»
+D5339 [имя: прочее] раньше «Downfall(en)» → позже «Downfall(en)»
+D2007 [корень] раньше «*reek, smoke; dusk» → позже «dusk, evening»
+D2368 [корень] раньше «crush, pound» → позже «?crush, pound»
+D0466 [слово] раньше «cloud» → позже «sky; white»
+D5540 [слово] раньше «passage, ford» → позже «crossing, ford»
+D3616 [слово] раньше «soil» → позже «soil»
+D5176 [слово] раньше «ear (of men)» → позже «ear»
+D5380 [имя: прочее] раньше «holy one, angelic spirit» → позже «holy one, spirit»
+D2628 [слово] раньше «roof, covering» → позже «hood, covering»
+D3980 [слово] раньше «thing» → позже «thing, object»
+D2694 [имя: место] раньше «Forest of Night» → позже «Forest of Night»
+D1226 [слово] раньше «at» → позже «at, in»
+D2940 [слово] раньше «existence, being, creature» → позже «being, existence»
+D5748 [имя: человек] раньше «Daisy» → позже «Daisy»
+D3252 [слово] раньше «exactly alike, identical» → позже «the same, the identical»
+D4656 [слово] раньше «thither» → позже «thither»
+D5488 [слово] раньше «one seventh» → позже «one seventh»
+D2108 [слово] раньше «tree» → позже «tree»
+D2836 [слово] раньше «jag, point, fang» → позже «tooth, fang»
+D2098 [слово] раньше «door» → позже «great gate, door»
+D2345 [слово] раньше «to run» → позже «to run (or leap, of animals or men)»
+D3772 [слово] раньше «inwards, interior, inside, heart» → позже «heart (inner mind); warning, caution, (pre)monition»
+D2316 [слово] раньше «four» → позже «four»
+D4032 [корень] раньше «*hair» → позже «*hair»
+D5280 [слово] раньше «speech, language» → позже «speech, language»
+D4604 [слово] раньше «evil» → позже «evil»
+D3460 [имя: прочее] раньше «May» → позже «May»
+D5592 [слово] раньше «to fix, fasten» → позже «to fasten»
+D4864 [слово] раньше «Dark-elf» → позже «*Dark-elf»
+D4142 [имя: человек] раньше «(Woman of) Secret Shadow» → позже «Woman of Secret Shadow»
+D5020 [слово] раньше «fifth» → позже «fifth»
+D2260 [слово] раньше «lock of hair» → позже «tress; single hair»
+D2732 [слово] раньше «(single) hair» → позже «(single) hair, filament»
+D3096 [слово] раньше «shield» → позже «shield»
+D5644 [слово] раньше «man, male (being)» → позже «man, warrior»
+D5800 [слово] раньше «crowd, host» → позже «host, great number»
+D4188 [слово] раньше «to be alive» → позже «to be alive»
+D2179 [слово] раньше «gift» → позже «gift»
+D3512 [имя: прочее] раньше «January, *After-winter» → позже «January»
+D3928 [слово] раньше «prince» → позже «prince»
+D4344 [слово] раньше «to fix, fasten» → позже «to fasten»
+D4500 [корень] раньше «cold» → позже «cold»
+D2420 [слово] раньше «this; this fact (stated by me)» → позже «this»
+D5421 [корень] раньше «smell sweet» → позже «smell sweet»
+D4136 [слово] раньше «pipeweed» → позже «pipeweed, nicotiana, *tobacco»
+D4185 [слово] раньше «mouth» → позже «(closed) mouth; lip»
+D5228 [слово] раньше «holly» → позже «holly»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D3876 [имя: прочее] раньше «March, *Windy-one» → позже «March, *Windy-one»
+D5696 [имя: прочее] раньше «Outer Ocean» → позже «Outer Sea, Enfolding Ocean»
+D4708 [слово] раньше «fate» → позже «fate, doom»
+D4240 [слово] раньше «hidden, secret» → позже «hidden»
+D4812 [слово] раньше «glorious» → позже «glorious»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D2056 [слово] раньше «dell, deep vale, ravine, glen» → позже «deep valley, wide ravine»
+D5332 [слово] раньше «half, half a ...» → позже «half»
+D2605 [слово] раньше «holy» → позже «holy, revered, numinous»
+D3356 [имя: место] раньше «Pools of Twilight» → позже «Twilight Meres, Veiled Pool»
+D2680 [слово] раньше «to come down, descend» → позже «to descend»
+D3200 [слово] раньше «exiled» → позже «exiled»
+D3044 [имя: прочее] раньше «Sunday» → позже «Sunday»
+D3408 [имя: прочее] раньше «Great Man, Lordly Man, Númenórean» → позже «High Man, Númenórean»
+D4579 [корень] раньше «fall down» → позже «fall down, fall to ground»
+D4448 [слово] раньше «juice» → позже «juice»
+D3668 [слово] раньше «*earth, soil» → позже «soil, earth; Great Lands»
+D2960 [слово] раньше «beach» → позже «beach, shore»
+D5436 [слово] раньше «tiny, little» → позже «little»
+D5072 [имя: место] раньше «(Land of) the Dead that Live» → позже «Land of the Dead that Live»
+D5852 [слово] раньше «mother» → позже «mother»
+D1622 [слово] раньше «continual, continuous, unceasing; everlasting» → позже «enduring, lasting»
+D4552 [слово] раньше «they, 3rd pl. pronoun» → позже «they, 3rd pl. pronoun»
+D2576 [корень] раньше «nine» → позже «nine»
+D5124 [слово] раньше «turners-back» → позже «one who goes back on his word or decision»
+D2524 [слово] раньше «to shine» → позже «to shine»
+D3720 [имя: человек] раньше «Queen of Stars» → позже «Queen of the Stars, Star-queen»
+D4056 [слово] раньше «to live, be alive» → позже «to be alive»
+D2888 [слово] раньше «northern» → позже «northern»
+D1097 [слово] раньше «cloudy» → позже «cloudy»
+D2264 [слово] раньше «that by you» → позже «thee, you (familiar)»
+D3923 [слово] раньше «enmity, enemy» → позже «enemy, foe»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D2160 [имя: прочее] раньше «moon» → позже «Moon»
+D3660 [имя: прочее] раньше «elf» → позже «Star-folk, Elf»
+D4396 [слово] раньше «hunt, chase» → позже «hunt, hunting»
+D2303 [слово] раньше «to lie quiet» → позже «to lie»
+D2212 [корень] раньше «leap, spring» → позже «leap»
+D3564 [слово] раньше «fountain» → позже «issue of water, spring, well, fountain»
+D2472 [слово] раньше «great sword» → позже «sword»
+D3304 [имя: прочее] раньше «Monday» → позже «*Monday, Moon-day»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D0682 [слово] раньше «small» → позже «little, tiny»
+D4760 [слово] раньше «many, a number» → позже «great number»
+D2992 [слово] раньше «fated» → позже «fated, fey; fate»
+D3824 [слово] раньше «hollow of hand» → позже «hand»
+D4916 [слово] раньше «one tenth» → позже «one tenth»
+D2784 [слово] раньше «to bloom» → позже «to bloom»
+D5384 [слово] раньше «first, foremost» → позже «first, forth»
+D4968 [слово] раньше «crowd, host» → позже «host, great number, people (of one kind or origin)»
+D4292 [слово] раньше «*to sparkle» → позже «to twinkle, sparkle, glitter, give tremulous light, †tremble»
+D4084 [имя: место] раньше «Stony Ford, Ford of Stones» → позже «Ford of Stones»

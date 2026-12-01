@@ -1,0 +1,98 @@
+H0367 [корень, раньше → позже] «bind» → «climb»
+H1384 [корень, раньше → позже] «dual» → «he»
+H0599 [слово ~ слово] «beside, along» ~ «very, intensive»
+H1407 [слово ~ слово] «away» ~ «from»
+H0887 [слово ~ слово] «goal, intention» (от √«*centre; aim») ~ «to aim at; to intend, mean» (от √«*centre; aim»)
+H0574 [слово ~ слово] «past suffix» ~ «we, us (inclusive)»
+H0561 [слово ~ слово] «there is room (for)» ~ «merry»
+H1492 [корень ~ корень] «wide (open)» ~ «beat»
+H0094 [слово ~ слово] «place, spot» ~ «to aim at; to wish, mean, intend»
+H0083 [слово ~ слово] «fade» ~ «pale blue»
+H0762 [слово ~ слово] «sign, token» ~ «thither»
+H0675 [слово ~ слово] «silent, quiet» ~ «his»
+H0740 [слово ~ слово] «silver glint; Valinorian imagines [images of real stars]» ~ «small [woman]»
+H1378 [слово ~ слово] «day» ~ «moor, heath, open space»
+H0524 [слово ~ слово] «demonstrative» ~ «abstract object»
+H0136 [слово ~ слово] «up, upwards, towards head of, above» ~ «breast, front (chest)»
+H0903 [корень ~ корень] «flame, fire» ~ «tell, relate»
+H1358 [слово ~ слово] «dead» ~ «to rule»
+H0478 [слово ~ слово] «through[?] down[?]» ~ «to break asunder»
+H0527 [слово ~ слово] «behold, look» ~ «beyond, after; before» (от √«spread‽»)
+H0484 [слово ~ слово] «great, large» ~ «dreadful, abominable, detestable» (от √«dreadful, abominable, detestable»)
+H0664 [слово ~ слово] «a sward, glade» (от √«*smooth») ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H0060 [слово ~ слово] «long» ~ «gift»
+H0906 [слово ~ слово] «song, chant, singing; singer» ~ «fair» (от √«sing, make a musical sound»)
+H0233 [корень ~ корень] «rob» ~ «*feather; arrow»
+H0037 [слово ~ слово] «as, like, in manner of» ~ «eye, eyeball, pupil»
+H1395 [корень ~ корень] «*fair» ~ «will»
+H0832 [слово ~ слово] «middle» ~ «at some distant time, that far away»
+H0777 [корень ~ корень] «precious» ~ «peck, bite (of flies), annoy»
+H0791 [слово ~ слово] «gentle, kind; soft» ~ «singing»
+H0100 [слово ~ слово] «*my (emphatic possessive)» ~ «blue»
+H0058 [корень ~ корень] «*haven, harbour» ~ «(general word for) noise»
+H0900 [слово ~ слово] «to judge» ~ «judgement»
+H1136 [слово ~ слово] «thumb» ~ «island, (steep) isle»
+H0542 [имя ~ слово] «Far-sighted» ~ «to watch/look afar»
+H0645 [слово ~ слово] «I, me» ~ «woman»
+H1314 [слово ~ слово] «glory» (от √«*glory») ~ «shield»
+H1093 [слово ~ слово] «snake» (от √«snake») ~ «melody, air, tune, musical voice»
+H0914 [слово ~ слово] «high» ~ «?with, into»
+H0555 [слово ~ слово] «past suffix» ~ «I, me»
+H0034 [слово ~ слово] «then» ~ «them, they (inanimate)»
+H0995 [слово ~ слово] «lovely, fine, beautiful» ~ «walk, go, proceed, travel»
+H0341 [слово ~ слово] «fact, (primary) thing [that exists]» ~ «first»
+H0132 [корень ~ корень] «be hot» ~ «wide, large, great»
+H0260 [корень, раньше → позже] «that (by you)» → «indeed»
+H0435 [слово ~ слово] «to be born, become» ~ «after (of place), behind; after (only of time); than»
+H0698 [корень, раньше → позже] «wide, large, great» → «heat, be hot»
+H0257 [имя ~ слово] «Elf of Lindarin kindred» ~ «fair, beautiful (of sound)»
+H0761 [слово ~ слово] «to make network or lace» ~ «single»
+H0114 [слово ~ слово] «to watch/look afar» ~ «far-gazer, far-seer»
+H0055 [слово ~ слово] «ear, handle (of a jar)» ~ «ourselves»
+H1184 [имя ~ слово] «The World, Earth» ~ «fate, doom»
+H0987 [слово ~ слово] «day» ~ «before; than [comparison]» (от √«*open, extend»)
+H1191 [слово ~ слово] «wind» ~ «seeming, apparent»
+H0988 [слово ~ слово] «mouth of a river» ~ «spy»
+H0481 [слово ~ слово] «to lick» ~ «to yield, allow, grant»
+H0122 [слово ~ слово] «resentment, ill feeling, bitterness» (от √«*hate, dislike») ~ «to whistle»
+H0327 [корень ~ корень] «swift» ~ «swallow»
+H0406 [слово ~ слово] «tassle» (от √«tassel») ~ «possession, property; rights, legality»
+H1241 [имя ~ слово] «Death-goddess, Nienna» ~ «night»
+H1285 [корень, раньше → позже] «*mound, heap» → «hide, secrete»
+H0804 [имя ~ слово] «The World» ~ «region, realm, particular land or region»
+H0035 [слово ~ слово] «moth» ~ «rust» (от √«yellow»)
+H1180 [слово ~ слово] «dig, stab» ~ «to thrust home, come in»
+H0499 [слово ~ слово] «building, outhouse, shed» (от √«*build») ~ «to travel» (от √«*depart, travel»)
+H0674 [слово ~ слово] «faded, shrivelled» ~ «to wither»
+H1326 [корень ~ корень] «*large, wide» ~ «*maiden; woman»
+H0261 [слово ~ слово] «to be able, can» ~ «sharp corner»
+H0776 [слово ~ слово] «interrogative particle» (от √«interrogative base») ~ «land, region»
+H1263 [слово ~ слово] «*climber» ~ «to remain in same place»
+H1240 [корень ~ корень] «put forth effort, strive, endeavour, try» ~ «twist»
+H0831 [слово ~ слово] «worthy, important; great, mighty» ~ «anguish, pain; evilness»
+H1445 [слово ~ слово] «wood smoke» (от √«*smoke, smoulder») ~ «stinking» (от √«smell»)
+H1007 [слово ~ слово] «in, into, inwards» ~ «to enter (intr.)»
+H1389 [слово ~ слово] «between» ~ «to insert»
+H0320 [корень ~ корень] «*sow» ~ «*dawn»
+H1301 [слово ~ слово] «soft, gentle, weak» ~ «to long for»
+H0616 [слово ~ слово] «yes» ~ «to not be»
+H0747 [слово ~ слово] «gloom, blight» ~ «neck»
+H0269 [корень ~ корень] «shadow, darkness» ~ «bend»
+H0332 [имя ~ слово] «The Wronged» ~ «one deprived, exile whose rights and goods have been confiscated»
+H1322 [корень ~ корень] «wide, extensive» ~ «son»
+H0053 [слово ~ слово] «you (plural)» ~ «to come, be sent, approach» (от √«come, be sent, approach»)
+H1096 [слово ~ слово] «yes, it is so, it is a fact» ~ «to be»
+H0052 [имя ~ слово] «The Sword» ~ «swordsman»
+H0523 [слово ~ слово] «air» ~ «oil»
+H0798 [имя ~ слово] «Beloved» ~ «sweetheart»
+H1262 [имя ~ слово] «Smith» ~ «shaggy»
+H0056 [слово ~ слово] «lowly, lowlying; base» ~ «to abase, abash; to humble oneself»
+H0614 [слово ~ слово] «own, held, possessed» ~ «*woman»
+H0224 [слово ~ слово] «crescent moon» ~ «dual 1(b)»
+H0026 [корень ~ корень] «revere‽» ~ «be round, roll»
+H0997 [слово ~ слово] «yes» ~ «no, not»
+H0431 [слово ~ слово] «mummy, mother (familiar/family)» (от √«mother») ~ «*we (emphatic exclusive dual)»
+H1082 [слово ~ слово] «better, best» ~ «to crush, squeeze»
+H0586 [слово ~ слово] «camp» ~ «to form, make, shape, cut out»
+H1171 [слово ~ слово] «to walk» (от √«*depart, travel») ~ «leg» (от √«*depart, travel»)
+H0210 [корень ~ корень] «wide, extensive, large, vast, huge; extend» ~ «*join»

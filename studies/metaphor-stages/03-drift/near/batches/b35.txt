@@ -1,0 +1,96 @@
+D4043 [имя: место] раньше «Isle of Werewolves» → позже «Isle of Werewolves»
+D2795 [слово] раньше «line» → позже «line, row»
+D4147 [слово] раньше «spring» → позже «spring, spring-time»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D2327 [слово] раньше «heavy; fraught» → позже «heavy»
+D5343 [имя: место] раньше «fortress of Narog» → позже «*Underground Fortress of Narog»
+D3888 [слово] раньше «enough» → позже «sufficient, enough, quite»
+D3887 [имя: место] раньше «Hill of Slain» → позже «Hill of Slain»
+D1299 [слово] раньше «teors, *penis» → позже «manhood, vigour»
+D3471 [слово] раньше «*bright» → позже «bright, luminous»
+D4927 [слово] раньше «heart» → позже «inner thought, meaning, heart»
+D2743 [корень] раньше «*bitter, poison» → позже «*poison»
+D2899 [слово] раньше «*true-silver» → позже «Moria-silver, true-silver»
+D2478 [слово] раньше «top» → позже «top, summit; beginning»
+D4823 [слово] раньше «floor, ground; ‘flet’, platform» → позже «floor; flat space, platform»
+D0072 [слово] раньше «seven (orig[inally] many)» → позже «seven»
+D5655 [слово] раньше «sea-fay (male), spirit of the sea foam» → позже «sea-spirit, nymph»
+D5863 [слово] раньше «tall, steep» → позже «steep, tall»
+D3159 [слово] раньше «necklace» → позже «necklace»
+D2352 [слово] раньше «island» → позже «island, (steep) isle»
+D5083 [слово] раньше «to fling, hurl, aim at, direct» → позже «to hurl»
+D3313 [слово] раньше «then, next» → позже «then, next»
+D5291 [слово] раньше «gloom, shade» → позже «shade»
+D4328 [имя: прочее] раньше «Gnome, wise one» → позже «one of the wise folk, Gnome»
+D4355 [слово] раньше «*fall» → позже «*fall»
+D2535 [слово] раньше «magic, spell» → позже «spell, charm»
+D5447 [корень] раньше «sing, trill» → позже «sing, warble»
+D3939 [слово] раньше «time, hour» → позже «time; period of time; hour»
+D2703 [имя: место] раньше «Iron Prison, Hells of Iron» → позже «Iron Prison»
+D3627 [слово] раньше «glory, splendour» → позже «glory, brilliance, splendour, radiance»
+D3783 [слово] раньше «sea» → позже «sea»
+D4407 [слово] раньше «mother» → позже «mother»
+D1396 [имя: место] раньше «Jaws of Iron» → позже «Isenmouthe»
+D5187 [корень] раньше «*snow; white» → позже «(also of) snow, ice»
+D5499 [слово] раньше «fine, slender, thin, small» → позже «slender»
+D4667 [слово] раньше «frost» → позже «frost»
+D2951 [слово] раньше «shipwright» → позже «shipbuilder, shipwright»
+D5239 [корень] раньше «head» → позже «head»
+D2968 [слово] раньше «hollow, cavity, hole» → позже «a hollow»
+D5395 [слово] раньше «anybody, anything, anyone» → позже «if anybody, whoever»
+D2171 [слово] раньше «swallow» → позже «swallow»
+D3575 [корень] раньше «ring» → позже «ring(ing)»
+D2431 [слово] раньше «interior, centre, inwards, inner parts» → позже «heart (inner mind); warning, caution, (pre)monition»
+D5010 [слово] раньше «to draw water» → позже «to draw water, scoop out, bale out»
+D5031 [слово] раньше «she» → позже «she»
+D2847 [слово] раньше «treasure, thing of great worth, jewel» → позже «jewel, precious thing, treasure»
+D2067 [слово] раньше «reed, sedge» → позже «reed»
+D3211 [имя: прочее] раньше «Great Hall of Feasts» → позже «Great Hall of Feasts»
+D3679 [имя: прочее] раньше «Battle of Unnumbered Tears» → позже «Battle of Unnumbered Tears»
+D5603 [слово] раньше «eagle» → позже «eagle»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D5811 [имя: прочее] раньше «Battle-under-Stars» → позже «Battle-under-Stars»
+D3443 [слово] раньше «long-mark» → позже «long-mark»
+D3835 [слово] раньше «bell» → позже «small bell»
+D2275 [слово] раньше «point, dot, spot» → позже «dot, small spot»
+D0791 [имя: прочее] раньше «one of the great Valar» → позже «holy one, angelic spirit»
+D4303 [слово] раньше «you» → позже «thee, you (familiar)»
+D4459 [слово] раньше «iron» → позже «iron»
+D5551 [слово] раньше «revenge» → позже «vengeance, (an act of) revenge»
+D2691 [слово] раньше «one third» → позже «one third»
+D3055 [корень] раньше «flow» → позже «flow»
+D1469 [корень] раньше «again, back» → позже «two»
+D4251 [имя: человек] раньше «Blood-stained» → позже «Blood-stained»
+D4095 [имя: прочее] раньше «Elf» → позже «Elf»
+D5135 [слово] раньше «the two lips, the (closed) mouth» → позже «mouth»
+D2483 [корень] раньше «blood» → позже «blood»
+D2379 [слово] раньше «of silver» → позже «of silver, like silver»
+D4719 [слово] раньше «heart (physical)» → позже «*heart»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D2587 [слово] раньше «descent» → позже «descent»
+D3003 [корень] раньше «*stand up» → позже «stick up or out, stand up (out and above neighboring things), raise the head»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D3263 [слово] раньше «beard» → позже «beard»
+D5707 [слово] раньше «tooth» → позже «tooth»
+D2119 [слово] раньше «to rule, govern, wield control, hold» → позже «to handle, wield, use, manage, treat, deal with»
+D5309 [слово] раньше «snake» → позже «snake»
+D4511 [корень] раньше «*labour» → позже «labour, be afflicted»
+D4979 [корень] раньше «*mother» → позже «mother»
+D3523 [слово] раньше «abhorrence, detestation, loathing» → позже «abhorrence»
+D5759 [имя: прочее] раньше «Old Noldorin» → позже «Ancient Noldorin»
+D4563 [имя: прочее] раньше «January» → позже «January»
+D3731 [слово] раньше «wet» → позже «damp, wet; tearful»
+D4771 [имя: место] раньше «Everlasting Snow» → позже «Ever-snow»
+D3315 [слово] раньше «wife» → позже «woman; †wife»
+D4615 [корень] раньше «*black, dark» → позже «*black, dark»
+D3367 [слово] раньше «to gobble up, devour, gorge» → позже «to gobble up; to go on eating, gorge oneself»
+D4199 [имя: человек] раньше «Black Sword» → позже «Black Sword»
+D2639 [слово] раньше «thither» → позже «thither, thereto, to that»
+D3419 [корень] раньше «this by us» → позже «this, here, now»
+D3107 [слово] раньше «torture» → позже «torture»
+D3714 [слово] раньше «root» → позже «root (especially as edible)»
+D2223 [корень] раньше «*fall» → позже «fall down»
+D2747 [слово] раньше «duress, prison» → позже «prison, custody, duress»
+D4875 [слово] раньше «helmet» → позже «helmet»
+D3991 [имя: прочее] раньше «Wednesday» → позже «*Wednesday, Heavens-day»

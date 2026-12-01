@@ -1,0 +1,101 @@
+D0601 [слово] раньше «nightfall» → позже «large pool»
+D0588 [имя: человек] раньше «Lake Foam» → позже «Star-spray»
+D0643 [слово] раньше «worn out» → позже «worn, old, decrepit (of things)»
+D0107 [слово] раньше «hammer» → позже «hammer»
+D1215 [слово] раньше «open space, level» → позже «wide, broad»
+D1983 [слово] раньше «peak, tip» → позже «point, end»
+D0491 [слово] раньше «of» → позже «of; with, along with, accompanied by, provided with or by, associated with, marked with»
+D0296 [слово] раньше «oak (tree), oak in general» → позже «oak»
+D0629 [слово] раньше «by what means» → позже «how»
+D1320 [корень] раньше «be, exist» → позже «to be»
+D0975 [слово] раньше «of the hunters» → позже «*hunting»
+D0146 [слово] раньше «everlasting» → позже «continuous, enduring, repeated»
+D0590 [слово] раньше «to collect» → позже «to gather (hastily together), collect, assemble, pile up»
+D0148 [слово] раньше «rough» → позже «tough, stiff»
+D1205 [слово] раньше «throne» → позже «throne»
+D1322 [корень] раньше «flat of hand or sole of foot» → позже «rub, grind, smooth, polish»
+D1780 [слово] раньше «to be» → позже «to exist»
+D1920 [корень] раньше «extended» → позже «*head»
+D0838 [имя: человек] раньше «Earth-smith, Earthbuilder» → позже «World-artificer»
+D2027 [имя: человек] раньше «Rest» → позже «Estë»
+D0177 [слово] раньше «lamentation» → позже «tears»
+D0313 [слово] раньше «isolated» → позже «single, alone»
+D1999 [слово] раньше «for» → позже «for, but, then, or; moreover, furthermore»
+D1871 [слово] раньше «one» → позже «one»
+D0322 [слово] раньше «fog, mist» → позже «smoke»
+D2003 [имя: место] раньше «Ruddyhorn» → позже «Redhorn»
+D1117 [имя: человек] раньше «Radiant Sun» → позже «Spirit of Fire»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D1239 [корень] раньше «*tip» → позже «*nose»
+D2013 [слово] раньше «soil, earth» → позже «soil, earth; Great Lands»
+D1404 [слово] раньше «to whoop» → позже «to curse»
+D1630 [корень] раньше «*golden-red» → позже «golden-red»
+D0805 [слово] раньше «to beat» → позже «to beat, batter; *to clap, applaud (with palms)»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D1443 [слово] раньше «water meadow; long grass» → позже «headland»
+D0161 [слово] раньше «?chair» → позже «seat»
+D1788 [слово] раньше «high, steep» → позже «sharp, pointed, piercing»
+D0083 [слово] раньше «omnipotence; almighty» → позже «omnipotent»
+D0311 [слово] раньше «powerful» → позже «vast, mighty, overwhelming, awful, huge; high, sublime»
+D0687 [слово] раньше «girl, maid» → позже «*daughter»
+D1993 [слово] раньше «to get low (of the Sun)» → позже «to sink»
+D0661 [имя: народ] раньше «*Surf Singers» → позже «Sea-elves»
+D0192 [слово] раньше «canopy; sky» → позже «vault, dome (of heaven)»
+D1506 [имя: человек] раньше «Kindler, Star-maker» → позже «(Star) Kindler»
+D1564 [имя: место] раньше «Blackroot Vale» → позже «Dark Valley»
+D1566 [корень] раньше «night» → позже «dark»
+D1809 [слово] раньше «gold (as metal)» → позже «gold (as metal)»
+D1387 [слово] раньше «river (near its source)» → позже «spring»
+D1802 [слово] раньше «cheek» → позже «jaws, animal’s mouth»
+D1155 [слово] раньше «mother» → позже «mummy, mother (familiar/family)»
+D0550 [слово] раньше «?chair» → позже «seat»
+D0868 [слово] раньше «woodland, *land» → позже «water-mead, watered plain»
+D0516 [слово] раньше «dreadful» → позже «awful, fearful»
+D2017 [слово] раньше «and» → позже «with»
+D1873 [корень] раньше «flower» → позже «flower»
+D1439 [слово] раньше «dragon» → позже «reptile, snake, serpent, worm»
+D0276 [слово] раньше «moonlight, light of Silpion, †silver» → позже «starlight»
+D0826 [слово] раньше «womanl[y]» → позже «female»
+D1254 [слово] раньше «to kill, slay; to hate» → позже «to hew, cut»
+D1478 [слово] раньше «growl, groan» → позже «wolvish howling»
+D1959 [слово] раньше «tree» → позже «(high) tree»
+D1012 [слово] раньше «tarn» → позже «twilight, shadow, vagueness»
+D1390 [слово] раньше «ravine» → позже «cleft; cleft, cloven, separate»
+D0361 [имя: прочее] раньше «firstborn, eldest» → позже «Elf»
+D1761 [слово] раньше «*around» → позже «about, concerning»
+D0801 [слово] раньше «(blowing) foam, spindrift, froth, scud, spray; wave» → позже «foam, crest of wave, crest»
+D1616 [слово] раньше «annals» → позже «annals»
+D1946 [слово] раньше «awakening» → позже «awakening»
+D1161 [имя: прочее] раньше «*Moon-pearl» → позже «Great Jewel»
+D1821 [слово] раньше «of earthenware» → позже «of earth, earthen»
+D0956 [слово] раньше «twilight, shadow, vagueness» → позже «drear»
+D0635 [корень] раньше «*flower» → позже «flower»
+D1634 [имя: прочее] раньше «Tu??il» → позже «Lord of Cloud»
+D0200 [имя: место] раньше «Angle» → позже «Gore, Triangle»
+D1399 [имя: место] раньше «Defended Isle» → позже «Ship of Long Foam»
+D1195 [корень] раньше «gather» → позже «gather, together in confusion, jumble»
+D0413 [слово] раньше «whole, all» → позже «full»
+D0905 [слово] раньше «next» → позже «moreover, further(more), what is more»
+D0211 [слово] раньше «damp» → позже «wet»
+D0751 [слово] раньше «I, me» → позже «I, me»
+D1525 [слово] раньше «wide grassland» → позже «vale, valley»
+D0511 [имя: место] раньше «Oxford» → позже «Oxford»
+D1376 [корень] раньше «knock» → позже «seven»
+D0941 [корень] раньше «gentle» → позже «sing»
+D1033 [корень] раньше «*plume» → позже «*feather»
+D1366 [слово] раньше «hunt, pursue» → позже «to hunt, pursue»
+D0042 [слово] раньше «up(wards)» → позже «up(wards)»
+D1820 [слово] раньше «revenge» → позже «vengeance, (an act of) revenge»
+D1286 [корень] раньше «‽swell (with idea of hollowness)» → позже «hump»
+D1426 [имя: человек] раньше «Silver Feet» → позже «*Silverfoot»
+D1592 [слово] раньше «he, she, it» → позже «one, (neut[er]) it, a thing»
+D0486 [корень] раньше «to know» → позже «wise, wisdom, be wise»
+D1637 [имя: место] раньше «Vale of Black Horror» → позже «Valley of Dreadful Death»
+D2002 [слово] раньше «round enclosure» → позже «circular mound, artificial hill»
+D1373 [имя: человек] раньше «Osse» → позже «Ossë»
+D1603 [слово] раньше «crown» → позже «garland»
+D0472 [имя: человек] раньше «the Faithful» → позже «Steadfast(ness), Faithful»
+D0732 [слово] раньше «feast» → позже «feast, festival»
+D1262 [имя: человек] раньше «Wide World» → позже «Lady of the Wide Earth, Bosom of the Earth»
+D1466 [имя: прочее] раньше «*Man (m.)» → позже «(Male) Mortal»
+D0974 [слово] раньше «wolfhowl» → позже «wolvish howling»

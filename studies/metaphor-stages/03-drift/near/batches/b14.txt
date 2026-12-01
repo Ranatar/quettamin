@@ -1,0 +1,105 @@
+D4230 [слово] раньше «*to rise» → позже «to rise»
+D3034 [слово] раньше «one tenth» → позже «one tenth»
+D2982 [слово] раньше «to fall» → позже «to fall»
+D3206 [слово] раньше «fierce» → позже «wild, fierce»
+D2410 [корень] раньше «line, direction» → позже «line»
+D4092 [имя: человек] раньше «*Steadfast-intelligence» → позже «*Steadfast-intelligence»
+D2670 [слово] раньше «to ride» → позже «to ride, [lit.] make run (specially used of riding horses or other animals)»
+D4612 [корень] раньше «*sick» → позже «*sick»
+D5585 [имя: место] раньше «Land beyond Gelion» → позже «Land beyond Gelion»
+D0333 [слово] раньше «overcast» → позже «shady»
+D4480 [слово] раньше «oats, grain (unground kernels of oats, wheat, etc.); flour» → позже «meal, flour»
+D3086 [имя: прочее] раньше «People of the Elves, Elf-folk» → позже «People of the Elves, Elf-folk»
+D2722 [слово] раньше «(swift) horse» → позже «horse»
+D5738 [слово] раньше «brooch» → позже «brooch, clasp, pin; fastener»
+D2878 [имя: место] раньше «Crowned with Stars» → позже «Crowned with Stars»
+D3826 [слово] раньше «gold (as metal)» → позже «gold»
+D4906 [слово] раньше «soil, earth» → позже «the earth; earth»
+D2046 [слово] раньше «centre, middle, core» → позже «centre, middle»
+D3502 [слово] раньше «to relate, tell» → позже «to relate, tell, recite (in sing-song voice), talk»
+D5270 [слово] раньше «heap, pile, (piled) mound» → позже «pile, (artificial) mound»
+D2216 [слово] раньше «tiny drop» → позже «drop»
+D2376 [имя: прочее] раньше «Hanging Flame» → позже «Hanging Flame»
+D3190 [слово] раньше «eight» → позже «eight»
+D4022 [слово] раньше «dwarf» → позже «Dwarf (diminutive)»
+D4007 [имя: человек] раньше «Constrainer, Terrible» → позже «Constrainer»
+D5322 [имя: место] раньше «Land of (Many) Elms» → позже «Land of Many Elms»
+D3918 [слово] раньше «eye, eyeball, pupil» → позже «eye»
+D1514 [корень] раньше «light on, find, come by» → позже «edge, brink of»
+D3346 [слово] раньше «there» → позже «there»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D4282 [слово] раньше «to shine (golden, as the Sun)» → позже «to shine clear»
+D2826 [слово] раньше «heavy» → позже «heavy; fraught»
+D4824 [слово] раньше «handy, skilled» → позже «handy, skilled; shapely»
+D3915 [слово] раньше «flower» → позже «flower(s)»
+D5062 [слово] раньше «death» → позже «death»
+D5333 [слово] раньше «fear of death» → позже «dread of death, death-horror, shadow of death»
+D4958 [слово] раньше «ear» → позже «ear»
+D3450 [корень] раньше «go, proceed; purpose, aim (at), intend; [rejected] place, spot» → позже «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region»
+D1278 [имя: место] раньше «Winged Helms» → позже «Northmen, Northland»
+D2618 [слово] раньше «west» → позже «west»
+D4490 [слово] раньше «one eleventh» → позже «*one eleventh»
+D3242 [слово] раньше «son, male descendant, (great) grandson» → позже «son»
+D4074 [слово] раньше «to come towards speaker, approach, draw near» → позже «to approach»
+D5582 [слово] раньше «pit» → позже «delved hole, pit»
+D3814 [слово] раньше «left-handed» → позже «left hand, left side»
+D3870 [имя: место] раньше «Mountains of Shadow» → позже «Mountains of Shadow»
+D5010 [слово] раньше «to draw water» → позже «to draw water, scoop out, bale out»
+D5166 [слово] раньше «summer, midsummer» → позже «summer»
+D3554 [слово] раньше «edible» → позже «edible»
+D4527 [слово] раньше «fate» → позже «fate, doom»
+D2930 [слово] раньше «giver» → позже «giver (m.)»
+D5374 [слово] раньше «to slay» → позже «to slay; to hurt, injure, wound»
+D3606 [слово] раньше «wife» → позже «wife»
+D1460 [слово] раньше «many» → позже «(not) a few, several»
+D4646 [слово] раньше «to count up» → позже «*to count up, reckon»
+D3866 [слово] раньше «leaf» → позже «leaf»
+D4126 [слово] раньше «war» → позже «war»
+D1685 [слово] раньше «spark, small star» → позже «spark, sparkle, twinkle of stars»
+D0846 [слово] раньше «dell, deep vale» → позже «valley»
+D3710 [слово] раньше «arm» → позже «arm»
+D4542 [слово] раньше «juice, sap» → позже «juice, syrup»
+D5842 [слово] раньше «son» → позже «son, boy»
+D2771 [корень] раньше «*cold» → позже «cold»
+D3138 [слово] раньше «radiance, sunshine» → позже «sunlight, radiance of Laurelin»
+D4854 [имя: прочее] раньше «*Torment Demon» → позже «Demon of Might»
+D4334 [слово] раньше «frost on panes, etc.» → позже «frost»
+D4655 [слово] раньше «hearthgrate, fireplace» → позже «fireplace, hearth»
+D4310 [корень] раньше «son, young man, [orig.] male creature of any kind or age» → позже «son»
+D3518 [слово] раньше «of iron, iron» → позже «of iron»
+D1501 [корень] раньше «distil, drip» → позже «spindrift, spray»
+D4594 [корень] раньше «float, swim» → позже «float»
+D2505 [слово] раньше «tripping lightly» → позже «*tripping lightly»
+D4802 [слово] раньше «lion» → позже «lion»
+D3294 [имя: прочее] раньше «Refuser, an Elf who did not journey to Aman» → позже «Refuser»
+D4386 [слово] раньше «other (of two)» → позже «the other (of two)»
+D2358 [корень] раньше «*sound» → позже «(inarticulate voiced) sound»
+D2098 [слово] раньше «door» → позже «great gate, door»
+D5478 [слово] раньше «fir, pine (tree)» → позже «pine»
+D2306 [слово] раньше «beard» → позже «beard»
+D4178 [слово] раньше «willow» → позже «willow-tree»
+D2254 [слово] раньше «loud» → позже «loud»
+D5218 [слово] раньше «useful, fit, good (of things)» → позже «good, useful, proper, fit»
+D2566 [слово] раньше «summer» → позже «summer»
+D2150 [слово] раньше «end» → позже «end, rear, hindmost part»
+D5426 [корень] раньше «*plait, weave» → позже «wind, weave»
+D2202 [имя: прочее] раньше «autumn» → позже «autumn»
+D4438 [слово] раньше «worm» → позже «worm»
+D5114 [корень] раньше «sparkle, emit slender (silver pale) beams» → позже «sparkle, spark»
+D4750 [имя: место] раньше «Mountain of Fire» → позже «Mountain of Fire»
+D3398 [имя: человек] раньше «King of Eagles» → позже «King of Eagles»
+D2774 [слово] раньше «to flow [smoothly]» → позже «to flow»
+D2514 [слово] раньше «wind» → позже «wind»
+D5530 [имя: место] раньше «Mound of Avarice» → позже «Mound of Avarice»
+D5634 [имя: место] раньше «Forest of Night» → позже «Forest under Night(shade)»
+D4698 [корень] раньше «*steady, firm» → позже «*support, prop; steady, firm»
+D3033 [корень] раньше «*spring, sprout» → позже «sprout, spring»
+D0999 [слово] раньше «day» → позже «heat, period of sun»
+D3970 [имя: человек] раньше «Queen of Stars» → позже «Queen of the Stars, Star-queen»
+D3762 [слово] раньше «to cover» → позже «to cover»
+D3658 [слово] раньше «russet, brown» → позже «russet»
+D5790 [слово] раньше «*fading» → позже «*fading»
+D5686 [имя: народ] раньше «*Light Elves» → позже «Elves of the Light»
+D0820 [имя: место] раньше «Silverlode» → позже «Silverlode, Silver-course»
+D2462 [корень] раньше «smell, stink, reek (intr.)» → позже «smell (intr.)»
+D3078 [имя: место] раньше «Ash Mountains» → позже «Ashen Mountains»

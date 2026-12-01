@@ -1,0 +1,293 @@
+=== Z121 — разметка: балл 1, механизм img, мотив: пример — образ впереди (нем. Vorbild); сочинено
+[658644311] ᴺQ. epemma «example» (n)
+  источники: 
+  элементы: Q. epë, Q. emma
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “example” coined by Helge Fauskanger for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), a combination of <i><a l="q" v="epë">epë</a></i> “before” and <i><a l="q" v="emma">emma</a></i> “picture”.</p>
+[3776181523] Q. epë «after (of time), following; before (in all relations but time)» (prep)
+  источники: PE17/056.2417, PE17/056.2902, PE17/057.0404, PE17/057.0604, PE22/168.1601, PE22/168.2001, VT42/32.3302, VT42/32.3503, VT49/08.0702, VT49/12.1508, VT49/12.1607, VTE/42.3201
+  от: ✶ epe
+  заметка Eldamo (Пол Штрак): <p>A word that was generally used to refer to “after (of time)” (PE22/168; PM/339; VT42/32; VT49/8) and “before (in all relations but time)” (PE17/56; VT42/32; VT49/12). This arrangement of temporal and spacial meanings is consistent with the idea appearing in 1968 notes that:</p> <blockquote>The Eldar regarded all that was past as behind them, their faces being towards the future. With reference to time therefore words with a basic sense “behind, at the back” = “before”; and those originally meaning “in front, ahead” = “after” (NM/162).</blockquote> <p>Tolkien’s arrangement of “before” and “after” words went through many revisions, however, and there were texts where <i>epe</i> meant “before (of time)” and “after (of place)” (CPT/1296; PE22/168). See <i><a l="q" v="apa¹">apa</a></i> and <i><a l="q" v="opo">opo</a></i> for words of similar form and meaning to <i>epe</i>, and my essay on <i><a href="../../elvish-essays/before-and-after-in-elvish.html">Before and After in Elvish</a></i> for a more extensive discussion.</p>
+  [205528829] Q. opo «in front (of place), before; after (of time)» (prep)
+    источники: VT49/12.2002, VT49/12.2609, VT49/12.2610, VT49/32.4204, VT49/32.4205, VT49/32.4206, VT49/32.4207
+    от: ✶ OPO
+    заметка Eldamo (Пол Штрак): <p>A word appearing as <i>opo, pō, pono, poto-</i> “in front, of place” in notes from the mid-1950s (VT49/32) and as <i>opo, pō</i> “before, in front of” in notes from 1969 associated with the <i><a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a></i> (VT49/32). In the latter notes, Tolkien said these were used to mean “after (of time)” in <i><a l="q" v="potai">potai</a></i> “therefore” from the first and third versions of the <i><a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a></i>, but by the fourth and later versions this had become <i><a l="q" v="epetai">epetai</a></i> (VT49/6-8). The root √<i><a l="p" v="OPO">OPO</a></i> also appeared in <i>Late Notes on Verb Structure</i> (LVS) from 1969 with the glosses “before of place” (PE22/167 note #22) and “before, ahead, in front of place” (PE22/168).</p> <p><b>Conceptual Development:</b> As pointed out by Patrick Wynne (VT49/32), in Tolkien’s earliest writings ᴱQ. <i><a l="eq" v="pote">pote</a></i> meant “after, behind (of place)” based on the early root ᴱ√<i><a l="ep" v="POT-I">POT-I</a></i> (QL/72). At some point in the intervening decades <i>(O)PO</i> flipped from “behind” to “in front”. It thus had a form similar to <i><a l="q" v="epë">epë</a></i>, which likewise kept flipping between “before” and “after”.</p> <p><b>Neo-Quenya:</b> It is possible that <i>opo</i> was supplanted by <i><a l="q" v="epë">epë</a></i>, but I prefer to assume it was a variant used only for position in space but not time: “in front”. See also <i><a l="q" v="apa¹">apa</a></i>, another similar form that I assume is used only of time.</p>
+    [2999515967] ᴱQ. pote «after, behind (of place)» (adv)
+      источники: PE13/139.3707, PE13/139.3708, QL/075.4301, QL/075.4302
+    [1000418973] Q. pó «before, in front (of place); after (of time)» (prep)
+      источники: 
+      см.: Q. opo
+    [808064509] Q. pono «in front (of place)» (prep)
+      источники: 
+      см.: Q. opo
+    [2849164135] Q. poto «in front (of place)» (prep)
+      источники: 
+      см.: Q. opo
+[2658327839] Q. emma «*picture» (n)
+  источники: PE17/179.2711
+  заметка Eldamo (Пол Штрак): <p>A word appearing in notes from 1967 as an element in <i><a l="q" v="indemma">indemma</a></i> “mind-picture” and <i><a l="q" v="quantemma">quantemma</a></i> “facsimile, a complete detailed visual reproduction (by any means) of a visible thing” (PE17/174, 179), probably meaning “picture, *image” (the latter gloss suggested by Tamas Ferencz). It was based on the root √<i><a l="p" v="EM¹">EM</a></i> “depict, portray”.</p>
+
+=== Z122 — разметка: балл 1, механизм img, мотив: согласие — один ум, лат. unanimitas; сочинено
+[3454022083] ᴺQ. essámalë «agreement, (lit.) one-mindedness» (n)
+  источники: 
+  элементы: Q. er, Q. sáma
+[429609191] Q. er «one, alone» (adj adv)
+  источники: PE17/095.3702, PE23/142.3111, SA/er.001, VT44/17.3502, VT44/17.3516, VT48/06.1403, VT49/45.0107
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “one, alone” used for isolated or unique things and derived from the root √<i><a l="p" v="ER">ER</a></i> (PE23/142; Ety/ERE). This is contrasted <i><a l="q" v="min">min</a></i> “one” used when counting: <i>min, atta, neldë</i>, etc. (VT48/6).</p> <p><b>Conceptual Development:</b> The word ᴱQ. <i><a l="eq" v="er¹">er</a></i> “one” dates all the way back to the <i>Qenya Lexicon</i> of the 1910s where it appeared under the early root ᴱ√<i><a l="ep" v="ERE">ERE</a></i>, but in that document it was revised to ᴱQ. <i><a l="eq" v="er²">er</a></i> “only, but, still” (QL/36). The use of <i>er</i> for “one” was restored in the <i>Early Qenya Grammar</i> (EQG) of the 1920s, where it was already used for isolated things in contrast with ᴱQ. <i><a l="eq" v="min²">min</a></i> “one” used for counting (PE14/49; PE14/82). Tolkien retained this usage throughout his later writings.</p>
+  [1618093785] ᴹQ. er «one, alone» (adj adv)
+    источники: Ety/ERE.006, PE23/101.1701, PE23/103.1310
+    [1014252951] ᴱQ. er¹ «one, only, alone, a single» (adj adv)
+      источники: GL/32.9505, GL/32.9506, PE14/047.1703, PE14/049.0705, PE14/079.2609, PE14/082.0305, QL/036.1104, QL/036.1105
+      [3850336695] ᴱQ. el «one» (adj adv)
+        источники: 
+        см.: ᴱQ. er¹
+    [1699482487] ᴱQ. er² «only, but, still» (adv conj)
+      источники: LT1A/Tol Eressëa.062, QL/036.0601
+[1950324959] Q. sáma «mind» (n)
+  источники: PE17/183.1907, PE17/183.2008, VT39/23.2006, VT39/23.2008, VT39/30.0515, VT41/05.2007, VT41/05.2110
+
+=== Z123 — разметка: балл 1, механизм img, мотив: выболтать — выпустить изо рта; ср. сорвалось с языка; сочинено
+[4057230443] ᴺQ. etsonga- «to blurt out, (lit.) mouth out [something]» (vb)
+  источники: 
+  элементы: Q. et, Q. songa
+  заметка Eldamo (Пол Штрак): <p>A neologism for “blurt out” coined by Arael and posted on 2024-08-10 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="et">et</a></i> “out” and <i><a l="q" v="songa">songa</a></i> “mouth”, used as a verb.</p>
+[486867495] Q. et «out (of)» (prep)
+  источники: LotR/0967.3501, PE17/103.1602, VT43/36.1501, VT43/36.1502, VT43/36.2008, VT43/36.2012, VT43/38.3001, VT44/35.2401, VT47/35.0114
+  от: ✶ ET
+  заметка Eldamo (Пол Штрак): <p>The basic Quenya preposition for “out”, as seen in <i><a l="q" v="et Eärello Endorenna utúlien">et Eärello Endorenna utúlien</a></i> “Out of the Great Sea to Middle-earth I am come” (LotR/967). It is derived from the root √<i><a l="p" v="ET">ET</a></i> of the same meaning. In most of its appearances, the following noun also has the <a l="q" v="ablative">ablative</a> case, and in <i>The Etymologies</i> of the 1930s Tolkien said “<i>et</i> with ablative = out of: <i>Et elendellor</i>” (EtyAC/ET).</p> <p>It is less clear whether <i>et</i> can be used <u>without</u> the ablative, and what it means in such cases. We have only one example: <i><a l="q" v="et i péti">et i péti</a></i>, untranslated but probably meaning “*out of the lips” (VT47/35). This example seems to have the same meaning as <i>et</i> + ablative, meaning movement out of the mouth. But I think <i>et</i> without the ablative might also be used to indicate position as in <i>et i coa</i> “out of the house” = “outside the house (not leaving from it)”. It might even be possible to use the allative with <i>et</i>, such as <i>et i ulonna</i> “out into the rain”.</p>
+  [3393101149] ᴹQ. et «out of» (prep)
+    источники: EtyAC/ET.021, SD/056.2502
+    от: ᴹ✶ ET
+[3062727203] Q. songa «mouth (interior cavity behind the teeth containing the tongue)» (n)
+  источники: PE17/126.1109
+  заметка Eldamo (Пол Штрак): <p>A word appearing in some 1964 notes on various elements of the mouth, specifically referring to the “interior cavity behind the teeth, containing tongue”, derived from the root √<i><a l="p" v="SOÑ">SOŊ</a></i> (PE17/126). This is likely a technical term, as opposed to the more ordinary word for mouth: Q. <i><a l="q" v="anto">anto</a></i>.</p> <p><b>Conceptual Development:</b> An earlier word for the interior of the mouth was ᴱQ. <i><a l="eq" v="matu">matu</a></i> “the mouth (inside)” from the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="MATA">MATA</a></i> (QL/59).</p>
+  [3030707593] ᴱQ. matu «the mouth (inside)» (n)
+    источники: QL/059.7701
+    заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “the mouth (inside)” derived from the early root ᴱ√<i><a l="ep" v="MATA">MATA</a></i> “eat”, which Tolkien compared to similarly derived ᴱQ. <i><a l="eq" v="anto">anto</a></i> “jaw” (QL/59). Much later, Tolkien used Q. <i><a l="q" v="anto">anto</a></i> for “mouth” (LotR/1123), likely also derived from √<i><a l="p" v="MAT">MAT</a></i> “eat”.</p>
+
+=== Z124 — разметка: балл 1, механизм img, мотив: дождевик — пузырь с дыханием; англ. puffball; сочинено
+[2266403035] ᴺQ. foapumpo «puffball mushroom, (lit.) puff-bubble» (n)
+  источники: 
+  элементы: Q. föa, ᴱQ. pumpo
+  заметка Eldamo (Пол Штрак): <p>A neologism for “puffball mushroom” coined by Luinyelle posted on 2024-12-06 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="föa">föa</a></i> “puff of breath” and [ᴱQ.] <i><a l="eq" v="pumpo">pumpo</a></i> “bubble”.</p>
+[2304331373] Q. föa «breath, puff of breath» (n)
+  источники: PE17/181.0303, VT47/35.3504, VT47/35.3603
+  заметка Eldamo (Пол Штрак): <p>A word appearing as <i>fā</i> in 1968 notes on primitive monosyllables as a derivative of ✶<i><a l="p" v="phā">phā</a></i> “breath, puff of breath” (VT47/35). Tolkien said this word survived in Quenya, but in a later sentence he wrote Q. <i>fawa, foa</i>, perhaps indicating its more common form was <i>foa</i>. The form <i>foa</i> appeared unglossed in 1964 notes on <i>Dalath Dirnen</i> (DD), and also in 1957 Quenya Notes (QN) as a derivative of √<i><a l="p" v="PHAW">PHAW</a></i> “emit (foul breath etc.)” and an element in <i><a l="q" v="föalócë">foalóke</a></i>, probably = “*breath-dragon” (PE17/181). As such, I consider <i>foa</i> the most likely Quenya form and “breath, puff of breath” its most likely meaning.</p> <p><b>Conceptual Development:</b> In the <i>Qenya Lexicon</i> of the 1910s, this word appeared as ᴱQ. <i><a l="eq" v="foa">foa</a></i> “hoard, treasure” under the early root ᴱ√<i><a l="ep" v="FOƷO">FOƷO</a></i> “hide, hoard, store up, lay up in secret”, also as an element in ᴱQ. <i><a l="eq" v="foalóke">Foalôke</a></i> as the name of a dragon (QL/38).</p>
+  [3192943895] ᴱQ. foa «hoard, treasure» (n)
+    источники: GL/36.4005, LT2A/Foalókë.012, QL/038.7101
+  [2289729791] Q. fá² «breath, puff of breath» (n)
+    источники: 
+    см.: Q. föa
+[141237999] ᴱQ. pumpo «bubble; bladder; blister» (n)
+  источники: QL/075.7501
+  заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s with three meanings “bubble; bladder; blister”, appearing under the early root ᴱ√<i><a l="ep" v="PUMU">PUMU</a></i> or ᴱ√<i>PUPU</i> (QL/75).</p>
+
+=== Z125 — разметка: балл 1, механизм img, мотив: пограничье — кайма земли (ср. рус. окраина); сочинено
+[745439191] ᴺS. glandor «march, mark, boundary land» (n)
+  источники: 
+  элементы: S. glân², S. dôr
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Valerie posted on 2024-09-16 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="s" v="glân²">glân</a></i> “border” and <i><a l="s" v="dôr">dôr</a></i> “land”.</p>
+[1313199847] S. glân² «hem, border (of textiles and other hand-made things)» (n)
+  источники: VT42/08.1406
+  заметка Eldamo (Пол Штрак): <p>A word for “hem, border (of textiles and other hand-made things)” derived from the root √<i><a l="p" v="(G)LAN">(G)LAN</a></i> “rim, edge, border, boundary” (VT42/8).</p>
+[3950740861] S. dôr «land» (n)
+  источники: Let/417.0804-1, Let/427.0109, MR/200.2607-1, PE17/133.0412-1, PE17/164.4103, PE23/139.1606, PE23/139.1608, PE23/139.1713, PE23/139.4011, PE23/139.4013, RC/384.3201, S/121.3304-1 …
+  [3305323391] N. dôr «land, dwelling-place, region where certain people live» (n)
+    источники: Ety/NDOR.034, Ety/PHAU.015-1, Ety/THŌN.047-1, EtyAC/NDOR.007, LR/265.2406-1, PE22/033.1112, PE22/033.1203, PE22/033.1209, PE22/036.0612, PE22/036.0701, PE22/038.3104, PE22/038.3105
+    [4158688021] ᴱN. dôr «land, country» (n)
+      источники: LB/275.2401-1, PE13/120.2901, PE13/120.2904, PE13/120.2906, PE13/120.2908, PE13/142.3601, PE13/155.4301-2, PE13/156.2701-2, PE13/161.4601, PE13/161.4605, PE13/161.4701, PE13/161.4702 …
+      [2401737631] G. dôr «land, country (inhabited), people of the land» (n)
+        источники: GG/08.0701, GG/08.0703, GG/09.2507, GG/09.2603, GL/30.4401, GL/30.4701, LT1A/Dor Faidwen.004, LT1A/Valinor.088, LT2A/Dor-na-Dhaideloth.001-1, PE13/112.8901, PE13/112.8903, PE13/112.8904 …
+
+=== Z126 — разметка: балл 1, механизм img, мотив: школа — обитель знания, ср. «храм науки»; сочинено
+[80997595] ᴺS. golbar «school, university, (lit.) wisdom-house» (n)
+  источники: 
+  элементы: ✶ ÑGOL¹, ✶ MBAR
+[864239635] √ÑGOL¹ «knowledge, wisdom, lore» (root)
+  источники: PE17/079.1902, PM/344.0309, PM/360.0508, SA/gûl.017, WJ/383.3104
+  заметка Eldamo (Пол Штрак): <p>This root was connected to Elvish words for “wisdom” for much of Tolkien’s life, the most notable derivative being Q. <i><a l="q" v="Noldo">Noldo</a></i>. In the <i>Qenya Lexicon</i> of the 1910s it was given as ᴱ√<i><a l="ep" v="ŊOLO">ŇOL(O)</a></i> “know”, where the <i>Ň</i> almost certainly represented velar nasal <i>Ŋ</i> (QL/67). It was originally given simply as <i>ŇOLDO</i> “goblin, gnome” along with a derivative ᴱQ. <i><a l="eq" v="noldare">noldare</a></i> “mole”, but the “goblin” entries were removed and “mole” was transferred to ᴱ√<i><a l="ep" v="NDOLO">NDOLO</a></i> “delve”, so the connection of this root to knowledge was a very early decision. In the contemporaneous <i>Gnomish Lexicon</i> primitives forms were likewise given as ᴱ✶<i><a l="ep" v="ŋolđō">ŋolđō</a></i> &gt; G. <i><a l="g" v="Golda">golda</a></i> “gnome, wise one” (GL/41).</p> <p>In <i>The Etymologies</i> of the 1930s the root appeared as ᴹ√<i><a l="mp" v="ÑGOL">ÑGOL</a></i> “wise, wisdom, be wise” along with an extended form ᴹ√<i><a l="mp" v="ÑGOLOD">ÑGOLOD</a></i> serving as the basis for ᴹQ. <i><a l="mq" v="Noldo">Noldo</a></i>/N. <i><a l="n" v="Golodh">Golodh</a></i> (Ety/ÑGOL; ÑGOLOD). This root and its extended form were mentioned regularly in Tolkien’s later writings, with glosses like “knowledge” (PE17/79) and “knowledge, wisdom, lore” (WJ/383), and in one place Tolkien clarified that it was “deep knowledge not ‘occult’ in modern sense, but applied to the deeper knowledge of the ‘wise’ or skilled persons, not kept secret ... but [also] not attainable by all” (PE17/79).</p>
+  [237225241] ᴹ√ÑGOL «wise, wisdom, be wise» (root)
+    источники: Ety/PER.053, Ety/THIN.032, Ety/ÑGOL.001, EtyAC/ÑGOL.058
+    [877982661] ᴱ√ŊOLO «to know» (root)
+      источники: LT1A/Noldoli.004, QL/067.1101, QL/067.5501
+[721831795] √MBAR «settle, dwell; establish, fix, decide, determine, make a decision» (root)
+  источники: NM/226.1201, NM/228.0601, PE17/064.0207, PE17/066.0203, PE17/078.0908, PE17/090.3409, PE17/104.1402, PE17/104.4304, PE17/105.1104, PE17/124.1208, PE17/163.3101, PE17/164.1601 …
+  заметка Eldamo (Пол Штрак): <p>This root was connected to the sense “dwell” for all of Tolkien’s life. In the <i>Qenya Lexicon</i> of the 1910s it appeared as ᴱ√<i><a l="ep" v="MBARA">MBARA</a></i> “dwell, live”, though in Qenya it was blended with ᴱ√<i><a l="ep" v="ŊWAÐA">ŊWAÐA</a></i> “tarry, linger” since <a l="eq" v="initial [ŋʷ] became [m]">initial [ŋʷ] became [m]</a> (QL/60). In Gnomish the two roots remained distinct: G. <i><a l="g" v="bar">bar</a></i> “home” (GL/21) vs. G. <i><a l="g" v="gwadh-">gwadh-</a></i> “dwell” (GL/46). However, other Gnomish derivatives hint at an unstrengthened variant ᴱ√<i>MARA</i>: G. <i><a l="g" v="mar">mar</a></i> “Earth, ground, soil” and G. <i><a l="g" v="Môr">Môr</a></i> “The Earth”, of which Tolkien said “<i>mar</i> and <i>môr</i> probably conceal two roots and a confusion; <i>mbara</i>” (GL/56). The source of this confusion might be ᴱ√<i><a l="ep" v="MARA¹">MARA¹</a></i> “ripe” (QL/59, 63).</p> <p>In <i>The Etymologies</i> of the 1930s the root appeared as ᴹ√<i><a l="mp" v="MBAR">MBAR</a></i> “dwell, inhabit” (Ety/MBAR); an earlier version of this entry had the extra gloss “build” (EtyAC/MBAR). In <i>The Etymologies</i>, it seems this root was a strengthened form of ᴹ√<i><a l="mp" v="BAR">BAR</a></i> “raise” (Ety/BAR), but the root ᴹ√<i><a l="mp" v="MBARAT">MBARAT</a></i> “fate” seems to be unrelated at this point (Ety/MBARAT). The root <i>mbar-</i> was mentioned in the <i>Outline of Phonetic Development</i> (OP1) from the 1940s (PE19/36) and again as √<i>MBAR</i> “{house &gt;&gt;} dwell” in the second version of <i>Tengwesta Qenderinwa</i> (TQ2) from around 1950 (PE18/92).</p> <p>The root √<i>MBAR</i> still had the basic sense “dwell” in Notes on Galadriel’s Song (NGS) from the late 1950s or early 1960s (PE17/64); in those notes it seems it was distinct  …
+  [1088298769] ᴹ√MBAR «dwell, inhabit» (root)
+    источники: Ety/BAR.008, Ety/GAWA.037, Ety/MBAR.001, Ety/TAN.019, EtyAC/MBAR.026, EtyAC/MBAR.046, EtyAC/SIL.047, EtyAC/ÉNED.004, PE19/036.0106
+    [3922502849] ᴱ√MBARA «dwell, live» (root)
+      источники: GL/56.5902, LT1A/Eldamar.057, QL/060.3801, QL/063.5901
+
+=== Z127 — разметка: балл 1, механизм img, мотив: согласный — со-звучащий (лат. consonans); сочинено
+[39072377] ᴺS. golof «consonant» (n)
+  источники: 
+  элементы: S. go-, ✶ LAM
+  заметка Eldamo (Пол Штрак): &lt; wā-lāma
+[1476151343] S. go- «together, co-, com-» (pref)
+  источники: PE17/016.2207, PE17/016.3206, PE17/191.2302, PE17/191.2303, WJ/367.3405, WJ/367.3406, WJ/368.0107
+  заметка Eldamo (Пол Штрак): <p>The Sindarin suffix <i>go-</i> “together” was established early in Tolkien’s life. It was derived from √<i><a l="p" v="WO">WO</a></i> and had a variant <i>gwa-</i> depending on ancient patterns of stress, since ancient <i>wo</i> &gt; <i>wa</i> &gt; <i>gwa</i> when stressed but when unstressed <i>wo</i> &gt; <i>gwo</i> &gt; <i>go</i> (WJ/367-368). The <i>go</i>-variant is the normal form, and <i>gwa-</i> survived only in a few two-syllable words such as <i><a l="s" v="gwanon">gwanon</a></i> “twin = *together-born”.</p> <p><b>Conceptual Development:</b> The <i><a l="g" v="go-¹">go-/gwa-</a></i> variation dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s, but in that document the primitive form was ᴱ✶<i><a l="ep" v="ŋu̯a">ŋu̯a</a></i> which become <i>go-</i> when unstressed (GL/40). The derivation of N. <i><a l="n" v="go-">go-</a></i> from ᴹ√<i><a l="mp" v="WO">WŌ</a></i> was introduced in <i>The Etymologies</i> of the 1930s which when stressed produced <i>gwa-</i>, but this <i>gwa</i>-variant was already limited to old formations in the 1930s (Ety/WŌ).</p>
+  [830737713] N. go- «together» (pref)
+    источники: Ety/KWET.049, Ety/NAT.027, Ety/WŌ.047, Ety/WŌ.070
+    [461185555] ᴱN. go- «together, co(n)-» (pref)
+      источники: PE13/146.0801, PE13/146.0802, PE13/162.2501, PE13/162.7501
+      [3869580995] ᴱN. gwa- «together, co(n)-» (pref)
+        источники: 
+        см.: ᴱN. go-
+      [3499830491] G. go-¹ «together, in one; with» (pref)
+        источники: GL/21.4001-1, GL/22.3002-1, GL/22.3102-1, GL/34.4702-2, GL/34.4901-2, GL/34.5602-1, GL/40.3801, GL/40.3804, GL/40.4801, GL/40.5504, GL/40.5505, GL/40.5601 …
+        [3248880799] G. gwa- «together, in one; with» (pref)
+          источники: 
+          см.: G. go-¹
+    [2805084939] N. gwa-¹ «together» (pref)
+      источники: 
+      см.: N. go-
+  [1477144967] S. gwa- «together, co-, com-» (pref)
+    источники: 
+    см.: S. go-
+[2788343861] √LAM «(inarticulate voiced) sound» (root)
+  источники: PE17/138.2401, PE17/159.0801, VT39/15.2904, VT39/20.1706, WJ/416.1208
+  заметка Eldamo (Пол Штрак): <p>This root for “sound” words appeared regularly in Tolkien’s writing, probably to a certain degree contrasted with √<i><a l="p" v="LAB">LAB</a></i> which was the basis for Q. <i><a l="q" v="lamba">lamba</a></i> “tongue” and Q. <i><a l="q" v="lambë">lambë</a></i> “language”. The root √<i>LAM</i> was more specifically for inarticulate vocal sounds and in this sense was the basis for ✶<i><a l="p" v="lamā̆n(a)">lamā̆n(a)</a></i> “animal” &gt; Q. <i><a l="q" v="laman">laman</a></i>/S. <i><a l="s" v="lavan">lavan</a></i> (WJ/416).</p> <p>In fact, Tolkien’s earliest use of this root was as the basis for animal words, appearing as unglossed ᴱ√<i><a l="ep" v="LAMA">LAMA</a></i> in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="lama">lama</a></i> “a head of cattle or sheep; an animal, beast” and ᴱQ. <i><a l="eq" v="lamáre">lamáre</a></i> “flock” (QL/50). In the <i>Early Qenya Grammar</i> of the 1920s, animal words were instead derived from ᴱ✶<i><a l="ep" v="labna">labna</a></i> (PE14/70).</p> <p>The first clear connection of ᴹ√<i><a l="mp" v="LAM">LAM</a></i> to “sound” was in <i>The Etymologies</i> of the 1930s where it was the basis of words like ᴹQ. <i><a l="mq" v="láma">láma</a></i> “ringing sound, echo”, ᴹQ. <i><a l="mq" v="lamma">lamma</a></i> “sound” and ᴹQ. <i><a l="mq" v="lámina">lámina</a></i> “echo” (Ety/LAM). In this document, the Noldorin word N. <i><a l="n" v="glamor">glamor</a></i> for “echo” was based on the strengthened root ᴹ√<i><a l="mp" v="GLAM">GLAM</a></i> along with words like N. <i><a l="n" v="glamm">glamm</a></i> “shouting, confused noise; barbarous speech” (Ety/GLAM); the latter sense survived in words like S. <i><a l="s" v="Glamhoth">Glamhoth</a></i> “din-horde” (UT/39), but later Sindarin “echo” word were transferred  …
+  [1267998543] ᴹ√LAM «*sound» (root)
+    источники: Ety/GLAM.005, Ety/LAM.001, Ety/ÑGAL.023
+    [848307903] ᴱ√LAMA «*animal» (root)
+      источники: QL/050.6601
+
+=== Z128 — разметка: балл 1, механизм img, мотив: рифма — со-песнь; лат. consonantia; неологизировано с новой этимологией
+[3116099065] ᴺS. gwalir «rhyme, rime (the two actual rhyming words), rhyming poem» (n)
+  источники: 
+  элементы: S. go-, N. glîr
+  [3694296311] G. gwaidhi «a rime (i.e. the 2 actual rhyming words)» (n)
+    источники: GL/46.7001, GL/46.7005
+    [292998387] G. golairin «rime, rhyme; riming poem» (n)
+      источники: GL/41.0801, GL/41.0902, GL/46.7003
+    [2014687261] G. gwalir «rime» (n)
+      источники: 
+      см.: G. golairin
+[1476151343] S. go- «together, co-, com-» (pref)
+  источники: PE17/016.2207, PE17/016.3206, PE17/191.2302, PE17/191.2303, WJ/367.3405, WJ/367.3406, WJ/368.0107
+  заметка Eldamo (Пол Штрак): <p>The Sindarin suffix <i>go-</i> “together” was established early in Tolkien’s life. It was derived from √<i><a l="p" v="WO">WO</a></i> and had a variant <i>gwa-</i> depending on ancient patterns of stress, since ancient <i>wo</i> &gt; <i>wa</i> &gt; <i>gwa</i> when stressed but when unstressed <i>wo</i> &gt; <i>gwo</i> &gt; <i>go</i> (WJ/367-368). The <i>go</i>-variant is the normal form, and <i>gwa-</i> survived only in a few two-syllable words such as <i><a l="s" v="gwanon">gwanon</a></i> “twin = *together-born”.</p> <p><b>Conceptual Development:</b> The <i><a l="g" v="go-¹">go-/gwa-</a></i> variation dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s, but in that document the primitive form was ᴱ✶<i><a l="ep" v="ŋu̯a">ŋu̯a</a></i> which become <i>go-</i> when unstressed (GL/40). The derivation of N. <i><a l="n" v="go-">go-</a></i> from ᴹ√<i><a l="mp" v="WO">WŌ</a></i> was introduced in <i>The Etymologies</i> of the 1930s which when stressed produced <i>gwa-</i>, but this <i>gwa</i>-variant was already limited to old formations in the 1930s (Ety/WŌ).</p>
+  [830737713] N. go- «together» (pref)
+    источники: Ety/KWET.049, Ety/NAT.027, Ety/WŌ.047, Ety/WŌ.070
+    [461185555] ᴱN. go- «together, co(n)-» (pref)
+      источники: PE13/146.0801, PE13/146.0802, PE13/162.2501, PE13/162.7501
+      [3869580995] ᴱN. gwa- «together, co(n)-» (pref)
+        источники: 
+        см.: ᴱN. go-
+      [3499830491] G. go-¹ «together, in one; with» (pref)
+        источники: GL/21.4001-1, GL/22.3002-1, GL/22.3102-1, GL/34.4702-2, GL/34.4901-2, GL/34.5602-1, GL/40.3801, GL/40.3804, GL/40.4801, GL/40.5504, GL/40.5505, GL/40.5601 …
+        [3248880799] G. gwa- «together, in one; with» (pref)
+          источники: 
+          см.: G. go-¹
+    [2805084939] N. gwa-¹ «together» (pref)
+      источники: 
+      см.: N. go-
+  [1477144967] S. gwa- «together, co-, com-» (pref)
+    источники: 
+    см.: S. go-
+[3407945581] N. glîr «song, poem, lay» (n)
+  источники: Ety/GLIR.008, EtyAC/LIR¹.010
+  [1703201145] ᴱN. gôl «song» (n)
+    источники: PE13/145.0801, PE13/145.0804
+    [3291885283] ᴱN. golyn «song» (n)
+      источники: 
+      см.: ᴱN. gôl
+  [2651737783] G. glîr «song, poem» (n)
+    источники: GL/39.8801, GL/47.2201-2, LT1A/Lindelos.044
+  [2431936689] N. glinn¹ «song, poem, lay» (n)
+    источники: Ety/GLIN.011
+  [1036519175] N. lhîr² «song, poem, lay» (n)
+    источники: 
+    см.: N. glîr
+
+=== Z129 — разметка: балл 1, механизм img, мотив: самолёт — летучий корабль, ср. воздушное судно; сочинено
+[4161466883] ᴺS. gwilchair «airplane» (n)
+  источники: 
+  элементы: ᴺS. gwil-, S. cair
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Delle posted on 2024-09-14 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [G.] <i><a l="ns" v="gwil-">vil-</a></i> “fly” and <i><a l="s" v="cair">cair</a></i> “ship” as a thing that cuts swiftly through the air.</p>
+[2635606399] ᴺS. gwil- «to fly, ⚠️sail, float» (vb)
+  источники: 
+  от: ᴹ✶ WIL
+  [743789241] G. gwil- «to sail, float, fly» (vb)
+    источники: GL/23.0602, GL/45.4601, GL/45.4602, GL/45.4701, LT1A/Vilna.118
+    от: ᴱ✶ GWILI¹
+    заметка Eldamo (Пол Штрак): <p>A verb appearing in the <i>Gnomish Lexicon</i> of the 1910s as G. <i><a l="g" v="gwil-">gwil-¹</a></i> “sail, float, fly” derived from ᴱ√<i><a l="ep" v="GWILI¹">gu̯il</a></i> (GL/45). It was cognate to ᴱQ. <i>vil-</i> or <i><a l="eq" v="wili-">’wili-</a></i> “sail, fly, float” (QL/104).</p> <p><b>Neo-Sindarin:</b> Since [ᴹQ.] <i><a l="mq" v="vil-">vil-</a></i> or <i>wil-</i> “fly” survived in Tolkien’s later writings (Ety/WIL), I would retain ᴺS. <i><a l="ns" v="gwil-">gwil-</a></i> as well, but only for the sense “to fly”. For “float” and “sail” I would use other verbs like ᴺS. <i><a l="ns" v="loda-">loda-</a></i> “float” [N. <i><a l="n" v="lhoda-">lhoda-</a></i>] and ᴺS. <i><a l="ns" v="renia-²">renia-</a></i> “sail” [N. <i><a l="n" v="rhenia-²">rhenia-</a></i>].</p>
+[1507132685] S. cair «ship» (n)
+  источники: PE17/147.1809, PE17/147.1814, SA/an(d).012-1
+  от: ✶ kiryā
+  заметка Eldamo (Пол Штрак): <p>The Sindarin word for “ship”, most notably appearing as an element in the name <i><a l="s" v="Cair Andros">Cair Andros</a></i> “Ship of Long Foam” (LotR/812; PM/371). It is derived from primitive ✶<i><a l="p" v="kiryā">kiryā</a></i>, with the <a l="s" v="short [i], [u] became [e], [o] preceding final [a]">ancient <i>i</i> becoming <i>e</i> via <i>a</i>-affection</a> [kery(a)], then the <a l="s" v="final [i] intruded into preceding syllable"><i>y</i> intruding into the main syllable to form the diphthong <i>ei</i></a> [keir], and ultimately <a l="s" v="later [ei] became [ai] in final syllables"><i>ei</i> becoming <i>ai</i> as usual in final syllables in Sindarin of the 1950s and 60s</a> [kair]. This word has a somewhat unusual plural, since <i>ī</i> replaced final <i>ā</i> in its ancient plural [kiryā-ī &gt; kirī], so that <i>a</i>-affection did not occur resulting in a modern plural form <i>cîr</i> “ships” (PE17/147). Its class plural is likewise the somewhat unusual <i>ciriath</i> “[all the] ships” for similar reasons.</p> <p><b>Conceptual Development:</b> <i>The Etymologies</i> from around 1937 had N. <i><a l="n" v="ceir">ceir</a></i> “ship” under the root ᴹ√<i><a l="mp" v="KIR">KIR</a></i> “cleave” (Ety/KIR), since in Noldorin of the 1930s <i>ei</i> did not (usually) become <i>ai</i> in final syllables. In <i>Primitive Quendian Structure: Final Consonants</i> from 1936, Tolkien gave <i>cīr</i> “ship”, first marked “N.”, then “Ilk.”, then “N. &amp; Ilk.” (PE21/57 and note #28). It had the class plurals <i>círiath</i> or <i>ciriath</i> but it is not clear which of these was the intended final form (PE21/57 note #28). I think <i>ciriath</i> is more phonologically plausible; compare class plural S. <i><a l="s" v="Feir">Firiath</a></i> “Mortals” vs. ordinary plural <i> …
+  [3250778289] N. ceir «ship» (n)
+    источники: Ety/KIR.006, Ety/KIR.008-1, Ety/PAD.007-1, EtyAC/KIR.010, PE21/57.2218-2, PE21/57.2302-2, PE21/57.4803-2, PE21/57.4806-2
+    [504176377] ᴱN. cair «?ship» (n)
+      источники: PE13/139.7605, PE13/140.2401
+    [3245820639] N. cîr «ship» (n)
+      источники: 
+      см.: N. ceir
+
+=== Z130 — разметка: балл 1, механизм img, мотив: ледник — ледяной поток (нем. Eisstrom); сочинено
+[3905999611] ᴺQ. helcelmë «glacier; (lit.) frozen flow» (n)
+  источники: 
+  элементы: ✶ KHEL, Q. celumë
+  заметка Eldamo (Пол Штрак): @@@ Discord 2022-07-18
+[2633713527] √KHEL «ice, [ᴹ√] freeze» (root)
+  источники: PE17/116.1904
+  заметка Eldamo (Пол Штрак): <p>This root was the basis for “ice” words all the way back in the <i>Qenya Lexicon</i> of the 1910s, where ᴱ√<i><a l="ep" v="HELE">HELE</a></i> appeared with variant ᴱ√<i>HḶKḶ</i> as the basis for words like ᴱQ. <i><a l="eq" v="helke">helke</a></i> “ice”, ᴱQ. <i><a l="eq" v="helka">helka</a></i> “ice-cold”, ᴱQ. <i><a l="eq" v="halkin">halkin</a></i> “frozen”, and ᴱQ. <i><a l="eq" v="hilk-">hilk-</a></i> “freeze” (QL/39). The root was given as {<i>hele-k</i> &gt;&gt;} <i>χele-k</i> in the contemporaneous <i>Gnomish Lexicon</i> with derivatives like G. <i><a l="g" v="hel-">hel-</a></i> “freeze”, G. <i><a l="g" v="heleg">heleg</a></i> “ice” and G. <i><a l="g" v="helc¹">helc</a></i> “ice-cold, icy, cold” (GL/48). The Gnomish forms do not show the kinds of vowel-variations that would indicate the presence of ancient syllabic <i>Ḷ</i>, so perhaps Tolkien had abandoned ᴱ√<i>HḶKḶ</i> by that point.</p> <p>The root reappeared in <i>The Etymologies</i> of the 1930s as ᴹ√<i><a l="mp" v="KHEL">KHEL</a></i> “freeze” and extended root ᴹ√<i><a l="mp" v="KHELEK">KHELEK</a></i> “ice”, with the reappearance of many derived forms as well such as ᴹQ. <i><a l="mq" v="helke">helke</a></i>/N. <i><a l="n" v="heleg">heleg</a></i> “ice” and ᴹQ. <i><a l="mq" v="helka">helka</a></i>/N. <i><a l="n" v="helch">helch</a></i> “ice-cold” (Ety/KHEL). Tolkien’s continued use of words like Q. <i><a l="q" v="Helcaraxë">Helcaraxë</a></i> “Grinding Ice” indicate the ongoing validity of the extended root √<i>KHELEK</i> (S/134), and the shorter root √<i>KHEL</i> “ice” appeared in later notes of the origin of S. <i><a l="s" v="Forochel">Forochel</a></i> (PE17/116).</p>
+  [227090317] ᴹ√KHEL «freeze» (root)
+    источники: Ety/KARAK.016, Ety/KHEL.001
+    [3408826991] ᴱ√HELE «*freeze» (root)
+      источники: GL/48.6401, GL/48.6402, LT1A/Helkar.005, QL/039.6701, QL/039.6703
+      [1156934097] ᴱ√HḶKḶ «» (root)
+        источники: 
+        см.: ᴱ✶ HELE
+[2459380105] Q. celumë «flowing, flood (tide), stream» (n)
+  источники: MC/222.0502, MC/223.0702
+  от: ✶ KEL
+  заметка Eldamo (Пол Штрак): <p>A word for a stream or flow of water or other liquid, also for a flood tide, derived from the root ᴹ√<i><a l="mp" v="KEL">KEL(U)</a></i> (MC/223; Ety/KEL).</p> <p><b>Conceptual Development:</b> In the <i>Qenya Lexicon</i> of the 1910s, the words ᴱQ. <i>kelu</i> and <i><a l="eq" v="kelu(me)">kelume</a></i> were glossed “stream” and derived from ᴱ√<i><a l="ep" v="KELE">KELE</a></i> or ᴱ√<i>KELU</i> “flow” (QL/46). In the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i>, however, ᴱQ. <i>kelu</i> was glossed “fountain, spring” (PME/46). ᴹQ. <i><a l="mq" v="kelume">kelume</a></i> “stream, flow” appeared in <i>The Etymologies</i> of the 1930s as a derivative of ᴹ√<i><a l="mp" v="KEL">KEL</a></i> “go, run (especially of water), flow away downhill” (Ety/KEL), and <i>kelume</i> appeared in the glossary to the 1960s version of the <i><a l="q" v="Markirya">Markirya</a></i> poem with the glosses “flowing, flood (tide), stream” (MC/223).</p>
+  [1259149283] ᴹQ. kelume «stream, flow» (n)
+    источники: Ety/KEL.025
+    [467127523] ᴱQ. kelu(me) «stream; fountain, spring» (n)
+      источники: LT1A/Kelusindi.040, LT1A/Kelusindi.041, PME/046.3901, QL/046.3101, QL/046.3201
+
+=== Z131 — разметка: балл 1, механизм img, мотив: бровь — дуга над глазом; сочинено
+[1616510421] ᴺQ. hencúne «eyebrow, (lit.) eye-arch» (n)
+  источники: 
+  элементы: Q. hen, ᴺQ. cúnë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2024-01-17 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="hen">hen</a></i> “eye” and [ᴱQ.] <i><a l="nq" v="cúnë">cúnë</a></i> “crescent, arch”.</p>
+[1388922597] Q. hen «eye» (n)
+  источники: WJ/337.2405-1
+  от: ✶ KHEN
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “eye”, derived from the root √<i><a l="p" v="KHEN">KHEN</a></i> for eye-words (PE17/187; Ety/KHEN-D-E) and with stem-form <i>hend-</i> given its dual <i>hendu</i> (WJ/337).</p> <p><b>Conceptual Development:</b> This word first appeared as ᴱQ. <i><a l="eq" v="hen">hen</a></i> in <i>The Qenya Phonology</i> of the 1910s, derived from primitive ᴱ✶<i><a l="ep" v="ske-ndá">þχe-ndǝ</a></i> and appearing beside ᴱQ. <i><a l="eq" v="sé">sé</a></i> “eye, pupil” &lt; ᴱ✶<i><a l="ep" v="þeχē">þeχē</a></i> (PE12/21). <i>Hen</i> (<i>hend-</i>) “eye” appeared in the <i>Qenya Lexicon</i> though it was marked “†” for archaic (QL/40), and ᴱQ. <i>hend-</i> also appeared in the contemporaneous <i>Gnomish Lexicon</i> as the cognate of G. <i><a l="g" v="hen">hen</a></i> “eye” (GL/48). ᴱQ. <i>hen</i> appeared regularly in documents from the 1920s (PE13/147; PE14/43, 76; PE16/136), although in the <i>Early Noldorin Grammar</i> of the 1920s ᴱQ. <i><a l="eq" v="sinda¹">sinda</a></i> was given as the cognate of ᴱN. <i><a l="en" v="hen(n)">hen(n)</a></i> “eye” (PE13/122). The form ᴱQ. <i>sinda</i> seems to have been a transient idea.</p> <p>A lengthy declension of ᴹQ. <i><a l="mq" v="hen">hen</a></i> “eye” appeared in documents from the early 1930s (PE21/52) and in <i>The Etymologies</i> of the 1930s it was based on a new the root ᴹ√<i><a l="mp" v="KHEN(DE)">KHEN-D-E</a></i> “eye” (Ety/KHEN-D-E). In both these documents, inflected forms indicate a stem form of <i>hend-</i>. Thus this word and its stem were quite stable in Tolkien’s mind, though he did alter its root from early ᴱ√<i><a l="ep" v="ÞEHE">SEHE</a></i> [ÞEHE] to later √<i><a l="p" v="KHEN">KHEN</a></i>.</p>
+  [835611359] ᴹQ. hen «eye» (n)
+    источники: Ety/KHEN-D-E.004, Ety/KHEN-D-E.005, PE21/52.2301, PE21/52.2302, PE21/52.2303, PE21/52.2307, PE21/52.2312, PE21/52.2313, PE21/52.2401, PE21/52.2403, PE21/52.2405, PE21/52.2407 …
+    [585018885] ᴱQ. hen «eye» (n)
+      источники: GL/48.7905, PE12/021.0802, PE12/021.0808, PE13/147.4707, PE13/147.4801, PE14/043.0709, PE14/043.0712, PE14/052.1101, PE14/076.1202, PE14/076.1204, PE14/076.1206, PE14/117.1207 …
+[4097811923] ᴺQ. cúnë «crescent, arch, ⚠️bow» (n)
+  источники: 
+  от: ✶ KU(H)
+  [2864926717] ᴱQ. kúne «crescent, bow, arch» (n)
+    источники: LT1A/Uolë Kúvion.028, PE13/105.0901, PME/049.5807, QL/049.5701
+
+=== Z132 — разметка: балл 1, механизм img, мотив: бровь — свод над глазом; ср. надбровная дуга; сочинено
+[2408415795] ᴺS. hendelu «brow» (n)
+  источники: 
+  элементы: S. hen(d), N. telu
+  заметка Eldamo (Пол Штрак): <p>A neologism for “brow” coined by Tamas Ferencz in the <i><a ref="VQP">VinQuettaParma Wiki</a></i> (VQP), a combination of <i><a l="s" v="hen(d)">hen</a></i> “eye” and [N.] <i><a l="n" v="telu">telu</a></i> “roof”.</p>
+[1647088037] S. hen(d) «eye» (n)
+  источники: PE17/077.1503, PM/186.1605, WJ/337.2409-2
+  от: ✶ KHEN
+  заметка Eldamo (Пол Штрак): <p>The Sindarin word for “eye”, most notably in the name <i><a l="s" v="Amon Hen">Amon Hen</a></i> “Hill of the Eye” (LotR/400), derived from the root √<i><a l="p" v="KHEN">KHEN</a></i> that was the basis for eye-words (PE17/187). Given the words <i><a l="s" v="henneth">henneth</a></i> “window” (LotR/674) and <i><a l="s" v="Lachend">Lachend</a></i> “Flame-eyed” (WJ/384), it is possible that the independent word for “eye” is <i>hend</i>, but note also <i><a l="s" v="maecheneb">maecheneb</a></i> “sharp-eye” which has no double-<i>n</i> (WJ/337).</p> <p><b>Conceptual Development:</b> This word dates all the way back to G. <i><a l="g" v="hen">hen</a></i> “eye” in the <i>Gnomish Lexicon</i> of the 1910s (GL/48), cognate to ᴱQ. <i><a l="eq" v="hen">hend-</a></i> and so probably similarly derived from primitive ᴱ✶<i><a l="ep" v="ske-ndá">þχe-ndǝ</a></i> (PE12/21). In the <i>Early Noldorin Grammar</i> of the 1920s, ᴱN. <i><a l="en" v="hen(n)">hen(n)</a></i> “eye” was paired with ᴱQ. <i><a l="eq" v="sinda¹">sinda</a></i> (PE13/122), but in Early Noldorin Word-lists from the same period, ᴱN. <i>henn</i> was again cognate with ᴱQ. <i><a l="eq" v="hen">hen</a></i> (<i>hend-</i>), both from primitive ᴱ✶<i><a l="ep" v="ske-ndá">ske-ndá</a></i>. In <i>The Etymologies</i> of the 1930s it was N. {<i>hent, henn</i> &gt;&gt;} <i><a l="n" v="hên">hên</a></i> “eye” from the root ᴹ√<i><a l="mp" v="KHEN(DE)">KHEN-D-E</a></i> “eye” (Ety/KHEN-D-E). Thus this word was well established in Tolkien’s mind, but had several variations in its form and derivation.</p>
+  [867310271] N. hên «eye» (n)
+    источники: Ety/KHEN-D-E.008, Ety/KHEN-D-E.009, Ety/KHEN-D-E.019, Ety/KHEN-D-E.020, EtyAC/KHEN-D-E.008
+    [3269343553] ᴱN. hen(n) «eye» (n)
+      источники: PE13/122.1201, PE13/122.1206, PE13/122.1208, PE13/122.4505, PE13/147.4701, PE13/147.4704, PE13/147.5001, PE13/147.5002
+      [98094257] G. hen «eye» (n)
+        источники: GG/10.3602, GG/10.3604, GL/40.0901-2, GL/48.7901, GL/48.8001, GL/48.8201, GL/48.8206
+        от: ᴱ✶ ÞEHE
+[2575504447] N. telu «dome, high roof» (n)
+  источники: Ety/TEL.045, Ety/TEL.049-2
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “dome, high roof” under the root ᴹ√<i><a l="mp" v="TEL(U)">TEL(U)</a></i>, cognate to ᴹQ. <i><a l="mq" v="telume">telume</a></i> “vault, dome (of heaven)” (Ety/TEL).</p> <p><b>Conceptual Development:</b> G. <i><a l="g" v="telm">telm</a></i> or <i>telum</i> was glossed “roof; sky” in the <i>Gnomish Lexicon</i> of the 1910s, both derivatives of the root ᴱ√<i><a l="ep" v="TELE">tel-</a></i> “cover in; close; finish” (GL/70). ᴱN. <i><a l="en" v="telum">telum</a></i> “sky” appeared again in Early Noldorin Word-lists of the 1920s (PE13/153), but by <i>The Etymologies</i> of the 1930s N. <i><a l="n" v="telu">telu</a></i> meant only “dome, high roof” (Ety/TEL), and its connection to “sky” seems to have been abandoned in Noldorin/Sindarin, though retained in Quenya <i><a l="q" v="telumë">telumë</a></i>.</p>
+  [2685716931] ᴱN. telum «sky» (n)
+    источники: PE13/153.6901
+    [761715639] G. telm «roof; sky» (n)
+      источники: GL/70.0901, GL/70.0904, LT1A/Teleri.091
+    [3031423247] G. telum «roof; sky» (n)
+      источники: 
+      см.: G. telm

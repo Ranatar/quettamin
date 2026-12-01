@@ -1,0 +1,102 @@
+D1309 [имя: место] раньше «Entwash» → позже «Entwash»
+D0539 [слово] раньше «little (in quantity)» → позже «small»
+D0379 [слово] раньше «dawn» → позже «uprising, sunrise, Orient, east»
+D1270 [слово] раньше «mighty, great; violent, excessive, exceeding, very» → позже «abundant»
+D1740 [слово] раньше «to flow, sail» → позже «to float»
+D0545 [имя: место] раньше «lower regions» → позже «Deep-hidden»
+D0934 [слово] раньше «bucket» → позже «water-vessel»
+D0598 [слово] раньше «throat» → позже «neck»
+D0760 [корень] раньше «base, root, foundation; floor, ground» → позже «flat space»
+D0619 [имя: прочее] раньше «Song of Gold» → позже «Song of Gold»
+D1743 [слово] раньше «after» → позже «behind, at back of place»
+D1759 [корень] раньше «*saw» → позже «across, beyond»
+D0583 [слово] раньше «whisper» → позже «whispering or rustling sound»
+D1016 [слово] раньше «eye» → позже «eye»
+D0958 [слово] раньше «tassel» → позже «fringe, border»
+D0621 [имя: человек] раньше «*East-star» → позже «Remembrance of Elu»
+D1729 [имя: место] раньше «Stoneait» → позже «Tindrock»
+D0131 [корень] раньше «hollow» → позже «hold, contain, retain, possess, have in hand»
+D1008 [слово] раньше «to send, bring» → позже «*to lead; to fetch»
+D1162 [слово] раньше «*palm (of hand)» → позже «palm of hand»
+D1498 [корень] раньше «be» → позже «be, exist»
+D1573 [имя: человек] раньше «the Blue Spirit of the Woods» → позже «Lord of Forests»
+D1083 [корень] раньше «go, fare» → позже «*way»
+D1391 [слово] раньше «and» → позже «and; †by, near, beside»
+D1150 [слово] раньше «(stony) beach» → позже «shingle, pebble bank»
+D1961 [имя: прочее] раньше «Sea-elf» → позже «Teleri»
+D1982 [корень] раньше «twine, twist, curl» → позже «great serpent, dragon»
+D0713 [корень] раньше «revolve on fixed point» → позже «fence, border, edge; bound, limit; go round, encircle»
+D1771 [корень] раньше «*dream» → позже «sleep; dream»
+D0283 [слово] раньше «to arise» → позже «to rise»
+D1597 [имя: место] раньше «Valley of Smoothness» → позже «Level Vale»
+D0734 [слово] раньше «people» → позже «manhood; man-power, troop of able bodied men, host, regiment»
+D1918 [корень] раньше «*saw» → позже «across, beyond»
+D1470 [слово] раньше «beaten track, pathway» → позже «road»
+D0369 [корень] раньше «touch, feel» → позже «direction; point (toward); end (in sense of point aimed at)»
+D1422 [имя: человек] раньше «surname of Manwë (wind-god)» → позже «Lord of the Breath of Arda»
+D1988 [слово] раньше «that (there)» → позже «that [anaphoric]»
+D0114 [имя: место] раньше «Deadly Nightshade» → позже «Forest of Night»
+D0506 [слово] раньше «grasp, claw» → позже «hook, claw»
+D0652 [слово] раньше «to surge, make a sound like surf» → позже «to foam, surge»
+D1795 [слово] раньше «demonstrative» → позже «3 sg. neuter [it], the thing, impersonal; this by me»
+D0819 [имя: место] раньше «Haven» → позже «Bay of Belfalas»
+D1581 [слово] раньше «wind» → позже «wind»
+D1615 [слово] раньше «Winter» → позже «winter»
+D1151 [слово] раньше «acute, sagacious» → позже «clever, fine, delicate; dexterous»
+D1762 [слово] раньше «pirouetting, whirling lightly» → позже «on the point of her toes»
+D0981 [корень] раньше «yawn, gape» → позже «gap»
+D1473 [корень] раньше «*wild» → позже «astray, wandering, unsettled»
+D1034 [слово] раньше «dim, fading» → позже «grey»
+D0578 [слово] раньше «the» → позже «the»
+D0807 [корень] раньше «flatness» → позже «wide (open)»
+D1179 [имя: место] раньше «The Gore» → позже «Gore, Triangle»
+D0789 [имя: место] раньше «Ruddyhorn» → позже «Redhorn»
+D0287 [слово] раньше «magic» → позже «cunning»
+D0995 [корень] раньше «*enclosure» → позже «round, about»
+D0191 [имя: человек] раньше «Trotter» → позже «Revered King, Kingly Valour»
+D1327 [корень] раньше «fat» → позже «body, flesh»
+D1124 [слово] раньше «mist, drizzle» → позже «dew»
+D0647 [слово] раньше «Elf» → позже «Elf»
+D1388 [имя: место] раньше «Land of Willows» → позже «Willow-vale»
+D0397 [корень] раньше «‽» → позже «right-hand»
+D0486 [корень] раньше «to know» → позже «wise, wisdom, be wise»
+D0100 [слово] раньше «firstborn, eldest» → позже «star-folk, of the stars»
+D1445 [корень] раньше «turn round and round, send to and fro; weave» → позже «revolve»
+D0099 [корень] раньше «father» → позже «father»
+D1146 [имя: прочее] раньше «Elvish» → позже «Elvish»
+D0673 [слово] раньше «breeze» → позже «air (as a region)»
+D0106 [слово] раньше «horse» → позже «(swift) horse»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D1037 [корень] раньше «stick up (intr.)» → позже «horn»
+D1928 [корень] раньше «cave» → позже «*excavation»
+D0392 [слово] раньше «ox» → позже «bull»
+D1043 [слово] раньше «hoard, treasure» → позже «breath, puff of breath»
+D0690 [слово] раньше «seamew» → позже «gull»
+D1350 [корень] раньше «here it is, root of relatives» → позже «that (deictic particle); [ᴱ√] here it is, root of relatives»
+D1128 [имя: человек] раньше «fierce k[ing]» → позже «Ruling Lord, Victory Prince»
+D1047 [слово] раньше «hero, prince, warrior-elf» → позже «man, adult male; agental suffix»
+D0915 [слово] раньше «able to make, handy, crafty, craftsmanlike, skilled» → позже «active, busy»
+D0990 [имя: место] раньше «Queen of the Forest» → позже «*Tree of the Lady»
+D1905 [слово] раньше «to dive» → позже «to cast down (into a pit[?])»
+D1075 [слово] раньше «(?please)» → позже «yes»
+D1884 [имя: место] раньше «beyond the abode of the Mánir» → позже «desert N.E. of Valinor»
+D0931 [корень] раньше «hand» → позже «handle, manage, control, wield; serve, be of use»
+D0157 [слово] раньше «wide, broad» → позже «wide»
+D1503 [слово] раньше «?(bride)groom» → позже «bridegroom»
+D1628 [имя: народ] раньше «Those That Lingered» → позже «Lingerers»
+D1337 [слово] раньше «ear» → позже «ear»
+D0251 [слово] раньше «plant, herb» → позже «growth, plant»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D0535 [слово] раньше «flame» → позже «fire»
+D1182 [слово] раньше «issue of water, spring, well, fountain» → позже «source, spring, well»
+D0944 [слово] раньше «†to fail» → позже «to fade»
+D1805 [слово] раньше «conflagration» → позже «wild fire, fire as conflagration»
+D1159 [слово] раньше «pallid» → позже «pale»
+D1563 [слово] раньше «to wield, control, govern» → позже «to master, conquer, dominate, win»
+D1827 [слово] раньше «prison, *duress» → позже «custody, safe keeping; prison, duress»
+D1570 [слово] раньше «thick, dense» → позже «taut, tight; resonant (of strings)»
+D1109 [слово] раньше «road (in sea), fairway, entrance to harbour; gulf» → позже «(land-locked) haven»
+D1984 [корень] раньше «*smell» → позже «sense, wisdom»
+D1233 [слово] раньше «rill, stream, runlet» → позже «spring, source»
+D0289 [слово] раньше «wolf» → позже «wolf, dog»
+D0862 [слово] раньше «wave (as it breaks), foamcrest» → позже «(crested) wave»

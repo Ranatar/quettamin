@@ -1,0 +1,101 @@
+D5791 [слово] раньше «for ever» → позже «ever, at all times (in a series or period)»
+D5739 [слово] раньше «island» → позже «island, isle»
+D4543 [имя: место] раньше «South Haven» → позже «South Haven»
+D5635 [корень] раньше «*down, under» → позже «down, under; go down, sink»
+D4647 [слово] раньше «oak» → позже «oak»
+D2775 [имя: прочее] раньше «Base-structure» → позже «Base-structure»
+D4907 [слово] раньше «fine hair, line» → позже «(single) hair, filament»
+D4699 [слово] раньше «wet» → позже «[Ilk.] wet»
+D2723 [слово] раньше «glory» → позже «glory, splendour»
+D4751 [слово] раньше «to wrench, twist» → позже «to twist»
+D2515 [слово] раньше «here» → позже «here, in this place (of speaker)»
+D5271 [слово] раньше «to possess, have, keep» → позже «to possess»
+D1899 [слово] раньше «eyrie, (young) eagle» → позже «(open) sea; water»
+D1241 [корень] раньше «divide» → позже «choose, select»
+D3971 [слово] раньше «watch, guard» → позже «watching, guarding, watch, ward, guard»
+D4803 [корень] раньше «Star-Folk, Elves» → позже «*Star-Folk, Elf»
+D5531 [имя: прочее] раньше «Year’s beginning» → позже «first day of the year»
+D3451 [слово] раньше «Star-folk, Elf» → позже «star-folk, of the stars»
+D3867 [корень] раньше «*flow» → позже «flow (strongly), flood, drench, inundate, pour»
+D2619 [слово] раньше «poison» → позже «poison(ous substance)»
+D5687 [корень] раньше «*power» → позже «power; powerful, mighty; have power»
+D2307 [слово] раньше «child» → позже «child»
+D0587 [слово] раньше «unguent» → позже «ointment»
+D2203 [имя: прочее] раньше «Hammer of the Underworld» → позже «Hammer of the Underworld»
+D4387 [корень] раньше «make, build, construct» → позже «do, make, build»
+D5375 [слово] раньше «to release» → позже «to release, set free»
+D3471 [слово] раньше «*bright» → позже «bright, luminous»
+D0389 [имя: прочее] раньше «one of the wise folk, Gnome» → позже «Noldo»
+D3139 [слово] раньше «home, cottage» → позже «home; earth»
+D2827 [слово] раньше «prop, support» → позже «support, prop»
+D3295 [слово] раньше «summer» → позже «summer»
+D4439 [слово] раньше «fist, hand» → позже «fist, closed hand»
+D2463 [корень] раньше «lump» → позже «lump»
+D2099 [слово] раньше «(crested) wave» → позже «(crested or foaming) wave, breaker»
+D5063 [слово] раньше «glory» → позже «glory, splendour»
+D3659 [корень] раньше «*interrogative base» → позже «interrogative base»
+D2567 [имя: человек] раньше «Sorrowful, Mourning» → позже «Mourning»
+D2255 [слово] раньше «to hang (tr.)» → позже «to hang, dangle»
+D4231 [слово] раньше «wood» → позже «wood (material)»
+D4283 [имя: человек] раньше «Lord of Forests» → позже «Lord of Forests»
+D2879 [слово] раньше «grass» → позже «grass»
+D3503 [слово] раньше «deep lore, wisdom» → позже «wisdom, (secret) lore»
+D3740 [слово] раньше «sea» → позже «sea»
+D4491 [имя: прочее] раньше «Foam Flower» → позже «Foam-flower»
+D1568 [слово] раньше «in, within, inside» → позже «in; ?as, like»
+D2420 [слово] раньше «this; this fact (stated by me)» → позже «this»
+D3711 [слово] раньше «to roof in» → позже «to cover over, roof in»
+D3087 [слово] раньше «flat (and wide)» → позже «flat, wide»
+D5844 [слово] раньше «*love, loving» → позже «*love, loving»
+D5219 [слово] раньше «ear» → позже «ear»
+D5167 [имя: место] раньше «Western Shore» → позже «Western Shore»
+D3555 [слово] раньше «*animal» → позже «animal»
+D4855 [слово] раньше «Moria-silver, true-silver» → позже «Moria-silver, true-silver»
+D2026 [слово] раньше «honey» → позже «honeycomb»
+D5163 [слово] раньше «yoke» → позже «yoke»
+D4949 [слово] раньше «fire» → позже «fire»
+D2254 [слово] раньше «loud» → позже «loud»
+D5843 [слово] раньше «bad» → позже «mean, poor, bad»
+D3784 [слово] раньше «nine» → позже «nine»
+D3035 [слово] раньше «mountain» → позже «mountain»
+D3120 [слово] раньше «*gloomy» → позже «shadowed, gloomy»
+D3607 [слово] раньше «fate» → позже «fate, doom»
+D2671 [имя: место] раньше «Lonely Isle» → позже «Lonely Isle»
+D5323 [слово] раньше «door» → позже «door»
+D2047 [слово] раньше «foggy» → позже «foggy, obscure, vague»
+D3243 [слово] раньше «stone, rock» → позже «stone (as a material)»
+D0620 [слово] раньше «m. companion, comrade» → позже «(sworn) brother, associate»
+D5427 [слово] раньше «haven» → позже «haven, harbour, small landlocked bay»
+D5011 [слово] раньше «ever, always» → позже «ever, continually»
+D4595 [слово] раньше «horn [of both animals and mountains]» → позже «horn»
+D3191 [слово] раньше «iron» → позже «iron»
+D3611 [корень] раньше «heart (physical)» → позже «heart (physical organ)»
+D5542 [слово] раньше «enclosure, yard; town» → позже «city, town (with wall round)»
+D2359 [слово] раньше «sap, juice» → позже «juice»
+D4179 [слово] раньше «folk, host, people» → позже «people (of one kind or origin)»
+D0598 [слово] раньше «throat» → позже «neck»
+D3919 [слово] раньше «to be called, be named» → позже «to call, *name»
+D4335 [слово] раньше «ago» → позже «ago, behind (earlier time); yes (it was so)»
+D4023 [слово] раньше «to murmur» → позже «to murmur, grumble, mumble»
+D4135 [слово] раньше «far, distant, wide, to a great extent, over a wide space, to a distance» → позже «far (and wide), afar, distant»
+D4959 [корень] раньше «follow» → позже «follow (behind)»
+D4075 [слово] раньше «mesh» → позже «mesh; net (for catching), hunter’s or fisher’s net»
+D3763 [слово] раньше «sword, broadsword» → позже «sword»
+D5038 [слово] раньше «wizard» → позже «a man of craft, wizard»
+D1702 [корень] раньше «*cold» → позже «feel fear and disgust; abhor»
+D2931 [слово] раньше «infixion, insertion» → позже «infixion, intrusion»
+D4221 [слово] раньше «pile, heap; load, burden» → позже «mound, heap»
+D3399 [корень] раньше «*hair» → позже «fine thread, filament; hair»
+D3815 [слово] раньше «to pour (tr.)» → позже «to pour, flow»
+D5583 [слово] раньше «shingle, piles of stones» → позже «shingle, pebble bank»
+D5115 [слово] раньше «net» → позже «net»
+D2411 [корень] раньше «adult male, man; bridegroom» → позже «male (person), man»
+D3347 [слово] раньше «eight» → позже «eight»
+D5122 [имя: человек] раньше «Knife-fang; Red Maw» → позже «Knife-fang»
+D2130 [слово] раньше «so, yes (it is)» → позже «that is (so), yes»
+D4127 [слово] раньше «dwelling, hall» → позже «dwelling-house, large building of masonry used as a dwelling»
+D4696 [имя: место] раньше «Rainbow Cleft» → позже «Rainbow Cleft»
+D1560 [слово] раньше «star; sign, token, heavenly body» → позже «star»
+D5479 [слово] раньше «ancestress, †mother» → позже «mother»
+D2983 [слово] раньше «to call, shout to» → позже «to call»
+D2151 [слово] раньше «to taste; (impersonal) to taste of, reminds one of» → позже «to taste»

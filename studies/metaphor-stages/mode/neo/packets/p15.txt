@@ -1,0 +1,216 @@
+=== Z169 — разметка: балл 1, механизм img, мотив: выкуп — развязывание уз; ср. лат. redemptio; сочинено
+[631297975] ᴺQ. nanwera «ransom» (n)
+  источники: 
+  элементы: Q. nan-, ᴹ✶ wedā
+  [3924984363] ᴺQ. nanwenda «ransom» (n)
+    источники: 
+  [3338807199] ᴺQ. nanwerë «ransom» (n)
+    источники: 
+    элементы: Q. nan-, ᴹ✶ wedā
+[800769433] Q. nan- «back (again)» (pref)
+  источники: PE17/166.1505, PE17/166.3216, PE17/166.3501, PE17/166.3615
+  заметка Eldamo (Пол Штрак): <p>A prefix for “back (again)” in notes from 1959 based on the root √<i><a l="p" v="(N)DAN">NDANA</a></i> (PE17/166). <i>The Etymologies</i> of the 1930s had ᴹQ. <i><a l="mq" v="nan-¹">nan-</a></i> “backwards” under the root ᴹ√<i><a l="mp" v="(N)DAN">NDAN</a></i> “back” (Ety/NDAN).</p>
+  [4116106493] ᴹQ. nan-¹ «backwards» (pref)
+    источники: Ety/NDAN.011
+[3721387163] ᴹ✶ wedā «bond» (n)
+  источники: Ety/WED.003
+
+=== Z170 — разметка: балл 1, механизм img, мотив: выкуп — назад из уз; лат. redemptio; сочинено
+[3338807199] ᴺQ. nanwerë «ransom» (n)
+  источники: 
+  элементы: Q. nan-, ᴹ✶ wedā
+[800769433] Q. nan- «back (again)» (pref)
+  источники: PE17/166.1505, PE17/166.3216, PE17/166.3501, PE17/166.3615
+  заметка Eldamo (Пол Штрак): <p>A prefix for “back (again)” in notes from 1959 based on the root √<i><a l="p" v="(N)DAN">NDANA</a></i> (PE17/166). <i>The Etymologies</i> of the 1930s had ᴹQ. <i><a l="mq" v="nan-¹">nan-</a></i> “backwards” under the root ᴹ√<i><a l="mp" v="(N)DAN">NDAN</a></i> “back” (Ety/NDAN).</p>
+  [4116106493] ᴹQ. nan-¹ «backwards» (pref)
+    источники: Ety/NDAN.011
+[3721387163] ᴹ✶ wedā «bond» (n)
+  источники: Ety/WED.003
+
+=== Z171 — разметка: балл 1, механизм img, мотив: сайт — место в сети; калька website; сочинено
+[1199888693] ᴺQ. natsemen «website, (lit.) web-spot» (n)
+  источники: 
+  элементы: ᴹQ. natse, ᴹQ. men
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “website” from the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of [ᴹQ.] <i><a l="mq" v="natse">natse</a></i> “web” and [ᴹQ.] <i><a l="mq" v="men">men</a></i> “place, spot”.</p>
+[1330677629] ᴹQ. natse «web, net» (n)
+  источники: Ety/NAT.008
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “web, net” under the root ᴹ√<i><a l="mp" v="NAT">NAT</a></i> “lace, weave, tie” (Ety/NAT).</p> <p><b>Neo-Quenya:</b> There are later words for “[spider’s] web” (<i><a l="q" v="ungwë">ungwë</a></i>) and “[physical] net” (<i><a l="q" v="raima">raima</a></i> or <i><a l="q" v="rembë">rembë</a></i>), but I would retain <i>natse</i> for a more general sense “web, net[work]” applying to any interlacing of connected things (physical or metaphorical). This allows the retention of several early neologisms having to do with the internet.</p>
+[4148160085] ᴹQ. men «place, spot» (n)
+  источники: Ety/MEN.003
+
+=== Z172 — разметка: балл 1, механизм img, мотив: положение — место дела (англ. situation); сочинено
+[2079286915] ᴺQ. nattusta «situation, (lit.) collection of affairs» (n)
+  источники: 
+  элементы: ᴺQ. natto, Q. -sta¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for “situation” coined by Luinyelle posted on 2025-10-03 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴱQ.] <i><a l="nq" v="natto">natto</a></i> (<i>nattu-</i>) “affair” and the collective suffix <i><a l="q" v="-sta¹">-sta</a></i>.</p>
+[1125101865] ᴺQ. natto «affair, matter, ⚠️thing» (n)
+  источники: 
+  элементы: Q. nat
+  [1251156091] ᴱQ. natto «thing, affair» (n)
+    источники: PE15/68.3106, PE15/68.3201, QL/064.2501
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="natto">natto</a></i> “thing, affair” in the <i>Qenya Lexicon</i> of the 1910s, an elaboration of ᴱQ. <i><a l="eq" v="nat">nat</a></i> “thing” under the early root ᴱ√<i><a l="ep" v="NĀ">NĀ</a></i> “be, exist” (QL/64). The word reappeared with the glosses “affair, matter, thing” in the <i>English-Qenya Dictionary</i> of the 1920s with a plural <i>nattur</i> indicating a stem form of <i>nattu-</i>, but this entry was deleted (PE15/68).</p> <p><b>Neo-Quenya:</b> I’d retain ᴺQ. <i><a l="nq" v="natto">natto</a></i> (<i>nattu-</i>) for purposes of Neo-Quenya since both Q. <i><a l="q" v="nat">nat</a></i> “thing” and √<i><a l="p" v="NĀ">NĀ</a></i> survive in Tolkien’s latter writings, but I would limit its sense to “affair, matter” as in “*a thing that is happening/has happened”.</p>
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+
+=== Z173 — разметка: балл 1, механизм img, мотив: колокольчик — синий колокол, по форме (bluebell); сочинено
+[2930893] ᴺS. nelluin «bluebell» (n)
+  источники: 
+  элементы: N. nell, S. luin
+  заметка Eldamo (Пол Штрак): <p>A neologism post by Vyacheslav Stepanov in 2022-06-16 on the Vinyë Lambengolmor Discord Server (VLDS), a combination of [N.] <i><a l="n" v="nell">nell</a></i> “bell” and <i><a l="s" v="luin">luin</a></i>.</p>
+[1966884767] N. nell «bell» (n)
+  источники: Ety/NYEL.020
+[210523915] S. luin «blue» (adj)
+  источники: Let/448.1013, S/162.1507-2, SA/luin.001, UT/390.0701, VT48/23.1104, VT48/24.2102, VT48/28.3615
+  [3396722521] N. lhûn «blue» (adj)
+    источники: Ety/LUG².007, Ety/LUG².018-2
+    [237511261] G. luim «blue» (adj)
+      источники: GL/55.2701, LT1A/Nielluin.079, LT2A/Fangluin.006
+      [1224317565] G. luin² «blue» (adj)
+        источники: 
+        см.: G. luim
+
+=== Z174 — разметка: балл 1, механизм img, мотив: чертополох — стебель с иглами; сочинено
+[2239489459] ᴺQ. nelmasirpë «thistle, (lit.) needle-stalk» (n)
+  источники: 
+  элементы: ᴺQ. nelma, ᴺQ. sirpë
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “thistle” coined by Helge Fauskanger for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), a combination of [ᴱQ.] <i><a l="nq" v="nelma">nelma</a></i> “needle” and [ᴱQ.] <i><a l="nq" v="sirpë">sirpë</a></i> “stalk”. He also had ᴺQ. <i><a l="nq" v="nastalaima">nastalaima</a></i> “thistle” as a combination of [ᴹQ.] <i><a l="mq" v="nasta">nasta</a></i> “spear-head” and <i><a l="q" v="laima">laima</a></i> “plant”, but I prefer <i>nelmasirpë</i>.</p>
+  [1399601573] ᴺQ. nastalaima «thistle, (lit.) spear plant» (n)
+    источники: 
+    элементы: ᴹQ. nasta, Q. laima
+[1104202725] ᴺQ. nelma «needle» (n)
+  источники: 
+  от: ✶ NEL
+  [1481423911] ᴱQ. nelma «needle» (n)
+    источники: PME/065.6906, QL/041.0301-2, QL/065.6001, QL/065.6501, QL/065.6701
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="nelma">nelma</a></i> “needle” in the <i>Qenya Lexicon</i> of the 1910s, but Tolkien vacillated on whether it was derived from the early root ᴱ√<i><a l="ep" v="NELE">NELE</a></i> “point” or ᴱ√<i><a l="ep" v="NEME">NEME</a></i> “*sew” (QL/65). As a derivative of ᴱ√<i><a l="ep" v="NEME">NEME</a></i>, Tolkien considered an alternate form <i>nemya</i>. The word <i>nelma</i> “needle” also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/65).</p> <p><b>Neo-Quenya:</b> I would retain ᴺQ. <i><a l="nq" v="nelma">nelma</a></i> “needle” for purposes of Neo-Quenya, but as a derivative of √<i><a l="p" v="NEL">NEL</a></i> since √<i>NEM</i> “sew” did not survive in Tolkien’s later writing. In Quenya of the 1930s and later, the root √<i>NEL</i> was generally glossed “three”, but was still associated with pointed things like in √<i><a l="p" v="NELEK">NELEK</a></i> “tooth” due to triangular shapes.</p>
+    [1521957655] ᴱQ. nemya «*needle» (n)
+      источники: 
+      см.: ᴱQ. nelma
+[3093856367] ᴺQ. sirpë «stalk, slender tube, ⚠️stem» (n)
+  источники: 
+  от: ᴺ✶ THIRIP
+  [226406213] ᴱQ. sirpe «stem, stalk, slender tube, etc.» (n)
+    источники: QL/084.3201
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="sirpe">sirpe</a></i> “stem, stalk (slender tube, etc.)” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="SIRIPI">SIRIP</a></i> (QL/84).</p> <p><b>Neo-Quenya:</b> As this early root does not conflict with any later forms, I would retain this word as ᴺQ. <i><a l="nq" v="sirpë">sirpë</a></i> “stalk, slender tube”. However, I adapt the early root as ᴺ√<i><a l="np" v="THIRIP">THIRIP</a></i> “stalk” to preserve more Gnomish forms, so I would assume the <i>s</i> in ᴺQ. <i>sirpë</i> is from older <i>þ</i>. Furthermore, for “stem” I would use the later word Q. <i><a l="q" v="telco">telco</a></i> (LotR/1118).</p>
+
+=== Z175 — разметка: балл 1, механизм img, мотив: выдра — водяной волк; ср. ирл. madra uisce; сочинено
+[587328689] ᴺQ. nengarmo «otter, (lit.) water-wolf» (n)
+  источники: 
+  элементы: Q. nén, ᴹQ. narmo
+  заметка Eldamo (Пол Штрак): <p>A neologism for “otter” coined by Dírheron on Discord in 2019, a combination of <i><a l="q" v="nén">nén</a></i> “water” and [ᴹQ.] <i><a l="mq" v="narmo">narmo</a></i> “wolf”.</p>
+[1552102041] Q. nén «water» (n)
+  источники: PE17/052.2911, SA/nen.001-1
+  от: ✶ nē̆n
+  заметка Eldamo (Пол Штрак): <p>The word for “water”, a derivative of the root √<i><a l="p" v="NEN">NEN</a></i> of the same meaning (PE17/52; Ety/NEN). Its stem form was <i>nen-</i> (Ety/NEN) and its primitive form was given as ✶<i><a l="p" v="nē̆n">nē̆n</a></i>, the vowel length variation due to distinct <a l="p" v="subjective">subjective</a> <i>nēn</i> versus objective/inflected <i>nĕn-</i> in ancient monosyllables (PE21/64).</p> <p><b>Conceptual Development:</b> This word first appeared in the <i>Qenya Lexicon</i> of the 1910s with two senses: “river” and (archaic) “†water”. Tolkien indicated the two senses were based on distinct roots: ᴱ√<i><a l="ep" v="NEÐE">NEŘE</a></i> [NEÐE] and ᴱ√<i><a l="ep" v="NENE">NENE</a></i> respectively, with two distinct stem forms <i>nend-</i> and <i>nēn</i> (QL/64-65). The <i>Poetic and Mythological Words of Eldarissa</i> also mentions the forms <i>nen</i> (<i>nēn-</i>) “water” versus <i>nen(d-)</i> “river” (PME/64-65). In the <i>English-Qenya Dictionary</i> of the mid-1920s Tolkien had both <i>nēn</i> “river” (PE15/76) and <i>nēn</i> “water” (PE15/78), but in the <i>Early Qenya Grammar</i> he had only <i>nēn</i> “water” (PE14/43, 72), also appearing as <i>nen</i> “water” in documents on <i>The Valmaric Script</i> from this period (PE14/110).</p> <p>In the <i>Declension of Nouns</i> from the early 1930s, Tolkien had ᴹQ. <i><a l="mq" v="nén">nēn</a></i> “water”, but in this document it had <i>nēn-</i> with long <i>ē</i> in its inflected forms as well (PE21/23). In <i>The Etymologies</i> of the 1930s, however, uninflected <i>nén</i> “water” had a stem form of <i>nen-</i> with short <i>e</i> (Ety/NEN), and the reasons for this variation was discussed in <i>Primitive Quendian Structure: Final Consonants</i> from 1936, the nominative/objective distinction noted above  …
+  [1598277877] ᴹQ. nén «water» (n)
+    источники: Ety/NEN.003, Ety/NEN.004, PE21/19.2102, PE21/23.0102, PE21/23.0501, PE21/23.0502, PE21/23.0503, PE21/23.0504, PE21/23.0505, PE21/23.0506, PE21/23.0507, PE21/23.0508 …
+    [3207724789] ᴱQ. nen¹ «river, water» (n)
+      источники: LT1/248.0513, LT1A/Koivië-néni.062, LT1A/Neni Erúmëar.023, PE14/043.0318, PE14/043.0403, PE14/072.0605, PE14/072.0608, PE14/110.2203, PE15/14.2206, PE15/76.6504, PE15/76.6601, PE15/78.7607 …
+[1528181925] ᴹQ. narmo «wolf» (n)
+  источники: Ety/ÑGAR(A)M.009
+  заметка Eldamo (Пол Штрак): <p>A noun for “wolf” in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="ÑGARAM">ÑGARAM</a></i> (Ety/ÑGAR(A)M), apparently a variant of ᴹ√<i><a l="mp" v="ÑGAW">ÑGAW</a></i> “howl”. It seems <i>narmo</i> is a word for an ordinary wolf, as opposed to <i><a l="mq" v="nauro">nauro</a></i> “werewolf”.</p> <p><b>Conceptual Development:</b> A similar (but rejected) form ᴹQ. <i><a l="mq" v="harma²">harma</a></i> “wolf” appeared under the deleted root ᴹ√<i>ƷARAM</i> (Ety/ƷARAM).</p>
+  [172776209] ᴹQ. harma² «wolf, hound» (n)
+    источники: Ety/ƷARAM.014, EtyAC/ƷARAM.026, EtyAC/ƷARAM.030
+
+=== Z176 — разметка: балл 1, механизм img, мотив: осьминог — водяной паук, ср. «морской паук»; сочинено
+[1383334431] ᴺQ. nenungol «octopus, (lit.) water-spider» (n)
+  источники: 
+  элементы: Q. nén, ᴺQ. ungol
+  заметка Eldamo (Пол Штрак): <p>A neologism for “crocodile” by Delle posted on 2023-05-08 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="nén">nén</a></i> (<i>nen-</i>) “water” and *<i><a l="nq" v="ungol">ungol</a></i> “spider”.</p>
+[1552102041] Q. nén «water» (n)
+  источники: PE17/052.2911, SA/nen.001-1
+  от: ✶ nē̆n
+  заметка Eldamo (Пол Штрак): <p>The word for “water”, a derivative of the root √<i><a l="p" v="NEN">NEN</a></i> of the same meaning (PE17/52; Ety/NEN). Its stem form was <i>nen-</i> (Ety/NEN) and its primitive form was given as ✶<i><a l="p" v="nē̆n">nē̆n</a></i>, the vowel length variation due to distinct <a l="p" v="subjective">subjective</a> <i>nēn</i> versus objective/inflected <i>nĕn-</i> in ancient monosyllables (PE21/64).</p> <p><b>Conceptual Development:</b> This word first appeared in the <i>Qenya Lexicon</i> of the 1910s with two senses: “river” and (archaic) “†water”. Tolkien indicated the two senses were based on distinct roots: ᴱ√<i><a l="ep" v="NEÐE">NEŘE</a></i> [NEÐE] and ᴱ√<i><a l="ep" v="NENE">NENE</a></i> respectively, with two distinct stem forms <i>nend-</i> and <i>nēn</i> (QL/64-65). The <i>Poetic and Mythological Words of Eldarissa</i> also mentions the forms <i>nen</i> (<i>nēn-</i>) “water” versus <i>nen(d-)</i> “river” (PME/64-65). In the <i>English-Qenya Dictionary</i> of the mid-1920s Tolkien had both <i>nēn</i> “river” (PE15/76) and <i>nēn</i> “water” (PE15/78), but in the <i>Early Qenya Grammar</i> he had only <i>nēn</i> “water” (PE14/43, 72), also appearing as <i>nen</i> “water” in documents on <i>The Valmaric Script</i> from this period (PE14/110).</p> <p>In the <i>Declension of Nouns</i> from the early 1930s, Tolkien had ᴹQ. <i><a l="mq" v="nén">nēn</a></i> “water”, but in this document it had <i>nēn-</i> with long <i>ē</i> in its inflected forms as well (PE21/23). In <i>The Etymologies</i> of the 1930s, however, uninflected <i>nén</i> “water” had a stem form of <i>nen-</i> with short <i>e</i> (Ety/NEN), and the reasons for this variation was discussed in <i>Primitive Quendian Structure: Final Consonants</i> from 1936, the nominative/objective distinction noted above  …
+  [1598277877] ᴹQ. nén «water» (n)
+    источники: Ety/NEN.003, Ety/NEN.004, PE21/19.2102, PE21/23.0102, PE21/23.0501, PE21/23.0502, PE21/23.0503, PE21/23.0504, PE21/23.0505, PE21/23.0506, PE21/23.0507, PE21/23.0508 …
+    [3207724789] ᴱQ. nen¹ «river, water» (n)
+      источники: LT1/248.0513, LT1A/Koivië-néni.062, LT1A/Neni Erúmëar.023, PE14/043.0318, PE14/043.0403, PE14/072.0605, PE14/072.0608, PE14/110.2203, PE15/14.2206, PE15/76.6504, PE15/76.6601, PE15/78.7607 …
+[2640939045] ᴺQ. ungol «(monstrous) spider» (n)
+  источники: 
+  от: ✶ UÑG
+  заметка Eldamo (Пол Штрак): <p>A “neologism” extracted from the name Q. <i><a l="q" v="Ungoliantë">Ungoliantë</a></i>, which was untranslated in Tolkien’s later writings. Given that S. <i><a l="s" v="ungol">ungol</a></i> meant “spider” (Let/180; RC/490, 767) and √<i><a l="p" v="UÑG">ungu-</a></i> was the basis for spider words (PE22/160), it is very likely that <i>ungol</i> in the Quenya also meant “spider” in Tolkien’s later conception of the languages. However, the latest Quenya word for “spider” in currently published material is ᴹQ. <i><a l="mq" v="liante">liante</a></i>. To retain that word I assume that [ᴺQ.] <i><a l="nq" v="ungol">ungol</a></i> was limited to monstrous spiders, the descendents of <i>Ungoliantë</i>, while <i>liante</i> was used for ordinary spiders; see ᴹQ. <i><a l="mq" v="liante">liante</a></i> for further discussion.</p>
+
+=== Z177 — разметка: балл 1, механизм img, мотив: ладан — благовонная мгла курений; сочинено
+[1612515153] ᴺQ. nisquë «incense, *(lit.) sweet smoke» (n)
+  источники: 
+  элементы: Q. nis-, Q. usquë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “incense” from Helge Fauskanger’s <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), which seems to be a combination of <i><a l="q" v="nis-">nis-</a></i> “sweet” + <i><a l="q" v="usquë">usquë</a></i> “*smoke”. In <i><a ref="VQP">VinQuettaParma Wiki</a></i> (VQP), Tamas Ferencz instead coined ᴺQ. <i><a l="nq" v="ussa">ussa</a></i> based on the early root ᴱ√<i><a l="ep" v="ƷUÐU">USU²</a></i> “*burn” from the <i>Qenya Lexicon</i> of the 1910s, but the actual form of this root was likely *ᴱ√<i>ƷUÐU</i> (e.g. its Gnomish form was <i>gudh-</i>) rendering ᴺQ. <i>ussa</i> “incense” dubious.</p>
+  [3477472799] ᴺQ. ussa «incense» (n)
+    источники: 
+    от: ✶ USUK
+[3076529389] Q. nis- «*to smell sweetly» (vb)
+  источники: UT/167.3607-0
+  от: ✶ NITH
+  [297779069] ᴱQ. narda- «to smell sweetly» (vb)
+    источники: QL/068.1701
+[3586987375] Q. usquë «dusk, dim light» (n)
+  источники: PE18/100.1907, PE19/084.0901, PE21/71.3912
+  заметка Eldamo (Пол Штрак): <p>An Elvish noun Tolkien used for much of his life but with shifting meanings: 1910s “fog” &gt;&gt; 1930s “reek” (= smoke) &gt;&gt; 1940s-1950s “dusk”. This word first appeared as ᴱQ. <i><a l="eq" v="usqe">usqe</a></i> “fog” in the <i>Qenya Lexicon</i> of the 1910s as a derivative of the early root ᴱ√<i><a l="ep" v="ṢQṢ">ṢQṢ</a></i> (QL/98), also mentioned in the contemporaneous <i>Gnomish Lexicon</i> as a cognate of G. <i><a l="g" v="usc">usc</a></i> “fog, mist” (GL/75). In <i>The Etymologies</i> of the 1930s it was ᴹQ. <i><a l="mq" v="usqe">usqe</a></i> “reek”, cognate of N. <i><a l="n" v="osp">osp</a></i> “smoke”, both derived from primitive ᴹ✶<i><a l="mp" v="us(u)kwē">us(u)k-wē</a></i> under the root ᴹ√<i><a l="mp" v="USUK">USUK</a></i> (Ety/USUK).</p> <p>However, in both the first and second versions of the <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1: PE18/50) and 1950s (TQ2: PE18/100) <i>usque</i> had the same basic derivation but was glossed “dusk”. The word <i>usqe</i> “dusk, twilight” appeared in documents on <i>The Feanorian Alphabet</i> from the 1940s (PE22/51) and in <i>Common Eldarin: Noun Structure</i> from the early 1950s <i>uskwe</i> was given as the Q. derivative of √<i><a l="p" v="USUK">USUK</a></i> “dusk, evening”. In the <i>Outline of Phonology</i> (OP2) from the early 1950s <i>usque</i> was glossed “dim light, especially of early dawn” (PE19/84).</p> <p><b>Neo-Quenya:</b> Although it is fairly clear Tolkien changed the meaning of this word from “reek” to “dusk”, many Neo-Quenya writers continue to use <i>usque</i> with its meaning from <i>The Etymologies</i> of the 1930s, since we have plenty of other “dusk” words but few words for “smoke”. The 1930s sense “reek” is a noun, and hence probably tied to Old English sense of the word, which was “sm …
+  [1559774591] ᴹQ. usqe «reek; dusk, twilight» (n)
+    источники: Ety/USUK.004, EtyAC/USUK.008, PE18/050.0807, PE22/051.0701, PE22/063.0714
+    [1341692543] ᴱQ. usqe «fog» (n)
+      источники: GL/75.4201, QL/098.7401
+
+=== Z178 — разметка: балл 1, механизм img, мотив: автомобиль — бегущая машина (англ. the car runs); сочинено
+[4257996535] ᴺS. noriod «car, automobile, (lit.) run-machine» (n)
+  источники: 
+  элементы: S. nor-, N. gaud
+  заметка Eldamo (Пол Штрак): <p>A neologism for “car” coined by Luinyelle posted on 2025-06-03 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of √<i><a l="s" v="nor-">nor-</a></i> “run” and [N.] <i><a l="n" v="gaud">gaud</a></i> “machine”.</p>
+[2693935519] S. nor- «to run (of men and animals using legs)» (vb)
+  источники: LotR/0213.1509-1, PE17/018.1302, PE17/018.1307, PE17/168.4114, PE17/168.4116
+  заметка Eldamo (Пол Штрак): <p>A verb for “to run”, most famously used in the phrase <i><a l="s" v="noro lim, noro lim Asfaloth">noro lim, noro lim Asfaloth</a></i> “run swift, run swift, Asfaloth” (LotR/213; PE17/18). In <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s, Tolkien indicated its full meaning was “run (of men and animals using legs: not of fluids etc.)” (PE17/18), while in notes from around 1965 Tolkien said it meant “run (or leap: of animals, men etc.)” and was derived from the root √<i><a l="p" v="NOR">NOR</a></i> of the same meaning (PE17/168).</p> <p><b>Conceptual Development:</b> This verb dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s, which had G. <i><a l="g" v="nor-">nor-</a></i> “run, roll” (GL/61), clearly based on the early root ᴱ√<i><a l="ep" v="NORO">NORO</a></i> “run, go smoothly, ride, spin” as suggested by Christopher Tolkien (LT1A/Nornorë; QL/67). The root ᴹ√<i><a l="mp" v="NOR">NOR</a></i> reappeared in a rejected page of verbal roots in the <i>Quenya Verbal System</i> (QVS) of 1948, where it was glossed “run as of wheels, roll along” (PE22/127). The verb N. <i><a l="n" v="nor-">nor-</a></i> was also used in <i>Lord of the Rings</i> drafts of the 1940s in the untranslated phrase <i><a l="n" v="nora-lim, nora-lim">nora-lim, nora-lim</a></i> (RS/196).</p> <p><b>Neo-Sindarin:</b> It is possible that by the 1950s and 60s, S. <i>nor-</i> could only be used for “run (with legs)”. However, for purposes of Neo-Sindarin I prefer to assume it could still be used of vehicles moving on wheels, but only when those vehicle are moving at or near full speed. It is clear that it cannot be used for running water, however.</p>
+  [926760293] N. nor- «*to run» (vb)
+    источники: RS/196.0209
+    от: ᴹ✶ NOR
+    [170494835] G. nor- «to run, roll» (vb)
+      источники: GL/31.1308, GL/61.2401, GL/61.2402, LT1A/Nornorë.037
+[2297957427] N. gaud «device, contrivance, machine» (n)
+  источники: Ety/GAWA.039
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “device, contrivance, machine” under the root ᴹ√<i><a l="mp" v="GAW">GAW</a></i> “think out, devise, contrive” (Ety/GAW).</p>
+
+=== Z179 — разметка: балл 1, механизм img, мотив: бегемот — речная лошадь (греч. hippopotamos); сочинено
+[414892549] ᴺQ. nuinerocco «hippopotamus, (lit.) river-horse» (n)
+  источники: 
+  элементы: Q. nuinë, Q. rocco
+  заметка Eldamo (Пол Штрак): <p>A neologism for “hippopotamus” coined by Dírheron on Discord in 2019, a combination of <i><a l="q" v="nuinë">nuinë</a></i> “river” and <i><a l="q" v="rocco">rocco</a></i> “horse”.</p>
+[4238353515] Q. nuinë «river» (suf)
+  источники: 
+  см.: Q. -(n)duinë
+[2952848001] Q. rocco «horse» (n)
+  источники: Let/178.2612, Let/282.1801, Let/382.2606, PE17/168.4214, PE21/78.0110, PE22/166.2118, SA/roch.004, VT49/29.4412, WJ/407.2707
+  заметка Eldamo (Пол Штрак): <p>The usual word for “horse” in Quenya, a derivative of ✶<i><a l="p" v="rokkō">rokkō</a></i> (Let/282, 382; WJ/407) and very well attested. There are indications that this word was more specifically a “swift horse” (Let/382; EtyAC/ROK), but in most cases Tolkien used it generically.</p> <p><b>Conceptual Development:</b> ᴹQ. <i><a l="mq" v="rokko">rokko</a></i> “horse” first appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="ROK">ROK</a></i>, already with the derivation given above (Ety/ROK). The relevant entry appeared twice; in one <i>rokko</i> was first written as <i>rokka</i> “wheel”, and in the other the form was first written <i>ronko</i>, but in both cases Tolkien revised the word to <i>rokko</i> “horse”.</p>
+  [2611470015] ᴹQ. rokko «(swift) horse» (n)
+    источники: Ety/ROK.003, EtyAC/ROK.014, EtyAC/ROK.034, EtyAC/ROK.035, PE22/127.4805
+
+=== Z180 — разметка: балл 1, механизм img, мотив: предвестие — тень, падающая вперёд; англ. foreshadow; сочинено
+[1590558309] ᴺQ. nólaimë «foreshadowing» (n)
+  источники: 
+  элементы: Q. nó¹, ᴹQ. laime
+[3938607967] Q. nó¹ «before (of time); at back (of place)» (prep)
+  источники: MS/01.05, VT49/32.3714
+  от: ✶ nō
+  заметка Eldamo (Пол Штрак): <p>A preposition having to do with position in time and place with various meanings in Tolkien’s writings. It is perhaps best known for its appearance in the so-called “Merin sentence”: <i><a l="q" v="merin sa haryalyë alassë nó vanyalyë Ambarello">merin sa haryalyë alassë <u>nó</u> vanyalyë Ambarello</a></i> “I hope that you have happiness <u>before</u> you pass from the world” (MS). The authenticity of this sentence was supported by the publication of notes where Tolkien said <i>nō</i> means “at back, of place” and “before, of time” (VT49/32). This arrangement of temporal and spacial meanings is consistent with the idea appearing in 1968 notes that “The Eldar regarded all that was past as behind them, their faces being towards the future. With reference to time therefore words with a basic sense ‘behind, at the back’ = ‘before’ (NM/162)”, a different spatial/temporal arrangement than English before and after.</p> <p><b>Conceptual Development:</b> The earliest precursor of this word seems to be ᴱQ. <i><a l="eq" v="nóvo">nóvo</a></i> in the phrase ᴱQ. <i><a l="eq" v="varúse qentier nóvo san i">varúse qentier <u>nóvo</u> san i</a></i> from the <i><a l="eq" v="Sí Qente Feanor">Sí Qente Feanor</a></i> poem, untranslated but perhaps meaning “*in other manner than was said <u>before</u>” as suggested by Christopher Gilson (PE15/32). The <i>Qenya Lexicon</i> of the 1910s had the preposition ᴱQ. <i><a l="eq" v="nó">nō̆</a></i> “after (only of time)” under the early root ᴱ√<i><a l="ep" v="NO(WO)">NO(WO)</a></i> “ahead, in front; after, of time; tomorrow”, a reversal of its earlier and later meanings (QL/66).</p> <p>In the <i>Early Qenya Grammar</i> (EQG) of the 1920s, <i>no</i> meant “after” (PE14/48, 81) and in the contemporaneous <i>English-Qenya Dictionary</i> Tolkien specif …
+  [2565363801] ᴹQ. nó¹ «yester-, *after» (prep)
+    источники: PE22/124.1117-1, PM/135.3404-1
+    [1909682107] ᴱQ. nó «after (of place), behind; after (only of time); than» (prep)
+      источники: PE14/048.1819, PE14/081.0713, PE15/32.0802, PE15/68.3704, PE15/70.3203, PE15/78.0608, QL/066.8901
+      [487582897] ᴱQ. nóvo «*before» (adv)
+        источники: PE15/32.0603
+        от: ᴱ✶ NO(WO)
+[3109900833] ᴹQ. laime «shadow (cast by an object or form), shade» (n)
+  источники: Ety/DAY.012, EtyAC/DAY.011, EtyAC/DAY.043
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s variously glossed “shade”, “shadow (cast by an object or form)”, and “shadow cast by a thing” under different iterations of the root ᴹ√<i><a l="mp" v="DAY">DAY</a></i> “shadow” (Ety/DAY; EtyAC/DAY). This root was primarily used for N. <i><a l="n" v="dae¹">dae</a></i> “shadow” in N. <i><a l="n" v="Dor-Daideloth">Dor-Daedeloth</a></i> “Land of the Shadow of Dread”; in later writings the <i>Dae-</i> element in that name seems to have become <i><a l="s" v="daer¹">dae(r)</a></i> “great” (WJ/183), so I suspect ᴹ√<i><a l="mp" v="DAY">DAY</a></i> “shadow” and its derivatives were abandoned.</p>

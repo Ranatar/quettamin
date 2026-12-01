@@ -1,0 +1,38 @@
+D0683	same	0	QN	QN	-	2	
+D1446	same	0	SR	SR	-	2	
+D0105	same	0	SP	SP	-	2	
+D1164	mtn	1	MT	MT	y	2	ощущение, понятие → знание
+D1019	gen	1	PW	DF	n	2	пещера → любая выработка, жилище
+D0100	mtn	2	MK	MK	n	2	перворождённые → народ звёзд: одни и те же эльфы
+D0673	gen	1	PW	PW	y	2	ветерок → воздух
+D0734	spec	1	SO	WH	y	2	народ → дружина
+D1075	mtn	1	LM	GR	y	2	просьба → согласие
+D1759	mtn	2	PA	SR	y	2	пилить → поперёк, насквозь
+D1637	same	0	PW	PW	-	3	
+D1592	gen	0	GR	GR	-	2	
+D0801	same	0	PW	PW	-	3	
+D1399	repl	-	PW	MO	-	2	
+D2013	mtn	1	PW	SR	y	2	земля-почва → земли, материк
+D1500	mtn	1	SR	SR	n	2	внутри → под
+D1384	ref	0	AN	AN	-	2	
+D1087	mtn	1	FD	FD	y	3	еда → съеденный
+D1572	mph	1	SP	SP	y	2	зрение → слух: чувство к чувству
+D1998	same	0	SR	SR	-	2	
+D1529	repl	-	PW	PW	-	2	
+D1210	mtn	1	RB	RB	y	2	святая душа → душа ушедшего
+D0424	mtn	2	DF	PA	n	1	палата, устраивать → дерево
+D1844	same	0	SO	SO	-	2	
+D0731	mtn	1	SR	SR	n	2	внутрь → между
+D1735	repl	-	SP	PW	-	2	
+D1266	gen	1	PW	DF	n	2	пещера → выработка, жилище
+D0462	mtn	1	PW	PW	n	2	белый дождь → ревущие брызги: тот же водопад
+D1325	mph	1	SR	GR	y	2	в → подобно
+D1778	mph	1	PW	TM	y	2	дым, мгла → сумерки
+D0503	same	0	SP	SP	-	3	
+D1894	spec	1	SR	SO	y	2	местность → владение
+D0338	mtn	2	PT	SR	n	1	ценить → делить, отмерять
+D1636	mtn	1	GR	GR	y	2	как → вместе с
+D1231	mtn	1	BP	BP	y	2	зачать → родить
+D1493	gen	1	SR	SR	y	2	место → область
+D0500	same	0	DF	DF	-	3	
+D1958	same	0	PA	PA	-	3	

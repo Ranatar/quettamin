@@ -1,0 +1,95 @@
+H0069 [корень ~ корень] «*sharp» ~ «breath; die, expire»
+H0173 [имя ~ слово] «Eldest» ~ «former days»
+H0571 [слово ~ слово] «once» ~ «outward»
+H0844 [слово ~ слово] «I; 1st sg. pronoun» ~ «this»
+H0272 [слово ~ слово] «to go» (от √«‽pull») ~ «line, direction, route, road, path»
+H0607 [слово ~ слово] «neck» ~ «bone»
+H0376 [слово ~ слово] «deed» ~ «head»
+H0527 [слово ~ слово] «behold, look» ~ «beyond, after; before» (от √«spread‽»)
+H0670 [слово ~ слово] «behold, look» ~ «wing» (от √«spread‽»)
+H0721 [имя ~ слово] «Great Woman» ~ «wife» (от √«woman»)
+H1394 [слово ~ слово] «big, large; fine» ~ «brook, small river»
+H1159 [слово ~ слово] «honey» ~ «sister (diminutive)»
+H0325 [слово ~ слово] «dwelling, village, hamlet» ~ «steadfastness, faith, trustiness»
+H0302 [слово ~ слово] «to carry, bring; to weigh (intr.)» ~ «foot; bottom, lowest part»
+H1434 [слово ~ слово] «world» ~ «to grind, pulverize»
+H0040 [корень, раньше → позже] «gaze‽» → «good (physically), blessed, fortunate, prosperous, health(y)»
+H1151 [слово ~ слово] «*now» ~ «they; 3rd pl. fem. pronoun»
+H0180 [имя ~ слово] «Steadfast» ~ «warrior hero»
+H1262 [имя ~ слово] «Smith» ~ «shaggy»
+H0155 [слово ~ слово] «soil, earth» ~ «to see»
+H0409 [корень, раньше → позже] «six» → «?genitive»
+H0500 [слово ~ слово] «tribe» ~ «walled tower»
+H1111 [слово ~ слово] «to name» ~ «to precede»
+H1083 [слово ~ слово] «hungry» ~ «to make with art, design, compose»
+H0751 [корень, раньше → позже] «appraise, esteem, value» → «foot; *flat; [ᴱ√] support»
+H1469 [слово ~ слово] «cheek; jaw(s)» ~ «to give»
+H0914 [слово ~ слово] «high» ~ «?with, into»
+H0975 [слово ~ слово] «*thing» ~ «of»
+H0026 [корень ~ корень] «revere‽» ~ «be round, roll»
+H1033 [слово ~ слово] «no, it is n[ot]» ~ «to not be, to not do»
+H1420 [слово ~ слово] «between» ~ «valley»
+H0516 [имя ~ слово] «Estë» ~ «rest, repose, peace, tranquility»
+H0248 [корень ~ корень] «cacare [Latin], *defecate» ~ «*silent»
+H1116 [слово ~ имя] «noise» (от √«*shout») ~ «Rome»
+H0056 [слово ~ слово] «lowly, lowlying; base» ~ «to abase, abash; to humble oneself»
+H1002 [корень ~ корень] «tear, rend» ~ «?stop, end; limit, marge»
+H0342 [слово ~ слово] «(leaf of a) hyacinth» ~ «light-substance; liquid light, *photons»
+H0394 [корень ~ корень] «gather, together in confusion, jumble» ~ «be wroth, quarrel; hate»
+H1354 [слово ~ слово] «(away) from» ~ «will not, do not, shall not»
+H1246 [слово ~ слово] «huge» ~ «hoard, store; funeral mound»
+H0896 [слово ~ слово] «border» ~ «free»
+H1377 [слово ~ слово] «up in the air, on high» ~ «ugh, alas!, ow!»
+H0588 [слово ~ слово] «don’t, negative imperative» ~ «to refuse, forbid»
+H0123 [слово ~ слово] «with» ~ «way, method, manner»
+H1153 [слово ~ слово] «was; then, ago, before» ~ «we, us (inclusive)»
+H0050 [имя ~ слово] «Elf» ~ «star»
+H0262 [слово ~ слово] «seamew» ~ «sky, skies» (от √«enfold, wind about»)
+H0935 [слово ~ слово] «?brown» ~ «strangeness, estrangement»
+H0366 [имя ~ слово] «*Green-elf» ~ «back to, (back in return) against, down upon, back on, back again»
+H1334 [слово ~ слово] «head» ~ «upwards, towards the top»
+H1416 [слово ~ слово] «goods, property, wealth, money» ~ «rich»
+H1335 [слово ~ слово] «to puff, snort» ~ «boil»
+H0351 [слово ~ слово] «our» ~ «between; gap, space, barrier; anything intervening between two other things»
+H0114 [слово ~ слово] «to watch/look afar» ~ «far-gazer, far-seer»
+H1218 [слово ~ слово] «very» ~ «am able, can»
+H1221 [слово ~ слово] «across, beyond» ~ «stiff grass»
+H1439 [корень, раньше → позже] «brother» → «secrete, hide»
+H0861 [слово ~ слово] «†straight, upright, honest (aj.); esteem, regard, honour» (от √«‽pull») ~ «king»
+H0049 [корень ~ корень] «demonstrative pointing back» ~ «*and»
+H0874 [слово ~ слово] «I» ~ «woman»
+H1032 [слово ~ слово] «dense wood or forest» ~ «ability, power» (от √«am strong»)
+H0705 [слово ~ слово] «to pack tight, compress, press; to gather» ~ «to scorch»
+H0981 [слово ~ слово] «way, path» (от √«*depart, travel») ~ «to travel» (от √«*depart, travel»)
+H1065 [слово ~ слово] «spearhead, gore, wedge, narrow promontory; angle» ~ «honey»
+H1344 [слово ~ слово] «that (there)» ~ «on, above; by, beside; than [in comparisons]»
+H0166 [слово ~ слово] «*interrogative particle» (от √«root of indef[inite]») ~ «*by»
+H1351 [слово ~ слово] «to kindle» ~ «hole» (от √«‽»)
+H0038 [корень, раньше → позже] «juice» → «believe (that statements, reports, traditions, etc. are) true, accept as fact»
+H0967 [слово ~ слово] «noise» (от √«*shout») ~ «secret, mystery»
+H1281 [слово ~ слово] «silent, quiet» ~ «spark, sparkle, twinkle of stars» (от √«sparkle, spark»)
+H0059 [слово ~ слово] «from; with» ~ «wind»
+H1167 [слово ~ слово] «there, yonder, far away; look yon(der); that; in that (future) case» ~ «then, next»
+H0345 [слово ~ слово] «that [anaphoric]» ~ «they (3rd pl. inanimate)»
+H0803 [слово ~ слово] «dwelling, house» (от √«‽») ~ «mystery»
+H0416 [слово ~ слово] «they» ~ «we (inclusive)»
+H1424 [слово ~ слово] «gift» (от √«give, send towards») ~ «he»
+H0945 [слово ~ слово] «[?] flow; from» ~ «will, am going to, am about to»
+H1091 [слово ~ слово] «valour» ~ «empty, void»
+H1484 [корень, раньше → позже] «gaze‽» → «no, not; to be not»
+H0098 [слово ~ слово] «tall, high» ~ «naked»
+H1183 [слово ~ слово] «pillar, stele, memorial» (от √«hard») ~ «boy»
+H0808 [слово ~ слово] «that by you» ~ «tea»
+H1283 [корень, раньше → позже] «look out for, expect, wait for» → «rough, marred, unequal or unsymmetrical in shape»
+H1107 [слово ~ слово] «will, am going to, am about to» ~ «to depart, go, leave; (c. gen.) to leave the place of or time of speaker; to go forward»
+H0864 [слово ~ слово] «pillar» ~ «great tree»
+H1142 [слово ~ слово] «envelope» ~ «ever»
+H0121 [слово ~ слово] «to kill, slay; to hate» ~ «to bite»
+H0027 [слово ~ слово] «high; king or queen (in compounds)» ~ «thither, beyond»
+H0895 [слово ~ слово] «to approach» ~ «alongside (of)»
+H0055 [слово ~ слово] «ear, handle (of a jar)» ~ «ourselves»
+H0507 [корень ~ корень] «make, fashion» ~ «*show»
+H0420 [имя ~ слово] «?Elf» ~ «bad, evil, wrong; gloom(y)»
+H1327 [слово ~ слово] «moor, heath, open space» ~ «before; than [comparison]» (от √«*open, extend»)
+H0801 [корень ~ корень] «*beyond» ~ «stretch, extend; ‽twine»
+H0036 [слово ~ слово] «very» ~ «shadow (cast by an object or form), shade»

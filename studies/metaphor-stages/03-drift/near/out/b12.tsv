@@ -1,0 +1,94 @@
+D5736	same	0	MK	MK	-	2	
+D3385	mph	1	SR	TM	y	2	здесь → сейчас: пространство во время
+D1622	same	0	TM	TM	-	3	
+D5499	spec	0	SR	SR	-	3	
+D5060	same	0	SR	SR	-	3	
+D3562	same	0	SR	SR	-	3	
+D5580	ref	0	TM	TM	-	2	
+D4124	same	0	MO	MO	-	3	
+D2772	same	0	AV	AV	-	3	
+D3344	same	0	LM	LM	-	3	
+D4800	same	0	MK	MK	-	3	
+D2564	same	0	BP	BP	-	3	
+D3136	gen	0	LM	LM	-	2	
+D3240	same	0	AN	AN	-	3	
+D3552	same	0	BP	BP	-	3	
+D5332	same	0	QN	QN	-	3	
+D2928	same	0	PA	PA	-	3	
+D1854	same	0	QN	QN	-	3	
+D4852	same	0	PA	PA	-	3	
+D3292	mtn	1	SR	SR	y	2	длинный путь → далеко; лат. longe
+D3760	same	0	PW	PW	-	3	
+D2096	same	0	MT	MT	-	3	
+D0153	mtn	1	PA	BP	n	2	опора → нога, на которой стоят
+D5476	mtn	1	TM	SP	y	2	осень — пора угасания; англ. fall
+D5008	same	0	MK	MK	-	3	
+D1568	mph	2	SR	GR	n	2	внутри чего-то → в виде, наподобие
+D4540	same	0	PA	PA	-	3	
+D5684	same	0	MO	MO	-	3	
+D4332	mtn	1	WH	WH	y	3	остриё → клинок; лат. mucro
+D3188	mtn	1	RB	PW	n	2	владыка снов → его страна
+D5840	same	0	MT	MT	-	3	
+D3032	same	0	MT	MT	-	3	
+D1177	same	0	PW	PW	-	3	
+D1098	same	0	LM	LM	-	3	
+D5788	same	0	AV	AV	-	3	
+D4644	same	0	RB	RB	-	2	
+D3500	same	0	TM	TM	-	3	
+D4020	same	0	MO	MO	-	3	
+D5632	same	0	PA	PA	-	3	
+D2148	same	0	AN	AN	-	3	
+D2460	same	0	TM	TM	-	3	
+D3968	spec	0	LM	LM	-	3	
+D3396	same	0	LM	LM	-	3	
+D3959	same	0	PA	PA	-	3	
+D5528	same	0	EM	EM	-	2	
+D3448	gen	0	DF	DF	-	3	
+D3864	same	0	QN	QN	-	3	
+D4176	same	0	BP	BP	-	3	
+D4694	same	0	FD	FD	-	3	
+D4592	same	0	TM	TM	-	3	
+D2200	same	0	AV	AV	-	3	
+D2824	same	0	MK	MK	-	3	
+D2356	spec	0	TM	TM	-	2	
+D0118	same	0	PW	PW	-	3	
+D4488	repl	-	DF	PW	-	2	
+D2512	mph	1	PW	SP	y	2	звезда → искра, блеск: сходство сияния
+D2252	same	0	AN	AN	-	2	
+D3708	gen	0	PW	PW	-	3	
+D2980	same	0	PW	PW	-	3	
+D3916	spec	0	GR	GR	-	3	
+D2876	mtn	1	SO	SO	y	2	королева → высшая; лат. regius «великолепный»
+D4072	spec	0	BP	BP	-	2	
+D5164	mtn	1	QN	GR	y	2	другой → иначе; англ. else
+D4570	same	0	SP	SP	-	3	
+D5268	same	0	QN	QN	-	3	
+D2408	same	0	TM	TM	-	3	
+D2668	same	0	SP	SP	-	3	
+D2375	same	0	QN	QN	-	3	
+D3084	same	0	MO	MO	-	3	
+D1524	same	0	GR	GR	-	3	
+D2253	same	0	AV	AV	-	3	
+D3656	same	0	BP	BP	-	3	
+D0587	same	0	PA	PA	-	3	
+D2044	same	0	PT	PT	-	3	
+D4956	mtn	1	WH	PA	y	2	убить ← рубить; рус. зарубить
+D4228	same	0	PW	PW	-	3	
+D5112	same	0	TM	TM	-	3	
+D4904	same	0	LM	LM	-	3	
+D2304	same	0	SO	SO	-	3	
+D5372	spec	0	QN	QN	-	3	
+D0598	mtn	1	BP	BP	y	3	горло → шея: соседние части; нем. Hals
+D2816	same	0	SR	SR	-	3	
+D4384	spec	0	DF	DF	-	2	
+D4280	repl	-	SP	MT	-	2	
+D3604	mtn	1	PA	SP	y	2	яд → его горький вкус; лат. virus
+D2720	same	0	PA	PA	-	3	
+D3812	same	0	MO	MO	-	3	
+D2616	spec	0	TM	TM	-	3	
+D5216	same	0	EM	EM	-	3	
+D4696	same	0	PW	PW	-	3	
+D5320	mtn	1	TM	PW	y	3	день → солнечный свет; лат. lux «день»
+D5424	same	0	QN	QN	-	3	
+D4748	same	0	SP	SP	-	3	
+D4436	spec	0	BP	BP	-	3	

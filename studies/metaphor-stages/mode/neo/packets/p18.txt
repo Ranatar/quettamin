@@ -1,0 +1,266 @@
+=== Z205 — разметка: балл 1, механизм img, мотив: вертикаль — направление стоящего; англ. upright; сочинено
+[4076561885] ᴺQ. tarmen «vertical direction» (n)
+  источники: 
+  элементы: ✶ TAR, ✶ MEN
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2023-12-15 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="p" v="TAR">TAR</a></i> “stand” and <i><a l="p" v="MEN">MEN</a></i> “direction”.</p>
+[1356167137] √TAR «stand» (root)
+  источники: PE17/186.3701, PE17/186.4109, WJ/417.0401
+  заметка Eldamo (Пол Штрак): <p>The root √<i>TAR</i> appeared unglossed in the <i>Quendi and Eldar</i> essay of 1959-60 as the basis for Q. <i><a l="q" v="tára¹">tára</a></i> “tall, high” (WJ/417), a word that elsewhere was derived from √<i><a l="p" v="TĀ/TAƷ">TĀ/TAƷ</a></i> “high” (Ety/TĀ; PE17/186). The root √<i>TAR</i> was glossed “stand” along with derivative <i>tāra</i> “tall” in rough notes on the back of a discussion of the comparitive from around 1967 (PE17/186). The past tense for Q. <i><a l="q" v="tar-²">tarne</a></i> “stood” appears in other notes from this period, along with Q. <i><a l="q" v="astarindo">astarindo</a></i>, <i>artarindo</i> or <i><a l="q" v="astarmo">astarmo</a></i> “bystander” (PE17/70-71). √<i>TAR</i> “stand” seems to be a later iteration of ᴹ√<i><a l="mp" v="THAR²">THAR²</a></i> “stand” from the <i>Quenya Verbal System</i> (QVS) written in 1948; of this earlier root Tolkien said it “is only used [in describing the location of things] - except, of course, with reference to persons or animals when they are noted especially as ‘standing’ (not sitting or lying) - of mountains, high hills, towers, pillars” (PE22/126).</p>
+  [3015723195] ᴹ√THAR² «stand» (root)
+    источники: PE22/126.0102
+[249819983] √MEN «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region» (root)
+  источники: PE17/093.2401, PE17/143.0311, PE17/165.0601, PE17/165.0801, PE17/165.1001, PE21/79.3001, PE21/79.4006, RGEO/64.4909, VT39/11.3910, VT41/06.0301, VT42/32.2001, VT43/15.4109 …
+  заметка Eldamo (Пол Штрак): <p>This root first appeared as unglossed ᴹ√<i><a l="mp" v="MEN">MEN</a></i> in <i>The Etymologies</i> of the 1930s, where it seemed to be stationary in nature given its derivatives ᴹQ. <i><a l="mq" v="men">men</a></i> “place, spot” and ᴹQ. <i><a l="mq" v="ména">ména</a></i> “region” (Ety/MEN). It was an element in direction words like ᴹQ. <i><a l="mq" v="formen">formen</a></i>/N. <i><a l="n" v="forven">forven</a></i>, apparently meaning “*north place” at this conceptual stage. In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from the late 1940s, Tolkien first glossed ᴹ√<i><a l="mp" v="MEN">MEN</a></i> as “place, spot”, but that instance of the root was revised to ᴹ√<i><a l="mp" v="NOM">NOM</a></i> (PE23/112 and note #12), and a bit later in the same document Tolkien gave a new meaning to ᴹ√<i><a l="mp" v="MEN">MEN</a></i> as “purpose, aim” (PE23/112).</p> <p>In the <i>Quenya Verbal System</i> (QVS) from 1948, Tolkien first gave ᴹ√<i><a l="mp" v="MEN">MEN</a></i> the gloss “aim at, intend, purpose” with the more specific sense “make for, proceed towards” when used with the allative, but then crossed this out and simply made the gloss “go, proceed” (PE22/103 and note #21). In <i>Common Eldarin: Noun Structure</i> of the early 1950s, Tolkien first gave √<i>MEN</i> the gloss as “place, situation, site”, then revised it to “direction, object, point moved toward” (PE21/79 and note #39).</p> <p>Thereafter Tolkien mostly gave this root the basic sense “go” (PE17/93, 143, 165; VT39/11; VT42/32). Tolkien gave a somewhat lengthy description of the root in <i>Definitive Linguistic Notes</i> (DLN) from 1959:</p> <blockquote>√<i>MEN</i> go, move, proceed in any direction (irrespective of speaker’s position, or assumed point of thought). <i>mēn-</i> a way, a going, a mov …
+  [4178136949] ᴹ√MEN «go, proceed; purpose, aim (at), intend; [rejected] place, spot» (root)
+    источники: Ety/MEN.001, Ety/NDŪ.025, Ety/PHOR.015, Ety/RŌ.010, PE22/103.1105, PE22/103.3811, PE23/112.1304, PE23/112.1809
+
+=== Z206 — разметка: балл 1, механизм img, мотив: упрямый — с негнущейся шеей; ср. англ. stiff-necked; сочинено
+[1436229357] ᴺQ. taryalangova «stiff-necked, obstinate» (adj)
+  источники: 
+  элементы: ᴹQ. tarya, Q. lango
+  [1241152379] ᴺQ. taryalanca «stiff-necked, obstinate» (adj)
+    источники: 
+[813981961] ᴹQ. tarya «tough, stiff» (adj)
+  источники: Ety/TÁRAG.006
+[3774770873] Q. lango «neck» (n)
+  источники: PE17/065.2509, PE17/092.0111
+  заметка Eldamo (Пол Штрак): <p>A word for “neck” appearing in notes written around 1967, derived from primitive ✶<i><a l="p" v="langō">langō</a></i> &lt; √<i><a l="p" v="LAƷ">LAƷA</a></i> “cross, pass over, go beyond” (PE17/92). Its primitive form meant “a passage (physical), originally applied to any route or connecting link between two places or large objects, especially such as enabled one to cross or surmount an obstacle: such as a mountain-pass, a ridge of higher land across fen-land, an isthmus etc.” (PE17/91-92). This word was then “later applied to narrower parts of a structure serving to join larger parts, especially the ‘neck’ of men and animals”. The word <i>lango</i> “neck” also appeared in notes from 1965, but there it was derived from √<i><a l="p" v="LAG">LAG</a></i>, as opposed to the then-distinct root for “beyond”: √<i><a l="p" v="LAƷ">LAŊ</a></i> (PE17/65).</p> <p><b>Conceptual Development:</b> This word dates all the way back to 1920s, where ᴱQ. <i><a l="eq" v="lango">lango</a></i> “neck” appeared in Early Qenya Word-lists (PE16/136). It was glossed “neck” in drafts of the ᴱQ. <i><a l="eq" v="Earendel (Poem)">Earendel</a></i> poem (PE16/100), and as “throat” in the poem itself (MC/216). ᴹQ. <i><a l="mq" v="lango²">lango</a></i> “throat” appeared in the <i>Declension of Nouns</i> from the early 1930s (PE21/8), but in <i>The Etymologies</i> of the 1930s it was {<i>lango</i> &gt;&gt;} ᴹQ. <i><a l="mq" v="lanko">lanko</a></i> “throat” from the root ᴹ√<i><a l="mp" v="LAK¹">LAK¹</a></i> “swallow” (Ety/LANK). In later writings, Q. <i>lango</i> “neck” was restored (see above).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I think <i>lango</i> can refer to both “neck” and “throat”, since its later derivation was from a word meaning “passage”, and hence refers to the passage from  …
+  [1263691083] ᴹQ. lanko «throat» (n)
+    источники: Ety/LAK¹.006, Ety/LANK.003
+    [570082045] ᴹQ. lango² «throat» (n)
+      источники: Ety/LANK.016, Ety/LANK.017, EtyAC/LANK.005, EtyAC/LANK.013, PE21/08.3713, PE21/08.3716, PE21/08.3717
+      [3366751153] ᴱQ. lango «neck, throat» (n)
+        источники: MC/216.1401, PE16/100.0501, PE16/100.2201, PE16/104.0501, PE16/136.7601
+
+=== Z207 — разметка: балл 1, механизм img, мотив: упрямый — жестоковыйный (англ. stiff-necked); сочинено
+[130042317] ᴺQ. taryalangwa «obstinate, stiff-necked» (adj)
+  источники: 
+  элементы: ᴹQ. tarya, Q. lango
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Arael posted on 2023-12-15 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴹQ.] <i><a l="mq" v="tarya">tarya</a></i> “stiff” and an adjectival form of <i><a l="q" v="lango">lango</a></i> “neck”; compare S. <i><a l="s" v="tarlang">tarlang</a></i> of the same meaning.</p>
+[813981961] ᴹQ. tarya «tough, stiff» (adj)
+  источники: Ety/TÁRAG.006
+[3774770873] Q. lango «neck» (n)
+  источники: PE17/065.2509, PE17/092.0111
+  заметка Eldamo (Пол Штрак): <p>A word for “neck” appearing in notes written around 1967, derived from primitive ✶<i><a l="p" v="langō">langō</a></i> &lt; √<i><a l="p" v="LAƷ">LAƷA</a></i> “cross, pass over, go beyond” (PE17/92). Its primitive form meant “a passage (physical), originally applied to any route or connecting link between two places or large objects, especially such as enabled one to cross or surmount an obstacle: such as a mountain-pass, a ridge of higher land across fen-land, an isthmus etc.” (PE17/91-92). This word was then “later applied to narrower parts of a structure serving to join larger parts, especially the ‘neck’ of men and animals”. The word <i>lango</i> “neck” also appeared in notes from 1965, but there it was derived from √<i><a l="p" v="LAG">LAG</a></i>, as opposed to the then-distinct root for “beyond”: √<i><a l="p" v="LAƷ">LAŊ</a></i> (PE17/65).</p> <p><b>Conceptual Development:</b> This word dates all the way back to 1920s, where ᴱQ. <i><a l="eq" v="lango">lango</a></i> “neck” appeared in Early Qenya Word-lists (PE16/136). It was glossed “neck” in drafts of the ᴱQ. <i><a l="eq" v="Earendel (Poem)">Earendel</a></i> poem (PE16/100), and as “throat” in the poem itself (MC/216). ᴹQ. <i><a l="mq" v="lango²">lango</a></i> “throat” appeared in the <i>Declension of Nouns</i> from the early 1930s (PE21/8), but in <i>The Etymologies</i> of the 1930s it was {<i>lango</i> &gt;&gt;} ᴹQ. <i><a l="mq" v="lanko">lanko</a></i> “throat” from the root ᴹ√<i><a l="mp" v="LAK¹">LAK¹</a></i> “swallow” (Ety/LANK). In later writings, Q. <i>lango</i> “neck” was restored (see above).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I think <i>lango</i> can refer to both “neck” and “throat”, since its later derivation was from a word meaning “passage”, and hence refers to the passage from  …
+  [1263691083] ᴹQ. lanko «throat» (n)
+    источники: Ety/LAK¹.006, Ety/LANK.003
+    [570082045] ᴹQ. lango² «throat» (n)
+      источники: Ety/LANK.016, Ety/LANK.017, EtyAC/LANK.005, EtyAC/LANK.013, PE21/08.3713, PE21/08.3716, PE21/08.3717
+      [3366751153] ᴱQ. lango «neck, throat» (n)
+        источники: MC/216.1401, PE16/100.0501, PE16/100.2201, PE16/104.0501, PE16/136.7601
+
+=== Z208 — разметка: балл 1, механизм img, мотив: насекомое — серебряная рыбка (silverfish); неологизировано с новой этимологией
+[1106227395] ᴺQ. telpingwë «silverfish» (n)
+  источники: 
+  элементы: Q. telpë, Q. lingwë
+  [2854499293] ᴱQ. telpingwe «silverfish» (n)
+    источники: PME/091.3205, QL/091.2601
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="telpingwe">telpingwe</a></i> “silverfish” in the <i>Qenya Lexicon</i> of the 1910s as a combination of ᴱQ. <i><a l="eq" v="telpe¹">telpe</a></i> “silver” and ᴱQ. <i><a l="eq" v="ingwe">ingwe</a></i> “fish” (QL/91).</p> <p><b>Neo-Quenya:</b> I think ᴺQ. <i><a l="nq" v="telpingwë">telpingwë</a></i> “silverfish” can be retained in Neo-Quenya as a combination of the later words Q. <i><a l="q" v="telpë">telpë</a></i> “silver” and Q. <i><a l="q" v="lingwë">lingwë</a></i> “fish”, where the initial <i>li</i> of “fish” was reduced by haplology.</p>
+[3102361379] Q. telpë «silver» (n)
+  источники: Let/426.0512, NM/349.2813, PE17/036.0804, PE18/093.0504, PE21/81.0108, PM/356.1704, SA/celeb.004, SA/celeb.005, UT/266.2810
+  заметка Eldamo (Пол Штрак): <p>This was the Quenya word for “silver” throughout Tolkien’s life. The word was derived from the root √<i><a l="p" v="KYELEP">KYELEP</a></i>, which became †<i><a l="q" v="tyelpë">tyelpë</a></i> in Quenya and S. <i><a l="s" v="celeb">celeb</a></i> in Sindarin. However, the Quenya form of the word was influenced by Telerin <i><a l="t" v="telpe">telpë</a></i> “because the Teleri in their lands, to the north of the Noldor, found a great wealth of silver, and became the chief silversmiths among the Eldar” (Let/426). The archaic Quenya form †<i><a l="q" v="tyelpë">tyelpë</a></i> was retained for the name of the palatal series of tengwar consonants, the <i><a l="q" v="tyelpetéma">tyelpetéma</a></i> (LotR/1120), but in ordinary use (and most names) the forms <i>telpë</i> or <i>telep-</i> (in compounds) were used.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="telpe¹">telpe</a></i> based on the early root ᴱ√<i><a l="ep" v="TELEPE">TELEPE</a></i>, but its Gnomish cognate was G. <i><a l="g" v="celeb">celeb</a></i> (QL/91). Tolkien did not explain this difference in these early documents from the 1910s. In Early Noldorin Word-lists of the 1920s he had ᴱQ. <i><a l="eq" v="telpe¹">telqe</a></i> and ᴱN. <i><a l="en" v="celeb">celeb</a></i> “silver” derived from primitive ᴱ✶<i><a l="ep" v="kelekwé">kelekwé</a></i>, explaining initial <i>t</i> in the Qenya form as the result of dissimilation away the <i>kw</i> (PE13/140).</p> <p>In <i>The Etymologies</i> of the 1930s Tolkien introduced a root ᴹ√<i><a l="mp" v="KYELEP">KYELEP</a></i> “silver” as an alternate to ᴹ√<i>TELEP</i>, with derivatives ᴹQ. <i><a l="mq" v="telpe">telpe</a></i> or <i>tyelpe</i>, N. <i><a l="n" v="celeb">celeb</a></i> and ᴹT. <i><a l="mt" v="telpe">telpe</a></i>  …
+  [735999269] ᴹQ. telpe «silver» (n)
+    источники: Ety/KYELEP.009, Ety/KYELEP.010, Ety/KYELEP.046, Ety/KYELEP.047, EtyAC/KYELEP.011, PE22/023.1204, PE22/052.0502
+    [3872515745] ᴱQ. telpe¹ «silver; money» (n)
+      источники: GL/25.7508, GL/25.7904, LT1/100.4211, LT1A/Ilsaluntë.053, LT1A/Telimpë.011, LT1A/Telimpë.012, PE13/140.4901, PE13/154.5706, PE14/054.2214, PME/091.3202, QL/091.2101, QL/091.2102 …
+      [1715198117] ᴱQ. telempe «silver» (n)
+        источники: 
+        см.: ᴱQ. telpe¹
+      [2614165961] ᴱQ. telqe «silver» (n)
+        источники: 
+        см.: ᴱQ. telpe¹
+    [3347038379] ᴹQ. tyelpe «silver» (n)
+      источники: 
+      см.: ᴹQ. telpe
+  [2572136645] Q. tyelpë «silver» (n)
+    источники: Let/426.0205, NM/349.2608, NM/349.2609, PM/356.1709, UT/266.2801, UT/266.2802
+[1601162693] Q. lingwë «fish» (n)
+  источники: NM/336.3409
+  от: ᴹ✶ LIW
+  заметка Eldamo (Пол Штрак): <p>A word for “fish” appearing in its plural form <i>lingwi</i> “fish” in notes on <i>The Lands and Beasts of Númenor</i> from 1965 (NM/336) and appearing as ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” from primitive ᴹ✶<i><a l="mp" v="liñwi">liñwi</a></i> under the root ᴹ√<i><a l="mp" v="LIW">LIW</a></i> in <i>The Etymologies</i> of the 1930s (Ety/LIW).</p> <p><b>Conceptual Development:</b> Tolkien had ᴱQ. <i><a l="eq" v="ingwe">ingwe</a></i> “fish” under the early root ᴱ√<i><a l="ep" v="IWI">IWI</a></i> “fish” in the <i>Qenya Lexicon</i> of the 1910s (QL/43), and this word was also mentioned in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/43). The word {<i>engwe</i> &gt;&gt;} <i>ingwe</i> appeared unglossed in Early Qenya Word-lists of the 1920s (PE16/145). ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” with initial <i>l</i> first emerged in <i>The Etymologies</i> of the 1930s, as noted above.</p>
+  [4293989811] ᴹQ. lingwe «fish» (n)
+    источники: Ety/LIW.005
+    [2699251405] ᴱQ. ingwe «fish» (n)
+      источники: PE16/145.5601, PE16/145.5702, PME/043.7203, QL/043.7001, QL/043.7002, QL/049.1201-2, QL/091.2601-2, QL/097.0602
+    [1434550297] ᴱQ. lingwe «snake, worm» (n)
+      источники: PE16/145.1701, PME/054.2902, QL/054.2201, QL/054.2203
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “snake” with variants <i>lingwe</i> and <i>lingo</i>, an elaboration of ᴱQ. <i><a l="eq" v="lin²">lin</a></i> (<i>ling-</i>) of the same meaning (QL/54). <i>Lingwe</i> “snake” also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/54), but in Early Qenya Word-lists of the 1920s it was glossed “worm” (PE16/145). In later writings, <i><a l="q" v="lingwë">lingwë</a></i> was “fish” (NM/336; Ety/LIW).</p>
+      [333679869] ᴱQ. lingo «snake» (n)
+        источники: 
+        см.: ᴱQ. lingwe
+
+=== Z209 — разметка: балл 1, механизм img, мотив: адрес — указующее имя; сочинено
+[1238520019] ᴺQ. tengessë «address, (lit.) indication-name» (n)
+  источники: 
+  элементы: ✶ TEÑ, Q. essë¹
+[781413727] √TEÑ «indicate, signify, show, represent, betoken, mark, to point at» (root)
+  источники: PE17/044.3311, PE17/044.4108, PE17/044.4319, PE17/187.2101, PE17/187.2401, PE19/097.0806, PE22/149.0709, VT39/04.3801, VT39/15.4308, WJ/394.2405, WJ/394.3202
+  заметка Eldamo (Пол Штрак): <p>The first mention of this root was as ᴱ√<i><a l="ep" v="TEŊE">TEŊE</a></i> “know, understand” in the <i>Qenya Lexicon</i> of the 1910s where it had derivatives like ᴱQ. <i><a l="eq" v="tenge-">tenge-</a></i> “know, understand, grasp” and ᴱQ. <i><a l="eq" v="tengwe">tengwe</a></i> “knowledge, understanding” (QL/91). In <i>The Etymologies</i> of the 1930s, Tolkien instead gave {ᴹ√<i>TEƷ</i> &gt;&gt;} ᴹ√<i><a l="mp" v="TEÑ">TEÑ</a></i> “line, direction” with derivatives like ᴹQ. <i><a l="mq" v="tie">tie</a></i>/N. <i><a l="n" v="tê">tê</a></i> “line, way” and ᴹQ. <i><a l="mq" v="téra">téra</a></i>/N. <i><a l="n" v="tîr">tîr</a></i> “straight, right” (Ety/TEƷ, TEÑ). However, in the original layer of composition for the <i>Outline of Phonology</i> (OP2) from the early 1950s, Tolkien gave √<i><a l="p" v="TEG">TEG</a></i> for “line” and gave √<i>TEÑ</i> as the basis for Q. <i><a l="q" v="tenna³">tenna</a></i> “thought, notion, idea”, perhaps a restoration of its meaning from the 1910s (PE19/97).</p> <p>In another entry in <i>The Etymologies</i> of the 1930s, Tolkien derived ᴹQ. <i><a l="mq" v="tengwa">tengwa</a></i> from ᴹ✶<i><a l="mp" v="tekmā">tekmā</a></i> = ᴹ√<i><a l="mp" v="TEK">TEK</a></i> “write” + the instrumental suffix ᴹ✶<i><a l="mp" v="-mā">-mā</a></i> (Ety/TEK). The foundation of this derivation is the sound change whereby <a l="maq" v="voiceless stops were voiced before nasals">voiceless stops were voiced before nasals</a> in Ancient Quenya, thereafter nasalizing so that ᴹ✶<i>tekmā</i> &gt; <i>tegmā</i> &gt; <i>teñmā</i> &gt; <i>teñgwā</i> (PE19/43). This sound change was still in effect when Tolkien wrote the initial draft of <i>Outline of Phonology</i> (OP2) in the early 1950s (PE19/85-66 note #79), but at some later point Tolkien revised this rule so that th …
+  [2288411681] ᴱ√TEŊE «know, understand» (root)
+    источники: QL/091.6701
+  [4175113469] √TEW «show, sign, indicate» (root)
+    источники: 
+    см.: ✶ TEÑ
+[2808635967] Q. essë¹ «name» (n)
+  источники: LotR/1123.0701, MR/216.1005, MR/470.1901, MR/470.1903, PM/339.2012, UT/266.0410, UTI/epessë.016, VT42/17.1302-2, VT43/14.3001, WJ/359.1003-1
+  от: ᴹ✶ ES¹
+  [4080724511] ᴹQ. esse¹ «name» (n)
+    источники: Ety/ES.008, PE22/022.0105-2, PE22/022.1203, PE22/022.2804-2, PE22/051.0204, PE22/124.2305, PE22/124.4102, SD/047.0207
+    [1114125431] ᴱQ. en(we) «name» (n)
+      источники: QL/035.7201, QL/035.7202, QL/035.7301
+
+=== Z210 — разметка: балл 1, механизм img, мотив: теория — край мыслей (ср. область знания); сочинено
+[1430727037] ᴺQ. tennasta «theory (set of ideas)» (n)
+  источники: 
+  элементы: Q. tenna³, Q. -sta¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for “theory (set of ideas)” coined by Silmériel, posted on 2026-04-15 in the Vinyë Lambengolmor Discord Server (VLDS) as collective form of <i><a l="q" v="tenna³">tenna</a></i> “idea”.</p>
+[1557842935] Q. tenna³ «thought, notion, idea» (n)
+  источники: PE19/097.0712
+  [1468710403] ᴱQ. tengwet(ta) «idea, notion» (n)
+    источники: QL/091.7101, QL/091.7102
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+
+=== Z211 — разметка: балл 1, механизм img, мотив: перевести — перенести через, лат. transferre; сочинено
+[4073025011] ᴺS. tharchol- «to translate, (lit.) carry-across» (vb)
+  источники: 
+  элементы: ✶ THAR¹, ᴺS. col-
+[1341985269] √THAR¹ «*across, beyond» (root)
+  источники: PE17/014.3904, PE17/188.1601
+  заметка Eldamo (Пол Штрак): <p>Tolkien used a similar set of forms for “(a)cross” for Elvish throughout his life. The earliest of these was the unglossed root ᴱ√<i><a l="ep" v="TARA¹">TARA⁽¹⁾</a></i> in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="tara-">tara-</a></i> “cross, go athwart, cross rivers” and ᴱQ. <i><a l="eq" v="tarwe">tarwe</a></i> “cross, crucifix” (QL/89). In QL Tolkien gave a Gnomish form <i>tor</i>, but the <i>Gnomish Lexicon</i> itself had derived forms like G. <i><a l="g" v="taru¹">taru</a></i> “cross; crossing”, G. <i><a l="g" v="trantha-">trantha-</a></i> “to cross” and G. <i><a l="g" v="trath">trath</a></i> “passage, ford” (GL69, 71). The forms G. <i><a l="g" v="adr(a)">adr(a)</a></i>/ᴱQ. <i><a l="eq" v="arta">arta</a></i> “lying athwart; situated on far side” are clearly related (GL/17).</p> <p>There was another unglossed root in the <i>Qenya Lexicon</i>: {ᴱ√<i>SAŘA</i> &gt;&gt;} ᴱ√<i><a l="ep" v="ÞARA">SARA</a></i> with derivatives like ᴱQ. <i><a l="eq" v="sara-">sara-</a></i> “saw”, ᴱQ. <i><a l="eq" v="sarat">sarat</a></i> “plank”, and ᴱQ. <i><a l="eq" v="sarno">sarno</a></i> “table” (QL/82). Gnomish forms G. <i><a l="g" v="sard">sard</a></i> “table” vs. G. <i><a l="g" v="thar-">thar-</a></i> “saw (up)” may represent a blending with another root *ᴱ√<i>ÞARA</i> (GL/67, 71). However, Tolkien compared G. <i><a l="g" v="sard">sard</a></i> to G. <i><a l="g" v="thrad">thrad</a></i> [&lt; *<i>s(a)rat-</i>?] (GL/67), whereas G. <i><a l="g" v="thrad">thrad</a></i> “a board, shelf” was deleted from underneath G. <i><a l="g" v="thar-">thar-</a></i> (GL/71). Perhaps this means there was a conceptual shift of {ᴱ√<i>SARA</i> &gt;&gt;} *ᴱ√<i>ÞARA</i>, though G. <i><a l="g" v="thrad">thrad</a></i> “plank, board, shelf” was retained undeleted elsewhere i …
+  [1640128667] ᴹ√THAR¹ «across, beyond» (root)
+    источники: Ety/THAR.001
+    [1263023161] ᴱ√TARA¹ «*across» (root)
+      источники: GL/71.4205, LT2A/Taruithorn.046, QL/089.2301
+    [1532150429] ᴱ√ÞARA «*saw» (root)
+      источники: QL/082.1701, QL/082.2401
+      [1768551995] ᴱ√SARA¹ «*saw» (root)
+        источники: 
+        см.: ᴱ✶ ÞARA
+[1332357037] ᴺS. col- «to bear, carry, wear» (vb)
+  источники: 
+  от: ✶ KOL
+  заметка Eldamo (Пол Штрак): <p>A neologism based on the root √<i><a l="p" v="KOL">KOL</a></i> “bear, carry, wear”. I first saw it proposed by David Salo in the <i><a ref="VQP">VinQuettaParma Wiki</a></i> (VQP).</p>
+
+=== Z212 — разметка: балл 1, механизм img, мотив: сталь — стойкое железо; сочинено
+[2046445687] ᴺS. thornang «steel, (lit.) hard-iron» (n)
+  источники: 
+  элементы: S. thorn¹, S. ang
+  заметка Eldamo (Пол Штрак): <p>A neologism for “hard-iron” or “steel”, cognate to Q. <i><a l="q" v="tornanga">tornanga</a></i> “hard-iron”, which might also be used for “*steel”.</p>
+[1676570745] S. thorn¹ «steadfast» (adj)
+  источники: PE17/113.0105, PE17/113.4302
+[2297079921] S. ang «iron» (n)
+  источники: PM/347.0404, RC/020.3907, SA/anga.004
+  заметка Eldamo (Пол Штрак): <p>This was the word for “iron” in Sindarin and its conceptual precursors for much of Tolkien’s life. It was derived from primitive ✶<i><a l="p" v="angā">angā</a></i> of the same meaning (PM/347).</p> <p><b>Conceptual Development:</b> G. <i><a l="g" v="ang">ang</a></i> “iron” dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s (GL/19), and appeared regularly in Tolkien’s writings thereafter, always with the same form and meaning.</p>
+  [1651666321] N. ang «iron» (n)
+    источники: Ety/ANGĀ.006, Ety/WED.020-1
+    [140168657] ᴱN. ang «iron» (n)
+      источники: PE13/137.4401, PE13/159.9001, PE13/159.9005
+      [748087071] G. ang «iron» (n)
+        источники: GL/19.5901, GL/48.1301-2, LT1A/Angaino.067, LT1A/Angamandi.037, LT1A/Eriol.081, PE13/110.2501
+
+=== Z213 — разметка: балл 1, механизм img, мотив: гнездо — орлиный дом; сочинено
+[1213474257] ᴺS. thorombar «eagle’s nest, eyrie» (n)
+  источники: 
+  элементы: S. thoron, S. bâr
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Elaran, a combination of S. <i><a l="s" v="thoron">thoron</a></i> “eagle” and S. <i><a l="s" v="bâr">bâr</a></i> (<i>mb-</i>) “home”.</p>
+  [344515123] G. inthorn «eagle’s nest, eyrie» (n)
+    источники: GL/51.2501, GL/73.6102, LT2A/Ulmonan.033
+    элементы: G. in-, G. thorn
+    заметка Eldamo (Пол Штрак): <p>A noun in the <i>Gnomish Lexicon</i> of the 1910s glossed “eagle’s nest, eyrie”, a combination of G. <i><a l="g" v="thorn">thorn</a></i> “eagle” with the prefix G. <i><a l="g" v="in-">in-</a></i> “house of” (GL/51).</p>
+[1733139939] S. thoron «eagle» (n)
+  источники: Let/427.2801-1, PE22/159.0309, PE23/139.2001, PE23/139.2004, PE23/141.1607, SA/thoron.001, SA/thoron.008
+  заметка Eldamo (Пол Штрак): <p>The Sindarin word for “eagle”, derived from ✶<i><a l="p" v="thorono">thoronō̆</a></i> (Let/427, PE23/141). In notes from 1969 Tolkien gave its plural form as <i>theryn</i> (PE23/139).</p> <p><b>Possible Etymology:</b> The form of this word is difficult to explain if it is derived from primitive ✶<i>thoron(ŏ)</i>. Since <a l="s" v="final nasals vanished after vowels">final nasals vanished after vowels</a>, in the ordinary phonetic development of Sindarin it should have become <i>thôr</i>, a form that did appear as variant in <i>The Etymologies</i> of the 1930s (Ety/THOR, KIRIS). Tolkien himself suggested that the (Noldorin) word was a back-formation from the archaic genitive ON. <i><a l="on" v="thoron">thoronen</a></i> (Ety/THOR). While this specific genitive form did not survive in (Old) Sindarin, there are plenty of other mechanisms that might result in such a back-formation in Sindarin. For example, David Salo suggested that it could be a back-formation from its plural <i>theryn</i> (<a ref="GS">GS</a>/291), perhaps also influenced by ancient names where it still appeared, such as <i><a l="s" v="Thorondor">Thorondor</a></i> “King of Eagles”.</p> <p>A simpler explanation is that the primitive form is actual <i>thoronō</i>, as for example on PE23/141. But that would be inconsistent with Q. <i><a l="q" v="soron">soron</a></i> “eagle”.</p> <p><b>Conceptual Development:</b> In the <i>Gnomish Lexicon</i> of the 1910s this word appeared as G. <i><a l="g" v="thorn">thorn</a></i> (GL/73), which was also the usual form in names of this period. In Early Noldorin Word-lists of the 1920s it reappeared as ᴱN. <i><a l="en" v="thorn">thorn</a></i> (PE13/154), but in <i>The Etymologies</i> of the 1930s it appeared as N. <i><a l="n" v="thoron">thoron</a></i> beside the variant <i>th …
+  [2422607973] N. thoron «eagle» (n)
+    источники: Ety/KIRIS.012-1, Ety/KIRIS.015, Ety/THOR.011, Ety/THOR.013, Ety/THOR.015
+    [3179894527] ᴱN. thorn «eagle» (n)
+      источники: PE13/154.2101, PE13/154.2104
+      [1163113939] G. thorn «eagle» (n)
+        источники: GL/73.4501, LT1A/Sorontur.027
+    [794456987] N. thôr² «eagle» (n)
+      источники: 
+      см.: N. thoron
+  [3052165273] S. thorn² «eagle» (n)
+    источники: 
+    см.: S. thoron
+[1964807933] S. bâr «house, dwelling, home» (n)
+  источники: AotM/062.5600, AotM/062.5601, MR/373.2503, PE17/097.2402, PE17/109.0802, PE17/109.2711, PE17/163.3503, PE17/164.2907, PE17/164.2909, PE17/164.3915, PE17/164.4005, PE23/128.3818 …
+  заметка Eldamo (Пол Штрак): <p>The basic Sindarin word for “house, dwelling” derived from the root √<i><a l="p" v="MBAR">MBAR</a></i> “settle, dwell” (PE17/109; PE17/164). This Sindarin word (unlike its Quenya counterpart <i><a l="q" v="már">már</a></i>) can also be used to refer to the “house” of a clan or family, as in <i><a l="s" v="Bar Bëora">Bar Bëora</a></i> “House of Bëor” (WJ/230) and <i><a l="s" v="Narn e·mbar Hador">Narn e·mbar Hador</a></i> “*Tale of the House of Hador” (MR/373). It could also mean “-home (for a people)” in compound names for regions as in <i><a l="s" v="Eglamar">Eglamar</a></i> “Home of the Eglain” and <i><a l="s" v="Brithombar">Brithombar</a></i> (WJ/379; S/120), but it seems this use was archaic and in more recent names the trend was to use <i><a l="s" v="dôr">dôr</a></i> “land” (PE17/164).</p> <p>This word appears as both <i>bâr</i> with long <i>â</i> and <i>bar</i> with short <i>a</i>. As a general rule, it has a long <i>â</i> when used as an independent word, following the general Sindarin principle whereby <a l="s" v="short vowels generally lengthened in monosyllables">short vowels (usually) lengthened in monosyllables</a>. It has a short vowel when appearing in compounds or as a “pseudo-prefix” in names like <i><a l="s" v="Bar-en-Danwedh">Bar-en-Danwedh</a></i> “House of Ransom” (S/203).</p> <p><b>Conceptual Development:</b> This word dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s, where (adverbial?) G. <i><a l="g" v="bar">bar</a></i> appeared as a variant of G. <i><a l="g" v="barthi">barthi</a></i> or <i>barai</i> “at home, home” (GL/21). In the <i>Gnomish Lexicon</i> its noun form seems to be G. <i><a l="g" v="bara">bara</a></i> “home” (GL/21), but in the contemporaneous <i>Gnomish Grammar</i> it was <i>bar</i> “home” (GG/8). These Gnomish w …
+  [1319390463] N. bár «home; earth» (n)
+    источники: Ety/GAWA.034-1, Ety/MBAR.026-1, Ety/MBAR.028-1, Ety/MBAR.029-1, Ety/TAN.018-1, EtyAC/MBAR.013, PE22/035.2903, PE22/035.2911, PE22/036.3201, PE22/036.3204, PE22/036.3211, PE22/036.3212 …
+    [2724309937] ᴱN. bâr «house» (n)
+      источники: PE13/120.1401, PE13/120.1403, PE13/120.1406, PE13/120.3810, PE13/122.1601, PE13/122.1603, PE13/128.1205, PE13/138.7101, PE13/156.2801-2
+      [566204165] G. baur «house» (n)
+        источники: PE13/116.0301, PE13/116.0401
+        [3226503127] G. bar «home, dwelling» (n)
+          источники: GG/08.1701, GG/08.1703, GL/21.8508, LT1A/Eldamar.055, PE15/21.5701
+        [2130560695] G. bara «home, cottage» (n)
+          источники: GL/21.8701, GL/23.3601-1, GL/38.7603, LT2A/Mar Vanwa Tyaliéva.018-1
+          от: ᴱ✶ MBARA
+  [480528801] S. bar «house, dwelling, home» (n)
+    источники: 
+    см.: S. bâr
+
+=== Z214 — разметка: балл 1, механизм img, мотив: сварка — соединение искрами; сочинено
+[4026242583] ᴺQ. tillimya- «to weld, (lit.) spark-join» (vb)
+  источники: 
+  элементы: ✶ TIN, ᴺQ. limya-
+  заметка Eldamo (Пол Штрак): <p>A neologism for “to weld” coined by Luinyelle posted on 2025-01-30 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of √<i><a l="p" v="TIN">TIN</a></i> “spark” and <i><a l="nq" v="limya-">limya-</a></i> “join”, so more literally “spark-join”.</p>
+[3158934985] √TIN «sparkle, spark» (root)
+  источники: MR/388.2302, PE17/022.2613, PE17/066.3101, PE17/069.2012, PE17/184.3503, PE17/187.3301, RGEO/61.5203, SA/tin.001
+  заметка Eldamo (Пол Штрак): <p>The root √<i>TIN</i> was connected to Elvish words for twinkle and sparkle for much of Tolkien’s life. The root first appeared as ᴱ√<i><a l="ep" v="TINI">TINI</a></i> “twinkle” in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="tintya-">tintya-</a></i> “sparkle” and ᴱQ. <i><a l="eq" v="tinwe">tinwe</a></i> “star” (QL/92). The root also had derivatives in the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="tim">tim</a></i> “spark, gleam, (star)” and G. <i><a l="g" v="tintiltha-">tintiltha-</a></i> “twinkle” (GL/72). In <i>The Etymologies</i> of the 1930s he had the root ᴹ√<i><a l="mp" v="TIN">TIN</a></i> “sparkle, emit slender (silver pale) beams” with derivatives like ᴹQ. <i><a l="mq" v="tin-">tin-</a></i>/N. <i><a l="n" v="tinna-">tinna-</a></i> “glint” and ᴹQ. <i><a l="mq" v="tinwe">tinwe</a></i>/N. <i><a l="n" v="tinw">tinw</a></i> “spark, (small) star” (Ety/TIN). The root √<i>TIN</i> was mentioned regularly in his later writings with glosses like “spark” or “sparkle” (MR/388; PE17/22, 66).</p>
+  [4166388795] ᴹ√TIN «sparkle, emit slender (silver pale) beams» (root)
+    источники: Ety/DOMO.042, Ety/PEL(ES).047, Ety/SEL-D.038, Ety/THIN.003, Ety/TIN.001, Ety/TĀ.263, EtyAC/GIL.010, EtyAC/STIN.004, EtyAC/YEL.047
+    [3150468331] ᴱ√TINI «twinkle» (root)
+      источники: GL/70.9201, LT1A/Tinwë Linto.043, LT1A/Tinwë Linto.125, QL/092.6301
+[2007866263] ᴺQ. limya- «to link, join» (vb)
+  источники: 
+  от: ✶ LIM
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Tamas Ferencz based on √<i><a l="p" v="LIM">LIM</a></i> of the same meaning.</p>
+
+=== Z215 — разметка: балл 1, механизм img, мотив: слякоть — талая лужа; неологизировано с новой этимологией
+[2283884871] ᴺQ. tiquilin «thaw, melting snow, slush» (n)
+  источники: 
+  элементы: ᴺQ. tiqu-, ✶ LIN¹
+  [3488064341] ᴱQ. tiqilin «thaw, melting snow, slush» (n)
+    источники: QL/092.8401, QL/092.8402
+    заметка Eldamo (Пол Штрак): <p>This word appeared as ᴱQ. <i><a l="eq" v="tiqilin">tiqilin</a></i> “a thaw, melting snow, slush” with stem form <i>tiqilind-</i> as an elaboration of ᴱQ. <i><a l="eq" v="tiqile">tiqile</a></i> “melting, thawing, thaw” (QL/92).</p> <p><b>Neo-Quenya:</b> I think this word can be salvaged as ᴺQ. <i><a l="nq" v="tiquilin">tiquilin</a></i>, but I would revise its etymology to be a combination of ᴺQ. <i><a l="nq" v="tiqu-">tiqu-</a></i> “melt” and √<i><a l="p" v="LIN¹">LIN¹</a></i> “pool”.</p>
+[3861330753] ᴺQ. tiqu- «to melt, thaw» (vb)
+  источники: 
+  от: ᴺ✶ TIKW
+  [4214254535] ᴱQ. tiqi- «to melt, thaw» (vb)
+    источники: GL/70.4906, PE14/056.0608, PE14/058.1403, PE14/058.1404, PE14/058.1406, QL/092.8201, QL/092.8204
+    [2022466591] ᴱQ. tiq- «*to melt, thaw» (vb)
+      источники: 
+      см.: ᴱQ. tiqi-
+[2544610491] √LIN¹ «pool, mere, lake» (root)
+  источники: PE17/145.4312, PE17/160.1401
+  заметка Eldamo (Пол Штрак): <p>A root for “pool, mere, lake” appearing in etymological notes from 1957 (PE17/145, 160), and also appearing as ᴹ√<i><a l="mp" v="LIN¹">LIN¹</a></i> “pool” in <i>The Etymologies</i> of the 1930s (Ety/LIN¹). In both instances it was the second element in Q. <i><a l="q" v="ailin">ailin</a></i> “(large) lake”, and so connected to S. <i><a l="s" v="ael">ael</a></i> “lake” (N. <i><a l="n" v="oel">oel</a></i>) as suggested by Christopher Tolkien (SA/lin¹). In the 1957 notes Tolkien said the root √<i>LIN</i> had a “Sindarin differentiation &gt; <i>glin-</i>” (PE17/160), but I can find no indication of this in any attested words.</p> <p>In <i>The Etymologies</i> of the 1930s it was connected to ᴹ√<i><a l="mp" v="LINKWI">LINKWI</a></i> with derivatives ᴹQ. <i><a l="mq" v="linqe">linqe</a></i>/N. <i><a l="n" v="lhimp">lhimp</a></i> “wet” and N. <i><a l="n" v="lhimmid(a)-">lhimmid</a></i> “moisten” (Ety/LINKWI; EtyAC/LINKWI). This is turn was probably a later iteration of the early root ᴱ√<i><a l="ep" v="LIQI">LIQI</a></i> “flow, water; clear, transparent” with derivatives like ᴱQ. <i><a l="eq" v="linqe">linqe</a></i> “water”, ᴱQ. <i><a l="eq" v="liqin(a)">liqin(a)</a></i> “wet” and ᴱQ. <i><a l="eq" v="liqis">liqis(tea)</a></i> “transparence (transparent)” (QL/54). For purposes of Neo-Eldarin, I think it is best to assume the “wetness” senses were transferred to ᴹ√<i><a l="mp" v="LINKWI">LINKWI</a></i>, but I think it is worth positing a Neo-Eldarin root *ᴺ√<i><a l="np" v="LIKWIS">LIKWIS</a></i> “clear, transparent” to preserve words associated with tranparency.</p> <p>This root may be associated with √<i><a l="p" v="LIN²">LIN²</a></i> “make a musical sound”; see that entry for details.</p>
+  [1759858517] ᴹ√LIN¹ «pool» (root)
+    источники: Ety/AY.018, Ety/KHIS.044, Ety/LIN¹.001
+
+=== Z216 — разметка: балл 1, механизм img, мотив: бардак — троллья нора (ср. свинарник); сочинено
+[4110520253] ᴺQ. torcotun «mess, shambles, (lit.) troll-hole» (n)
+  источники: 
+  элементы: ᴺQ. Torco, ᴹQ. tundo²
+[2829717375] ᴺQ. Torco «Troll» (n)
+  источники: 
+[3769968199] ᴹQ. tundo² «hole» (n)
+  источники: PE21/08.3516, PE21/08.3601, PE21/08.3603, PE21/09.0403, PE21/09.0406, PE21/10.0602, PE21/11.0201, PE21/11.0202, PE21/11.0203, PE21/11.0204, PE21/11.0205, PE21/11.0206 …
+  [1565851591] ᴱQ. tunda «hole» (n)
+    источники: PE13/122.0804, PE13/165.6403
+    от: ᴱ✶ TUM(B)U
