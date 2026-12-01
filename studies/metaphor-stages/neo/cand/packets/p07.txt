@@ -1,0 +1,274 @@
+=== Z073 — разметка: балл 2, механизм mph-q, мотив: дымить — сумеречно мутнеть; сочинено
+[806922619] ᴺS. ysgia- «to smoke (intr.)» (vb)
+  источники: 
+  от: ✶ USUK
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Paul Strack as an intransitive verb for “to smoke”, inspired by Shihali’s neologism ᴺQ. <i><a l="nq" v="ustya-">ustya-</a></i> &lt; *<i>us(u)kya-</i>. In Sindarin the ancient <a l="s" v="[sk], [sp] usually became [sg], [sb]"><i>sk</i> became <i>sg</i></a>, while the <a l="s" v="short [a], [o], [u] became [e], [œ], [y] preceding [i]"><i>u</i> became <i>y</i> before <i>i</i></a>. Older versions of this Lexicon vacillated between <i>esgia-</i> and <i>ysgia-</i> based on differing theories on how vowel affection works in Sindarin.</p>
+[3385955907] √USUK «dusk, evening» (root)
+  источники: PE18/100.1813, PE21/71.3504
+  заметка Eldamo (Пол Штрак): <p>This root has a long history in Tolkien’s Elvish languages, but its meaning shifted over time. The earliest iteration of this root was unglossed ᴱ√<i><a l="ep" v="ṢQṢ">ṢQṢ</a></i> in the <i>Qenya Lexicon</i> of the 1910s (marked by Tolkien with a “?”) with derivatives like ᴱQ. <i><a l="eq" v="usqe">usqe</a></i> “fog” and G. <i><a l="g" v="usc">usc</a></i> “fog, mist” (QL/98; GL/75). In <i>The Etymologies</i> of the 1930s Tolkien had unglossed ᴹ√<i><a l="mp" v="USUK">USUK</a></i> with derivatives like ᴹQ. <i><a l="mq" v="usqe">usqe</a></i> “reek” and N. <i><a l="n" v="osp">osp</a></i> “smoke” (Ety/USUK). In both the first and second version of <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1) and around 1950 (TQ2) Tolkien had √<i>USUK</i> &gt; Q. <i><a l="q" v="usquë">usquë</a></i> “dusk” (PE18/50, 100). In <i>Common Eldarin: Noun Structure</i> Tolkien had primitive ✶<i>usuk</i> “dusk, evening”, again with derivative Q. <i><a l="q" v="usquë">usquë</a></i> (PE21/71). For purposes of Neo-Eldarin, I would stick with the 1930s sense “*smoke, reek” for this root, as Elvish languages already have plenty of roots for “dusk”.</p>
+  [2071767617] ᴹ√USUK «*reek, smoke; dusk» (root)
+    источники: Ety/USUK.001, PE18/050.0603
+    [69862579] ᴱ√ṢQṢ «*fog, mist» (root)
+      источники: QL/098.7403
+
+=== Z074 — разметка: балл 1, механизм img, мотив: косметика — доделка лица, англ. make-up; сочинено
+[1510008071] ᴺQ. (sir)ritwa «make-up, (lit.) substance for adding finishing touches» (n)
+  источники: 
+  элементы: ✶ STIR, ✶ SRIT, ✶ -mā
+  заметка Eldamo (Пол Штрак): <p>A neologism for “make-up” coined by Luinyelle posted on 2024-08-14 in the Vinyë Lambengolmor Discord Server (VLDS), derived from a combination of √<i><a l="p" v="STIR">STIR</a></i> “face”, √<i><a l="p" v="SRIT">SRIT</a></i> “complete a work” and the instrumental suffix ✶<i><a l="p" v="-mā">-mā</a></i>. Its full form is <i>sirritwa</i>, which may be shortened to <i>ritwa</i>.</p>
+[2015886571] √STIR «face» (root)
+  источники: 
+  от: ✶ TIR
+  заметка Eldamo (Пол Штрак): <p>The root *√<i>STIR</i> is implied by the names <i><a l="q" v="Elestirnë"/></i> “Star-brow” (UT/184) and <i><a l="q" v="Carnistir"/></i> “Red-face” (PM/353), as well as the primitive word ✶<i><a l="p" v="stīrē"/></i> “face” (VT41/10). It is probably an <a l="p" v="s-fortification"/> of the root <i><a l="p" v="TIR"/></i> “watch”. It likely replaces the root ᴹ√<i><a l="mp" v="THĒ">THĒ</a></i> “look (see or seem)” from <i>The Etymologies</i> of the 1930s with derivatives like N. <i><a l="n" v="thia-">thio</a></i> “to seem” and N. <i><a l="n" v="thîr">thîr</a></i> “look, face, expression, countenance”, the latter providing an earlier etymology for N. <i><a l="n" v="Cranthir">Cranthir</a></i> “Ruddy-face” (Ety/THĒ). The original gloss of this 1930s root was “perceive, see” (EtyAC/THĒ). This deleted gloss in turn indicates that 1930s ᴹ√<i>THĒ</i> was itself a later iteration of 1910s ᴱ√<i><a l="ep" v="SEHE">SEHE</a></i> [þeχe] from the <i>Qenya Lexicon</i>, which was mostly connected to eye-words but also had derivatives like ᴱQ. <i><a l="eq" v="sehta-">sehta-</a></i>/G. <i><a l="g" v="thê-">thê-</a></i> “see” (PE12/21; QL/82; GL/72); see the entry √<i><a l="p" v="KHEN">KHEN</a></i> for the later derivation of eye-words.</p>
+  [3966564743] ᴹ√THĒ «look (see or seem)» (root)
+    источники: Ety/GOS.042, Ety/KARÁN.017, Ety/THĒ.001, EtyAC/THĒ.001
+[1599566955] √SRIT «to complete a work or design» (root)
+  источники: PE17/145.4415, PE17/151.1104, PE17/182.3001, PE17/185.2201, PE17/185.2202, PE17/185.2901
+  заметка Eldamo (Пол Штрак): <p>A root appearing with variant form √<i>RIT</i> (marked with a “?”) in Quenya Notes (QN) from 1957 where it was contrasted with √<i><a l="p" v="DEL²">DEL</a></i> “fair” (PE17/151). Tolkien said it was a stem of varied significance and described its meaning as follows:</p> <blockquote>The basic sense being probably one of craft: “to complete a work or design, to add the final details and finishing touches”, hence to decorate, qualify, modify, variegate etc. Hence *<i>raitē</i> was used of all those details and special characteristics belonging to an individual of a sort; or to a subdivision of a kind. It could thus be translated often “peculiar hue”, (special) fashion - but it was only applied to details and characteristics that were fair (PE17/185).</blockquote> <p>The only derivatives of this root Tolkien gave were S. {<i>raed</i> &gt;&gt;} <i><a l="s" v="rhaed">rhaed</a></i> apparently also meaning “peculiar hue, (special) fashion” which in suffixal form <i>-r(h)ed</i> applied to colours and shapes, as well as the word <i>rhîd</i> of unclear meaning. Given the possible association with colours, it is conceivable this root is a later iteration of ᴹQ. <i><a l="mq" v="laite">laite</a></i> “colour” from the early 1930s (PE21/7), but that’s a pretty big stretch.</p>
+  [3508935249] √RIT «to complete a work or design» (root)
+    источники: 
+    см.: ✶ SRIT
+[2823618849] ✶ -mā «instrumental suffix» (suf)
+  источники: PE17/044.3504, PE17/068.0702, PE17/108.1104, PE17/180.0610, PE18/101.0406, PE18/101.0415, PE18/101.1402, PE18/101.1407, PE22/138.4014, PE22/149.0607, PE23/144.0515, VT47/19.1810 …
+  [2361516031] ᴹ✶ -mā «passive suffix, the result of a processs» (suf)
+    источники: PE18/051.2904
+
+=== Z075 — разметка: балл 1, механизм img, мотив: эпоха — второе рождение, ср. «Возрождение»; сочинено
+[3486256673] ᴺQ. Ennosta «Renaissance» (n)
+  источники: 
+  элементы: Q. en-, ᴺQ. nosta
+  заметка Eldamo (Пол Штрак): <p>A neologism for the “Renaissance” in the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of Q. <i><a l="q" v="en-">en-</a></i> “re-” and [ᴱQ.] <i><a l="nq" v="nosta">nosta</a></i> “birth”.</p>
+[3090082541] Q. en- «re-, again» (pref)
+  источники: PE17/068.3502, PE17/068.3702, UT/317.0404, VT41/16.2608
+  от: ✶ EN
+  заметка Eldamo (Пол Штрак): <p>The usual Quenya prefix for “re-, again” (PE17/68; UT/317), used in words like <i><a l="q" v="enquanta-">enquanta-</a></i> “refill” (LotR/377) and <i><a l="q" v="entul-">entul-</a></i> “return” (S/195). It is derived from the root √<i><a l="p" v="EN">EN</a></i>.</p> <p><b>Conceptual Development:</b> The word ᴱQ. <i><a l="eq" v="antulu-">antulu-</a></i> “return” from the 1910s indicates that ᴱQ. <i><a l="eq" v="an-">an-</a></i> is a possible precursor to <i>en-</i>.</p>
+  [2567390943] ᴱQ. an- «re-» (pref)
+    источники: 
+[3934533383] ᴺQ. nosta «birth, ⚠️birthday» (n)
+  источники: 
+  элементы: Q. nosta-
+  [4060587609] ᴱQ. nosta «birth, birthday» (n)
+    источники: LT1A/Valinor.072, PE15/32.0704, QL/066.6501
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="nosta">nosta</a></i> “birth, birthday” in the <i>Qenya Lexicon</i> of the 1910s derived from the early root ᴱ√<i><a l="ep" v="NŌ">NŌ</a></i> “become, be born” (QL/66).</p> <p><b>Neo-Quenya:</b> As the root √<i><a l="p" v="NŌ/ONO">NŌ</a></i> survived in Tolkien’s later writings with very similar meanings, I’d retain ᴺQ. <i><a l="nq" v="nosta">nosta</a></i> for purposes of Neo-Quenya, but I’d limit its use to “birth”. For “birthday” I’d use ᴺQ. <i><a l="nq" v="nostarë">nostarë</a></i>, a neologism that has been in use for so long that I cannot identify where it came from.</p>
+
+=== Z076 — разметка: балл 1, механизм img, мотив: предвидеть — видеть последующее (ср. лат. providere); сочинено
+[1459408197] ᴺS. abgen- «to foresee, expect» (vb)
+  источники: 
+  элементы: S. ab, S. cen-
+[323464029] S. ab «after [of time]» (prep)
+  источники: WJ/387.3001-1
+  от: ✶ PĀ/APA
+  заметка Eldamo (Пол Штрак): <p>A prefix for “after” seen in words like <i><a l="s" v="Abonnen">Abonnen</a></i> “After-born” and <i><a l="s" v="aphad-">aphad-</a></i> “follow” = <i>ab</i> + <i><a l="s" v="pad-">pad-</a></i> “*After-walk” (WJ/387). S. <i>ab</i> is the equivalent of Q. <i><a l="q" v="apa¹">apa</a></i> of the same meaning.</p> <p><b>Conceptual Development:</b> A likely precursor is G. <i><a l="g" v="ob">ob</a></i> “after, close behind (time and place)” from the <i>Gnomish Lexicon</i> of the 1910s (GL/61), probably based on some form of the early root ᴱ√<i><a l="ep" v="POT-I">POT-I</a></i> having to do with behind and after (QL/75). Drafts of the <i>Lord of the Rings</i> appendixes had a prefix <i><a l="s" v="eb">eb</a></i> probably meaning “*before” in the month names <i><a l="n" v="Ebloer">Ebloer</a></i> &gt;&gt; <i><a l="s" v="Eblaer">Eblaer</a></i> “*Before-summer” as opposed to <i><a l="n" v="Cadloer">Cadloer</a></i> &gt;&gt; <i><a l="s" v="Cadlaer">Cadlaer</a></i> “*After-summer” (PM/135-136).</p> <p><b>Neo-Sindarin:</b> In Tolkien’s later writings, the Quenya equivalent <i><a l="q" v="epë">epë</a></i> was usually used for “after (of time)”, so I would not use S. <i>eb</i> for “before”. I would, however, use <i>ab</i> for “after” as both a prefix and preposition. Based on Quenya usage, S. <i>ab</i> is probably limited to “after” of time, not place.</p>
+  [3873479807] S. eb «?before» (prep)
+    источники: PM/136.1606-1
+    от: ✶ epe
+    [561080031] N. eb «?before» (prep)
+      источники: PM/136.0103-1
+      от: ᴹ✶ epe
+      [2221776847] G. ob «after, close behind (time and place)» (prep)
+        источники: GL/61.8501
+        от: ᴱ✶ POT-I
+[1590244863] S. cen- «to see, perceive, look» (vb)
+  источники: PE17/037.2001-2, PE17/148.1904-2, PE17/181.0807-2
+  от: ✶ KEN
+
+=== Z077 — разметка: балл 1, механизм img, мотив: ответственность — способность ответить; лат. respondere; сочинено
+[1860797683] ᴺQ. ahtarulas(së) «responsibility, (lit.) aptitude to react» (n)
+  источники: 
+  элементы: ᴺQ. ahtar-, Q. -ula
+[2990729233] ᴺQ. ahtar- «to do back, react; ⚠️to requite, avenge» (vb)
+  источники: 
+  элементы: ✶ AT, Q. car-
+  [4040996631] Q. ahtar- «to do back, react; to requite, avenge» (vb)
+    источники: PE17/166.1911, PE17/166.1912
+    элементы: Q. at(a)-, Q. car-
+    заметка Eldamo (Пол Штрак): <p>In notes from around 1959 Tolkien had a verb <i>akkar-</i> or <i>ahtar-</i>, cognate to S. <i><a l="s" v="achar-">achar-</a></i> “do back, react; requite; avenge” as combination of √<i><a l="p" v="AT">AT</a></i> “back” (related to √<i><a l="p" v="ATATA">AT-TA</a></i> “two”) and √<i><a l="p" v="KAR">KAR</a></i> “do” (PE17/166). This etymology was rejected when Tolkien decided that, as a prefix, <i><a l="q" v="at(a)-">at-</a></i> meant “re- of the same or other agent in repeating (more or less similarly) a previous action” and in Q. “only in literal sense of second time, double”. It was thus not suitable for “avenge”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I think ᴺQ. <i><a l="nq" v="ahtar-">ahtar-</a></i> can be salvaged in the more limited sense “to do back, react”.</p>
+    [2966543841] Q. accar- «to do back, react; to requite, avenge» (vb)
+      источники: 
+      см.: Q. ahtar-
+[1754951981] Q. -ula «likelihood or aptitude» (suf)
+  источники: PE22/137.0801-2
+  [3050249593] ᴹQ. -ula «verbal adjective (likelihood, aptitude), apt to, likely to do so» (suf)
+    источники: PE22/097.2112, PE22/111.1403
+
+=== Z078 — разметка: балл 1, механизм img, мотив: «может-время» — время от времени; сочинено
+[4025953171] ᴺQ. ailumë² «sometimes, at times» (adv)
+  источники: 
+  элементы: Q. ai², Q. lúmë¹
+[4053066113] Q. ai² «supposing, suppose, maybe» (adv)
+  источники: PE22/138.3310-1
+  заметка Eldamo (Пол Штрак): @@@ The gloss “any” was suggested by Tamas Ferencz and Robert Reynolds based on <i><a l="q" v="aiquen"/></i> “if anybody, whoever”. NQNT also uses <i>aiquen</i> in the sense “anybody”.
+  [3839065367] ᴹQ. ai «supposing, suppose, maybe» (adv)
+    источники: PE22/097.3603, PE22/120.1712, PE22/121.0412, PE22/122.0402
+[3389605587] Q. lúmë¹ «time; period of time; hour» (n)
+  источники: Let/265.0109, Let/425.4314, LotR/0081.0105, PE17/013.0802, PE17/013.0805, PE17/013.0809, PE17/013.0901, PE17/013.0911, PE17/135.2515, PE17/168.1511, PE23/128.2216, VT43/34.1601 …
+  от: ᴹ✶ LU
+  заметка Eldamo (Пол Штрак): <p>This was the Quenya word for “time” for much of Tolkien’s life. It first appeared in the <i>Qenya Lexicon</i> of the 1910s which had ᴱQ. <i><a l="eq" v="lúme">lúme</a></i> “time” under the early root ᴱ√<i><a l="ep" v="LUHU">LUHU</a></i> (QL/56), and was glossed “time” in the <i>Early Qenya Grammar</i> (EQG) of the 1920s (PE14/51, 84). ᴹQ. <i><a l="mq" v="lúme">lúme</a></i> “time” appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="LU">LU</a></i> (Ety/LU), and was glossed “time” in <i>Quenya Verbal System</i> (QVS) from 1948 (PE23/100, 108). In etymological notes from around 1959, Tolkien said <i>lúme</i> “time” was derived from √<i><a l="p" v="UL">ULU</a></i> “flow” (PE17/168).</p> <p>One notable use for <i>lúme</i> was in the phrase <i><a l="q" v="elen síla lúmenn’ omentielvo">elen síla lúmenn’ omentielvo</a></i> “a star shines on the hour of our meeting” (LotR/81). On this basic, it seems <i>lúme</i> can (like English) be used to refer to a period of time. Tolkien confirmed this in notes on the <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s, where he said it was “<i>lúme</i>, time (a period of time however long, if limited)” (PE17/13). It is also used to refer to a time period in a phrase from QVS from 1948: [ᴹQ.] <i><a l="mq" v="andalúme Eldar oianer Valinoresse, masse oiar sí">andalúme Eldar oianer Valinoresse</a></i> “for a long while [long time] the Elves lived in Valinor” (PE22/125).</p> <p>Tolkien used <i>lúme</i> in a similar way in Quenya Prayers from the 1950s: <i><a l="q" v="sí ar lúmessë ya firuvammë: násië">sí ar lúmessë ya firuvammë: násië</a></i> “now and at the hour of our death: Amen” (VT43/28). Here, though, it seems to mean a moment in time. It also seems to refer …
+  [3407740089] ᴹQ. lúme «time, hour» (n)
+    источники: Ety/LU.003, PE22/125.0707, PE23/100.1303, PE23/108.1909, PE23/110.1409, PE23/110.2820, RS/324.4404
+    [3190551771] ᴱQ. lúme «time» (n)
+      источники: PE14/051.1303, PE14/084.1811, PE15/68.4602-2, PME/056.8508, QL/056.7501, QL/056.7502, QL/056.8409, QL/071.5301-2
+
+=== Z079 — разметка: балл 1, механизм img, мотив: камень, растущий вверх; ср. «растёт» о сталагмите; сочинено
+[977060453] ᴺQ. ambalasar «stalagmite, (lit.) up-growing stone» (n)
+  источники: 
+  элементы: Q. amba¹, Q. ala-¹, Q. sar
+  заметка Eldamo (Пол Штрак): <p>A neologism for “stalagmite” coined by Luinyelle in a 2022 Discord discussion of words for stones, a combination of <i><a l="q" v="amba¹">amba</a></i> “up”, <i><a l="q" v="ala-¹">ala-¹</a></i> “grow”, and <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>) “stone”.</p>
+[615438895] Q. amba¹ «up(wards)» (adv)
+  источники: PE17/082.1402, PE17/091.1615, PE17/157.2712, PM/354.0203, RC/385.0112, UT/255.1008
+  заметка Eldamo (Пол Штрак): <p>An adverb for “up(wards)” derived from the root √<i><a l="p" v="AM²">AM</a></i> “up” (PE17/157; Ety/AM²). In one place Tolkien said it “is generally limited to the qualification of words signifying or implying motion: especially ‘rise, ascend, climb, grow etc.’ (PE17/91)”, but that was not the case in (for example) <i><a l="q" v="Ambarussa">Ambarussa</a></i> “Top-russet” (PM/354), so this rule was not universal.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="amu">amu</a></i> “up(wards)” reflecting the earliest form of the root ᴱ√<i><a l="ep" v="AM(U)">AM(U)</a></i> (QL/30), but by the 1920s it was <i>amba</i> “up” (PE13/137; PE16/62), a form that was retained thereafter. In one place in <i>The Etymologies</i> of the 1930s Tolkien gave it an alternate form <i>ama</i> beside <i>amba</i> (Ety/UNU), but since this was as an element in ᴹQ. <i><a l="mq" v="amatikse">amatikse</a></i> “above dot” (Ety/TIK; EtyAC/UNU) I think it is more likely a variant of prefixal <i><a l="q" v="am-">am-</a></i> “up”.</p>
+  [2631429853] ᴹQ. amba «up(wards)» (adv)
+    источники: Ety/AM².011, Ety/UNU.014, Ety/UNU.015, PE22/021.3114
+    [2420728285] ᴱQ. amba «up» (adv)
+      источники: PE13/137.0105, PE13/159.2707, PE13/159.2802, PE16/062.3202
+      [3991928175] ᴱQ. amu «up(wards)» (adv)
+        источники: QL/030.7601
+    [3745838847] ᴹQ. ama «up» (adv)
+      источники: 
+      см.: ᴹQ. amba
+[1613809687] Q. ala-¹ «to plant, grow» (vb)
+  источники: PE17/100.2501, PE17/132.0806, PE17/132.0906, PE17/132.1006, PE17/132.1106, PE17/132.1206, PE17/132.1306, PE17/132.1406, PE17/132.1506, PE17/132.1606, PE17/132.1706, PE17/132.1806 …
+  от: ✶ GAL²
+  заметка Eldamo (Пол Штрак): <p>A verb glossed “plant, grow” in notes on <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s discussing the derivation of S. <i><a l="s" v="galenas">galenas</a></i> “pipeweed” (PE17/100). The verb <i>ala-</i> was used several times in verb charts, such as illustrating pronominal suffixes (PE17/132) or giving the inflections of <a l="q" v="a-verbs">a-verbs</a> (PE22/164).</p> <p><b>Conceptual Development:</b> As suggested by Gilson, Welden and Hostetter, the earliest appearance of this verb might be in the phrase ᴱQ. <i><a l="eq" v="alildon ornin lassevarnen">alildon ornin lassevarnen</a></i>, which seems to mean something like “*grow trees leaf-brown” (PE16/80). The word element (and verb?) ᴹQ. <i><a l="mq" v="al-">’al</a></i> appeared under the root ᴹ√<i><a l="mp" v="GAL²">GALA</a></i> “thrive” in <i>The Etymologies</i> of the 1930s (Ety/GALA). The first iteration of this root had the glosses “grow, thrive, prosper, be healthy, be glad” along with a word element (and verb?) <i>al-</i>, but the gloss “grow” was deleted along with a statement that “grow is <i><a l="mq" v="ol-">ol-</a></i>” (Ety/GAL(AS)).</p> <p>Indeed, the verb ᴹQ. <i><a l="mq" v="ala-">’alā-</a></i> “grow” appeared in <i>Quendian &amp; Common Eldarin Verbal Structure</i> (EVS1: PE22/98) from the late 1940s and again in the <i>Quenya Verbal System</i> from 1948 (QVS: PE22/106 note #39), but in the latter document it was replaced by ᴹQ. <i><a l="mq" v="ola-">ola-</a></i> “grow” (PE22/113 note #80). However, in <i>Common Eldarin: Verb Structure</i> (EVS2) from the early 1950s, primitive ✶<i><a l="p" v="galā-">galā-</a></i> was restored, but with a more specific sense “grow (of plants)”, as opposed to ✶<i><a l="p" v="olā-">olā-</a></i> “become, come into …
+  [2137837565] ᴹQ. al- «to thrive» (vb)
+    источники: Ety/GALA.010, EtyAC/GAL(AS).058
+  [1824980765] ᴹQ. ala- «to grow» (vb)
+    источники: PE22/098.1811, PE22/106.1610, PE22/106.3708, PE22/106.3715, PE22/106.3717, PE22/107.4304, PE22/109.1011, PE22/109.3001, PE22/109.3008, PE22/112.0412, PE22/113.4309, PE22/116.3104 …
+    [1614280127] ᴱQ. ala- «?to grow» (vb)
+      источники: PE16/080.2101
+      от: ᴱ✶ ALA²
+[3855390275] Q. sar «stone (small)» (n)
+  источники: LotR/0375.1514-2
+  заметка Eldamo (Пол Штрак): <p>A word for “stone”, most notably in the name Q. <i><a l="q" v="Elessar">Elessar</a></i> “Elfstone” (LotR/375). The genitive for that name was given as <i>Elesarno</i> (PE22/158; VT49/28), so the stem for this word is probably <i>sarn-</i>, especially given its better-attested Sindarin cognate S. <i><a l="s" v="sarn">sarn</a></i>. It is a derivative of the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, and referred to a small (individual) stone (Ety/SAR), as opposed to Q. <i><a l="q" v="ondo">ondo</a></i> which is stone as a material or large rocks or bodies of stone.</p> <p><b>Conceptual Development:</b> The earliest hint of this word was ᴱQ. <i><a l="eq" v="sar">sar</a></i> “earth, soil” in Early Qenya Word-lists of the 1920s, but this was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139). ᴹQ. <i><a l="mq" v="sar">sar</a></i> “(small) stone” appeared in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, but there it had a plural <i>sardi</i> and hence a stem form of <i>sard-</i> (Ety/KEM). In that document, N. <i><a l="n" v="sarn">sarn</a></i> was “stone as material” and hence not directly related. But later S. <i><a l="s" v="sarn">sarn</a></i> was used for individual stones, and thus was probably a direct cognate of Q. <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>), as discussed above.</p>
+  [4281546245] ᴹQ. sar «stone (small)» (n)
+    источники: Ety/SAR.003, Ety/SAR.005
+    [4030809621] ᴱQ. sar «earth, soil» (n)
+      источники: PE16/139.0401
+      заметка Eldamo (Пол Штрак): <p>A word for “earth, soil” in Early Qenya Word-lists of the 1920s, but it was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139).</p>
+
+=== Z080 — разметка: балл 1, механизм img, мотив: столица — мать-крепость (греч. μητρόπολις); сочинено
+[3204530973] ᴺQ. amilosto «metropolis» (n)
+  источники: 
+  элементы: Q. amil(lë), Q. osto
+[3747740827] Q. amil(lë) «mother» (n)
+  источники: VT44/18.2801, VT47/26.1905, VT47/26.2701
+  от: ✶ amal
+  заметка Eldamo (Пол Штрак): <p>Tolkien used a number of similar forms for “mother” for most of his life. The earliest of these are ᴱQ. <i><a l="eq" v="amis">amis</a></i> (<i>amits-</i>) “mother” in the <i>Qenya Lexicon</i> of the 1910s along with variants ᴱQ. <i><a l="eq" v="ambi">ambi</a></i>, <i>âmi</i>, <i>amaimi</i> under the root ᴱ√<i><a l="ep" v="AMA">AMA</a></i> (QL/30). An additional variant <i>ammi</i> appeared in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/30). In Early Qenya Word-lists of the 1920s Tolkien had ᴱQ. <i><a l="eq" v="(m)ambe">ambe</a></i> or <i>mambe</i> “mother” (PE16/135). This became ᴹQ. <i><a l="mq" v="amil">amil</a></i> “mother” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="AM¹">AM¹</a></i> “mother” (Ety/AM¹).</p> <p>This 1930s form <i>amil</i> appears to have survived for some time. It appeared in a longer form <i>Amille</i> in Quenya Prayers of the 1950s (VT43/26; VT44/12, 18), and as an element in the term <i><a l="q" v="amilessë">amilessi</a></i> “mother-names” in a late essay on Elvish naming (MR/217). In the initial drafts of <i>Elvish Hands, Fingers and Numerals</i> from the late 1960s Tolkien used the form <i>amilye</i> or <i>amye</i> as an affectionate word for “mother”, and <i><a l="q" v="amaltil">amaltil</a></i> as the finger name for the second finger (VT47/26-27 note #34 and #35).</p> <p>However, in those documents Tolkien seems to have revised the root for “mother” from √<i>AM</i> to √<i>EM</i> and the affectionate forms from <i>amye</i> to <i><a l="q" v="amya">emya</a></i> or <i><a l="q" v="emmë²">emme</a></i> (VT47/10; VT48/6, 19). The revised word for “mother” appears to be <i>emil</i> based on the 1st person possessive form <i>emil(inya)</i> (VT47/26).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I pre …
+  [2856358783] ᴹQ. amil «mother» (n)
+    источники: Ety/AM¹.004
+    от: ᴹ✶ amī̆l
+    [806519975] ᴱQ. (m)ambe «mother» (n)
+      источники: PE16/135.8801, PE16/135.8803
+      [3781857919] ᴱQ. ambe «mother» (n)
+        источники: 
+        см.: ᴱQ. (m)ambe
+      [847011207] ᴱQ. ambi «mother» (n)
+        источники: PME/030.3504, PME/030.3505, PME/030.3506, QL/030.3401, QL/030.3402, QL/030.3403
+        [8852135] ᴱQ. amaimi «mother» (n)
+          источники: 
+          см.: ᴱQ. ambi
+        [681448327] ᴱQ. âmi «mother» (n)
+          источники: 
+          см.: ᴱQ. ambi
+        [2983223519] ᴱQ. ammi «mother» (n)
+          источники: 
+          см.: ᴱQ. ambi
+      [2874602219] ᴱQ. amis «mother» (n)
+        источники: PME/030.3507, PME/030.3508, QL/030.3404, QL/030.3405
+  [3293067887] Q. emil «mother» (n)
+    источники: 
+    см.: Q. amil(lë)
+[3860062497] Q. osto «fortress, stronghold, strong place» (n)
+  источники: MR/350.0603, MR/471.3001, NM/228.1301, SA/os(t).001, VT39/06.3908, WJ/414.3607
+  заметка Eldamo (Пол Штрак): <p>The best known Quenya word for “city”, but strictly speaking really a fortification or a stronghold (Ety/OS; MR/350; NM/228; PE22/124; WJ/414). The two were more or less synonymous, since in Middle-earth most cities were fortified. In theory <i>osto</i> might also be used of any large fortification, not just a fortified city, as was the case with its Sindarin cognate <i><a l="s" v="ost">ost</a></i>, but in most of the Quenya examples it was used in city-names.</p> <p><b>Conceptual Development:</b> Possible precursors include the words ᴱQ. <i><a l="eq" v="os">os</a></i> (<i>ost-</i>) {“dwelling, hamlet” &gt;&gt;} “cottage, house”, ᴱQ. <i><a l="eq" v="osta">osta</a></i> {“walled tower” &gt;&gt;} “homestead”, and ᴱQ. <i><a l="eq" v="ostar">ostar</a></i> {“walled tower” &gt;&gt;} “township” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="OSO²">OSO²</a></i> [’OSO] (QL/71). The contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME) had only the older glosses, but the forms began with <i>h</i>: ᴱQ. <i><a l="eq" v="hos(t)">hos(t)</a></i> “dwelling, hamlet”, ᴱQ. <i><a l="eq" v="hosta¹">hosta</a></i>/<i>hostar</i> “walled tower” (PME/71). Elsewhere in PME Tolkien said that <i>osta</i> was equivalent to ᴱQ. <i><a l="eq" v="irin">irin</a></i> “town” (PME/43).</p> <p><i>The Etymologies</i> of the 1930s had ᴹQ. <i><a l="mq" v="osto">osto</a></i> “city, town with wall round” under the root ᴹ√<i><a l="mp" v="OS">OS</a></i> “round, about” (Ety/OS). Notes on <i>The Feanorian Alphabet</i> from the 1940s had <i>osto</i> “fort” (PE22/50 note #183), but in the <i>Quenya Verbal System</i> of the late 1940s Tolkien glossed this word as “city” in the phrase: <i><a l="mq" v="tasse i·osto">tasse i·osto</a></i> “there (is) the city” (PE22/124).</ …
+  [3826850279] ᴹQ. osto «city, town with wall round, fort» (n)
+    источники: Ety/OS.028, EtyAC/OS.015, PE22/050.2803, PE22/124.1110
+    [1721171803] ᴱQ. os «cottage, house» (n)
+      источники: LT2A/Belegost.037, QL/071.1901, QL/071.1902, QL/071.3006
+    [2797930083] ᴱQ. osta «homestead» (n)
+      источники: LT2A/Belegost.040, PME/043.3002, QL/071.2001, QL/071.3102, QL/093.1503
+
+=== Z081 — разметка: балл 1, механизм img, мотив: утро — подъём дня; сочинено
+[1930810753] ᴺS. amor «morning, early day» (n)
+  источники: 
+  элементы: S. am, S. aur
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Paul Strack in 2022 specifically for Eldamo, inspired by ᴱQ. <i><a l="q" v="amaurë">amaurë</a></i> of similar meaning but derived from primitive *<i>ambaurē</i>.</p>
+[638385031] S. am «up» (adv pref)
+  источники: MR/320.1511-1
+  от: ✶ AM²
+  заметка Eldamo (Пол Штрак): <p>The basic Sindarin adverb and prefix for “up”, very well attested and derived from the root √<i><a l="p" v="AM²">AM</a></i> of the same meaning. Since the <i>m</i> survives in this adverb, it must have been derived from <i>amb-</i> (PE22/35); compare its Quenya equivalent Q. <i><a l="q" v="amba¹">amba</a></i>.</p> <p><b>Conceptual Development:</b> This word dates all the way back to the <i>Gnomish Lexicon</i> of the 1910s, where G. <i><a l="g" v="am¹">am</a></i> appeared as an adverb with the glosses “up, upwards, towards head of” (GL/19). In <i>Gnomish Lexicon Slips</i> modifying that document, G. <i>am</i> was first glossed “above”, but was quickly revised to “above, up” (PE13/109). Starting with Early Noldorin word-lists of the 1920s and into <i>The Etymologies</i> of the 1930s, the gloss was only “up” (PE13/137, 159; Ety/AM²).</p>
+  [1620952551] N. am «up» (adv pref)
+    источники: Ety/AM².025, PE22/035.3001
+    [3157333977] ᴱN. am «up» (adv)
+      источники: PE13/137.0101, PE13/159.2701, PE13/159.2702
+      [3061102103] G. am¹ «up, upwards, towards head of, above» (adv)
+        источники: GL/19.2101, LT2A/Amon Gwareth.019, PE13/109.7801, PE13/109.8002
+[2784467005] S. aur «(whole) day» (n)
+  источники: PE17/120.0602, PE17/148.0902, PE17/148.1105, RC/727.0906, SA/ur.045, VT44/28.1210
+  заметка Eldamo (Пол Штрак): <p>The usual Sindarin word for “day”, with a prefixal form of <i><a l="s" v="or-">or-</a></i> in names of days of the week. In Quenya Note (QN) from 1957, Tolkien said that <i>aur</i> was derived from ✶<i><a l="p" v="auri">aurĭ-</a></i> “heat, period of sun” based on √<i><a l="p" v="UR">UR</a></i>, and it meant “a whole day” as opposed to its Quenya cognate <i><a l="q" v="aurë">aure</a></i> which was only daytime (PE17/148). Indeed, a footnote appearing in the 1st edition of <i>The Lord of the Rings</i> [not appearing in later editions] stated that “The [Quenya] <i><a l="q" v="ré">ré</a></i> contained <i><a l="q" v="aurë">aure</a></i> day(light) and <i><a l="q" v="lómë">lóme</a></i> (night); in Sindarin the terms were <i>aur</i> containing <i><a l="s" v="calan">calan</a></i> and <i><a l="s" v="fuin">fuin</a></i>” (RC/727).</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s Tolkien glossed N. <i><a l="n" v="aur">aur</a></i> as “day, morning” but derived it from the root ᴹ√<i><a l="mp" v="AR¹">AR¹</a></i> “day”, along with N. <i><a l="n" v="arad">arad</a></i> “daytime, a day” (Ety/AR¹).</p> <p>In the <i>Gnomish Lexicon</i> of the 1910s, the word G. <i><a l="g" v="aur(a)">aur(a)</a></i> “sun” was likely derived from the early root ᴱ√<i><a l="ep" v="URU">URU</a></i> as suggested by Christopher Tolkien (GL/20; LT1A/Ûr). This 1910s document also had [rejected] G. <i><a l="g" v="glâ">glâ</a></i> “day, daytime” (GL/39) and G. <i><a l="g" v="gôl¹">gôl</a></i> “daylight, day (i.e. in sense, time sun is above horizon)” (GL/41). A 24 hour day was G. <i><a l="g" v="dana">dana</a></i> (GL/29), which became <i>dân</i> “day” in Gnomish Lexicon Slips modifying that document (PE13/112).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would use S. <i> …
+  [2139049535] N. aur «day, morning» (n)
+    источники: Ety/AR¹.043
+    [1705583183] G. aur(a) «Sun» (n)
+      источники: GL/20.6801, GL/59.3302, GL/62.8901-2, GL/75.3002, LT1A/Ûr.049, LT1I/Aur.001, PE13/114.6403
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Gnomish Lexicon</i> of the 1910s appearing as <i>Aur</i> “Sun” (GL/20), probably a cognate of ᴱQ. <i><a l="eq" v="Ûr">Ûr</a></i> from the root ᴱ√<i><a l="ep" v="URU">URU</a></i> as suggested by Christopher Tolkien (LT1A/Ûr; QL/098). It appeared as <i>aura</i> in G. <i><a l="g" v="Nalos·Aura">nalos·aura</a></i> “sunset” and G. <i><a l="g" v="orosaura">orosaura</a></i> “sunrise” (GL/59, 62). The word G. <i>aur</i> “sun” was also mentioned in <i>Gnomish Lexicon Slips</i> with corrections for that document (PE13/114), but by <i>The Etymologies</i> of the 1930s, N. <i><a l="n" v="aur">aur</a></i> meant “day”, whereas N. <i><a l="n" v="Anor">Anor</a></i> became the name of the Sun (Ety/ANÁR, AR¹).</p>
+    [1471510451] G. dana «day (24 hours)» (n)
+      источники: GL/18.0101-2, GL/29.8601, GL/30.3703, GL/61.3303-1, GL/66.5401-2, LT1A/Danuin.004, PE13/112.4401, PE13/112.4404
+      от: ᴱ✶ ÐANA
+      [1840875103] G. dân «day» (n)
+        источники: 
+        см.: G. dana
+
+=== Z082 — разметка: балл 1, механизм img, мотив: награда — знак царской милости; сочинено
+[3688093453] ᴺQ. artanwa «award» (n)
+  источники: 
+  элементы: ✶ RĀ/ARA, ✶ tanma
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Raccoon posted on 2023-04-11 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of √<i><a l="p" v="RĀ/ARA">AR</a></i> “noble” + <i>tanwa</i> “sign” &lt; ✶<i><a l="p" v="tanma">tanma</a></i>. Alternately it may be <i><a l="q" v="arata">arta</a></i> “noble” + <i><a l="q" v="anna">anwa</a></i> “gift” &lt; *<i>anmā</i>.</p>
+[769706239] √RĀ/ARA «noble, high, royal» (root)
+  источники: PE17/118.4307, PE17/118.4308, PE17/145.2708, PE17/147.3503, PE17/147.3504, PE17/148.0401, PE17/148.0402, PE17/182.0101, PM/344.0505, PM/363.1610, SA/ar(a).001
+  заметка Eldamo (Пол Штрак): <p>An invertible root meaning “noble”, itself an extension of √<i><a l="p" v="AR">AR</a></i> (PE17/147). Given its widespread use, Tolkien did not define this root until quite late. Its first clear mention was in Notes on Names (NN) and Quenya Notes (QN), both from 1957. In NN, Tolkien introduced invertible √<i>ARA/RĀ</i> to give an explanation of the element <i>rod</i> in names like S. <i><a l="s" v="Rodon">Rodon</a></i> “Vala” and S. <i><a l="s" v="Finrod">Finrod</a></i>, where Tolkien said:</p> <blockquote>S <i>raud</i> “tall, high, lofty, eminent”. √ARA, RĀ. Cf. Q <i>aran</i> “king”. Q <i>arta</i> “high” &lt; <i>árată</i>. S <i>raud</i> &lt; form <i>(a)rā́tă</i> (PE17/118).</blockquote> <p>Earlier in <i>The Etymologies</i> of the 1930s, the second element of N. <i><a l="n" v="Finrod">Finrod</a></i> was N. <i><a l="n" v="rhaud">rhaud</a></i> “metal” (Ety/RAUTĀ), whereas ᴹQ. <i><a l="mq" v="haran">haran</a></i>/N. <i><a l="n" v="aran">aran</a></i> “king” was derived from ᴹ√<i><a l="mp" v="ƷAR">ƷAR</a></i> “have, hold” (Ety/ƷAR). As for the later root √<i>ARA/RĀ</i>, Tolkien gave a lengthier explanation in QN:</p> <blockquote>√AR. ARI-, ARA/RĀ, ARAT/ARAN. Original sense probably seen in adverb/preposition *<i>ara/ar/ra</i>, beyond, further than. The stems ARI/ARAN/ARAT mean “good, excellent, noble” - differing from √MAN in stating that any one specimen is “good of its kind”, excels, without necessarily implying that others are bad or marred. Hence <i>ari-</i>, good as prefix, <i>ar/ara/aran</i> as prefixes of excellence especially in royal names, <i>aran</i> king. Q <i>arta</i> noble, <i>arato</i> a “noble”, <i>ráta-</i> excel, surpass. S <i>aran, arod</i> (<i>arāta</i>); or <i>raud</i> excellent, noble, eminent (PE17/147).</blockquote> <p>Thus all these roots, includi …
+  [2993358397] √ARA «» (root)
+    источники: 
+    см.: ✶ RĀ/ARA
+[288047369] ✶ tanma «sign, token» (n)
+  источники: PE17/186.3407
+
+=== Z083 — разметка: балл 1, механизм img, мотив: шахматная доска — доска благородной игры (ср. royal game); сочинено
+[525684387] ᴺQ. artapano «chessboard» (n)
+  источники: 
+  элементы: Q. arata, ᴹQ. pano
+[3761191357] Q. arata «high, noble, exalted, lofty» (adj)
+  источники: PE17/049.3006, PE17/118.4314, PE17/147.4004, PE17/186.1105, PE17/186.1111, PM/346.2709, PM/346.2803, PM/354.0206, WJ/369.3502, WJI/Varda.003
+  [3043197505] Q. arta² «high, noble, exalted, lofty» (adj)
+    источники: 
+    см.: Q. arata
+[2774971459] ᴹQ. pano «piece of shaped wood» (n)
+  источники: Ety/PAN.017
+  заметка Eldamo (Пол Штрак): <p>A noun from <i>The Etymologies</i> of the 1930s glossed “piece of shaped wood” derived from ᴹ✶<i><a l="mp" v="panō">panō</a></i> under the root ᴹ√<i><a l="mp" v="PAN">PAN</a></i> “place, set, fix in place (especially of wood)” (Ety/PAN).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would also use this word for “*board, plank”, based on the meaning of its Noldorin cognate N. <i><a l="n" v="pân">pân</a></i>.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="sarat">sarat</a></i> (<i>sarakt-</i>) “plank” under the early root ᴱ√<i><a l="ep" v="ÞARA">SARA</a></i> [ÞARA] (QL/82), whereas ᴱQ. <i><a l="eq" v="pano">pano</a></i> was “series, course, plan, arrangement” under the early root ᴱ√<i><a l="ep" v="PANA">PANA</a></i> “arrange” (QL/72). The English-Qenya Dictionary of the 1920s had ᴱQ. <i><a l="eq" v="panta²">panta</a></i> “board” (PE15/70), which seems to be a precursor to <i>pano</i> “piece of shaped wood” from the 1930s (Ety/PAN; see above). The root √<i><a l="p" v="PAN">PAN</a></i> still meant “arrange” in Tolkien’s later writings (PE17/108), but whether it was connected to “boards” is unclear.</p>
+  [3537602843] ᴱQ. panta² «board» (n)
+    источники: PE15/70.5704
+    от: ᴱ✶ PANA
+  [1437166971] ᴱQ. sarat «plank» (n)
+    источники: QL/082.2001, QL/082.2002
+
+=== Z084 — разметка: балл 1, механизм img, мотив: беседа — речь поперёк, друг другу (диалог); сочинено
+[3199871827] ᴺQ. artaquetië «conversation» (n)
+  источники: 
+  элементы: ✶ THAR¹, ✶ KWET
+[1341985269] √THAR¹ «*across, beyond» (root)
+  источники: PE17/014.3904, PE17/188.1601
+  заметка Eldamo (Пол Штрак): <p>Tolkien used a similar set of forms for “(a)cross” for Elvish throughout his life. The earliest of these was the unglossed root ᴱ√<i><a l="ep" v="TARA¹">TARA⁽¹⁾</a></i> in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="tara-">tara-</a></i> “cross, go athwart, cross rivers” and ᴱQ. <i><a l="eq" v="tarwe">tarwe</a></i> “cross, crucifix” (QL/89). In QL Tolkien gave a Gnomish form <i>tor</i>, but the <i>Gnomish Lexicon</i> itself had derived forms like G. <i><a l="g" v="taru¹">taru</a></i> “cross; crossing”, G. <i><a l="g" v="trantha-">trantha-</a></i> “to cross” and G. <i><a l="g" v="trath">trath</a></i> “passage, ford” (GL69, 71). The forms G. <i><a l="g" v="adr(a)">adr(a)</a></i>/ᴱQ. <i><a l="eq" v="arta">arta</a></i> “lying athwart; situated on far side” are clearly related (GL/17).</p> <p>There was another unglossed root in the <i>Qenya Lexicon</i>: {ᴱ√<i>SAŘA</i> &gt;&gt;} ᴱ√<i><a l="ep" v="ÞARA">SARA</a></i> with derivatives like ᴱQ. <i><a l="eq" v="sara-">sara-</a></i> “saw”, ᴱQ. <i><a l="eq" v="sarat">sarat</a></i> “plank”, and ᴱQ. <i><a l="eq" v="sarno">sarno</a></i> “table” (QL/82). Gnomish forms G. <i><a l="g" v="sard">sard</a></i> “table” vs. G. <i><a l="g" v="thar-">thar-</a></i> “saw (up)” may represent a blending with another root *ᴱ√<i>ÞARA</i> (GL/67, 71). However, Tolkien compared G. <i><a l="g" v="sard">sard</a></i> to G. <i><a l="g" v="thrad">thrad</a></i> [&lt; *<i>s(a)rat-</i>?] (GL/67), whereas G. <i><a l="g" v="thrad">thrad</a></i> “a board, shelf” was deleted from underneath G. <i><a l="g" v="thar-">thar-</a></i> (GL/71). Perhaps this means there was a conceptual shift of {ᴱ√<i>SARA</i> &gt;&gt;} *ᴱ√<i>ÞARA</i>, though G. <i><a l="g" v="thrad">thrad</a></i> “plank, board, shelf” was retained undeleted elsewhere i …
+  [1640128667] ᴹ√THAR¹ «across, beyond» (root)
+    источники: Ety/THAR.001
+    [1263023161] ᴱ√TARA¹ «*across» (root)
+      источники: GL/71.4205, LT2A/Taruithorn.046, QL/089.2301
+    [1532150429] ᴱ√ÞARA «*saw» (root)
+      источники: QL/082.1701, QL/082.2401
+      [1768551995] ᴱ√SARA¹ «*saw» (root)
+        источники: 
+        см.: ᴱ✶ ÞARA
+[743690107] √KWET «say, speak, utter words» (root)
+  источники: PE17/046.1513, PE17/126.1612, PE17/158.2401, PE17/181.4001, PE18/100.2803, PE19/083.2201, PE19/086.3301, SA/quen.002, WJ/391.3809, WJ/392.1210
+  [1765906441] ᴹ√KWET «say» (root)
+    источники: Ety/KWET.001, Ety/KWET.003, Ety/LU.021, PE18/050.2103, PE19/040.1112
+    [2998739229] ᴱ√QETE «*speak» (root)
+      источники: LT2A/Tôn a Gwedrin.083, QL/077.0101

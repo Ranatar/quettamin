@@ -1,0 +1,284 @@
+=== Z217 — разметка: балл 1, механизм img, мотив: будущее — грядущее (ср. фр. avenir); сочинено
+[786066631] ᴺQ. tulussë «future tense, (lit.) coming tense» (n)
+  источники: 
+  элементы: Q. tul-, ᴺQ. lussë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle and Orondil on 2023-08-10, a combination of <i><a l="q" v="tul-">tul-</a></i> “come” and [ᴺQ.] <i><a l="nq" v="lussë">lussë</a></i> “(verb) tense”; compare <i><a l="mq" v="tulurya">tulurya</a></i> (adj.) “future”.</p>
+[2588932767] Q. tul- «to come» (vb)
+  источники: LotR/0967.3504, PE17/103.2602, PE22/138.3302, PE22/139.2406, PE22/139.4405, PE22/139.4604, PE22/140.0110, PE22/140.2510, PE22/140.2605, PE22/140.2608, PE22/151.2407, PE22/152.0204 …
+  от: ✶ TUL
+  заметка Eldamo (Пол Штрак): <p>The Quenya verb for “to come”, which is very well-attested. It is derived from the root √<i><a l="p" v="TUL">TUL</a></i> whose basic sense is “move towards the speaker” (PE17/188), as in “come here”: <i>á tule sís</i>. English may also use “come with” in the sense “accompany” such as “I will come with you”, but Quenya uses <i>men-</i> (“go”) for this purpose (PE22/162), such as <i>menuvan ó le</i> = “I will go with you”.</p> <p><b>Conceptual Development:</b> ᴱQ. <i><a l="eq" v="tulu-">tulu-</a></i> dates all the way back to the <i>Qenya Lexicon</i> of the 1910s, where it appeared under the early root ᴱ√<i><a l="ep" v="TULU">TULU</a></i>, but in that early document it has a much broader set of glosses: “(1) bring, carry, fetch; (2) intr. move, come; (3) produce, bear fruit” (QL/95). By the <i>Early Qenya Grammar</i> of the 1920s its list of glosses was reduced to “come” (PE14/57), and Tolkien used the verb only to mean “come” thereafter. Tolkien often used this verb in grammatical examples, which is part of the reason it is so well-attested.</p>
+  [3133732073] ᴹQ. tul- «to come» (vb)
+    источники: Ety/TUL.010, LR/047.0103, PE22/097.3508, PE22/099.1806, PE22/100.2314, PE22/101.0207, PE22/101.0409, PE22/103.1416, PE22/103.1418, PE22/103.1501, PE22/104.1510, PE22/105.0111 …
+    [4257404223] ᴱQ. tulu- «to bring, carry, fetch; to move (intr.), come; to produce, bear fruit» (vb)
+      источники: LT1/114.1410, LT1/114.2910, LT1A/tulielto.042, PE14/023.0602, PE14/023.0702, PE14/023.0803, PE14/023.0902, PE14/023.1002, PE14/028.0402, PE14/028.0702, PE14/028.0703, PE14/028.0704 …
+      [2916543755] ᴱQ. tul- «to bring, come» (vb)
+        источники: 
+        см.: ᴱQ. tulu-
+[513654469] ᴺQ. lussë «(verb) tense» (n)
+  источники: 
+  элементы: ᴹ✶ LU, ✶ -ssē/-ssā
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle and Orondil on 2023-08-10, an abstract noun based on ᴹ√<i><a l="mp" v="LU">LU</a></i> “time”.</p>
+
+=== Z218 — разметка: балл 1, механизм img, мотив: персик — шерстистое яблоко; сочинено
+[3455207491] ᴺQ. tuorva «peach, (lit.) wool-apple» (n)
+  источники: 
+  элементы: ᴹQ. tó, ᴺQ. orva
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Röandil posted on 2023-11-04 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴹQ.] <i><a l="mq" v="tó">tó</a></i> “wool” and [ᴱQ.] <i><a l="nq" v="orva">orva</a></i> “apple”, as with Cornish “aval gwlanek”.</p>
+[514545285] ᴹQ. tó «wool» (n)
+  источники: Ety/TOW.003, PE21/40.1805, PE21/40.3401, PE21/40.3402, PE21/40.3403, PE21/40.3404, PE21/40.3406, PE21/40.3407, PE21/40.3408, PE21/40.3409, PE21/40.341, PE21/40.3411 …
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the late 1930s glossed “wool” and derived from the root ᴹ√<i><a l="mp" v="TOW">TOW</a></i> (Ety/TOW).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s had ᴱQ. <i><a l="eq" v="oa">oa</a></i> “wool” under the early root ᴱ√<i><a l="ep" v="OWO">OWO</a></i> (QL/71). This became ᴱQ. <i><a l="eq" v="toa">toa</a></i> in the contemporaneous <i>Gnomish Lexicon</i>, cognate to G. <i><a l="g" v="tô">tô</a></i> “wool” from primitive ᴱ✶<i><a l="ep" v="tou̯">tou̯</a></i> (GL/71). ᴹQ. <i><a l="mq" v="tó">tó</a></i> “wool” first appeared in the <i>Declension of Nouns</i> (DN) from the early 1930s, but there it was an example of a monosyllable <i>ō</i>-noun derived from <i>-ōʒǝ</i>: *<i>tōʒǝ</i> (PE21/40). Compare this to ᴱN. <i><a l="en" v="tô">tô</a></i> “wool, fleece” from Early Noldorin Word-lists of the 1920s derived from primitive ᴱ✶<i><a l="ep" v="togō">togō</a></i> or ᴱ✶<i>togo</i> (PE13/154, 165).</p> <p><b>Possible Etymology:</b> The derivation ᴹ√<i><a l="mp" v="TOW">TOW</a></i> &gt; ᴹQ. <i><a l="mq" v="tó">tó</a></i> in <i>The Etymologies</i> seems to be the result of a sound change whereby <a l="mq" v="[ei], [ou] generally became [ī], [ū]">stressed <i>ou</i> became <i>ō</i> (vs. unstressed <i>ou</i> becoming <i>ū</i>)</a>; this change was mentioned in both the <i>Outline of Phonetic Development</i> (OP1) from the 1940s (PE19/53) and the <i>Outline of Phonology</i> (OP2) from the early 1950s (PE19/106). However, in Tolkien’s later writing, the usual development of <i>ou</i> was to <i>ū</i> even if the syllable was stressed: compare ✶<i><a l="p" v="LOW">lou</a></i> &gt; <i><a l="q" v="lóna">lū</a></i> and ✶<i>lounē̆</i> &gt; <i><a l="q" v="lóna">lūn</a></i> in …
+  [441763539] ᴱQ. toa «wool» (n)
+    источники: GL/71.2006
+    [2925845891] ᴱQ. oa «wool» (n)
+      источники: LT1A/Aulë.019, PME/071.5603, QL/034.4306, QL/071.5001, QL/078.0904-1
+[3910325795] ᴺQ. orva «apple» (n)
+  источники: 
+  [4201854403] ᴱQ. orva «apple» (n)
+    источники: PE13/116.1906, PE13/116.3410
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. {<i>orvea</i> &gt;&gt;} <i><a l="eq" v="orva">orva</a></i> “apple” <i>Gnomish Lexicon Slips</i> of the 1910s (PE13/116), the cognate of G. <i><a l="g" v="orf">orf</a></i> “apple” (GL/63) and G. <i><a l="g" v="urf">urf</a></i> “apple tree” (PE13/116). The deleted Quenya form <i>orvea</i> was derived from primitive ᴱ✶<i><a l="ep" v="orbı̯a-">orbı̯a-</a></i>, but Tolkien did not provide a new primitive after he revised the Quenya form (PE13/116 note #9).</p> <p><b>Neo-Quenya:</b> I’d retain ᴺQ. <i><a l="nq" v="orva">orva</a></i> “apple” for purposes of Neo-Quenya since there are no later alternatives.</p>
+
+=== Z219 — разметка: балл 1, механизм img, мотив: игральная карта — лист для игры, нем. Blatt; сочинено
+[1340155721] ᴺQ. tyallas «(playing) card» (n)
+  источники: 
+  элементы: Q. tyal-, Q. lassë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Raccoon posted on 2024-05-03 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="tyal-">tyal-</a></i> “play” and <i><a l="q" v="lassë">lassë</a></i> “leaf”. Compare Arabic “waraqa” which means “leaf, petal; paper, card”.</p>
+[2157633161] Q. tyal- «to play» (vb)
+  источники: PE18/094.2315
+  [1155292423] ᴹQ. tyal- «to play» (vb)
+    источники: Ety/TYAL.008
+    [3712306869] ᴱQ. tyalu- «to play» (vb)
+      источники: PE15/76.3004, PE15/76.3101
+      от: ᴱ✶ TYALA
+[240504201] Q. lassë «leaf» (n)
+  источники: Let/282.2307, Let/382.1309, LotR/0377.2804, LotR/1107.4402-1, PE16/096.0902-2, PE16/096.1706-2, PE17/062.0502, PE17/062.0507, PE17/062.0901, PE17/076.2209, PE17/076.2302, PE19/106.2313 …
+  заметка Eldamo (Пол Штрак): <p>The basic Quenya word for “leaf”, derived from the root √<i><a l="p" v="LAS¹">LAS¹</a></i> (PE17/62, 153; VT39/9). This word dates all the way back to the <i>Qenya Lexicon</i> of the 1910s where ᴱQ. <i><a l="eq" v="lasse">lasse</a></i> “leaf” appeared as its own entry (QL/51). ᴹQ. <i><a l="mq" v="lasse">lasse</a></i> “leaf” also appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="LAS¹">LAS¹</a></i> (Ety/LAS¹). In the <i>Gnomish Lexicon</i> of the 1910s Tolkien said that <i>lasse</i> meant both “a leaf or petal” (GL/52). After that Tolkien translated it only as “leaf”. In one set of later notes Tolkien said it was even more restricted in meaning, and “only applied to certain kinds of leaves, especially those of trees, and would not e.g. be used of leaf of a hyacinth (<i>linque</i>)” (PE17/62).</p> <p><b>Neo-Quenya:</b> Despite Tolkien late declaration, I would use <i>lassë</i> as the general “leaf” word for purposes of Neo-Quenya, though more specialized words may also exist such as <i><a l="q" v="linquë¹">linquë</a></i> “(leaf of a) hyacinth”. I would also use it metaphorically in its Early Qenya sense as the “petal” of a flower where the context is very clear, such as <i>lassi indilo</i> “leaves of a lily” = “lily petals”. But where ambiguous, I would use the neologism ᴺQ. <i><a l="nq" v="lótelas">lótelas</a></i> for “petal”, more literally “flower leaf”.</p>
+  [2211758847] ᴹQ. lasse «leaf» (n)
+    источники: Ety/LAS¹.005, PE21/06.0203, PE21/06.0404, PE21/06.0407, PE21/06.0503, PE21/06.0505, PE21/06.0603, PE21/06.0605, PE21/06.0703, PE21/06.0704, PE21/06.0707, PE21/06.0803 …
+    [1591908641] ᴱQ. lasse «leaf; petal» (n)
+      источники: GL/52.8801, LT1A/Gar Lossion.057, MC/213.3201-2, MC/216.0302-2, MC/220.4401-2, PE16/062.1801-2, PE16/072.2201-2, PE16/074.2001-2, PE16/075.1003, PE16/077.1101-3, PE16/077.3201-3, PE16/080.2103-1 …
+      от: ᴱ✶ LASA
+
+=== Z220 — разметка: балл 1, механизм img, мотив: сталактит — камень, растущий вниз; сочинено
+[3836148213] ᴺQ. undalasar «stalactite, (lit.) down-growing stone» (n)
+  источники: 
+  элементы: Q. undu, Q. ala-¹, Q. sar
+  заметка Eldamo (Пол Штрак): <p>A neologism for “stalactite” coined by Luinyelle in a 2022 Discord discussion of words for stones, a combination of <i><a l="q" v="undu">undu</a></i> “down”, <i><a l="q" v="ala-¹">ala-¹</a></i> “grow”, and <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>) “stone”.</p>
+[3362095755] Q. undu «down, under» (adv)
+  источники: PE17/072.1303, PE17/072.1702, PE17/073.2303, PE17/073.2304, RGEO/59.0706
+  от: ✶ NŪ/UNU
+  заметка Eldamo (Пол Штрак): <p>An adverb in <i>The Etymologies</i> of the 1930s glossed “down, under, beneath” under the root ᴹ√<i><a l="mp" v="NU/UNU">UNU</a></i>, parallel to <i><a l="q" v="amba¹">amba</a></i> “up(wards)” (Ety/UNU). It was also used as a prefix meaning “down, under” in <i><a l="q" v="undulav-">unduláve</a></i> “swallowed = down-licked” from the <i><a l="q" v="Namárië">Namárië</a></i> “poem” (LotR/377; PE17/72). As a prefix, it had a shorter form <i>un(u)-</i> as in <i><a l="q" v="untup-">untup-</a></i> “cover down” (PE17/73) and [ᴹQ.] <i><a l="mq" v="unutikse">unutikse</a></i> “under dot [in writing]” (Ety/TIK).</p> <p><b>Conceptual Development:</b> A rejected page of verbal roots from the <i>Quenya Verbal System</i> (QVS) of 1948 had ᴹQ. <i><a l="mq" v="undu">undu</a></i> “down from on high” (prefixal form <i>unu-</i>) and ᴹQ. <i><a l="mq" v="undo">undo</a></i> “down, low down”, both based on ᴹ√<i><a l="mp" v="NDŪ">NDŪ</a></i> (PE22/127).</p>
+  [1331086265] ᴹQ. undu «down, under, beneath» (adv)
+    источники: Ety/UNU.005, PE22/127.2802, PE22/127.2803
+    [3585876405] ᴹQ. undo «down, low down» (adv)
+      источники: PE22/127.2908
+[1613809687] Q. ala-¹ «to plant, grow» (vb)
+  источники: PE17/100.2501, PE17/132.0806, PE17/132.0906, PE17/132.1006, PE17/132.1106, PE17/132.1206, PE17/132.1306, PE17/132.1406, PE17/132.1506, PE17/132.1606, PE17/132.1706, PE17/132.1806 …
+  от: ✶ GAL²
+  заметка Eldamo (Пол Штрак): <p>A verb glossed “plant, grow” in notes on <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s discussing the derivation of S. <i><a l="s" v="galenas">galenas</a></i> “pipeweed” (PE17/100). The verb <i>ala-</i> was used several times in verb charts, such as illustrating pronominal suffixes (PE17/132) or giving the inflections of <a l="q" v="a-verbs">a-verbs</a> (PE22/164).</p> <p><b>Conceptual Development:</b> As suggested by Gilson, Welden and Hostetter, the earliest appearance of this verb might be in the phrase ᴱQ. <i><a l="eq" v="alildon ornin lassevarnen">alildon ornin lassevarnen</a></i>, which seems to mean something like “*grow trees leaf-brown” (PE16/80). The word element (and verb?) ᴹQ. <i><a l="mq" v="al-">’al</a></i> appeared under the root ᴹ√<i><a l="mp" v="GAL²">GALA</a></i> “thrive” in <i>The Etymologies</i> of the 1930s (Ety/GALA). The first iteration of this root had the glosses “grow, thrive, prosper, be healthy, be glad” along with a word element (and verb?) <i>al-</i>, but the gloss “grow” was deleted along with a statement that “grow is <i><a l="mq" v="ol-">ol-</a></i>” (Ety/GAL(AS)).</p> <p>Indeed, the verb ᴹQ. <i><a l="mq" v="ala-">’alā-</a></i> “grow” appeared in <i>Quendian &amp; Common Eldarin Verbal Structure</i> (EVS1: PE22/98) from the late 1940s and again in the <i>Quenya Verbal System</i> from 1948 (QVS: PE22/106 note #39), but in the latter document it was replaced by ᴹQ. <i><a l="mq" v="ola-">ola-</a></i> “grow” (PE22/113 note #80). However, in <i>Common Eldarin: Verb Structure</i> (EVS2) from the early 1950s, primitive ✶<i><a l="p" v="galā-">galā-</a></i> was restored, but with a more specific sense “grow (of plants)”, as opposed to ✶<i><a l="p" v="olā-">olā-</a></i> “become, come into …
+  [2137837565] ᴹQ. al- «to thrive» (vb)
+    источники: Ety/GALA.010, EtyAC/GAL(AS).058
+  [1824980765] ᴹQ. ala- «to grow» (vb)
+    источники: PE22/098.1811, PE22/106.1610, PE22/106.3708, PE22/106.3715, PE22/106.3717, PE22/107.4304, PE22/109.1011, PE22/109.3001, PE22/109.3008, PE22/112.0412, PE22/113.4309, PE22/116.3104 …
+    [1614280127] ᴱQ. ala- «?to grow» (vb)
+      источники: PE16/080.2101
+      от: ᴱ✶ ALA²
+[3855390275] Q. sar «stone (small)» (n)
+  источники: LotR/0375.1514-2
+  заметка Eldamo (Пол Штрак): <p>A word for “stone”, most notably in the name Q. <i><a l="q" v="Elessar">Elessar</a></i> “Elfstone” (LotR/375). The genitive for that name was given as <i>Elesarno</i> (PE22/158; VT49/28), so the stem for this word is probably <i>sarn-</i>, especially given its better-attested Sindarin cognate S. <i><a l="s" v="sarn">sarn</a></i>. It is a derivative of the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, and referred to a small (individual) stone (Ety/SAR), as opposed to Q. <i><a l="q" v="ondo">ondo</a></i> which is stone as a material or large rocks or bodies of stone.</p> <p><b>Conceptual Development:</b> The earliest hint of this word was ᴱQ. <i><a l="eq" v="sar">sar</a></i> “earth, soil” in Early Qenya Word-lists of the 1920s, but this was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139). ᴹQ. <i><a l="mq" v="sar">sar</a></i> “(small) stone” appeared in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, but there it had a plural <i>sardi</i> and hence a stem form of <i>sard-</i> (Ety/KEM). In that document, N. <i><a l="n" v="sarn">sarn</a></i> was “stone as material” and hence not directly related. But later S. <i><a l="s" v="sarn">sarn</a></i> was used for individual stones, and thus was probably a direct cognate of Q. <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>), as discussed above.</p>
+  [4281546245] ᴹQ. sar «stone (small)» (n)
+    источники: Ety/SAR.003, Ety/SAR.005
+    [4030809621] ᴱQ. sar «earth, soil» (n)
+      источники: PE16/139.0401
+      заметка Eldamo (Пол Штрак): <p>A word for “earth, soil” in Early Qenya Word-lists of the 1920s, but it was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139).</p>
+
+=== Z221 — разметка: балл 1, механизм img, мотив: ярость как жар (ср. англ. heated); сочинено
+[636448511] ᴺQ. urruxa «livid, furious, enraged, incensed, (lit.) hot-wroth» (adj)
+  источники: 
+  элементы: ✶ UR, Q. ruxa
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Röandil in 2023-08-29 on the Vinyë Lambengolmor Discord Server (VLDS), a combination of √<i><a l="p" v="UR">UR</a></i> “hot” with Q. <i><a l="q" v="ruxa">ruxa</a></i> “wroth”.</p>
+[2689781023] √UR «heat, be hot» (root)
+  источники: PE17/120.0105, PE17/148.1001, PE17/188.3501, PE22/160.1406, SA/ur.001
+  заметка Eldamo (Пол Штрак): <p>This root was connected to “heat” for most of Tolkien’s life. It first appeared as unglossed ᴱ√<i><a l="ep" v="URU">URU</a></i> in the <i>Qenya Lexicon</i> of the 1910s, with derivatives like ᴱQ. <i><a l="eq" v="úrin">úrin</a></i> “(blazing) hot”, ᴱQ. <i><a l="eq" v="uru">uru</a></i> “fire”, G. <i><a l="g" v="urin">urin</a></i> “hot, very hot”, and G. <i><a l="g" v="urna-">urna-</a></i> “blaze, burn” (QL/98; GL/75). In this early period it was blended with the root ᴱ√<i><a l="ep" v="ƷUÐU">UŘU</a></i> with variant ᴱ√<i>USU</i> which had derivatives like ᴱQ. <i><a l="eq" v="urna">urna</a></i> “oven” and ᴱQ. <i><a l="eq" v="usta-">usta-</a></i> “burn” (QL/98). This second root had derivatives in the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="gund">gund</a></i> “boil, pus” and <i><a l="g" v="gusta-">gusta-</a></i> “burn, destroy” from primitive *<i>gudh</i> (GL/42), indicating the actual root form was *ᴱ√<i>ƷUÐU</i>.</p> <p>*ᴱ√<i>ƷUÐU</i> seems to have been abandoned in Tolkien’s later writings, but ᴹ√<i><a l="mp" v="UR¹">UR</a></i> “be hot” appeared in <i>The Etymologies</i> of the 1930s with derivatives like ᴹQ. <i><a l="mq" v="úr">úr</a></i>/N. <i><a l="n" v="ûr¹">ûr</a></i> “fire” and ᴹQ. <i><a l="mq" v="urya-">urya-</a></i> “blaze” (Ety/UR). This entry was deleted and replaced by ᴹ√<i><a l="mp" v="UR²">UR</a></i> “wide, large, great”. This was likely a transient change, however, as ᴹQ. <i><a l="mq" v="Úrin">Úrin</a></i> as a name of the Sun remained in contemporaneous <i>Silmarillion</i> drafts (LR/240). Indeed primitive √<i>UR</i> appeared several times in later writings as the basis for words for “sunlight”, “fire” and “heat” (PE17/120, 148; PE21/71; PE22/160).</p>
+  [2393343545] ᴹ√UR¹ «be hot» (root)
+    источники: Ety/BERÉK.026, Ety/LOK.019, Ety/UR.001
+    [2005392351] ᴱ√ƷUÐU «*burn» (root)
+      источники: GL/42.8101, LT1A/Ûr.005, QL/098.5603, QL/098.5604, QL/098.8101, QL/098.8103
+      [1346293467] ᴱ√GUÐU «» (root)
+        источники: 
+        см.: ᴱ✶ ƷUÐU
+      [2851567173] ᴱ√UŘU «» (root)
+        источники: 
+        см.: ᴱ✶ ƷUÐU
+    [3955447407] ᴱ√URU «» (root)
+      источники: LT1A/Ûr.004, QL/098.5601
+[793888551] Q. ruxa «wroth» (adj)
+  источники: PE17/188.3610, PE17/188.3611
+  [593925143] Q. rusca² «wroth» (adj)
+    источники: 
+    см.: Q. ruxa
+
+=== Z222 — разметка: балл 1, механизм img, мотив: монахиня — дева благодати (ср. Христова невеста); сочинено
+[696528037] ᴺQ. vendelis «nun» (n)
+  источники: 
+  элементы: Q. vendë, Q. lissë²
+  [286912119] ᴱQ. qindelis «nun» (n)
+    источники: QL/077.4601
+  [2932086547] ᴱQ. qindestin «nun» (n)
+    источники: QL/077.4801
+[1244661389] Q. vendë «maiden, *virgin» (n)
+  источники: PE16/096.0402, PE17/190.4104, PE17/191.0506, PE17/191.0811, PM/343.2902-2, SA/wen.001-1, UT/229.3705-2, VT44/10.1101, VT44/18.2101, VT44/18.2103, VT47/42.2910
+  от: ✶ wendē
+  заметка Eldamo (Пол Штрак): <p>The usual Quenya word for “maiden” derived from the root √<i><a l="p" v="WEN(ED)">WEN(ED)</a></i> (Ety/WEN; PE17/191; VT47/17). Tolkien usually wrote this word as <i>wende</i> but it would be pronounced and written <i>vende</i> in modern Quenya.</p> <p><b>Conceptual Development:</b> This word was fairly stable in Tolkien’s mind. In the <i>Qenya Lexicon</i> of the 1910s this word was ᴱQ. <i><a l="eq" v="wen(di)">’wen</a></i> (<i>wend-</i>) “maid, girl” with longer variant <i>wendi</i> “maiden” derived from the early root {ᴱ√<i>WENE</i> &gt;&gt;} ᴱ√<i><a l="ep" v="GWENE¹">GWENE</a></i> (QL/103). The form <i>wendi</i> was also mentioned in the contemporaneous <i>Gnomish Lexicon</i>, but there the root was {ᴱ√<i>gw̯ene</i> &gt;&gt;} ᴱ√<i>gu̯eđe</i> (GL/45). In the <i><a l="eq" v="Nieninqe">Nieninqe</a></i> poem written around 1930 it was ᴱQ. <i><a l="eq" v="wende">wende</a></i> “maiden” (MC/215), a form that reappeared in the version of the poem from the 1950s as well (PE16/96).</p> <p>In <i>The Etymologies</i> of the 1930s Tolkien gave this word as ᴹQ. <i>wende</i>, <i><a l="mq" v="vende">vende</a></i> “maiden” under the root ᴹ√<i><a l="mp" v="WEN(ED)">WEN-ED</a></i> of the same meaning (Ety/WEN), In a marginal note Tolkien said that derivatives of ᴹ√<i>WEN-ED</i> should be transferred to ᴹ√<i><a l="mp" v="GWEN">GWEN</a></i>, and under that root Tolkien indicated there was blending with ᴹQ. <i>wende</i> “maid” (Ety/GWEN).</p> <p>In later writings Tolkien mostly used the form <i>wende</i>, but in Quenya prayers from the 1950s he once wrote <i>Vénde</i>, where the long <i>é</i> was probably a slip (VT44/5, 10). Likewise in later writings Tolkien mostly gave the root as √<i><a l="p" v="WEN(ED)">WEN(ED)</a></i>, but in one place considered deriving <i>wende</i> from √<i><a  …
+  [3472624333] ᴹQ. vende «maiden, maid» (n)
+    источники: Ety/GWEN.016, Ety/WEN.005, EtyAC/GWEN.006
+    [2353471613] ᴱQ. wende «maiden» (n)
+      источники: MC/215.3102, PE16/090.0302, PE16/092.2302
+      [2302142173] ᴱQ. wen(di) «maid, girl, maiden» (n)
+        источники: GL/45.1304, LT1A/Urwen.109, LT1A/Urwen.111, LT1A/Urwen.114, LT1A/Wendelin.048, LT1A/Ónen.049, QL/060.3401-2, QL/096.0101-2, QL/103.5101, QL/103.5102, QL/103.5201, QL/103.5301 …
+    [2967065709] ᴹQ. wende «maiden, maid» (n)
+      источники: 
+      см.: ᴹQ. vende
+  [951258413] Q. wendë «maiden» (n)
+    источники: 
+    см.: Q. vendë
+[3872213169] Q. lissë² «grace» (n)
+  источники: VT44/18.3902
+  от: ✶ LIS
+  [3372758429] ᴱQ. lis «grace, blessing» (n)
+    источники: PME/055.0807, PME/055.0808, QL/054.8401, QL/054.8402
+
+=== Z223 — разметка: балл 1, механизм img, мотив: прелюбодеяние — разлом брака (нем. Ehebruch); сочинено
+[3737199333] ᴺQ. vestaracië «adultery, (lit.) marriage-breaking» (n)
+  источники: 
+  элементы: ᴹQ. vesta¹, Q. rac-
+  [1916562035] ᴺQ. úpuhtië «adultery» (n)
+    источники: 
+    элементы: ᴺQ. úpuhta-
+[499403991] ᴹQ. vesta¹ «matrimony» (n)
+  источники: Ety/BES.108, Ety/WED.095
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “matrimony” derived from the root ᴹ√<i><a l="mp" v="BES">BES</a></i> “wed” (Ety/BES). The same word ᴱQ. <i><a l="eq" v="vesta">vesta</a></i> appeared in the <i>Qenya Lexicon</i> of the 1910s with the gloss “state of marriage”, but there it was based on the early root ᴱ√<i><a l="ep" v="VEÐE">VEŘE</a></i> [VEÐE] (QL/101). It was also mentioned as a cognate of ᴱN. <i><a l="en" v="gwedhw">gwedhw</a></i> “matrimony” in Early Noldorin Word-lists of the 1920s, but there it was a derivative of ᴱ√<i><a l="ep" v="VEÐE">wed-</a></i> (PE13/146).</p>
+  [2941898527] ᴱQ. vesta «state of marriage» (n)
+    источники: PE13/146.5705, QL/101.1201
+[610050725] Q. rac- «to break» (vb)
+  источники: MC/222.2903-2, MC/223.2706, VT39/06.0509-2
+  от: ✶ RAK
+  заметка Eldamo (Пол Штрак): <p>A verb glossed “break” associated with the <i><a l="q" v="Markirya">Markirya</a></i> poem of the 1960s (MC/223). See the entry <i><a l="q" v="rácina">rácina</a></i> for its possible history.</p>
+
+=== Z224 — разметка: балл 1, механизм img, мотив: самолёт — летучий корабль; ср. airship; сочинено
+[854669381] ᴺQ. vilcirya «airplane» (n)
+  источники: 
+  элементы: ᴹQ. vil-, Q. cirya¹
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Delle posted on 2024-09-14 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="mq" v="vil-">vil-</a></i> “fly” and <i><a l="q" v="cirya¹">cirya</a></i> “ship” as a thing that cuts swiftly through the air.</p>
+[3477673049] ᴹQ. vil- «to fly» (vb)
+  источники: Ety/WIL.037, Ety/WIL.041, Ety/WIL.135
+  заметка Eldamo (Пол Штрак): <p>A verb given as {<i>vilin</i> &gt;&gt;} <i>wilin</i> “I fly” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="WIL">WIL</a></i> “fly, float in air” (Ety/WIL). Tolkien gave a past form <i>ville</i> that was allowed to stand even after {<i>vilin</i> &gt;&gt;} <i>wilin</i>.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="wili-">’wili-</a></i> “sail, fly, float” under the early root ᴱ√<i><a l="ep" v="GWILI">GWILI</a></i> (QL/104). The contemporaneous <i>Gnomish Lexicon</i> had ᴱQ. <i>vil-</i> as the cognate to G. <i><a l="g" v="gwil-">gwil-</a></i> “sail, float, fly” (GL/45).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use the form <i>vil-</i> “to fly” in keeping with the general principle that <a l="q" v="[w] from [gw] became [v] initially and between vowels"><i>w</i> was pronounced and spelt <i>v</i> in modern Quenya</a>; see the entry for <a l="q" v="[w]">[w]</a> for discussion. For “sail, float” I would use other verbs such as <i><a l="q" v="lut-">lut-</a></i>.</p>
+  [2052160263] ᴱQ. wili- «to sail, fly, float» (vb)
+    источники: GL/45.5301, LT1A/Vilna.135, QL/104.1301, QL/104.1302
+    [3263194751] ᴱQ. vil- «to sail, fly, float» (vb)
+      источники: 
+      см.: ᴱQ. wili-
+  [3606755769] ᴹQ. wil- «to fly» (vb)
+    источники: 
+    см.: ᴹQ. vil-
+[2977430193] Q. cirya¹ «(sharp-prowed) ship; swift gliding» (n)
+  источники: Let/427.2015, MC/221.3904, MC/222.0304, MC/222.2904, PE17/058.1704, PE17/074.1009, PE17/147.1806-1, PE17/147.1901, PE21/80.0911, PE21/80.1009, PE21/80.1113, PE22/150.1905 …
+  от: ✶ kiryā
+  заметка Eldamo (Пол Штрак): <p><i>Cirya</i> has been the Quenya word for “ship” for much of Tolkien’s life, and is very well-attested with this meaning. ᴱQ. <i><a l="eq" v="kirya">kirya</a></i> “ship” first appeared in the <i>Early Qenya Grammar</i> of the 1920s (PE14/46, 79) and in the <i>English-Qenya Dictionary</i> of this same period, where Tolkien described it as the “general term” for a ship, as opposed to ᴱQ. <i><a l="eq" v="lunte">lunte</a></i> “boat” (PE15/77).</p> <p>Tolkien regularly used ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” in lists of noun declensions from the late 1920s and early 1930s (PE16/112-115; PE21/4, 46, 53). In one of these it was glossed “boat” rather than “ship” (PE21/53). ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” appeared in <i>The Etymologies</i> from around 1937 under the root ᴹ√<i><a l="mp" v="KIR">KIR</a></i> (Ety/KIR), and it was derived from the root √<i><a l="p" v="KIR">KIR</a></i> in later notes as well (PE22/150). It continued to be used in declension examples all the way up to the famous <a ref="Plotz">Plotz letter</a> of 1966-7 (VT6/14).</p> <p>The second version of <i>Tengwesta Qenderinwa</i> (TQ2) from around 1950 specified that its primitive antecedent had two variants: noun ✶<i><a l="p" v="kiryā">kíryā</a></i> “small swift sailing ship” and adjective <i>kiryā́</i> “swift (especially of things that pass easily through obstacles)”, distinguished only by ancient patterns of stress (PE18/106). Hints of this second adjectival meaning can be seen in <i>Late Notes on Verb Structure</i> (LVS) from 1969, where Tolkien glossed <i>kirya</i> as an adjective meaning “swift gliding” in a note where he tried to distinguish the meaning of the roots √<i><a l="p" v="KIR">KIR</a></i> and √<i>KER</i> (PE22/150).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Qu …
+  [3243851509] ᴹQ. kirya «ship, boat» (n)
+    источники: Ety/KIR.003, PE19/060.1511, PE19/060.1512, PE19/060.1703, PE21/04.0403, PE21/04.0505, PE21/04.0604, PE21/04.0704, PE21/04.0804, PE21/04.0904, PE21/04.1004, PE21/04.1104 …
+    от: ᴹ✶ kiryā
+    [2514072513] ᴱQ. kirya «ship, boat» (n)
+      источники: MC/213.1903, MC/213.2303, MC/214.1204, MC/216.1201, MC/220.3502, MC/220.4101, MC/221.0801, PE14/046.2502, PE14/046.2504, PE14/046.2508, PE14/046.2510, PE14/046.2906 …
+      от: ᴱ✶ KIÐI
+
+=== Z225 — разметка: балл 1, механизм img, мотив: дирижабль — летучая лодка (нем. Luftschiff); сочинено
+[2844409127] ᴺQ. villunte «airship, zeppelin, blimp» (n)
+  источники: 
+  элементы: ᴹQ. vil-, Q. luntë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Delle and Paul Strack, posted on 2024-09-14 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="mq" v="vil-">vil-</a></i> “fly” and <i><a l="q" v="luntë">luntë</a></i> “boat” as a thing that floats in the air.</p>
+[3477673049] ᴹQ. vil- «to fly» (vb)
+  источники: Ety/WIL.037, Ety/WIL.041, Ety/WIL.135
+  заметка Eldamo (Пол Штрак): <p>A verb given as {<i>vilin</i> &gt;&gt;} <i>wilin</i> “I fly” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="WIL">WIL</a></i> “fly, float in air” (Ety/WIL). Tolkien gave a past form <i>ville</i> that was allowed to stand even after {<i>vilin</i> &gt;&gt;} <i>wilin</i>.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="wili-">’wili-</a></i> “sail, fly, float” under the early root ᴱ√<i><a l="ep" v="GWILI">GWILI</a></i> (QL/104). The contemporaneous <i>Gnomish Lexicon</i> had ᴱQ. <i>vil-</i> as the cognate to G. <i><a l="g" v="gwil-">gwil-</a></i> “sail, float, fly” (GL/45).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use the form <i>vil-</i> “to fly” in keeping with the general principle that <a l="q" v="[w] from [gw] became [v] initially and between vowels"><i>w</i> was pronounced and spelt <i>v</i> in modern Quenya</a>; see the entry for <a l="q" v="[w]">[w]</a> for discussion. For “sail, float” I would use other verbs such as <i><a l="q" v="lut-">lut-</a></i>.</p>
+  [2052160263] ᴱQ. wili- «to sail, fly, float» (vb)
+    источники: GL/45.5301, LT1A/Vilna.135, QL/104.1301, QL/104.1302
+    [3263194751] ᴱQ. vil- «to sail, fly, float» (vb)
+      источники: 
+      см.: ᴱQ. wili-
+  [3606755769] ᴹQ. wil- «to fly» (vb)
+    источники: 
+    см.: ᴹQ. vil-
+[3337236005] Q. luntë «boat» (n)
+  источники: PE18/099.2209
+  от: ✶ LUT
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “boat”, which was well-established. It first appeared as ᴱQ. <i><a l="eq" v="lunte">lunte</a></i> (<i>lunti-</i>) “ship” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s based on the early root ᴱ√<i><a l="ep" v="LUTU">LUTU</a></i> (QL/57). It was used for “boat” in the ᴱQ. <i><a l="eq" v="Earendel (Poem)">Earendel poem</a></i> from around 1930 (MC/216). ᴹQ. <i><a l="mq" v="lunte">lunte</a></i> “boat” appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="LUT">LUT</a></i> “float, swim” (Ety/LUT). Q. <i>lunte</i> “boat” also appeared in the second version of <i>Tengwesta Qenderinwa</i> (TQ2) from around 1950 (PE18/99).</p> <p><b>Neo-Quenya:</b> See the entry for <i><a l="q" v="cirya¹">cirya</a></i> “ship” for a discussion of the possible semantic distinctions of Elvish words for water vessels.</p>
+  [1947673175] ᴹQ. lunte «boat» (n)
+    источники: Ety/LUT.005
+    [1132989829] ᴱQ. lunte «ship, boat» (n)
+      источники: LT1A/Alqaluntë.024, LT1A/Ilsaluntë.030, MC/216.1703, PE15/77.1803, PE16/100.0803, PE16/104.0803, PE16/147.2701, PME/057.2601, QL/057.1901, QL/057.1902
+
+=== Z226 — разметка: балл 1, механизм img, мотив: аэропорт — путь полёта (aerodrome); сочинено
+[2871156457] ᴺQ. vilmen «airport, airfield, airdrome» (n)
+  источники: 
+  элементы: ᴹQ. vil-, Q. men
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Orondil posted on 2024-09-14 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴹQ.] <i><a l="mq" v="vil-">vil-</a></i> “fly” and <i><a l="q" v="men">men</a></i> “place”, used of any place an aircraft might land or take off.</p>
+[3477673049] ᴹQ. vil- «to fly» (vb)
+  источники: Ety/WIL.037, Ety/WIL.041, Ety/WIL.135
+  заметка Eldamo (Пол Штрак): <p>A verb given as {<i>vilin</i> &gt;&gt;} <i>wilin</i> “I fly” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="WIL">WIL</a></i> “fly, float in air” (Ety/WIL). Tolkien gave a past form <i>ville</i> that was allowed to stand even after {<i>vilin</i> &gt;&gt;} <i>wilin</i>.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="wili-">’wili-</a></i> “sail, fly, float” under the early root ᴱ√<i><a l="ep" v="GWILI">GWILI</a></i> (QL/104). The contemporaneous <i>Gnomish Lexicon</i> had ᴱQ. <i>vil-</i> as the cognate to G. <i><a l="g" v="gwil-">gwil-</a></i> “sail, float, fly” (GL/45).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use the form <i>vil-</i> “to fly” in keeping with the general principle that <a l="q" v="[w] from [gw] became [v] initially and between vowels"><i>w</i> was pronounced and spelt <i>v</i> in modern Quenya</a>; see the entry for <a l="q" v="[w]">[w]</a> for discussion. For “sail, float” I would use other verbs such as <i><a l="q" v="lut-">lut-</a></i>.</p>
+  [2052160263] ᴱQ. wili- «to sail, fly, float» (vb)
+    источники: GL/45.5301, LT1A/Vilna.135, QL/104.1301, QL/104.1302
+    [3263194751] ᴱQ. vil- «to sail, fly, float» (vb)
+      источники: 
+      см.: ᴱQ. wili-
+  [3606755769] ᴹQ. wil- «to fly» (vb)
+    источники: 
+    см.: ᴹQ. vil-
+[941589679] Q. men «way» (n)
+  источники: SA/men.001
+  от: ✶ MEN
+  заметка Eldamo (Пол Штрак): <p>A noun or word element, most notably appearing in the four cardinal directions <i><a l="q" v="formen">formen</a></i>, <i><a l="q" v="hyarmen">hyarmen</a></i>, <i><a l="q" v="númen">númen</a></i>, and <i><a l="q" v="rómen">rómen</a></i>, which Christopher Tolkien translated as “way” in <i>The Silmarillion</i> appendix (SA/men). This is consistent with the later meaning of its root: √<i><a l="p" v="MEN">MEN</a></i> “go, move, proceed”, and in <i>Definitive Linguistic Notes</i> (DLN) from 1959 Tolkien had a primitive form ✶<i><a l="p" v="mēn-">mēn-</a></i> “a way, a going, a mov[ement]” (PE17/165) which might be the source of Christopher Tolkien’s translation of Q. <i>men</i>.</p> <p><b>Conceptual Development:</b> The situation in Tolkien’s earlier writings was different. In <i>The Etymologies</i> of the 1930s ᴹQ. <i><a l="mq" v="men">men</a></i> was translated “place, spot” under the root ᴹ√<i><a l="mp" v="MEN">MEN</a></i> (Ety/MEN). In this document, it seems the literally meaning of direction words were “*north-place”, “*south-place”, etc., as opposed to later “*north-direction, *south-direction”. This can be seen in other words Tolkien used in this period, such as ᴹQ. <i><a l="mq" v="Ilmen">Ilmen</a></i> “Place of Light” (SM/241).</p> <p>This ambiguity continued into Tolkien’s later writings, as can be seen in a 1965 letter to Dick Plotz, where Tolkien translated <i><a l="q" v="númen">númen</a></i> “the direction or region of the sunset” (Let/361). Another example is <i><a l="q" v="menel">menel</a></i> “firmament, high heaven, the region of the stars”, which Tolkien said was “a Q. invention from <i>men</i> (direction, region) + <i>el</i> (the basis of many stars)” in <i>The Road Goes Ever On</i> as published in 1967 (RGEO/65). There are other Quenya words where <i>m …
+  [4148160085] ᴹQ. men «place, spot» (n)
+    источники: Ety/MEN.003
+
+=== Z227 — разметка: балл 1, механизм img, мотив: аэропорт — гавань в небе; англ. airport; сочинено
+[1324031571] ᴺQ. vilyalondë «(official) airport for passengers» (n)
+  источники: 
+  элементы: Q. vilya, Q. londë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Delle and Luinyelle, posted on 2024-09-14 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="q" v="vilya">vilya</a></i> “air” and <i><a l="q" v="londë">londë</a></i> “haven”, used of airports for passenger travel.</p>
+[1466471039] Q. vilya «air, sky» (n)
+  источники: LotR/1123.0504, LotR/1123.0508, PE16/096.0503
+  от: ᴹ✶ WIL
+  заметка Eldamo (Пол Штрак): <p>A word for “air” or “sky” appearing Appendix E of <i>The Lord of the Rings</i> from older †<i>wilya</i>, serving as the name of tengwa #24 [<span class="tengwar">n</span>] (LotR/1123). It is clearly a derivative of the root ᴹ√<i><a l="mp" v="WIL">WIL</a></i> (Ety/WIL). It has an abnormal plural form <i>wilyar</i> with initial <i>w-</i> in the 1950s version of the <i><a l="q" v="Nieninquë">Nieninquë</a></i> poem in the phrase <i><a l="q" v="yan i wilyar antar miquelis">yan i wilyar antar miquelis</a></i> “*to whom the air gives kisses” (PE16/96).</p> <p><b>Conceptual Development:</b> The notion of the “lower air” as a region dates all the way back to the earliest <i>Lost Tales</i>, where the innermost layer of air was called ᴱQ. <i><a l="eq" v="Vilna">Vilna</a></i> (LT1/65). However, in the <i>Qenya Lexicon</i> of the 1910s, the term was ᴱQ. <i>Vilya</i> “air (lower)” as a derivative of the early root ᴱ√<i><a l="ep" v="VILI">VILI</a></i> (QL/101). The word <i>vilya</i> “lower air” appeared English-Qenya Dictionary of the 1920s but was deleted (PE15/68), and this term appeared as both the singular “air” and plural “airs” in version of <i><a l="eq" v="Nieninqe">Nieninqe</a></i> and its drafts circa 1930: <i><a l="eq" v="yar i vilya anta miqilis">yan/yar i <u>vilya(r)</u> anta miqilis</a></i> “to whom the <u>air(s)</u> give kisses” (MC/215; PE16/90, 92).</p> <p>In the Ambarkanta of the early 1930s, the lower air was {<i>Wilwa</i> &gt;&gt;} <i>Vista</i> (SM/236, 240 note #1), but it was <i>Wilwa</i> again in the earliest tales of Númenor from the 1930s (LR/12) and was ᴹQ. {<i>vilwa</i> &gt;&gt;} <i><a l="mq" v="wilma">wilma</a></i> in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="WIL">WIL</a></i> “fly, float in air” (Ety/WIL). Q. <i>vilya</i> “air,  …
+  [787118463] ᴹQ. wilma «inner or lower air» (n)
+    источники: Ety/WIL.024, Ety/WIL.122, EtyAC/WIL.045, EtyAC/WIL.089, LR/012.2608, LRI/Wilwa.001, SM/240.1010, SMI/Wilwa.001
+    [767120095] ᴱQ. Vilna «(lower) air» (place-name)
+      источники: LT1/085.3404, LT1A/Vilna.012, LT1A/Vilna.016, LT1A/Vilna.113, LT1I/Vilna.001, MC/215.3203, PE15/68.5404, PE16/090.0403, PE16/092.2403, QL/037.0602, QL/101.4701, QL/101.5205 …
+      заметка Eldamo (Пол Штрак): <p>Innermost layer of air in the earliest <i>Lost Tales</i> (LT1/65), given as a derivative of the root ᴱ√<i><a l="ep" v="VILI"/></i> in the <i>Qenya Lexicon</i>, along with a variant form <i>Vilya</i> (QL/101). This second form reappeared decades later in <i>The Lord of the Rings</i> as Q. <i><a l="q" v="vilya"/></i> “air, sky” (LotR/1123).</p>
+      [473428535] ᴱQ. vilya «(lower) air» (n)
+        источники: 
+        см.: ᴱQ. Vilna
+    [4292445383] ᴹQ. wilwa «lower air» (n)
+      источники: 
+      см.: ᴹQ. wilma
+  [1173068063] Q. wilya «air, sky» (n)
+    источники: 
+    см.: Q. vilya
+[1181013923] Q. londë «(land-locked) haven» (n)
+  источники: SA/londë.001, UT/176.3907-2, VT42/10.1412
+  заметка Eldamo (Пол Штрак): <p>A word for “haven”, most notably as an element in <i><a l="q" v="Alqualondë">Alqualondë</a></i> “Haven of the Swans” (S/61). In notes from the late 1960s it was derived from the (untranslated) root √<i><a l="p" v="LON¹">LON</a></i> (VT42/10).</p> <p><b>Conceptual Development:</b> In <i>The Etymologies</i> of the 1930s, ᴹQ. {<i>londa</i> &gt;&gt;} <i><a l="mq" v="londe">londe</a></i> was glossed “road (in sea), fairway, {anchorage &gt;&gt;} entrance to harbour”, and derived from the root {ᴹ✶<i>londā</i> &gt;&gt;} ᴹ✶<i><a l="mp" v="londē">londē</a></i> under the root ᴹ√<i><a l="mp" v="LOD">LOD</a></i> (Ety/LOD). In a 1942 note, [ᴹQ.] <i>londe</i> was glossed “gulf”, as opposed to [N.] <i><a l="n" v="lhorn¹">lorn</a></i> “haven” (TI/423).</p>
+  [1305677797] ᴹQ. londe «road (in sea), fairway, entrance to harbour; gulf» (n)
+    источники: Ety/LOD.021, EtyAC/LOD.009, EtyAC/LOD.035, EtyAC/LOD.043, TI/423.2805
+
+=== Z228 — разметка: балл 1, механизм img, мотив: откладывание — вечное затягивание (рус. тянуть); сочинено
+[94985051] ᴺQ. vorotailë «procrastination, (lit.) ever-extension» (n)
+  источники: 
+  элементы: ᴹQ. vor(o)-, Q. tailë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “procrastination” coined by Tamas Ferencz as a combination of [ᴹQ.] <i><a l="mq" v="vor(o)-">vor(o)-</a></i> “continual” and <i><a l="q" v="tailë">tailë</a></i> “lengthening”.</p>
+[2973873715] ᴹQ. vor(o)- «ever, continually» (pref)
+  источники: Ety/BOR.008
+  заметка Eldamo (Пол Штрак): <p>A prefixal form of ᴹQ. <i><a l="mq" v="voro">voro</a></i> “ever, continually” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="BOR(ON)">BOR</a></i> “endure” (Ety/BOR).</p>
+[55597677] Q. tailë «lengthening» (n)
+  источники: PE18/095.0402-2
+  от: ✶ TAY
+  заметка Eldamo (Пол Штрак): <p>A noun for “lengthening, extension” from <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="TAY">TAY</a></i> “extend, make long(er)” (Ety/TAY), also appearing as an element in <i><a l="q" v="ómatailë">ómatailë</a></i> “vowel lengthening” from both versions of <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1: PE18/45) and around 1950 (TQ2: PE18/95).</p>
+  [862383319] ᴹQ. taile «lengthening, extension» (n)
+    источники: Ety/TAY.012

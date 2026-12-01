@@ -1,0 +1,183 @@
+=== Z229 — разметка: балл 1, механизм img, мотив: долгожитель — полный лет (библ. насыщенный днями); сочинено
+[2128210069] ᴺQ. yeniquanta «aged (with no connotation of weakness), long-lived, (lit.) year-full» (adj)
+  источники: 
+  элементы: Q. yén, Q. quanta
+  заметка Eldamo (Пол Штрак): <p>A neologism for “aged, long-lived” coined by Boris Shapiro in <i><a ref="PPQ">Parma Penyanë Quettaron</a></i> (PPQ) from the early 2000s, inspired on N. <i><a l="n" v="ifant">ifant</a></i> of the same meaning and more literally meaning “year-full”. Like its Noldorin cognate, <i>yeniquanta</i> has no connotation of weakness.</p>
+[3144942559] Q. yén «Elvish long year (144 solar years)» (n)
+  источники: CPT/1296.3201, LotR/0377.2901, LotR/0377.3001, LotR/1107.2701, LotR/1115.4210, MR/057.3912-1, MR/471.4301, NM/006.1802, NM/010.1712, NM/084.3307, NM/085.0102, PE17/062.3802 …
+  от: ᴹ✶ YEN¹
+  заметка Eldamo (Пол Штрак): <p>An Elvish “long year”, equivalent to 144 solar years (LotR/1107; PE17/62), more or less an Elvish century. Technically a <i>yén</i> is 52,596 days (LotR/1107), since the average length of a years is 365.25 days. It is the usual way of measuring the age of Elvish adults (NM/84-85). Given the long lifespan of Elves, a solar year (<i><a l="q" v="löa">löa</a></i>) is not really a great deal of time, so when an Elf wants to say “for years” meaning “a long time”, they use <i>yéni</i> as in the <i><a l="q" v="Namárië">Namárië</a></i> poem: <i><a l="q" v="yéni únótimë ve rámar aldaron">yéni únótimë ve rámar aldaron</a></i> “long years numberless as the wings of trees” (LotR/377).</p> <p><b>Conceptual Development:</b> This word first appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="YEN¹">YEN</a></i> “year”, but in that document referred to an ordinary solar year (Ety/YEN). Sometime around 1948 Tolkien introduced the word <i><a l="q" v="löa">löa</a></i> for a solar year (PE22/124), and in drafts of the <i>The Lord of the Rings</i> appendices lengthened a <i>yén</i> to 100 years (PM/126) and then later 144 years given the Elves fondness for numbers divisible by six and twelve. Tolkien briefly used <i>yén</i> for an ordinary year in the first draft of the <i><a l="q" v="Löa Yucainen">Löa Yucainen</a></i> poem from 1958, but soon revised it to <i>löa</i> (CPT/1296-1298).</p> <p>In Tolkien’s earliest writings, the <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="lúmen">lúmen</a></i> “year” under the early root ᴱ√<i><a l="ep" v="LUHU">LUHU</a></i> having to do with time (QL/56) and ᴱQ. <i><a l="eq" v="rin¹">rin</a></i> (<i>rind-</i>) “year, circle” under the early root ᴱ√<i><a l="ep" v="RINI">RINI</a></i> having to do with circles (QL/80). T …
+  [3731599749] ᴹQ. yén «year» (n)
+    источники: Ety/YEN.004, Ety/YEN.005, EtyAC/YEN.005, MR/200.1407-1, PE23/108.1907, PE23/108.2311
+    [595577449] ᴱQ. latta «year» (n)
+      источники: GL/53.1304
+    [51825273] ᴱQ. lúmen «year, period» (n)
+      источники: PME/056.8505, QL/056.7701
+    [834914523] ᴱQ. rin¹ «year, circle» (n)
+      источники: PME/080.1406, QL/080.0501, QL/080.0502
+[387896671] Q. quanta «full, filled» (adj)
+  источники: Minor-Doc/1955-CT.0203, PE17/068.3406, PE17/068.3802, PE17/179.2710, VT39/05.3412, VT39/08.3410, VT43/28.2901
+  заметка Eldamo (Пол Штрак): <p>A very well attested adjective for “full, filled” derived from the root √<i><a l="p" v="KWAT">KWAT</a></i> “fill” (PE17/68; PE23/101; Ety/KWAT).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s ᴱQ. <i><a l="eq" v="qanta">qanta</a></i> “full” derived from the early root ᴱ√<i><a l="ep" v="QṆTṆ">QṆTṆ</a></i> (QL/78). The contemporaneous <i>Qenya Phonology</i> had a variant ᴱQ. <i><a l="eq" v="kunta">cunta</a></i> “full” with a different vocalization of <i>ṇ</i>; in that document <i>qanta</i> was glossed “whole, all” (PE12/11). In QL, there was a similar form <i>i qanda</i> that meant “all the, the whole” in combination with the definite article (QL/70). The word <i>qanta</i> was glossed “all” Qenya word-lists of the 1920s (PE16/142), and prefixal <i><a l="mq" v="qa(qe)-">qa(qe)-</a></i> meant “all, every” in <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 (PE23/101). In Tolkien’s later writings usually √<i><a l="p" v="IL">IL</a></i> meant “all”.</p>
+  [2209058731] ᴹQ. qanta «full» (adj)
+    источники: Ety/KWAT.003, PE22/019.0807-1, PE22/022.0109-2, PE22/047.2406-1, PE23/101.0606, PE23/101.4615
+    [1588314795] ᴱQ. qanta «full, whole, all» (adj)
+      источники: PE12/011.0613, PE16/090.0701, PE16/142.7001, QL/070.0406, QL/078.2901, VT40/08.1005, VT40/08.2404
+      [3168631525] ᴱQ. kunta «full» (adj)
+        источники: PE12/011.0609
+      [273570941] ᴱQ. qanda «whole, all» (adj)
+        источники: 
+        см.: ᴱQ. qanta
+
+=== Z230 — разметка: балл 1, механизм img, мотив: душный — с несвежим, старым воздухом (stale air); сочинено
+[3830453687] ᴺQ. yerwissa «stuffy, (lit.) with worn out air» (adj)
+  источники: 
+  элементы: ᴹ✶ GYER, ᴹ✶ WIS
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “stuffy” coined by Chaered posted on 2026-04-27 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of ᴹ√<i><a l="mp" v="GYER">GYER</a></i> “worn out” and an adjectival form of ᴹ√<i><a l="mp" v="WIS">WIS</a></i> “air”.</p>
+[1266830029] ᴹ√GYER «*old, worn out (of things)» (root)
+  источники: Ety/GYER.001, Ety/YA.082
+  заметка Eldamo (Пол Штрак): <p>An unglossed root in <i>The Etymologies</i> of the 1930s with derivatives like ᴹQ. <i><a l="mq" v="yerna">yerna</a></i> “old, worn” and N. <i><a l="n" v="gern">gern</a></i> “worn, old (of things)” (Ety/GYER), and thus probably having a similar meaning.</p>
+[3701117201] ᴹ√WIS «air» (root)
+  источники: Ety/WIS.001, EtyAC/SWES.015
+
+=== Z231 — разметка: балл 1, механизм img, мотив: морская звезда (англ. starfish); сочинено
+[3611085731] ᴺQ. ëarel «starfish, (lit.) sea-star» (n)
+  источники: 
+  элементы: Q. ëar, Q. él
+  заметка Eldamo (Пол Штрак): <p>A neologism for “starfish” by Delle posted on 2023-05-08 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="ëar">ëar</a></i> “sea” and <i><a l="q" v="él">él</a></i> “star”.</p>
+[1709219635] Q. ëar «sea, great sea» (n)
+  источники: CPT/1298.0204, Let/386.3002, LotR/0967.3502, MC/222.0501, MC/222.0701, MC/222.2301, PE17/027.2212, PE17/103.2102, PM/363.3408, PMI/Eär.001, RGEO/65.2607, SA/ëar.001 …
+  заметка Eldamo (Пол Штрак): <p>The most common Quenya word for “sea”, derived from the root √<i><a l="p" v="GAY(AR)">GAYAR</a></i> (or sometimes √<i>AYAR</i>), where the vowel combination was the result of the frequent Quenya sound change whereby <a l="aq" v="[j], [w] often reduced between vowels"><i>aya</i> &gt; <i>ëa</i></a>.</p> <p>Note that Quenya does not use the definite article before unique individual things like the Sun and the Moon. Likewise <i>ëar</i> “the sea” is almost never used with the definite article, only in the case where one is indicating a specific definite sea among a group of seas already under discussion, which is a rare occurrence.</p> <p><b>Conceptual Development:</b> As an element in the name ᴱQ. <i><a l="eq" v="Earendel">Earendel</a></i>, this word first appeared as ᴱQ. <i><a l="eq" v="ea">ea</a></i> or ᴱQ. <i><a l="eq" v="earen">earen</a></i> “eagle” (QL/34). But by the 1940s Tolkien changed the form and meaning of this name to ᴹQ. <i><a l="mq" v="Earendil">Earendil</a></i> “Friend of the Sea” (SD/237), and the word ᴹQ. <i><a l="mq" v="ear">ear</a></i> “sea” appeared in <i>The Etymologies</i> of the 1930s as a derivative of ᴹ√<i><a l="mp" v="AY(AR)">AYAR</a></i> (Ety/AY). In <i>The Notion Club Papers</i> of the 1940s it had the form <i>eare</i> and the gloss “open sea” (SD/241, 305). The first appearance of the “sea” meaning of this word seems to be in a word-list associated with the <i>Ambarkanta</i> “Shape of the World” from the early 1930s, where <i>ear</i> had the glosses “water, sea” (SM/241), though in later writings only “sea” remained.</p>
+  [2737525815] ᴹQ. ear «(open) sea; water» (n)
+    источники: Ety/AY.034, LR/047.0506, LR/056.3005, LR/072.1505, RC/671.0608, SD/056.2503, SD/241.1502, SD/247.0101, SD/305.3902, SD/310.1201, SM/241.2201, SMI/Eär.001
+    [1865973897] ᴱQ. ea(r) «(young) eagle» (n)
+      источники: GL/51.8104, LT1A/Eärendel.031, PE15/22.8504, PME/035.0306, QL/034.8401
+      заметка Eldamo (Пол Штрак): <p>A word appearing in the <i>Qenya Lexicon</i> of the 1910s as <i>ea</i> “eagle” (QL/34), with the gloss “young eagle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/34). It was also mentioned in the contemporaneous <i>Gnomish Lexicon</i> as <i>ea(r)</i>, a cognate of (archaic) G. †<i><a l="g" v="ior">ior</a></i> “eagle” (GL/51). It was also mentioned as <i>ea</i> “eagle” in the <i>Name-list to The Fall of Gondolin</i> (PE15/22).</p>
+    [2620418519] ᴱQ. earen «eyrie, (young) eagle» (n)
+      источники: GL/51.8105, LT1A/Eärendel.033, PE12/025.0605, PE15/22.8506, PME/035.0307, QL/034.8402, QL/034.8403
+      заметка Eldamo (Пол Штрак): <p>A word appearing as <i>earen</i> “eagle” in the <i>Qenya Lexicon</i> of the 1910s (QL/34) and <i>The Qenya Phonology</i> (PE12/25), with the gloss “young eagle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/34). In the first two documents it was an element in the name ᴱQ. <i><a l="eq" v="Earendel">Earendel</a></i> or <i>Earendl</i>, and the same was true in the <i>Name-list to The Fall of Gondolin</i>, but there <i>earen</i> was glossed “eyrie” (PE15/22).</p>
+  [1456024799] ᴹQ. eare «(open) sea» (n)
+    источники: 
+    см.: ᴹQ. ear
+[1444210031] Q. él «star» (n)
+  источники: PM/340.3302, WJ/362.2302, WJ/362.2304
+  заметка Eldamo (Пол Штрак): <p>An archaic or poetic word for star (WJ/362), somewhat common in compounds but in ordinary speech typically appearing as <i><a l="q" v="elen">elen</a></i>. It was derived directly from the primitive root √<i><a l="p" v="EL">EL</a></i> “behold”, the basis for other star words (PM/340; WJ/360).</p> <p><b>Conceptual Development:</b> This word first appeared as poetical ᴹQ. <i><a l="mq" v="él">él</a></i> “star” in <i>The Etymologies</i> of the 1930s, already with the derivation given above, though in this document the root ᴹ√<i><a l="mp" v="EL">EL</a></i> meant “star” (Ety/EL), a common gloss for the root in later writings as well.</p>
+  [3005945183] ᴹQ. él «star» (n)
+    источники: Ety/EL.005
+
+=== Z232 — разметка: балл 1, механизм img, мотив: тюлень — морской лев; англ. sea lion; сочинено
+[3774623871] ᴺQ. ëarra «seal, sea lion» (n)
+  источники: 
+  элементы: Q. ëar, Q. rá¹
+  заметка Eldamo (Пол Штрак): @@@ Discord 2023-01-29
+[1709219635] Q. ëar «sea, great sea» (n)
+  источники: CPT/1298.0204, Let/386.3002, LotR/0967.3502, MC/222.0501, MC/222.0701, MC/222.2301, PE17/027.2212, PE17/103.2102, PM/363.3408, PMI/Eär.001, RGEO/65.2607, SA/ëar.001 …
+  заметка Eldamo (Пол Штрак): <p>The most common Quenya word for “sea”, derived from the root √<i><a l="p" v="GAY(AR)">GAYAR</a></i> (or sometimes √<i>AYAR</i>), where the vowel combination was the result of the frequent Quenya sound change whereby <a l="aq" v="[j], [w] often reduced between vowels"><i>aya</i> &gt; <i>ëa</i></a>.</p> <p>Note that Quenya does not use the definite article before unique individual things like the Sun and the Moon. Likewise <i>ëar</i> “the sea” is almost never used with the definite article, only in the case where one is indicating a specific definite sea among a group of seas already under discussion, which is a rare occurrence.</p> <p><b>Conceptual Development:</b> As an element in the name ᴱQ. <i><a l="eq" v="Earendel">Earendel</a></i>, this word first appeared as ᴱQ. <i><a l="eq" v="ea">ea</a></i> or ᴱQ. <i><a l="eq" v="earen">earen</a></i> “eagle” (QL/34). But by the 1940s Tolkien changed the form and meaning of this name to ᴹQ. <i><a l="mq" v="Earendil">Earendil</a></i> “Friend of the Sea” (SD/237), and the word ᴹQ. <i><a l="mq" v="ear">ear</a></i> “sea” appeared in <i>The Etymologies</i> of the 1930s as a derivative of ᴹ√<i><a l="mp" v="AY(AR)">AYAR</a></i> (Ety/AY). In <i>The Notion Club Papers</i> of the 1940s it had the form <i>eare</i> and the gloss “open sea” (SD/241, 305). The first appearance of the “sea” meaning of this word seems to be in a word-list associated with the <i>Ambarkanta</i> “Shape of the World” from the early 1930s, where <i>ear</i> had the glosses “water, sea” (SM/241), though in later writings only “sea” remained.</p>
+  [2737525815] ᴹQ. ear «(open) sea; water» (n)
+    источники: Ety/AY.034, LR/047.0506, LR/056.3005, LR/072.1505, RC/671.0608, SD/056.2503, SD/241.1502, SD/247.0101, SD/305.3902, SD/310.1201, SM/241.2201, SMI/Eär.001
+    [1865973897] ᴱQ. ea(r) «(young) eagle» (n)
+      источники: GL/51.8104, LT1A/Eärendel.031, PE15/22.8504, PME/035.0306, QL/034.8401
+      заметка Eldamo (Пол Штрак): <p>A word appearing in the <i>Qenya Lexicon</i> of the 1910s as <i>ea</i> “eagle” (QL/34), with the gloss “young eagle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/34). It was also mentioned in the contemporaneous <i>Gnomish Lexicon</i> as <i>ea(r)</i>, a cognate of (archaic) G. †<i><a l="g" v="ior">ior</a></i> “eagle” (GL/51). It was also mentioned as <i>ea</i> “eagle” in the <i>Name-list to The Fall of Gondolin</i> (PE15/22).</p>
+    [2620418519] ᴱQ. earen «eyrie, (young) eagle» (n)
+      источники: GL/51.8105, LT1A/Eärendel.033, PE12/025.0605, PE15/22.8506, PME/035.0307, QL/034.8402, QL/034.8403
+      заметка Eldamo (Пол Штрак): <p>A word appearing as <i>earen</i> “eagle” in the <i>Qenya Lexicon</i> of the 1910s (QL/34) and <i>The Qenya Phonology</i> (PE12/25), with the gloss “young eagle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/34). In the first two documents it was an element in the name ᴱQ. <i><a l="eq" v="Earendel">Earendel</a></i> or <i>Earendl</i>, and the same was true in the <i>Name-list to The Fall of Gondolin</i>, but there <i>earen</i> was glossed “eyrie” (PE15/22).</p>
+  [1456024799] ᴹQ. eare «(open) sea» (n)
+    источники: 
+    см.: ᴹQ. ear
+[3993000065] Q. rá¹ «lion» (n)
+  источники: PE19/099.2704, PE19/104.0108
+  заметка Eldamo (Пол Штрак): <p>An archaic word for “lion” mentioned in the <i>Outline of Phonology</i> (OP2) from the 1950s, versus more common Q. <i><a l="q" v="rauro">rauro</a></i> (PE19/99, 104).</p> <p><b>Conceptual Development:</b> This word has a lengthy history in Tolkien’s conception of Elvish, dating all the way back to ᴱQ. <i><a l="eq" v="rau">rau</a></i> “lion” in the <i>Qenya Lexicon</i> of the 1910s, a derivative of the early root ᴱ√<i><a l="ep" v="RAVA">RAVA</a></i> (QL/79). In the <i>Declension of Nouns</i> from the early 1930s, Tolkien had <i>rú</i> “lion” (PE21/40). It appeared in <i>The Etymologies</i> from later in the 1930s as ᴹQ. <i><a l="mq" v="rá">rá</a></i> “lion” derived from primitive ᴹ✶<i><a l="mp" v="rāu">rāu</a></i> [rāw] under the root ᴹ√<i><a l="mp" v="RAW">RAW</a></i>, with plural form <i>rávi</i> (Ety/RAW).</p> <p>In the <i>Outline of Phonetic Development</i> (OP1) from the 1940s Tolkien had (unglossed) <i>rāva</i> &lt; <i>rāwa</i> (PE19/62), but in <i>Notes for Qenya Declensions</i> from this same period Tolkien had (unglossed) <i>rāu</i> &lt; <i>rắwă</i> (PE21/69). The last clear mention in currently published materials is in the <i>Outline of Phonology</i> (OP2) from the 1950s, as discussed above.</p>
+  [2528694757] ᴹQ. rá «lion» (n)
+    источники: Ety/RAW.004, Ety/RAW.006, PE19/062.0216, PE21/40.1810, PE21/69.0807
+    [865819541] ᴱQ. rau «lion» (n)
+      источники: LT1A/Meássë.080, LT1A/Meássë.082, PME/079.5808, QL/079.4401, QL/079.4403
+    [735784577] ᴹQ. ráva³ «lion» (n)
+      источники: 
+      см.: ᴹQ. rá
+    [3241450327] ᴹQ. rú «lion» (n)
+      источники: 
+      см.: ᴹQ. rá
+
+=== Z233 — разметка: балл 1, механизм img, мотив: жемчуг — малый камень из моря; сочинено
+[1716773867] ᴺQ. ëassar «pearl, (lit.) sea-pebble/stone» (n)
+  источники: 
+  элементы: Q. ëar, Q. sar
+[1709219635] Q. ëar «sea, great sea» (n)
+  источники: CPT/1298.0204, Let/386.3002, LotR/0967.3502, MC/222.0501, MC/222.0701, MC/222.2301, PE17/027.2212, PE17/103.2102, PM/363.3408, PMI/Eär.001, RGEO/65.2607, SA/ëar.001 …
+  заметка Eldamo (Пол Штрак): <p>The most common Quenya word for “sea”, derived from the root √<i><a l="p" v="GAY(AR)">GAYAR</a></i> (or sometimes √<i>AYAR</i>), where the vowel combination was the result of the frequent Quenya sound change whereby <a l="aq" v="[j], [w] often reduced between vowels"><i>aya</i> &gt; <i>ëa</i></a>.</p> <p>Note that Quenya does not use the definite article before unique individual things like the Sun and the Moon. Likewise <i>ëar</i> “the sea” is almost never used with the definite article, only in the case where one is indicating a specific definite sea among a group of seas already under discussion, which is a rare occurrence.</p> <p><b>Conceptual Development:</b> As an element in the name ᴱQ. <i><a l="eq" v="Earendel">Earendel</a></i>, this word first appeared as ᴱQ. <i><a l="eq" v="ea">ea</a></i> or ᴱQ. <i><a l="eq" v="earen">earen</a></i> “eagle” (QL/34). But by the 1940s Tolkien changed the form and meaning of this name to ᴹQ. <i><a l="mq" v="Earendil">Earendil</a></i> “Friend of the Sea” (SD/237), and the word ᴹQ. <i><a l="mq" v="ear">ear</a></i> “sea” appeared in <i>The Etymologies</i> of the 1930s as a derivative of ᴹ√<i><a l="mp" v="AY(AR)">AYAR</a></i> (Ety/AY). In <i>The Notion Club Papers</i> of the 1940s it had the form <i>eare</i> and the gloss “open sea” (SD/241, 305). The first appearance of the “sea” meaning of this word seems to be in a word-list associated with the <i>Ambarkanta</i> “Shape of the World” from the early 1930s, where <i>ear</i> had the glosses “water, sea” (SM/241), though in later writings only “sea” remained.</p>
+  [2737525815] ᴹQ. ear «(open) sea; water» (n)
+    источники: Ety/AY.034, LR/047.0506, LR/056.3005, LR/072.1505, RC/671.0608, SD/056.2503, SD/241.1502, SD/247.0101, SD/305.3902, SD/310.1201, SM/241.2201, SMI/Eär.001
+    [1865973897] ᴱQ. ea(r) «(young) eagle» (n)
+      источники: GL/51.8104, LT1A/Eärendel.031, PE15/22.8504, PME/035.0306, QL/034.8401
+      заметка Eldamo (Пол Штрак): <p>A word appearing in the <i>Qenya Lexicon</i> of the 1910s as <i>ea</i> “eagle” (QL/34), with the gloss “young eagle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/34). It was also mentioned in the contemporaneous <i>Gnomish Lexicon</i> as <i>ea(r)</i>, a cognate of (archaic) G. †<i><a l="g" v="ior">ior</a></i> “eagle” (GL/51). It was also mentioned as <i>ea</i> “eagle” in the <i>Name-list to The Fall of Gondolin</i> (PE15/22).</p>
+    [2620418519] ᴱQ. earen «eyrie, (young) eagle» (n)
+      источники: GL/51.8105, LT1A/Eärendel.033, PE12/025.0605, PE15/22.8506, PME/035.0307, QL/034.8402, QL/034.8403
+      заметка Eldamo (Пол Штрак): <p>A word appearing as <i>earen</i> “eagle” in the <i>Qenya Lexicon</i> of the 1910s (QL/34) and <i>The Qenya Phonology</i> (PE12/25), with the gloss “young eagle” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/34). In the first two documents it was an element in the name ᴱQ. <i><a l="eq" v="Earendel">Earendel</a></i> or <i>Earendl</i>, and the same was true in the <i>Name-list to The Fall of Gondolin</i>, but there <i>earen</i> was glossed “eyrie” (PE15/22).</p>
+  [1456024799] ᴹQ. eare «(open) sea» (n)
+    источники: 
+    см.: ᴹQ. ear
+[3855390275] Q. sar «stone (small)» (n)
+  источники: LotR/0375.1514-2
+  заметка Eldamo (Пол Штрак): <p>A word for “stone”, most notably in the name Q. <i><a l="q" v="Elessar">Elessar</a></i> “Elfstone” (LotR/375). The genitive for that name was given as <i>Elesarno</i> (PE22/158; VT49/28), so the stem for this word is probably <i>sarn-</i>, especially given its better-attested Sindarin cognate S. <i><a l="s" v="sarn">sarn</a></i>. It is a derivative of the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, and referred to a small (individual) stone (Ety/SAR), as opposed to Q. <i><a l="q" v="ondo">ondo</a></i> which is stone as a material or large rocks or bodies of stone.</p> <p><b>Conceptual Development:</b> The earliest hint of this word was ᴱQ. <i><a l="eq" v="sar">sar</a></i> “earth, soil” in Early Qenya Word-lists of the 1920s, but this was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139). ᴹQ. <i><a l="mq" v="sar">sar</a></i> “(small) stone” appeared in <i>The Etymologies</i> of the 1930s derived from the root ᴹ√<i><a l="mp" v="SAR">SAR</a></i>, but there it had a plural <i>sardi</i> and hence a stem form of <i>sard-</i> (Ety/KEM). In that document, N. <i><a l="n" v="sarn">sarn</a></i> was “stone as material” and hence not directly related. But later S. <i><a l="s" v="sarn">sarn</a></i> was used for individual stones, and thus was probably a direct cognate of Q. <i><a l="q" v="sar">sar</a></i> (<i>sarn-</i>), as discussed above.</p>
+  [4281546245] ᴹQ. sar «stone (small)» (n)
+    источники: Ety/SAR.003, Ety/SAR.005
+    [4030809621] ᴱQ. sar «earth, soil» (n)
+      источники: PE16/139.0401
+      заметка Eldamo (Пол Штрак): <p>A word for “earth, soil” in Early Qenya Word-lists of the 1920s, but it was marked with an “X” and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> (of similar meaning) was written next to it as an alternative (PE16/139).</p>
+
+=== Z234 — разметка: балл 1, механизм img, мотив: искренний — с открытым сердцем, ср. open-hearted; сочинено
+[1493800649] ᴺQ. óripanta «sincere, honest, open, (lit.) open-hearted» (adj)
+  источники: 
+  элементы: Q. órë, ᴹQ. panta
+[2864436961] Q. órë «heart (inner mind); warning, caution, (pre)monition» (n)
+  источники: LotR/1123.0406, PE22/155.2709-1, PM/337.4203, VT41/11.2102, VT41/11.2405, VT41/11.2513, VT41/12.1409, VT41/13.0201, VT41/13.1107, VT41/13.1315, VT41/13.2601, VT41/13.2701 …
+  заметка Eldamo (Пол Штрак): <p>The meaning of the Quenya word <i>órë</i> is quite subtle, and does not have a direct equivalent in English. In <i>The Lord of the Rings</i>, Tolkien translated the word as “heart (inner mind)” (LotR/1123), but elsewhere he said that this was a poor translation of the word (VT41/11; NM/220). Tolkien wrote a lengthy essay on the nature of this word, first published in the year 2000 (VT41/11-19) and again in 2021 (NM/219-225). In this essay Tolkien described it as the source of wisdom and moral impulses that informed one’s judgement, so perhaps the closest English equivalent is “conscience”. This is still not quite right, however, since the <i>órë</i> could be the source of negative impulses as well, particularly among Men (VT41/13; NM/223). Furthermore, divine powers such as the Valar could sometimes (but not always) communicate subtly through one’s <i>órë</i> (VT41/15). Galadriel was described as having a particularly noble and generous <i>órë</i> (PM/337).</p> <p>This word could also be used with the sense “warning, caution” (VT41/15) or even “premonition” (VT41/13). It seems that the <i>órë</i> and its urges was viewed as almost external to the mind itself, as indicated by the phrase <i><a l="q" v="órenya quetë nin">órenya quetë nin</a></i> “my heart tells me” = “I feel compelled to ...”, not unlike the pop-cultural “shoulder angel and devil” whispering into your ear. Tolkien said that in Quenya this word was associated with the sense of √<i><a l="p" v="RŌ/ORO">OR</a></i> “rise” and its urges were seen as rising up within the spirit (VT41/13). Compare this to the words for ordinary feelings, such as <i><a l="q" v="fëafelmë">fëafelmë</a></i> “*(lit.) spirit-impulse”.</p> <p>The word <i>órë</i> was also the name of tengwa #21 [<span class="tengwar">6</span>] used for …
+  [326532801] ᴱQ. hir «inwards, interior, inside, heart» (n)
+    источники: PE13/161.9505, PE13/161.9507
+    [3261702233] ᴱQ. ir «interior, centre, inwards, inner parts» (n)
+      источники: PE13/144.3306, PE13/144.3308
+[2714616395] ᴹQ. panta «open» (adj)
+  источники: Ety/PAT.007
+  заметка Eldamo (Пол Штрак): <p>An adjective in <i>The Etymologies</i> of the 1930s derived from primitive ᴹ✶<i><a l="mp" v="pantā">pantā</a></i> “open” under the root ᴹ√<i><a l="mp" v="PAT">PAT</a></i> (Ety/PAT).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="panta¹">panta</a></i> “open, wide, spreading” under the early root ᴱ√<i>PATA²</i> or <i><a l="ep" v="PṆTṆ">PṆTṆ</a></i> “open, spread out, show” (QL/72).</p>
+  [3843845225] ᴱQ. panta¹ «open, wide, spreading» (adj)
+    источники: QL/072.6901
+
+=== Z235 — разметка: балл 1, механизм img, мотив: отступничество — отстояние прочь, греч. apostasia; сочинено
+[2312526159] ᴺQ. öatarië «apostasy, (lit.) away-standing» (n)
+  источники: 
+  элементы: Q. öa, Q. tar-²
+[228011935] Q. öa «away (of movement)» (adv)
+  источники: PE17/024.1907, PE17/144.0414, PE22/168.2502, VT39/06.1514, WJ/366.0301
+  заметка Eldamo (Пол Штрак): <p>An adverb meaning “away” derived from √<i><a l="p" v="WĀ/AWA">AWA</a></i> of the same meaning (PE17/24). In <i>Definitive Linguistic Notes</i> (DLN) written in 1959, <i>öa</i> meant “away of movement” and was contrasted with <i><a l="q" v="au¹">au</a></i> “off, away, not here, of pos[ition]” (PE17/144). In the <i>Quendi and Eldar</i> essay of 1959-60, Tolkien said “the [primitive] form <i>awā</i> appears originally to have been used either of rest or motion, and <i>öa</i> can still be so used in Q.”; it was contrasted with <i><a l="q" v="öar">öar</a></i> for motion away (WJ/366).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would assume adverbial <i>öa</i> is a generic “away” usable either for being or moving away, while <i><a l="q" v="au¹">au</a></i> is only being away and <i><a l="q" v="öar">öar</a></i> is only moving away.</p>
+[4264082917] Q. tar-² «to stand» (vb)
+  источники: PE17/071.0302
+  от: ✶ TAR
+  заметка Eldamo (Пол Штрак): <p>The root √<i><a l="p" v="TAR">TAR</a></i> is translated “stand” in notes from around 1967 (PE17/186), and its past form <i>tarne</i> “stood” appears in a sentence from the same document: <i><a l="q" v="sanomë tarnë Olórin, Aracorno, Eomer, Imrahil, mi mísë, mi telepta yo morna, mi laiqua yo ninquë, mi luinë, ta Gimli mi lossëa">sanome tarne Olórin, Aracorno...</a></i> “there stood Gandalf, Aragorn...” (PE17/71).</p> <p><b>Conceptual Development:</b> Early Qenya Word-lists of the 1920s had ᴱQ. <i><a l="eq" v="hyá-">hyā-</a></i> “stand” (PE16/132). The <i>Quenya Verbal System</i> (QVS) of 1948 had a past form ᴹQ. <i><a l="mq" v="tol-">tolle</a></i> “stood” (PE22/117) and an inceptive verb ᴹQ. <i><a l="mq" v="tolu-">tolu-</a></i> “stand up” (PE22/114) clearly based on ᴹ√<i><a l="mp" v="TOL²">TOL</a></i> (Ety/TOL²), but later in the same document had ᴹQ. <i><a l="mq" v="thar-²">thar-</a></i> “stand” based on the root ᴹ√<i><a l="mp" v="THAR²">THAR</a></i> (PE22/126), probably a precursor to later <i><a l="q" v="tar-²">tar-</a></i> “stand” &lt; √<i><a l="p" v="TAR">TAR</a></i>.</p>
+  [4024111077] ᴹQ. thar-² «to stand» (vb)
+    источники: PE22/126.0102-2, PE22/126.0306
+    [1030536323] ᴹQ. tol- «to stand» (vb)
+      источники: PE22/117.0602
+      от: ᴹ✶ TOL²
+      [1252317777] ᴱQ. hyá- «to stand» (vb)
+        источники: PE16/132.6601
+
+=== Z236 — смена значения при неологизации: mtn 2, мотив: найти → заметить, внять, послушаться (сравни вложенную форму Толкина)
+[312423109] ᴺQ. cim- «[ᴱQ.] to heed, *obey; ⚠️[ᴹQ.] to find» (vb)
+  источники: 
+  [1861219715] ᴹQ. kim- «to find» (vb)
+    источники: PE22/108.3721, PE22/108.3804, PE22/108.3809, PE22/125.0409
+    заметка Eldamo (Пол Штрак): <p>In the <i>Gnomish Lexicon</i> of the 1910s Tolkien gave ᴱQ. <i><a l="eq" v="kim-">kim-</a></i> “heed” as related to G. <i><a l="g" v="gima-">gima-</a></i> “hear” (GL/38), probably based on an (unattested) early root *ᴱ√<i><a l="ep" v="GIMI">GIMI</a></i> since <a l="eq" v="initial voiced stops were unvoiced">initial <i>g</i> became <i>k</i></a> in Early Qenya. In the <i>Quenya Verbal System</i> (QVS) from 1948 Tolkien instead had ᴹQ. <i><a l="mq" v="kim-">kim-</a></i> “find” as a replacement for ᴹQ. <i><a l="mq" v="tuv-">tuv-</a></i> (PE22/108 note #50, PE22/125), but this seems to have been transient since <i><a l="q" v="tuv-">tuv-</a></i> was restored in <i>The Lord of the Rings</i>.</p> <p><b>Neo-Quenya:</b> I would keep ᴺQ. <i><a l="nq" v="cim-">cim-</a></i> as “to heed” for purposes of Neo-Quenya, since this is the closest to a verb for “obey” that we have in Quenya.</p>
+    [1646770247] ᴱQ. kim- «to heed» (vb)
+      источники: GL/38.8706
+      от: ᴱ✶ GIMI
+
+=== Z237 — смена значения при неологизации: opp 1, мотив: «тогда» обоих направлений; англ. then (сравни вложенную форму Толкина)
+[3884389517] ᴺS. nui «*before (of time); ⚠️[G.] afterwards, again, later» (prep adv)
+  источники: 
+  от: ✶ nō
+  [1706457151] G. no «then, next, again; then, after(wards)» (adv)
+    источники: GL/51.4808, GL/61.1201, GL/61.2102
+    от: ᴱ✶ NO(WO)
+  [4110941539] G. nui «afterwards, again, later» (adv)
+    источники: GL/61.1101, GL/61.5001
+    от: ᴱ✶ NO(WO)
+    заметка Eldamo (Пол Штрак): <p>The <i>Gnomish Lexicon</i> of the 1910s had G. <i><a l="g" v="nui">nui</a></i> “afterwards, then, later” and G. <i><a l="g" v="no">no</a></i> “then, next, again; then, after(wards)” (GL/61), both probably based on the early root ᴱ√<i><a l="ep" v="NO(WO)">NO(WO)</a></i> “after of time” which had the preposition ᴱQ. <i><a l="eq" v="nó">nō̆</a></i> “after (only of time)” as a derivative (QL/66). The word G. <i>no</i> was used as a preposition/conjunction in the untranslated phrase G. <i><a l="g" v="inig bast no odog saith">inig bast <u>no</u> odog saith</a></i> (GL/51), perhaps meaning “*little bread <u>then</u> great hunger”.</p> <p><b>Neo-Sindarin:</b> In Tolkien’s later writings, Q. <i><a l="q" v="nó¹">nó</a></i> often means “before (of time)”, so I would not use either of these Gnomish words to mean “after”. However, we have no good words for “before (of time)” in later Sindarin, so for purposes of Neo-Sindarin I would use ᴺS. <i><a l="ns" v="nui">nui</a></i> for such a meaning, assuming a reversal in Tolkien’s later conception similar to its Quenya equivalent. Admittedly this is a stretch, but I haven't found any better alternatives.</p>

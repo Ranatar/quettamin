@@ -1,0 +1,244 @@
+=== Z157 — разметка: балл 1, механизм img, мотив: хвастать — изображать собственное превосходство; сочинено
+[3119257465] ᴺQ. mainenta- «to brag, (lit.) make seem excellent» (vb)
+  источники: 
+  элементы: ✶ MAY, ᴺQ. nenta-
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2023-11-06 in the Vinyë Lambengolmor Discord Server (VLDS), a combination √<i><a l="p" v="MAY">MAY</a></i> “excellent” and [ᴹQ.] <i><a l="mq" v="nem-">nem-</a></i> “make seem = pretend”.</p>
+[3041000311] √MAY «excellent, admirable, beautiful; make [art]; suitable, useful, proper, serviceable; right» (root)
+  источники: PE17/145.4011, PE17/146.4101, PE17/150.2314, PE17/162.1102, PE17/163.0301, PE17/163.1201, PE17/163.2501, PE17/163.3001, PE17/172.1001, VT47/18.2012, VT47/18.2208
+  заметка Eldamo (Пол Штрак): <p>A root appearing in Tolkien’s later writings with a variety of glosses: √<i>MAY</i> “make (in artistic sense as in ποιήτης [Greek: make, create])” in Quenya Notes (QN) from 1957 (PE17/145, 163), {√<i>MAGA</i> &gt;&gt;} √<i>(A)MAY</i> “suitable, useful, proper, serviceable; right” in <i>Definitive Linguistic Notes</i> (DLN) from 1959 but this note was crossed through (PE17/172), √<i>MAY</i> “excellent, admirable” elsewhere in DLN (PE17/172), again as √<i>MAY</i> “excellent, admirable” in notes contemporaneous to the <i>Quendi and Eldar</i> essay from 1959-60 (PE17/150, 163) and finally as √<i>MAY</i> “beautiful” in notes from the late 1960s (VT47/18).</p> <p>Two notable derivatives of √<i>MAY</i> were S. <i><a l="s" v="mae">mae</a></i> “well” (PE17/17, 163) and Q. <i><a l="q" v="Maia">Maia</a></i> (PE17/163; VT47/18), but elsewhere these two words were derived from the root √<i><a l="p" v="MAG">MAG</a></i> “good (useful)” (PE17/16, 162; PE19/46, 62, 75, 94). In the aforementioned notes from the late 1960s, however, Tolkien said “<i>maga</i> was distinct from <i>maʒa</i> and <i>maya</i>” (VT48/18). For purposes of Neo-Eldarin, I would assume the root √<i>MAY</i> was distinct from √<i>MAG</i>, having the meaning “excellent, admirable, beautiful” and by extension the creation of beautiful things such as art, to allow the retention of 1957 words like Q. <i><a l="q" v="maitar">maitar</a></i> “artist” (PE17/163).</p> <p>A possible precursor to this root is unglossed ᴱ√<i><a l="ep" v="MAẎA">MAẎA</a></i> from the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="mai¹">mai</a></i> “too much” and ᴱQ. <i><a l="eq" v="maira">maira</a></i> “excessive, strong” (QL/60); perhaps a more extreme version of its later sense “excellent”. The entry also included ᴱ …
+  [3693745383] ᴱ√MAẎA «*excessive» (root)
+    источники: QL/060.2701
+[100374603] ᴺQ. nenta- «to pretend, (lit.) make seem» (vb)
+  источники: 
+  элементы: ᴹQ. nem-
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2023-11-06 in the Vinyë Lambengolmor Discord Server (VLDS), a causative verb form of [ᴹQ.] <i><a l="mq" v="nem-">nem-</a></i> “seem”.</p>
+
+=== Z158 — разметка: балл 1, механизм img, мотив: лютик — золотой цветок; ср. англ. marigold; сочинено
+[1989135729] ᴺQ. maltalos «buttercup (lit.) flower of gold» (n)
+  источники: 
+  элементы: Q. malta, ✶ LOT(H)
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Parmandil posted on 2024-05-07 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="malta">malta</a></i> “gold” and <i><a l="p" v="LOT(H)">LOTH</a></i> “flower”. Thus its more archaic form would be <i>maltaloþ</i>.</p>
+[4049611703] Q. malta «gold (metal), gold as material» (n)
+  источники: LotR/1123.0302, PE17/050.4405, PE17/051.0211, PE17/051.0212, PE17/125.1502, PE17/159.2107
+  от: ✶ mal(a)tā
+  заметка Eldamo (Пол Штрак): <p>A noun for “gold” appearing in Appendix F of <i>The Lord of the Rings</i>, also used as the name of tengwa #18 [<span class="tengwar">t</span>] (LotR/1123). In private notes on <i>The Lord of the Rings</i>, Tolkien specified that it was “gold metal” or “gold as material”, as opposed to <i><a l="q" v="laurë">laurë</a></i> which was golden light or gold as a color (PE17/50-51, 159).</p> <p><b>Conceptual Development:</b> In Tolkien’s writings in the 1910s he had ᴱQ. <i><a l="eq" v="laure">laure</a></i> as the mystical or magical name of gold as opposed to ordinary “gold” which was ᴱQ. <i><a l="eq" v="kulu">kulu</a></i> (LT1/100). The word ᴹQ. <i><a l="mq" v="kulu">kulu</a></i> “gold” survived until <i>The Etymologies</i> of the 1930s, but there its root ᴹ√<i><a l="mp" v="KUL">KUL</a></i> was redefined to refer to the color “golden-red” (Ety/KUL). Tolkien introduced a new word {<i>malta</i> &gt;&gt;} ᴹQ. <i><a l="mq" v="malta">malda</a></i> for “gold (as metal)” derived from the root ᴹ√<i><a l="mp" v="SMAL">SMAL</a></i> “yellow” (Ety/SMAL; EtyAC/SMAL). In notes on <i>The Feanorian Alphabet</i> from the 1940s Tolkien had the form ᴹQ. <i><a l="mq" v="malta">malta</a></i> “gold” (PE22/50), and he seems to have kept that form thereafter. At some point he revised the root to √<i><a l="p" v="MALAT">MALAT</a></i> “gold” as well (PM/366).</p>
+  [3972170637] ᴹQ. malta «gold (as metal)» (n)
+    источники: Ety/SMAL.014, EtyAC/SMAL.014, PE22/050.1603, PE22/103.2403, PE23/102.2802, PE23/104.2403, PE23/104.2407, PE23/105.0111, PE23/105.0306, PE23/105.0313, PE23/106.4203
+    [2651203223] ᴹQ. malda «gold (as metal)» (n)
+      источники: 
+      см.: ᴹQ. malta
+[3921937245] √LOT(H) «flower» (root)
+  источники: PE17/026.1604, PE17/026.1605, PE17/160.2801, PE17/160.2802, PE17/160.3102, PE17/160.3103, PE17/161.1602, PE17/161.1603, VT42/18.2113
+  заметка Eldamo (Пол Штрак): <p>This root and ones like it were connected to flowers for all of Tolkien’s life. The earliest manifestation of this root was ᴱ√<i><a l="ep" v="LOHO">LOHO</a></i> or ᴱ√<i>LO’O</i> from the <i>Qenya Lexicon</i> of the 1910s; the entry for ᴱ√<i>LOHO</i> appears immediately below ᴱ√<i>LO’O</i>, and Tolkien indicates they are related roots, both extended from ᴱ√<i><a l="ep" v="OLO¹">OLO</a></i> “tip” (QL/55). These roots include derivatives like ᴱQ. <i><a l="eq" v="lóte">lōte</a></i> “flower”, ᴱQ. <i><a l="eq" v="lotórea">lotōrea</a></i> “flourishing” and ᴱQ. <i><a l="eq" v="lokta-">lokta-</a></i> “sprout, bud, put forth leaves or flowers”. There are also derivatives of these roots in the contemporaneous <i>Gnomish Lexicon</i>: G. <i><a l="g" v="lost">lost</a></i> “blossom, bloom”, G. <i><a l="g" v="lothli">lothli</a></i> “floret”, G. <i><a l="g" v="luitha-">luitha-</a></i> “to bloom” (GL/54-55), though G. <i><a l="g" v="lôs">lôs</a></i> “flower” was said to be unrelated, connected to G. <i><a l="g" v="lass">lass</a></i> “leaf” instead (GL/55). ᴱQ. <i><a l="eq" v="losse">losse</a></i> “rose” probably had a similar derivation (QL/56).</p> <p>This confusion of √<i>LOT(H)</i> and √<i>LOS</i> carried forward into Tolkien’s later writings. In <i>The Etymologies</i> of the 1930s ᴹ√<i><a l="mp" v="LOT(H)">LOT(H)</a></i> was given as the root for “flower” (Ety/LOT(H)), but this entry originally included a variant ᴹ√<i>LOS</i> (EtyAC/LOT(H)). Tolkien then said ᴹQ. <i><a l="mq" v="losse">losse</a></i> “blossom” (&lt; ᴹ√<i>LOT(H)</i>) was “usually, owing to association with <i>olosse</i> snow, only used of white blossom” (Ety/LOT(H)), where ᴹQ. <i><a l="mq" v="olos(se)">olosse</a></i> was derived from ᴹ√<i><a l="mp" v="GOLOS">GOLOS</a></i> “*snow, white” (Ety/GOLÓS). This intermingli …
+  [4003770087] ᴹ√LOT(H) «flower» (root)
+    источники: Ety/GOLÓS.042, Ety/GOLÓS.056, Ety/LOT(H).001-1, Ety/LOT(H).001-2, Ety/WIG.021, EtyAC/LOT(H).001, EtyAC/LOT(H).086
+    [3119455555] ᴱ√LOHO «*flower» (root)
+      источники: GL/52.9004, GL/52.9005, LT1A/Lindelos.082, LT1A/Lindelos.117, QL/055.2601, QL/055.8101
+
+=== Z159 — разметка: балл 1, механизм img, мотив: платан — широкая ладонь листьев; неологизировано с новой этимологией
+[800845615] ᴺQ. mapalin «plane tree [Platinus], sycamore, (lit.) hand-flat» (n)
+  источники: 
+  элементы: Q. má, ✶ PAL
+  [3598304457] ᴱQ. mapalin «plane [tree], sycamore» (n)
+    источники: PE16/140.1001, PME/057.7606, QL/057.5601, QL/071.8402
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="mapalin">mapalin</a></i> “plane or sycamore” in <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s, apparently a combination of ᴱQ. <i><a l="eq" v="má">má</a></i> “hand” with some form of the early root ᴱ√<i><a l="ep" v="PALA">PALA</a></i> “flatness” (QL/57, 71; PME/57). Here “plane” probably refers to the plane tree (genus Platinus), and the word <i>mapalin</i> probably refers to the hand-like five-lobed leaves of the European variants of these trees, as suggested by the editors. Various adjectives can be applied to this tree-name for different subspecies: ᴱQ. <i><a l="eq" v="varivoite">varivoite</a></i> “foreign”, ᴱQ. <i><a l="eq" v="fatsevoite">fatsevoite</a></i> “tasseled”, ᴱQ. <i><a l="eq" v="rámavoite">rámavoite</a></i> “winged”, ᴱQ. <i><a l="eq" v="tarukka">tarukka</a></i> “horned”, and ᴱQ. <i><a l="eq" v="wilwarinda">wilwarinda</a></i> “butterflylike”, the last three for varieties of sycamores.</p> <p>The <i>Qenya Lexicon</i> of the 1910s had an alternate word ᴱQ. <i><a l="eq" v="palapapte">palapapte</a></i> for “sycamore”, a combination of ᴱ√<i><a l="ep" v="PALA">PALA</a></i> “flatness” and ᴱQ. <i><a l="eq" v="pat">pat</a></i> (<i>papt-</i>) “small leaf” (QL/71). Early Qenya Word-lists of the 1920s had ᴱQ. <i><a l="eq" v="maisilanda">maisilanda</a></i> “sycamore” (PE16/140), possibly a combination of an early iteration of ᴹQ. <i><a l="mq" v="maite">maite</a></i> (<i>maisi-</i>) “handy” and ᴱQ. <i><a l="eq" v="landa">landa</a></i> “wide”. ᴱQ. <i><a l="eq" v="mapalin">mapalin</a></i> “plane [tree]” also reappeared in this 1920s list (PE16/140).</p> <p><b>Neo-Quenya:</b> I’d retain ᴺQ. <i><a l="nq" v="mapalin">mapalin</a></i> “plane tree [Platinus], sycamore, (lit.) hand-flat” for purp …
+    [3961797443] ᴱQ. maisilanda «sycamore» (n)
+      источники: PE16/140.4301
+      элементы: ᴹQ. maite, ᴱQ. landa
+    [1603258505] ᴱQ. palapapte «*sycamore» (n)
+      источники: QL/071.8401
+[2117547607] Q. má «hand» (n)
+  источники: LotR/0377.3703, PE17/069.3702, PE17/069.3705, PE17/069.3713, PE17/069.3716, PE17/070.0102, PE17/130.2302, PE17/130.2306, PE17/130.2307, PE17/135.3012, PE17/161.2803, PE17/161.3214 …
+  заметка Eldamo (Пол Штрак): <p>The most common Quenya word for “hand”, which Tolkien usually derived from a root √<i><a l="p" v="MAH">MAH</a></i> or √<i>MAƷ</i> “hand; handle, wield”. The weak consonant <i>h</i> or <i>ʒ</i> in the root was lost very early, so that primitive ✶<i><a l="p" v="mā">mā</a></i> was one of a rare set of ancient monosyllabic nouns ending in a vowel. Tolkien said that of the various hand words, <i>má</i> was “the oldest (probably) and the one that retained a general and unspecialized sense - referring to the entire hand (including wrist) in any attitude or function” (VT47/6).</p> <p>As a part of the body, <i>má</i> “hand” was usually referred to in the singular (<i>má</i>) or dual (<i>mát</i>). This was true when referring to the hands of groups of people as well. For example, to say that “the Elves raised their hands”, you would say either <i>i Eldar ortaner mánta</i> (singular, one hand each) or <i>i Eldar ortaner mántat</i> (dual, both hands each), with the possessive suffix <i>-nta</i> “their”.</p> <p>The plural form <i>már</i> “hands” (or archaic †<i>mai</i>) was almost never used, in part because it conflicted with Q. <i><a l="q" v="már">már</a></i> “dwelling”. The singular form was also used in general statements and proverbs: “hand is cleverer than foot” <i>má anfinya epe tál (ná)</i>. A collection of otherwise unrelated hands would likely use the <a l="q" v="partitive-plural">partitive-plural</a> form: <i>máli</i> “some hands”, which in this case could also serve as the general plural (VT47/12 Note 2). See the discussions on PE17/161 and VT47/6 for more information.</p> <p>This word is also unusual in that it retains its long vowel before consonant clusters in inflected forms such as <i>mánta</i> “their hand” (PE17/161) or <i>márya</i> “his/her hand” (PE17/69). As  …
+  [936289463] ᴹQ. má¹ «hand» (n)
+    источники: Ety/MAƷ.008, EtyAC/MAƷ.141, LR/072.1003, PE18/035.2105, PE21/40.1801, PE21/40.2102, PE21/40.2103, PE21/40.2104, PE21/40.2105, PE21/40.2107, PE21/40.2204, PE21/40.2205 …
+    [1371673719] ᴱQ. má «hand» (n)
+      источники: GL/55.5704, LT2A/Ermabwed.057, PE14/052.0701, PE14/052.0702, PE14/076.1702, PE14/076.1704, PE14/076.1706, PE14/117.1403, PE14/117.1406, PE14/117.1409, PE15/73.3604, PE15/73.3701 …
+[3260957013] √PAL «wide, broad, extended» (root)
+  источники: PE17/065.2303, PE17/171.1201, VT47/08.3703
+  заметка Eldamo (Пол Штрак): <p>This root was well established in Tolkien’s mind, but its meaning shifted slightly over time. It first appeared as ᴱ√<i><a l="ep" v="PALA">PALA</a></i> in the <i>Qenya Lexicon</i> of the 1910s whose derivatives had to do with flat and wide things such as ᴱQ. <i><a l="eq" v="palume">palume</a></i> “plain”, ᴱQ. <i><a l="eq" v="palta">palta</a></i> “shelf”, ᴱQ. <i><a l="eq" v="palo">palo</a></i> “plane surface, plain, the flat”, and ᴱQ. <i><a l="eq" v="Palúrien¹">Paluren</a></i> “the Wide World” (elsewhere ᴱQ. <i>Palúrien</i>), but also ᴱQ. <i><a l="eq" v="palwa-">palwa-</a></i> “make wander” and ᴱQ. <i><a l="eq" v="paláva">palāva</a></i> “wandering” (QL/71). The Gnomish name G. <i><a l="g" v="Bladorwen">Bladorwen</a></i> “the Wide Earth” points to an actual root of *ᴱ√<i>BALA</i>, as do words like G. <i><a l="g" v="bladwen">bladwen</a></i> “plain” and G. <i><a l="g" v="blant">blant</a></i> “flat” (GL/23). However, the words G. <i><a l="g" v="paltha">paltha</a></i> “blade (of swords, knives, oars, etc.); wide flat leaf; page of book” and G. <i><a l="g" v="plados">plados</a></i> “oar” seem to be derived directly from ᴱ√<i>PALA</i>, though the verb G. <i><a l="g" v="palta-">palta-</a></i> “beat” [sic., rather than expected <i>paltha-</i>] hints that this variant of the root may mean “beat” rather than “flat” (GL/63-64); see the entry for ᴹ√<i><a l="mp" v="PALAP">PALAP</a></i> “*beat” for further discussion.</p> <p>In <i>The Etymologies</i> of the 1930s this root appeared as ᴹ√<i><a l="mp" v="PAL¹">PAL¹</a></i> “wide (open)”, still serving as the basis for the name ᴹQ. <i><a l="mq" v="Palúrien">Palúrien</a></i> along with other derivatives like ᴹQ. <i><a l="mq" v="palar">palar</a></i> “flat field, ‘wang’, plain” and ᴹQ. <i><a l="mq" v="palme">palme</a></i>/N. <i><a l="n" v …
+  [3930951761] ᴹ√PAL¹ «wide (open)» (root)
+    источники: Ety/PAL.001
+    [1561155167] ᴱ√PALA «flatness» (root)
+      источники: LT1A/Palúrien.015, QL/071.7501
+      [4048662643] ᴱ√BALA «» (root)
+        источники: 
+        см.: ᴱ✶ PALA
+
+=== Z160 — разметка: балл 1, механизм img, мотив: мягкие товары — программы, калька англ. software; сочинено
+[3670941489] ᴺQ. maxarma «software» (n)
+  источники: 
+  элементы: ᴹQ. maksa, ᴹQ. armar
+  заметка Eldamo (Пол Штрак): <p>A neologism for “software” in the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of [ᴹQ.] <i><a l="mq" v="maksa">maksa</a></i> “soft” with the singular of [ᴹQ.] <i><a l="mq" v="armar">armar</a></i> “goods”. It was given as <i>maxárma</i> on the wiki, but a long <i>á</i> cannot occur before a cluster, so the form should be <i>maxarma</i>.</p>
+[1344148459] ᴹQ. maksa «soft, pliant» (adj)
+  источники: Ety/MASAG.011, EtyAC/MASAG.013, EtyAC/MASAG.050
+[1622640999] ᴹQ. armar «goods» (collective-noun)
+  источники: Ety/ƷAR|GAR.015, EtyAC/GAR.050, EtyAC/ƷAR.036
+  заметка Eldamo (Пол Штрак): <p>A plural noun in <i>The Etymologies</i> of the 1930s glossed “goods” derived from the root ᴹ√<i><a l="mp" v="GAR">GAR</a></i> (Ety/GAR). It was initially given as singular <i>arma</i> meaning {“possessions, goods, property” &gt;&gt;} “a piece of good or property” (EtyAC/GAR, ƷAR).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="vat">vakt-</a></i> “wares” under the early root ᴱ√<i><a l="ep" v="VAKA">VAKA</a></i> (QL/99).</p>
+  [2631922545] ᴱQ. vat «wares» (n)
+    источники: QL/099.4201
+
+=== Z161 — разметка: балл 1, механизм img, мотив: аллитерация — единое эхо звука; сочинено
+[3711983739] ᴺQ. millammalë «alliteration» (n)
+  источники: 
+  элементы: Q. min, Q. lamma-
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2025-04-02 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="q" v="min">min</a></i> “first” and a noun form of <i><a l="q" v="lamma-">lamma-</a></i> “to echo”.</p>
+[3617982887] Q. min «one» (cardinal)
+  источники: PE17/095.3703, VT48/06.1404
+  от: ✶ min
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “one” used when counting: <i>min, atta, neldë</i>, etc. This is contrasted with <i><a l="q" v="er">er</a></i> “one, alone” for an isolated thing (VT48/6).</p> <p><b>Conceptual Development:</b> This use of <i>min</i> “one” appeared regularly in Tolkien’s writings, dating back to the <i>Early Qenya Grammar</i> (EQG) of the 1920s (PE14/49, 82, 84), but there were occasional variations. The <i>Qenya Lexicon</i> of the 1910s instead had ᴱQ. <i><a l="eq" v="mir">mir</a></i> “one” (QL/61), and <i>The Etymologies</i> of the 1930s had a variant form <i>mine</i> derived from the root ᴹ√<i><a l="mp" v="MIN">MINI</a></i> “stand alone, stick out” (Ety/MINI).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would also use <i>min</i> adverbially to mean “first”, as in <i>carnes sa min</i> “he/she did it first”, either before anyone else did so, or before he/she did anything else. Tolkien use <i>min</i> this way in the <i>Early Qenya Grammar</i> of the 1920s. See [ᴱQ.] <i><a l="nq" v="minyallumë">minyallumë</a></i> “firstly” for further discussion. For adjectival or pronominal “first” I would use <i><a l="q" v="minya">minya</a></i>.</p>
+  [1217003613] ᴹQ. min «one» (cardinal)
+    источники: Ety/MINI.007, EtyAC/MINI.007
+    [4251714865] ᴱQ. min² «one (in a series); the first» (cardinal)
+      источники: PE14/049.0711, PE14/082.0206, PE14/084.2507
+      [3638966207] ᴱQ. mir «one» (cardinal)
+        источники: LT1A/Minethlos.035, PME/061.2003, QL/061.1801
+    [1902480509] ᴹQ. mine «one» (cardinal)
+      источники: 
+      см.: ᴹQ. min
+[2479503999] Q. lamma- «?to echo» (vb)
+  источники: VT47/21.4201, VT47/21.4202, VT47/21.4203, VT47/21.4204
+  от: ✶ LAM
+
+=== Z162 — разметка: балл 1, механизм img, мотив: ударение — произнести первым (ср. primary stress); сочинено
+[1782127381] ᴺQ. minquetyar- «to accentuate, (lit.) pronounce prominently» (vb)
+  источники: 
+  элементы: ✶ MIN, ᴺQ. quetyar-
+  заметка Eldamo (Пол Штрак): @@@ Discord 2022-06-02, cf. minquetyarmë
+[2926213191] √MIN «one, first of a series» (root)
+  источники: VT42/24.0601, VT42/24.1414, VT47/16.3015, VT47/17.1513, VT48/07.1003
+  заметка Eldamo (Пол Штрак): <p>This and similar roots were used for Elvish words for “one” for most of Tolkien’s life, though generally in competition with √<i><a l="p" v="ER">ER</a></i>. The root first appeared as unglossed ᴱ√<i><a l="ep" v="MĪ¹">MĪ¹</a></i> in the <i>Qenya Lexicon</i> of the 1910s with derivatives like ᴱQ. <i><a l="eq" v="mir">mir</a></i> “one” and ᴱQ. <i><a l="eq" v="minqe">minqe</a></i> “eleven”; the parenthetical comment (<i>mi’i</i>) indicated it originally had some other now-lost consonant, though Tolkien marked this comment with a “?” (QL/61). It also had derivatives in the contemporaneous <i>Gnomish Lexicon</i> such as G. <i><a l="g" v="min">min</a></i> “one single” (GL/57).</p> <p>The <i>Qenya Lexicon</i> of the 1910s had a distinct root ᴱ√<i><a l="ep" v="MINI²">MINI²</a></i> from which “tower” words were derived, such as ᴱQ. <i><a l="eq" v="mindon">mindon</a></i>/G. <i><a l="g" v="mindon">mindon</a></i> (QL/61; GL/57). In <i>The Etymologies</i> of the 1930s these roots were merged together into a single root ᴹ√<i><a l="mp" v="MIN">MINI</a></i> “stand alone, stick out”, whose derivatives included both ᴹQ. <i><a l="mq" v="min">min</a></i>/N. <i><a l="n" v="min">min</a></i> “one” as well as ᴹQ. <i><a l="mq" v="mindon">mindo</a></i> and N. <i><a l="n" v="mindon">mindon</a></i>/<i><a l="n" v="minnas">minnas</a></i> “tower” (Ety/MIN).</p> <p>In Tolkien’s later writings √<i>MIN</i> was mostly mentioned in the context of Elvish numbering systems, and given glosses like “one” or “first of a series” (VT42/24; VT47/16-17), but in notes written in 1967-69 Tolkien indicated it was still the basis for “tower” words, most likely from the sense “prominent” (VT42/24). In these later notes Tolkien was careful to distinguish √<i>MIN</i> “one” used in counting vs. √<i><a l="p" v="ER">ER</a …
+  [1246980477] ᴹ√MIN «stand alone, stick out» (root)
+    источники: Ety/MINI.001, Ety/TIR.028, Ety/TUN.045, Ety/YEN.025
+    [4142677527] ᴱ√MĪ¹ «*one» (root)
+      источники: LT1A/Minethlos.032, QL/061.1701, QL/061.1702
+    [557595861] ᴱ√MINI² «*tower» (root)
+      источники: LT1A/Minethlos.042, QL/061.4501
+[2078021979] ᴺQ. quetyar- «to pronounce, (lit.) cause vocal speech» (vb)
+  источники: 
+  элементы: ✶ KWE, ᴹQ. tyar-
+  заметка Eldamo (Пол Штрак): @@@ Discord 2022-06-02, cf. minquetyarmë
+
+=== Z163 — разметка: балл 1, механизм img, мотив: убеждать — говорить внутрь (ср. нем. einreden, внушать); сочинено
+[2654338951] ᴺQ. mirquet- «to persuade, (lit.) into-talk» (vb)
+  источники: 
+  элементы: ᴹQ. mir, Q. quet-
+[3893277751] ᴹQ. mir «to the inside, into» (prep adv)
+  источники: Ety/MI.007
+  элементы: ᴹQ. -r²
+  заметка Eldamo (Пол Штрак): <p>An alternate word for “to the inside, into” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="MĪ/IMI">MI</a></i> “inside”, as opposed to the normal <a l="q" v="allative">allative</a> ᴹQ. <i><a l="mq" v="minna">minna</a></i> (Ety/MI). It is almost certainly a remnant of the primitive allative suffix ✶<i><a l="p" v="-da">-da</a></i>; compare Q. <i><a l="q" v="tar(a)">tar</a></i> “thither [= to there]” from primitive ✶<i><a l="p" v="tad(a)">tad(a)</a></i> (PE19/104; Ety/TA).</p>
+[2355375457] Q. quet- «to say, speak, tell» (vb)
+  источники: PE17/040.2609, PE17/126.2009, PE17/137.4201, PE17/138.1213, PE17/138.1305, PE17/160.0902, PE17/167.0807, PE17/181.3413, PE22/158.09155, PE22/158.2208, PM/401.2402, PM/404.2801 …
+  [4149329103] ᴹQ. qet- «to say, tell, mention» (vb)
+    источники: PE22/118.3307, PE22/118.3507, PE22/119.0114, PE22/119.0203, PE23/086.2214, PE23/092.0120, PE23/092.0909-3, PE23/092.2611-2, PE23/094.2303-2, PE23/099.0409, PE23/099.1014, PE23/103.1808 …
+    от: ᴹ✶ KWET
+    [3938396895] ᴱQ. qet- «to speak, talk» (vb)
+      источники: LT2A/Tôn a Gwedrin.085, LT2A/Tôn a Gwedrin.086, PE14/054.2209, PE14/054.2307, PE14/054.4105, PE14/054.4106, PE15/32.0502, PE15/32.0602, PE15/32.0801, PE16/134.2201, QL/077.0201, QL/077.0202
+
+=== Z164 — разметка: балл 1, механизм img, мотив: вход — путь между внешним и внутренним; сочинено
+[517020629] ᴺQ. mitwen «entrance» (n)
+  источники: 
+  элементы: Q. mitta, Q. men
+  заметка Eldamo (Пол Штрак): <p>A neologism for “entrance” coined by Luinyelle posted on 2024-10-04 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴹQ.] <i><a l="q" v="mitta">mit(ta)</a></i> “inwards” and <i><a l="q" v="men">men</a></i> “way”.</p>
+[3598986367] Q. mitta «between» (prep adv)
+  источники: VT43/30.3201
+  заметка Eldamo (Пол Штрак): <p>A derivative of √<i><a l="p" v="MI/IMI">MI</a></i> “in” with various meanings throughout Tolkien’s life. It seems to mean “in” within the name <i><a l="q" v="Mittalmar">Mittalmar</a></i> “Inlands” from the mid-1960s. In Quenya prayers of the 1950s, it was briefly used for “among” before being revised to <i><a l="q" v="imíca">mika</a></i> (VT43/27-28), and was glossed “between” in accompanying etymological notes (VT43/30). In <i>The Etymologies</i> of the 1930s, ᴹQ. <i><a l="mq" v="mitta">mitta</a></i> or <i>minta</i> was glossed “inwards, [?]into” [the second gloss is difficult to read] under the root ᴹ√<i><a l="mp" v="MĪ/IMI">MI</a></i> “inside” (EtyAC/MI). In the <i>Qenya Lexicon</i> of the 1910s ,ᴱQ. <i><a l="eq" v="mitta¹">mitta</a></i> was glossed “in, into, inwards” under the early root ᴱ√<i><a l="ep" v="IMI²">MĪ²</a></i> (QL/61).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use <i>mitta</i> as a preposition or adverb meaning “inwards, into”, and would assume the 1950s meaning “between” was transient and abandoned.</p>
+  [2887568999] ᴹQ. mitta «inwards, (?into)» (prep adv)
+    источники: EtyAC/MI.028, EtyAC/MI.029
+    [886281775] ᴱQ. mitta¹ «in, into, inwards» (prep adv)
+      источники: QL/061.2401
+    [2113069709] ᴹQ. minta «inwards, (?into)» (prep adv)
+      источники: 
+      см.: ᴹQ. mitta
+[941589679] Q. men «way» (n)
+  источники: SA/men.001
+  от: ✶ MEN
+  заметка Eldamo (Пол Штрак): <p>A noun or word element, most notably appearing in the four cardinal directions <i><a l="q" v="formen">formen</a></i>, <i><a l="q" v="hyarmen">hyarmen</a></i>, <i><a l="q" v="númen">númen</a></i>, and <i><a l="q" v="rómen">rómen</a></i>, which Christopher Tolkien translated as “way” in <i>The Silmarillion</i> appendix (SA/men). This is consistent with the later meaning of its root: √<i><a l="p" v="MEN">MEN</a></i> “go, move, proceed”, and in <i>Definitive Linguistic Notes</i> (DLN) from 1959 Tolkien had a primitive form ✶<i><a l="p" v="mēn-">mēn-</a></i> “a way, a going, a mov[ement]” (PE17/165) which might be the source of Christopher Tolkien’s translation of Q. <i>men</i>.</p> <p><b>Conceptual Development:</b> The situation in Tolkien’s earlier writings was different. In <i>The Etymologies</i> of the 1930s ᴹQ. <i><a l="mq" v="men">men</a></i> was translated “place, spot” under the root ᴹ√<i><a l="mp" v="MEN">MEN</a></i> (Ety/MEN). In this document, it seems the literally meaning of direction words were “*north-place”, “*south-place”, etc., as opposed to later “*north-direction, *south-direction”. This can be seen in other words Tolkien used in this period, such as ᴹQ. <i><a l="mq" v="Ilmen">Ilmen</a></i> “Place of Light” (SM/241).</p> <p>This ambiguity continued into Tolkien’s later writings, as can be seen in a 1965 letter to Dick Plotz, where Tolkien translated <i><a l="q" v="númen">númen</a></i> “the direction or region of the sunset” (Let/361). Another example is <i><a l="q" v="menel">menel</a></i> “firmament, high heaven, the region of the stars”, which Tolkien said was “a Q. invention from <i>men</i> (direction, region) + <i>el</i> (the basis of many stars)” in <i>The Road Goes Ever On</i> as published in 1967 (RGEO/65). There are other Quenya words where <i>m …
+  [4148160085] ᴹQ. men «place, spot» (n)
+    источники: Ety/MEN.003
+
+=== Z165 — разметка: балл 1, механизм img, мотив: гриб формой как труба (англ. black trumpet); сочинено
+[1428379685] ᴺQ. morromba «black trumpet mushroom» (n)
+  источники: 
+  элементы: Q. morë, Q. romba
+  заметка Eldamo (Пол Штрак): <p>A neologism for “black trumpet mushroom” coined by Valerie posted on 2024-12-06 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="morë">mor(e)</a></i> “black” and <i><a l="q" v="romba">romba</a></i> “horn”.</p>
+[328296059] Q. morë «dark, black; darkness, night» (adj n)
+  источники: Let/382.4303, PE17/110.4202-1, PM/384.4109-1, VT49/24.2003-1
+  заметка Eldamo (Пол Штрак): <p>A word meaning both “dark” and “black” in various compounds, sometimes also functioning as a noun “darkness”. It was derived from primitive ✶<i><a l="p" v="mori">mori</a></i> based on the root √<i><a l="p" v="MOR">MOR</a></i> (Let/382).</p> <p><b>Conceptual Development:</b> This word has a long history in Tolkien’s languages. It first appeared as ᴱQ. {<i>mōre</i> &gt;&gt;} <i><a l="eq" v="móre">mōri</a></i> “night” in the <i>Qenya Lexicon</i> of the 1910s from the early root ᴱ√<i><a l="ep" v="MORO">MORO</a></i> (QL/62), also appearing as <i>mōre</i> “night” in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/63). The word <i>mōre</i> was used as “darkness” in the <i><a l="eq" v="Oilima Markirya">Oilima Markirya</a></i> poem written around 1930 (MC/214).</p> <p>In <i>The Etymologies</i> of the 1930s there were two distinct forms: noun ᴹQ. <i><a l="mq" v="móre">móre</a></i> “blackness, dark, night” from primitive ᴹ✶<i><a l="mp" v="mǭri">mǭri</a></i> and adjective ᴹQ. <i><a l="mq" v="more">more</a></i> “blackness, dark, night” from primitive from primitive ᴹ✶<i><a l="mp" v="mori">mori</a></i> (Ety/MOR; EtyAC/MOR), though the adjective prefix <i>mori-</i> was frequently translated “dark” in contemporaneous compounds: ᴹQ. <i><a l="mq" v="Morimando">Morimando</a></i> “Dark Mando”, ᴹQ. <i><a l="mq" v="Moriqendi">Moriqendi</a></i> “Dark Elves”, etc. In later writings, the forms with long <i>ó</i> were no longer used, though whether this was intentional or a coincidence is unclear.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would mainly use <i>more</i> as an adjective with the sense “dark”, reserving for the colour “black” the word <i><a l="q" v="morna">morna</a></i> instead. For the noun form, I’d use <i><a l="q" v="mornië">mornië</a></ …
+  [3223316323] ᴹQ. more «black, dark» (adj)
+    источники: Ety/MOR.005
+  [2248940297] ᴹQ. móre «blackness, dark, night» (n)
+    источники: Ety/MOR.013
+    [2030858249] ᴱQ. móre «night, darkness; black, dark» (n adj)
+      источники: LT1A/Mornië.018, MC/214.1002, MC/221.0401, PE16/060.3002, PE16/062.1902, PE16/062.2401, PE16/064.0509, PE16/064.0511, PE16/064.4403, PE16/072.2302, PE16/072.2801, PE16/074.2701 …
+      [3394669073] ᴱQ. móri «night» (n)
+        источники: 
+        см.: ᴱQ. móre
+[1836034401] Q. romba «horn, trumpet» (n)
+  источники: WJ/400.3809
+  заметка Eldamo (Пол Штрак): <p>A word for “horn, trumpet” appearing in the <i>Quendi and Eldar</i> essay of 1959-60 derived from ✶<i><a l="p" v="ROM">rom</a></i> “used of the sound of trumpets and horns” (WJ/400). It appeared with the same gloss in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="(O)ROM">ROM</a></i> “loud noise, horn blast” (Ety/ROM).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="likin">likin</a></i> “horn, curled horn” and ᴱQ. <i><a l="eq" v="likinda">likinda</a></i> “trumpet” (QL/54). The early root was not indicated, but could have been something like *ᴱ√<i><a l="ep" v="LIKINI">LIKINI</a></i>.</p>
+  [4070693411] ᴹQ. romba «horn, trumpet» (n)
+    источники: Ety/ROM.013
+    [901236353] ᴱQ. likin «horn, curled horn» (n)
+      источники: QL/054.0501, QL/054.0502
+      от: ᴱ✶ LIKINI
+    [3973589985] ᴱQ. likinda «trumpet» (n)
+      источники: PME/054.0803, QL/054.0401
+
+=== Z166 — разметка: балл 1, механизм img, мотив: игрушка — мягкий друг; сочинено
+[3038476057] ᴺQ. murmel «plushie, (lit.) soft/slumber friend» (n)
+  источники: 
+  элементы: Q. mussë, Q. meldo
+  заметка Eldamo (Пол Штрак): <p>A neologism for “plushie” coined by Orondil posted on 2024-09-27 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="mussë">mussë</a></i> “soft” (or ᴱ√<i><a l="ep" v="MURU">MURU</a></i> “slumber”) and a reduction of <i><a l="q" v="meldo">meldo</a></i> “friend”.</p>
+[29957751] Q. mussë «soft» (adj)
+  источники: VT39/17.0301
+[3970214129] Q. meldo «friend, lover» (n)
+  источники: VT49/40.0401, WJ/412.2406
+  от: ✶ MEL
+  [1510847793] ᴹQ. meldo «(friend), lover» (n)
+    источники: EtyAC/MEL.062
+
+=== Z167 — разметка: балл 1, механизм img, мотив: кальмар — чернильная рыба, ср. нем. Tintenfisch; сочинено
+[2798665677] ᴺQ. mórolingwe «squid, (lit.) ink-fish» (n)
+  источники: 
+  элементы: ᴺQ. móro, Q. lingwë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “squid” coined by Dírheron on Discord in 2019, a combination of [ᴱQ.] <i><a l="nq" v="móro">móro</a></i> “ink” and <i><a l="q" v="lingwë">lingwë</a></i> “fish”.</p>
+[1073746985] ᴺQ. móro «ink» (n)
+  источники: 
+  [1143630553] ᴱQ. móro «ink» (n)
+    источники: PE16/133.2201, PE16/146.0210
+    от: ᴱ✶ MORO
+[1601162693] Q. lingwë «fish» (n)
+  источники: NM/336.3409
+  от: ᴹ✶ LIW
+  заметка Eldamo (Пол Штрак): <p>A word for “fish” appearing in its plural form <i>lingwi</i> “fish” in notes on <i>The Lands and Beasts of Númenor</i> from 1965 (NM/336) and appearing as ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” from primitive ᴹ✶<i><a l="mp" v="liñwi">liñwi</a></i> under the root ᴹ√<i><a l="mp" v="LIW">LIW</a></i> in <i>The Etymologies</i> of the 1930s (Ety/LIW).</p> <p><b>Conceptual Development:</b> Tolkien had ᴱQ. <i><a l="eq" v="ingwe">ingwe</a></i> “fish” under the early root ᴱ√<i><a l="ep" v="IWI">IWI</a></i> “fish” in the <i>Qenya Lexicon</i> of the 1910s (QL/43), and this word was also mentioned in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/43). The word {<i>engwe</i> &gt;&gt;} <i>ingwe</i> appeared unglossed in Early Qenya Word-lists of the 1920s (PE16/145). ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” with initial <i>l</i> first emerged in <i>The Etymologies</i> of the 1930s, as noted above.</p>
+  [4293989811] ᴹQ. lingwe «fish» (n)
+    источники: Ety/LIW.005
+    [2699251405] ᴱQ. ingwe «fish» (n)
+      источники: PE16/145.5601, PE16/145.5702, PME/043.7203, QL/043.7001, QL/043.7002, QL/049.1201-2, QL/091.2601-2, QL/097.0602
+    [1434550297] ᴱQ. lingwe «snake, worm» (n)
+      источники: PE16/145.1701, PME/054.2902, QL/054.2201, QL/054.2203
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “snake” with variants <i>lingwe</i> and <i>lingo</i>, an elaboration of ᴱQ. <i><a l="eq" v="lin²">lin</a></i> (<i>ling-</i>) of the same meaning (QL/54). <i>Lingwe</i> “snake” also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/54), but in Early Qenya Word-lists of the 1920s it was glossed “worm” (PE16/145). In later writings, <i><a l="q" v="lingwë">lingwë</a></i> was “fish” (NM/336; Ety/LIW).</p>
+      [333679869] ᴱQ. lingo «snake» (n)
+        источники: 
+        см.: ᴱQ. lingwe
+
+=== Z168 — разметка: балл 1, механизм img, мотив: почти — дошедший к полноте; сочинено
+[3575695369] ᴺS. nabant «almost, (lit.) towards full» (adv)
+  источники: 
+  элементы: S. na¹, S. pant
+  заметка Eldamo (Пол Штрак): <p>A neologism post for “almost” coined by Hialmr Holm appearing in <i><a ref="VQP">VinQuettaParma Wiki</a></i> (VQP), a combination of <i><a l="s" v="na¹">na</a></i> “towards” and <i><a l="s" v="pant">pant</a></i> “full”.</p>
+[3149142565] S. na¹ «to, towards; at» (prep)
+  источники: LotR/0209.3110, LotR/0238.0601, PE17/016.1302, PE17/025.2102, PE17/025.2112, PE17/147.0701, PE17/147.1314, PE17/147.2405, RGEO/63.0601, RGEO/64.0601, VT50/21.0708
+  заметка Eldamo (Пол Штрак): <p>This was the preposition for “to(wards)” in Sindarin for relationships of both space and time, and was derived from the root √<i><a l="p" v="NA/ANA">NA</a></i> of similar meaning (PE17/146-147). Before consonants <i>na</i> used vocalic mutation and before vowels it was reduced to <i>n’</i> (PE17/147). In the phrase <i><a l="s" v="ai na vedui Dúnadan">ai na vedui Dúnadan</a></i> “Ah! at last, Dúnadan!” it was used with the sense “at (a point of time or place)” (PE17/16). It is not clear whether this is a loose translation or an actual variant meaning.</p> <p><b>Conceptual Development:</b> The word G. <i><a l="g" v="ar¹">ar</a></i> {“at, by, beside” &gt;&gt;} “at” appeared in the <i>Gnomish Lexicon</i> of the 1910s, with the meaning “at, towards” when combined with the dative (GL/19). The word <i>ar</i> was glossed “at, to” in <i>Gnomish Lexicon Slips</i> modifying that document (PE13/110).</p> <p><b>Neo-Sindarin:</b> The Gnomish precursor <i>ar</i> indicates that a simultaneous meaning of “at” and “to” is possible, but Gnomish distinguished the two by using a dative inflection that was not a feature of Sindarin. For Sindarin, I would assume basic sense of <i>na</i> is “to”, and the sense “at” is actually “arriving at” implied when the modified noun is a terminus in space or time: “to last &gt; (arriving) at [the] last” or “to destination &gt; (arriving) at [the] destination”. Compare compare Q. <i><a l="q" v="an(a)">na</a></i> in notes from the early 1950s that was used “with sense ‘to’, but this at nearest means ‘towards, to a position near, alongside’ (PE21/79)”.</p> <p>See also <i><a l="s" v="an">an</a></i> “to, for” used of more purely dative relationships.</p>
+  [3185219341] G. ar¹ «at; to, towards» (prep)
+    источники: GL/19.9501, GL/19.9605, GL/34.8906, PE13/110.5101
+[2660218905] S. pant «full» (adj)
+  источники: SD/126.4002-1
+  от: ✶ KWAT
+  заметка Eldamo (Пол Штрак): <p>A word for “full” implied by the name <i><a l="s" v="Panthael">Panthael</a></i> “Fullwise” (SD/126). <i>The Etymologies</i> of the 1930s had N. <i><a l="n" v="pant">pant</a></i> “full” under the root ᴹ√<i><a l="mp" v="KWAT">KWAT</a></i> (Ety/KWAT).</p> <p><b>Conceptual Development:</b> The <i>Gnomish Lexicon</i> of the 1910s had G. <i><a l="g" v="cwant">cwant</a></i> “full” which with the definite article meant “the whole, all the” (GL/28), clearly based on the early root ᴱ√<i><a l="ep" v="QṆTṆ">QṆTṆ</a></i> and cognate to ᴱQ. <i><a l="eq" v="qanta">qanta</a></i> “full” (QL/78). As originally written, the entry in the <i>Gnomish Lexicon</i> had two words: <i>cwanta</i> “the whole, all the” and <i>cwint</i> “full”, both deleted and combined into <i>cwant</i>.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I think <i>pant</i> might retain its Gnomish idiom: <i>i nôr bant</i> “the full land” = “the whole land, all the land”.</p>
+  [893042719] N. pant «full» (adj)
+    источники: Ety/KWAT.008, Ety/YEN.079-2
+    [1534413687] G. cwant «the whole, all the (with article); full» (adj)
+      источники: GL/28.3001, GL/28.3102, GL/28.3202
+      от: ᴱ✶ QṆTṆ

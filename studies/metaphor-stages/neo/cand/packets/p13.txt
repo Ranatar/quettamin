@@ -1,0 +1,257 @@
+=== Z145 — разметка: балл 1, механизм img, мотив: полный собой, ср. англ. full of oneself; сочинено
+[2409096269] ᴺQ. immoquanta «full of him/herself, egotistic, narcissistic» (adj)
+  источники: 
+  элементы: Q. immo, Q. quanta
+[2697624467] Q. immo «same one (person), self» (pron)
+  источники: PE23/135.2005, PE23/135.2011, VT47/37.2108, VT47/38.0202, VT49/21.1501, VT49/21.1707
+  от: ✶ immō
+  заметка Eldamo (Пол Штрак): <p>A pronoun for the “same one [person], self” in notes from 1969, also functioning as a personal reflexive pronoun (VT47/37; VT49/21), in one place given as <i>imme</i> (VT47/38). It is a combination of <i><a l="q" v="im-">im-</a></i> “same” and <i><a l="q" v="mo">mo</a></i> “someone”. It appeared in initial drafts of the <i><a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a></i> from around this time: <i><a l="q" v="úsië, an cé mo quernë cendelë númenna, ve senya">an ke mo querne immo numenna</a></i> “*for if one turned oneself towards the West...” (VT49/6). This word is also mentioned in 1969 notes on the definite article, where it had the gloss “the same person” and replaced more ancient *<i>imo</i> (PE23/135).</p> <p><b>Conceptual Development:</b> <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 had ᴹQ. <i><a l="mq" v="one">one</a></i> “the same person” based on ᴹQ. <i><a l="mq" v="on-">on-</a></i> “same”, originally given as {<i>alare</i> &gt;&gt; <i>alware</i> &gt;&gt; <i>alasse</i>} (PE23/103 and note #44).</p>
+  [1867521957] ᴹQ. one «the same person» (pron)
+    источники: PE23/103.0902, PE23/103.4304, PE23/103.4314, PE23/103.4320
+    элементы: ᴹQ. on-
+  [1122767743] Q. immë³ «?the same person» (pron)
+    источники: 
+    см.: Q. immo
+[387896671] Q. quanta «full, filled» (adj)
+  источники: Minor-Doc/1955-CT.0203, PE17/068.3406, PE17/068.3802, PE17/179.2710, VT39/05.3412, VT39/08.3410, VT43/28.2901
+  заметка Eldamo (Пол Штрак): <p>A very well attested adjective for “full, filled” derived from the root √<i><a l="p" v="KWAT">KWAT</a></i> “fill” (PE17/68; PE23/101; Ety/KWAT).</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s ᴱQ. <i><a l="eq" v="qanta">qanta</a></i> “full” derived from the early root ᴱ√<i><a l="ep" v="QṆTṆ">QṆTṆ</a></i> (QL/78). The contemporaneous <i>Qenya Phonology</i> had a variant ᴱQ. <i><a l="eq" v="kunta">cunta</a></i> “full” with a different vocalization of <i>ṇ</i>; in that document <i>qanta</i> was glossed “whole, all” (PE12/11). In QL, there was a similar form <i>i qanda</i> that meant “all the, the whole” in combination with the definite article (QL/70). The word <i>qanta</i> was glossed “all” Qenya word-lists of the 1920s (PE16/142), and prefixal <i><a l="mq" v="qa(qe)-">qa(qe)-</a></i> meant “all, every” in <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 (PE23/101). In Tolkien’s later writings usually √<i><a l="p" v="IL">IL</a></i> meant “all”.</p>
+  [2209058731] ᴹQ. qanta «full» (adj)
+    источники: Ety/KWAT.003, PE22/019.0807-1, PE22/022.0109-2, PE22/047.2406-1, PE23/101.0606, PE23/101.4615
+    [1588314795] ᴱQ. qanta «full, whole, all» (adj)
+      источники: PE12/011.0613, PE16/090.0701, PE16/142.7001, QL/070.0406, QL/078.2901, VT40/08.1005, VT40/08.2404
+      [3168631525] ᴱQ. kunta «full» (adj)
+        источники: PE12/011.0609
+      [273570941] ᴱQ. qanda «whole, all» (adj)
+        источники: 
+        см.: ᴱQ. qanta
+
+=== Z146 — разметка: балл 1, механизм img, мотив: совесть — видение самого себя; ср. лат. conscientia; сочинено
+[74446953] ᴺQ. immotuntië «conscience, (lit.) self-perceiving» (n)
+  источники: 
+  элементы: Q. immo, ᴺQ. tunta-
+[2697624467] Q. immo «same one (person), self» (pron)
+  источники: PE23/135.2005, PE23/135.2011, VT47/37.2108, VT47/38.0202, VT49/21.1501, VT49/21.1707
+  от: ✶ immō
+  заметка Eldamo (Пол Штрак): <p>A pronoun for the “same one [person], self” in notes from 1969, also functioning as a personal reflexive pronoun (VT47/37; VT49/21), in one place given as <i>imme</i> (VT47/38). It is a combination of <i><a l="q" v="im-">im-</a></i> “same” and <i><a l="q" v="mo">mo</a></i> “someone”. It appeared in initial drafts of the <i><a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a></i> from around this time: <i><a l="q" v="úsië, an cé mo quernë cendelë númenna, ve senya">an ke mo querne immo numenna</a></i> “*for if one turned oneself towards the West...” (VT49/6). This word is also mentioned in 1969 notes on the definite article, where it had the gloss “the same person” and replaced more ancient *<i>imo</i> (PE23/135).</p> <p><b>Conceptual Development:</b> <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 had ᴹQ. <i><a l="mq" v="one">one</a></i> “the same person” based on ᴹQ. <i><a l="mq" v="on-">on-</a></i> “same”, originally given as {<i>alare</i> &gt;&gt; <i>alware</i> &gt;&gt; <i>alasse</i>} (PE23/103 and note #44).</p>
+  [1867521957] ᴹQ. one «the same person» (pron)
+    источники: PE23/103.0902, PE23/103.4304, PE23/103.4314, PE23/103.4320
+    элементы: ᴹQ. on-
+  [1122767743] Q. immë³ «?the same person» (pron)
+    источники: 
+    см.: Q. immo
+[4235886893] ᴺQ. tunta- «to notice, perceive, ⚠️see» (vb)
+  источники: 
+  от: ᴺ✶ TUNTU
+  [3362675263] ᴱQ. tunta- «to see, notice, perceive» (vb)
+    источники: QL/095.5801, QL/095.5802
+
+=== Z147 — разметка: балл 1, механизм img, мотив: оцепенение — ум во сне (ср. «как во сне»); сочинено
+[458219787] ᴺQ. indolor «stupor, (lit.) mind-sleep» (n)
+  источники: 
+  элементы: Q. indo, Q. lórë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “stupor” coined by Laiqua posted on 2026-05-27 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="indo">indo</a></i> “mind” and [ᴹQ.] <i><a l="q" v="lórë">lórë</a></i> “slumber”.</p>
+[1583596137] Q. indo «(state of) mind, (inner) thought, mood; will, resolve» (n)
+  источники: MR/216.3811, MR/216.3812, MR/230.0109, MR/230.0203, MR/230.0208, MR/471.0601, MR/471.0603, NM/239.2307, NM/239.2606, PE17/155.2308, PE17/155.2405, PE17/179.2703 …
+  от: ✶ indō
+  [2033158875] ᴹQ. indo «heart, mood» (n)
+    источники: Ety/ID.013, LR/072.1704
+[1954409315] Q. lórë «dream» (n)
+  источники: Let/308.0309, PE17/080.2002
+  от: ✶ (O)LOR
+  заметка Eldamo (Пол Штрак): <p>A word for “dream” in Tolkien’s later writings, most notably as an element in <i><a l="q" v="Lórien">Lórien</a></i> “*Dream Lands” (Let/308; PE17/80). In <i>The Etymologies</i> of the 1930s, however, ᴹQ. <i><a l="mq" v="lóre">lóre</a></i> was glossed “slumber” under the root {ᴹ√<i><a l="mp" v="(O)LOR">LOR</a></i> &gt;&gt;} ᴹ√<i><a l="mp" v="(O)LOS">LOS</a></i> “sleep” (Ety/LOS).</p> <p><b>Neo-Quenya:</b> I generally use √<i><a l="p" v="(O)LOR">LOR</a></i> for “sleep” and √<i><a l="p" v="OLOS">OLOS</a></i> for “dream” for purposes of Neo-Eldarin. As such, I would use <i>lóre</i> for both “slumber, *sleep” and “dream” for purposes of Neo-Quenya, likely a blending of primitive *<i>lōre</i> and *<i>lōse</i>. But I would use it more for a “(dreamful) sleep”, with <i><a l="q" v="olor">olor</a></i> as the proper word for “dream” or “vision”.</p>
+  [2118934057] ᴹQ. lóre «slumber» (n)
+    источники: Ety/LOS.011
+
+=== Z148 — разметка: балл 1, механизм img, мотив: беседа — речь через, туда-сюда; греч. dia-logos; сочинено
+[290626975] ᴺQ. lanquet- «to converse, debate, *discuss» (vb)
+  источники: 
+  элементы: ✶ LAƷ, Q. quet-
+  [3000249535] ᴺQ. artaquet- «to converse, debate» (vb)
+    источники: 
+    элементы: ✶ THAR¹, ✶ KWET
+[1942130596] √LAƷ «cross, pass over, go beyond» (root)
+  источники: PE17/065.2415, PE17/065.2511, PE17/090.1606, PE17/091.4506, PE17/092.1902, PE17/146.3301, PE17/158.4001, PE17/159.0501, PE17/159.0601, PE17/159.1001
+  заметка Eldamo (Пол Штрак): <p>Tolkien considered several similar roots for the Elvish words “neck”, “throat” and “beyond”.</p> <p>In <i>The Etymologies</i>, the words for “throat” were ᴹQ. <i><a l="mq" v="lanko">lanko</a></i> and N. <i><a l="n" v="lhanc">lhanc</a></i> from the root ᴹ√<i><a l="mp" v="LAK¹">LAK¹</a></i> with nasal-infixion (Ety/LAK, Ety/TARAG). The Noldorin form also appeared as an element in the adjective N. <i><a l="n" v="tarlanc">tarlanc</a></i> “stiff-necked, obstinate”. In <i>The Lord of the Rings</i>, it seems that this last word had shifted to S. <i><a l="s" v="tarlang">tarlang</a></i>, as in the place name <i><a l="s" v="Tarlang">Tarlang</a></i> (LotR/790). The earlier words reappeared as S. <i><a l="s" v="lang">lang</a></i> and Q. <i><a l="q" v="lango">lango</a></i> “neck, passage”, whose roots were either √<i>LAG</i> (PE17/65) or √<i>LAƷA</i> (PE17/91-92).</p> <p>Tolkien also established the word Q. <i><a l="q" v="lá²">lá</a></i> as the Quenya element meaning “beyond”, most notably in the preposition <i><a l="q" v="pella">pella</a></i> (the Namárië poem, LotR/377), whose literal meaning was “beyond the border”. There is an early hint of this sense in <i>The Etymologies</i> in the root ᴹ√<i><a l="mp" v="LĀ">LĀ</a></i>, unglossed but said to be related to the “ablative element” ᴹ√<i><a l="mp" v="LŌ">LŌ</a></i> (EtyAC/LŌ). Other possible precursors are ᴱ√<i><a l="ep" v="ALA²">ALA²</a></i> “spread” and related ᴱ√<i><a l="ep" v="LAHA">LAHA</a></i> or ᴱ√<i>LĀ</i> from the <i>Qenya Lexicon</i> of the 1910s (QL/29, 32, 50).</p> <p>In notes from 1965, Tolkien stated that the root of <i>lá</i> “beyond” was √<i>LAŊ</i>, distinct from the root √<i>LAG</i> of <i>lango</i> (PE17/65). But in notes from 1967, Tolkien briefly considered using the root √<i>ALA/LA</i> for <i>lá</i> “beyond” …
+  [4265186183] ᴹ√LĀ «» (root)
+    источники: EtyAC/LŌ.006
+  [3610091705] ᴹ√LAK¹ «swallow» (root)
+    источники: Ety/LAK¹.001, Ety/LAK¹.004, Ety/LANK.001, Ety/LANK.012, Ety/LANK.021, Ety/TÁRAG.034, EtyAC/LAK¹.001
+    заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s glossed “swallow” with variant ᴹ√<i><a l="mp" v="LANK">LANK</a></i> and derivatives ᴹQ. <i><a l="mq" v="lanko">lanko</a></i>/N. <i><a l="n" v="lhanc">lhanc</a></i> “throat” (Ety/LAK¹, LANK), the latter an element in N. <i><a l="n" v="tarlanc">tarlanc</a></i> “stiff-necked, obstinate” (Ety/TÁRAG). This last word was changed to S. <i><a l="s" v="tarlang">tarlang</a></i> in Tolkien’s later writings (PE17/92; RC/536), consistent with an earlier but rejected form ᴹ√<i>LANG</i> for ᴹ√<i>LANK</i> in <i>The Etymologies</i> (Ety/LANK).</p> <p>In later writings, Q. <i><a l="q" v="lango">lango</a></i>/S. <i><a l="s" v="lang">lang</a></i> meant “neck” rather than “throat”, so it is tempting to retain ᴹ√<i>LAK</i> for “throat” and other swallow-words. But it would be very confusing to have such similar but unrelated words for “neck” and “throat”, so I recommend using the root ᴹ√<i><a l="mp" v="SLUK">SLUK</a></i> for “swallow” instead, and Q. <i>lango</i>, S. <i>lang</i> for both “neck” and “throat”.</p>
+    [4272016547] ᴹ√LANK «swallow» (root)
+      источники: 
+      см.: ᴹ✶ LAK¹
+  [1758284235] √LAG «*neck» (root)
+    источники: 
+    см.: ✶ LAƷ
+  [1942130595] √LAÑ «*beyond» (root)
+    источники: 
+    см.: ✶ LAƷ
+[2355375457] Q. quet- «to say, speak, tell» (vb)
+  источники: PE17/040.2609, PE17/126.2009, PE17/137.4201, PE17/138.1213, PE17/138.1305, PE17/160.0902, PE17/167.0807, PE17/181.3413, PE22/158.09155, PE22/158.2208, PM/401.2402, PM/404.2801 …
+  [4149329103] ᴹQ. qet- «to say, tell, mention» (vb)
+    источники: PE22/118.3307, PE22/118.3507, PE22/119.0114, PE22/119.0203, PE23/086.2214, PE23/092.0120, PE23/092.0909-3, PE23/092.2611-2, PE23/094.2303-2, PE23/099.0409, PE23/099.1014, PE23/103.1808 …
+    от: ᴹ✶ KWET
+    [3938396895] ᴱQ. qet- «to speak, talk» (vb)
+      источники: LT2A/Tôn a Gwedrin.085, LT2A/Tôn a Gwedrin.086, PE14/054.2209, PE14/054.2307, PE14/054.4105, PE14/054.4106, PE15/32.0502, PE15/32.0602, PE15/32.0801, PE16/134.2201, QL/077.0201, QL/077.0202
+
+=== Z149 — разметка: балл 1, механизм img, мотив: беседа — переход слов туда-сюда (ср. dia-logos); сочинено
+[539106935] ᴺQ. lanquetta «conversation, debate, interchange of words» (n)
+  источники: 
+  элементы: ✶ LAƷ, Q. quet-
+  [3199871827] ᴺQ. artaquetië «conversation» (n)
+    источники: 
+    элементы: ✶ THAR¹, ✶ KWET
+  [3716148169] ᴺQ. artaquetta «debate, discussion» (n)
+    источники: 
+    элементы: ᴺQ. artaquet-
+[1942130596] √LAƷ «cross, pass over, go beyond» (root)
+  источники: PE17/065.2415, PE17/065.2511, PE17/090.1606, PE17/091.4506, PE17/092.1902, PE17/146.3301, PE17/158.4001, PE17/159.0501, PE17/159.0601, PE17/159.1001
+  заметка Eldamo (Пол Штрак): <p>Tolkien considered several similar roots for the Elvish words “neck”, “throat” and “beyond”.</p> <p>In <i>The Etymologies</i>, the words for “throat” were ᴹQ. <i><a l="mq" v="lanko">lanko</a></i> and N. <i><a l="n" v="lhanc">lhanc</a></i> from the root ᴹ√<i><a l="mp" v="LAK¹">LAK¹</a></i> with nasal-infixion (Ety/LAK, Ety/TARAG). The Noldorin form also appeared as an element in the adjective N. <i><a l="n" v="tarlanc">tarlanc</a></i> “stiff-necked, obstinate”. In <i>The Lord of the Rings</i>, it seems that this last word had shifted to S. <i><a l="s" v="tarlang">tarlang</a></i>, as in the place name <i><a l="s" v="Tarlang">Tarlang</a></i> (LotR/790). The earlier words reappeared as S. <i><a l="s" v="lang">lang</a></i> and Q. <i><a l="q" v="lango">lango</a></i> “neck, passage”, whose roots were either √<i>LAG</i> (PE17/65) or √<i>LAƷA</i> (PE17/91-92).</p> <p>Tolkien also established the word Q. <i><a l="q" v="lá²">lá</a></i> as the Quenya element meaning “beyond”, most notably in the preposition <i><a l="q" v="pella">pella</a></i> (the Namárië poem, LotR/377), whose literal meaning was “beyond the border”. There is an early hint of this sense in <i>The Etymologies</i> in the root ᴹ√<i><a l="mp" v="LĀ">LĀ</a></i>, unglossed but said to be related to the “ablative element” ᴹ√<i><a l="mp" v="LŌ">LŌ</a></i> (EtyAC/LŌ). Other possible precursors are ᴱ√<i><a l="ep" v="ALA²">ALA²</a></i> “spread” and related ᴱ√<i><a l="ep" v="LAHA">LAHA</a></i> or ᴱ√<i>LĀ</i> from the <i>Qenya Lexicon</i> of the 1910s (QL/29, 32, 50).</p> <p>In notes from 1965, Tolkien stated that the root of <i>lá</i> “beyond” was √<i>LAŊ</i>, distinct from the root √<i>LAG</i> of <i>lango</i> (PE17/65). But in notes from 1967, Tolkien briefly considered using the root √<i>ALA/LA</i> for <i>lá</i> “beyond” …
+  [4265186183] ᴹ√LĀ «» (root)
+    источники: EtyAC/LŌ.006
+  [3610091705] ᴹ√LAK¹ «swallow» (root)
+    источники: Ety/LAK¹.001, Ety/LAK¹.004, Ety/LANK.001, Ety/LANK.012, Ety/LANK.021, Ety/TÁRAG.034, EtyAC/LAK¹.001
+    заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s glossed “swallow” with variant ᴹ√<i><a l="mp" v="LANK">LANK</a></i> and derivatives ᴹQ. <i><a l="mq" v="lanko">lanko</a></i>/N. <i><a l="n" v="lhanc">lhanc</a></i> “throat” (Ety/LAK¹, LANK), the latter an element in N. <i><a l="n" v="tarlanc">tarlanc</a></i> “stiff-necked, obstinate” (Ety/TÁRAG). This last word was changed to S. <i><a l="s" v="tarlang">tarlang</a></i> in Tolkien’s later writings (PE17/92; RC/536), consistent with an earlier but rejected form ᴹ√<i>LANG</i> for ᴹ√<i>LANK</i> in <i>The Etymologies</i> (Ety/LANK).</p> <p>In later writings, Q. <i><a l="q" v="lango">lango</a></i>/S. <i><a l="s" v="lang">lang</a></i> meant “neck” rather than “throat”, so it is tempting to retain ᴹ√<i>LAK</i> for “throat” and other swallow-words. But it would be very confusing to have such similar but unrelated words for “neck” and “throat”, so I recommend using the root ᴹ√<i><a l="mp" v="SLUK">SLUK</a></i> for “swallow” instead, and Q. <i>lango</i>, S. <i>lang</i> for both “neck” and “throat”.</p>
+    [4272016547] ᴹ√LANK «swallow» (root)
+      источники: 
+      см.: ᴹ✶ LAK¹
+  [1758284235] √LAG «*neck» (root)
+    источники: 
+    см.: ✶ LAƷ
+  [1942130595] √LAÑ «*beyond» (root)
+    источники: 
+    см.: ✶ LAƷ
+[2355375457] Q. quet- «to say, speak, tell» (vb)
+  источники: PE17/040.2609, PE17/126.2009, PE17/137.4201, PE17/138.1213, PE17/138.1305, PE17/160.0902, PE17/167.0807, PE17/181.3413, PE22/158.09155, PE22/158.2208, PM/401.2402, PM/404.2801 …
+  [4149329103] ᴹQ. qet- «to say, tell, mention» (vb)
+    источники: PE22/118.3307, PE22/118.3507, PE22/119.0114, PE22/119.0203, PE23/086.2214, PE23/092.0120, PE23/092.0909-3, PE23/092.2611-2, PE23/094.2303-2, PE23/099.0409, PE23/099.1014, PE23/103.1808 …
+    от: ᴹ✶ KWET
+    [3938396895] ᴱQ. qet- «to speak, talk» (vb)
+      источники: LT2A/Tôn a Gwedrin.085, LT2A/Tôn a Gwedrin.086, PE14/054.2209, PE14/054.2307, PE14/054.4105, PE14/054.4106, PE15/32.0502, PE15/32.0602, PE15/32.0801, PE16/134.2201, QL/077.0201, QL/077.0202
+
+=== Z150 — разметка: балл 1, механизм img, мотив: слушаться — услышать и сделать, ср. нем. gehorchen; сочинено
+[3676370469] ᴺQ. lascar- «to obey, (lit.) listen and do» (vb)
+  источники: 
+  элементы: ✶ LAS², ✶ KAR
+  заметка Eldamo (Пол Штрак): <p>A neologism for “obey” coined by Luinyelle posted on 2025-06-22 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of √<i><a l="p" v="LAS²">LAS</a></i> “listen” and √<i><a l="p" v="KAR">KAR</a></i> “do”.</p>
+[52259685] √LAS² «listen» (root)
+  источники: PE17/046.1210, PE17/062.0703, PE17/159.1101, PE19/101.2504
+  заметка Eldamo (Пол Штрак): <p>This root did not appear as the basis of “listen” words until <i>The Etymologies</i> of the 1930s, where Tolkien gave ᴹ√<i><a l="mp" v="LAS²">LAS²</a></i> “listen” as opposed to ᴹ√<i><a l="mp" v="LAS¹">LAS¹</a></i> “leaf” (Ety/LAS¹, LAS²). One of its derivatives was N. <i><a l="n" v="lhewig">lhewig</a></i> “ear” (from fossilized dual <i>lhaw</i>). Tolkien apparently wanted to retain this form in his later writings after deciding that initial <i>l</i> was no longer unvoiced in Sindarin, so he coined a variant s-fortified root √<i><a l="p" v="SLAS">SLAS</a></i> “ear” from which it could still be derived (PE17/62, PE17/77). The unfortified root √<i>LAS</i> “listen” continued to appear, however (PE17/46; PE19/101), as indicated by imperative S. <i><a l="s" v="lasta-">lasto</a></i> “listen” (LotR/307). Tolkien did speculate that the roots √<i>LAS¹</i> “leaf” and √<i>LAS²</i> “listen” might ultimately be related, probably because of the similarity of the shape of Elvish ears and the leaves of trees:</p> <blockquote><i>lasse</i> “leaf” (S <i>las</i>); pl. <i>lassi</i> (S <i>lais</i>). It is only applied to certain kinds of leaves, especially those of trees, and would not e.g. be used of leaf of a hyacinth (<i>linque</i>). It is thus possibly related to √LAS “listen”, and S-LAS stem of Elvish words for “ear”: Q <i>hlas</i>, dual <i>hlaru</i>. Sindarin dual <i>lhaw</i>, singular <i>lheweg</i> (PE17/62).</blockquote> <p>A similar notion appeared in <i>The Etymologies</i>: “Some think this [ᴹ√<i>LAS¹</i> ‘leaf’] is related to the next [ᴹ√<i>LAS²</i> ‘listen’] and *<i>lassē</i> ‘ear’. The Quendian ears were more pointed and leaf-shaped than [?human]” (Ety/LAS¹).</p>
+  [1806395069] ᴹ√LAS² «listen» (root)
+    источники: Ety/LAS².001
+    [3339540737] ᴱ√HIÞI «*listen» (root)
+      источники: 
+      заметка Eldamo (Пол Штрак): <p>A hypothetical early root explaining words in the <i>Gnomish Lexicon</i> of the 1910s such as G. <i><a l="g" v="hist">hist</a></i> “listening, attention” and <i><a l="g" v="hitha-">hitha-</a></i> “listen, hearken, listen to” (GL/49). There are no signs of this root in Tolkien’s later writing.</p>
+[443381331] √KAR «do, make, build» (root)
+  источники: PE17/084.1512, PE17/114.3110, PE17/150.3601, PE17/156.1401, PE18/095.2110, PE22/155.1808
+  заметка Eldamo (Пол Штрак): <p>Tolkien introduced the root √<i>KAR</i> with the sense “do, make” very early, and it retained this form and meaning for his entire life. It appeared as ᴱ√<i><a l="ep" v="KARA">KARA</a></i> “do, make” in the <i>Qenya Lexicon</i> of the 1910s (QL/45), as ᴹ√<i><a l="mp" v="KAR">KAR</a></i> “make, build, construct” in <i>The Etymologies</i> of the 1930s (Ety/KAR), and in numerous other places in various notes, including a last known appearance in verbal notes from 1969 as √<i>KAR</i> “do” (PE22/155). Though its exact set of derivatives varied over time, the root itself was extremely stable in Tolkien’s mind.</p>
+  [1588604145] ᴹ√KAR «make, build, construct» (root)
+    источники: Ety/KAR.001, Ety/KAR.030, Ety/KYAR.004, PE18/046.0906, PE22/103.1805, PE22/108.1604
+    [4031599969] ᴱ√KARA «do, make» (root)
+      источники: GL/26.8803, QL/045.2801
+
+=== Z151 — разметка: балл 1, механизм img, мотив: аллофон — облик звука (нем. Lautgestalt); сочинено
+[2183228107] ᴺS. lhongant «allophone, surface sound, (lit.) sound-shape» (n)
+  источники: 
+  элементы: S. lhôn, S. cant
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Ellanto and Luinyelle, posted on 2024-05-07 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="s" v="lhôn">lhôn</a></i> “sound” and <i><a l="s" v="cant">cant</a></i> “shape”.</p>
+[636208897] S. lhôn «noise» (n)
+  источники: PE17/138.3311
+  заметка Eldamo (Пол Штрак): <p>A word for “noise” appearing in a list of roots for sound words from 1959-60, derived from the root √<i><a l="p" v="SLON">(S)LON</a></i> (PE17/138).</p> <p><b>Neo-Sindarin:</b> In a post on 2024-05-07 from the Vinyë Lambengolmor Discord Server (VLDS), Luinyelle suggested this word could also mean “phone, speech sound”, based on Q. <i><a l="q" v="hlonitë">hlonitë</a></i> “phonetic”. I personally recommend fuller <i>paethlon</i> in cases where a simple <i>lhôn</i> would be ambiguous.</p>
+[250453173] S. cant «shape» (n)
+  источники: VT42/09.4004-2, WJ/192.0206-2
+  от: ✶ KAT
+  заметка Eldamo (Пол Штрак): <p>A word for “shape” appearing in its plural mutated form <i>chaint</i> in <i><a l="s" v="morchant">mor<u>chaint</u></a></i> “dark-shapes” (VT42/9). In <i>The Etymologies</i> of the 1930s, N. <i><a l="n" v="cant">cant</a></i> had the gloss “outline” under the root ᴹ√<i><a l="mp" v="KAT">KAT</a></i> “shape” (Ety/KAT).</p>
+  [2778246143] N. cant «outline» (n)
+    источники: Ety/KAT.019
+
+=== Z152 — разметка: балл 1, механизм img, мотив: угорь — рыба-змея, ср. лат. anguilla ⟵ anguis; сочинено
+[679859327] ᴺQ. lingwileuca «eel» (n)
+  источники: 
+  элементы: Q. lingwë, Q. leuca
+  [1344739115] ᴱQ. ingwil(in) «eel» (n)
+    источники: PME/043.7206, QL/043.7101, QL/043.7102, QL/043.7103
+    заметка Eldamo (Пол Штрак): <p>This noun appeared as <i>ingwil</i> or <i>ingwilin</i> (<i>ingwiling-</i>) “eel” in the <i>Qenya Lexicon</i> of the 1910s, a combination of ᴱQ. <i><a l="eq" v="ingwe">ingwe</a></i> “fish” and ᴱQ. <i><a l="eq" v="lin²">lin</a></i> (<i>ling-</i>) “snake” (QL/43). The word <i>ingwil(in)</i> “eel” also appeared in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/43).</p> <p><b>Neo-Quenya:</b> I would update this word to ᴺQ. <i><a l="nq" v="lingwileuca">lingwileuca</a></i> “eel” for purposes of Neo-Quenya, a combination of the later words Q. <i><a l="q" v="lingwë">lingwë</a></i> “fish” and Q. <i><a l="q" v="leuca">leuca</a></i> “snake”.</p>
+[1601162693] Q. lingwë «fish» (n)
+  источники: NM/336.3409
+  от: ᴹ✶ LIW
+  заметка Eldamo (Пол Штрак): <p>A word for “fish” appearing in its plural form <i>lingwi</i> “fish” in notes on <i>The Lands and Beasts of Númenor</i> from 1965 (NM/336) and appearing as ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” from primitive ᴹ✶<i><a l="mp" v="liñwi">liñwi</a></i> under the root ᴹ√<i><a l="mp" v="LIW">LIW</a></i> in <i>The Etymologies</i> of the 1930s (Ety/LIW).</p> <p><b>Conceptual Development:</b> Tolkien had ᴱQ. <i><a l="eq" v="ingwe">ingwe</a></i> “fish” under the early root ᴱ√<i><a l="ep" v="IWI">IWI</a></i> “fish” in the <i>Qenya Lexicon</i> of the 1910s (QL/43), and this word was also mentioned in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/43). The word {<i>engwe</i> &gt;&gt;} <i>ingwe</i> appeared unglossed in Early Qenya Word-lists of the 1920s (PE16/145). ᴹQ. <i><a l="mq" v="lingwe">lingwe</a></i> “fish” with initial <i>l</i> first emerged in <i>The Etymologies</i> of the 1930s, as noted above.</p>
+  [4293989811] ᴹQ. lingwe «fish» (n)
+    источники: Ety/LIW.005
+    [2699251405] ᴱQ. ingwe «fish» (n)
+      источники: PE16/145.5601, PE16/145.5702, PME/043.7203, QL/043.7001, QL/043.7002, QL/049.1201-2, QL/091.2601-2, QL/097.0602
+    [1434550297] ᴱQ. lingwe «snake, worm» (n)
+      источники: PE16/145.1701, PME/054.2902, QL/054.2201, QL/054.2203
+      заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “snake” with variants <i>lingwe</i> and <i>lingo</i>, an elaboration of ᴱQ. <i><a l="eq" v="lin²">lin</a></i> (<i>ling-</i>) of the same meaning (QL/54). <i>Lingwe</i> “snake” also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/54), but in Early Qenya Word-lists of the 1920s it was glossed “worm” (PE16/145). In later writings, <i><a l="q" v="lingwë">lingwë</a></i> was “fish” (NM/336; Ety/LIW).</p>
+      [333679869] ᴱQ. lingo «snake» (n)
+        источники: 
+        см.: ᴱQ. lingwe
+[619085077] Q. leuca «snake» (n)
+  источники: LotR/1115.3412, PE17/121.3002, PE17/160.1204
+  заметка Eldamo (Пол Штрак): <p>The best known Quenya word for “snake”, appearing in Appendix E of <i>The Lord of the Rings</i> (LotR/1115). In 1964 notes on <i>Dalath Dirnen</i> (DD), Tolkien said it was derived from the root √<i><a l="p" v="LEWEK">LEWEK</a></i> “worm” (PE17/160).</p>
+  [4122602355] ᴱQ. lin² «snake» (n)
+    источники: QL/043.7101-2, QL/054.2101, QL/054.2102, QL/054.2603
+    от: ᴱ✶ LIŊI
+    заметка Eldamo (Пол Штрак): <p>A word for “snake” in the <i>Qenya Lexicon</i> of the 1910s, with a stem form of {<i>linge-</i> &gt;&gt;} <i>ling-</i> (QL/54).</p>
+
+=== Z153 — разметка: балл 1, механизм img, мотив: сложный — многонитный, ср. лат. complexus; сочинено
+[3392690011] ᴺQ. linipsinwa «complex, complicated, convoluted; (lit.) many-threaded» (adj)
+  источники: 
+  элементы: Q. li(n)-, Q. ipsin
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2023-11-21 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="li(n)-">li(n)-</a></i> “many” and an adjective form of <i><a l="q" v="ipsin">ipsin</a></i> “thread”.</p>
+[258159641] Q. li(n)- «many» (pref)
+  источники: PE17/081.0106-1, VT42/18.2903-1, VT48/32.0509-1
+  от: ✶ LI
+  заметка Eldamo (Пол Штрак): <p>A Quenya prefix for “many” appearing regularly in Tolkien’s writings throughout his life, dating all the way back to the <i>Qenya Lexicon</i> of the 1910s. It was derived from the root √<i><a l="p" v="LI">LI</a></i> that was also the basis for the <a l="q" v="partitive plural">partitive plural</a> suffix Q. <i><a l="q" v="-li">-li</a></i>. In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948, Tolkien specified that <i>li(n)-</i> referred to an indefinite quantity bigger than a few: “a number, a good many, not a few” (PE23/101 note #36).</p> <blockquote>Indefinite, expressing “mere plurality” (more than two at least); “some” with the plural, “(not) a few,” “several.” This is expressed by the stems <i>lī̆-</i>, and <i>lĭn(i)</i>. In C. Eldarin the stem meant “many,” often a great number, but in Quenya except in a few older derivatives, especially the prefix <i>lin-</i>, <i>lilin-</i>, it is used always as expressing a lesser or vaguer number than the next (PE23/100).</blockquote> <p>This was then contrasted with ᴹQ. <i><a l="mq" v="sem(p)-">sem(p)-</a></i> “few” and ᴹQ. <i><a l="mq" v="hrim-">hrim-</a></i> “a great number, very many” [&gt;&gt; <i><a l="nq" v="rim-">rim-</a></i><i></i>].</p>
+  [3008079583] ᴹQ. li(n)- «many» (pref)
+    источники: Ety/DÓRON.014-1, Ety/LI.009, Ety/YEN.006-1, PE23/100.2405, PE23/100.2406, PE23/101.2203, PE23/101.2204, PE23/101.3504, PE23/102.3712, PE23/102.3713, PE23/111.1806-1, PE23/111.2503-1 …
+    [1067655185] ᴱQ. li(n)- «many» (pref)
+      источники: LT1A/Tinwë Linto.148, LT1A/Tinwë Linto.149, PE16/077.1101-1, PE16/077.3201-1, QL/042.1107, QL/042.1109, QL/053.6301, QL/053.6302, QL/069.5204
+    [2498782781] ᴹQ. linin- «many» (pref)
+      источники: 
+      см.: ᴹQ. li(n)-
+[3546800451] Q. ipsin «fine thread» (n)
+  источники: PE17/017.3704
+  заметка Eldamo (Пол Штрак): <p>A word for “fine thread” derived from the root √<i><a l="p" v="SPIN(ID)">SPIN-</a></i> in notes from the mid-1960s (PE17/17).</p>
+
+=== Z154 — разметка: балл 1, механизм img, мотив: камень цвета гиацинта; англ. hyacinth; сочинено
+[2400784101] ᴺQ. linquemir «hyacinth [jewel]» (n)
+  источники: 
+  элементы: Q. linquë¹, Q. mírë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “hyacinth” as a jewel coined by Helge Fauskanger in his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), a combination of <i><a l="q" v="linquë¹">linquë</a></i> “hyacinth (plant?)” and <i><a l="q" v="mírë">mírë</a></i> “jewel”.</p>
+[4053756473] Q. linquë¹ «(leaf of a) hyacinth» (n)
+  источники: PE17/062.0615, TAI/197.2603, TMME/184.0101
+  заметка Eldamo (Пол Штрак): <p>A word appearing as an element in a couple of untranslated labels for 1960s plant drawings by Tolkien: <i><a l="q" v="linquë súrissë">linquë súrissë</a></i> “?grass in the wind” and <i><a l="q" v="Ranalinquë">ranalinque</a></i> “?moon-grass” (TMME/184, 198). This word was also mentioned in a discussion of <i><a l="q" v="lassë">lassë</a></i> “leaf” in some Notes on Galadriel’s Song (NGS) from the late 1950s or early 1960s, where Tolkien said “It [<i>lasse</i>] is only applied to certain kinds of leaves, especially those of trees, and would not e.g. be used of leaf of a hyacinth (<i>linque</i>)” (PE17/62). As pointed out by Helge Fauskanger, it is not clear from this note whether <i>linque</i> refers to a “hyacinth” or a “leaf of a hyacinth”. Given the grass-like nature of the two drawings where it appears, I think <i>linque</i> likely means “*grass or grass-like leaf”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would assume <i>linque</i> applies mainly to grass and grass-like leaves but also to “hyacinth” as an example of a plant with such leaves. If you want to distinguish them, though, Tamas Ferencz proposed the neologism ᴺQ. <i><a l="nq" v="iasintë">iasintë</a></i> “hyacinth” as a loan word from Latin “jacintus”.</p>
+[1337462501] Q. mírë «jewel, gem, precious thing, treasure; precious» (n adj)
+  источники: LotR/0377.4103, PE17/024.1413, PE17/024.1502, PE17/037.4107, PE17/073.3302, PE17/073.3308, PE17/165.1309, PE17/165.2302, PE19/096.3703-2, RGEO/58.1803, RGEO/59.1305, SA/mîr.004
+  заметка Eldamo (Пол Штрак): <p>A word first appearing with the gloss “jewel, precious thing, treasure” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="MIR">MIR</a></i> (Ety/MIR). It appeared regularly in Tolkien’s later writings with the same etymology and glosses like “gem”, “jewel” and “precious thing”, and it was a common element in names. In one place Tolkien said it could also be used as an adjective “precious” (PE17/165).</p>
+  [145746557] ᴹQ. míre «jewel, precious thing, treasure» (n)
+    источники: Ety/MIR.002
+
+=== Z155 — разметка: балл 1, механизм img, мотив: цветок формой колокольчика; англ. bluebell; сочинено
+[3206517615] ᴺQ. luinyellë «bluebell» (n)
+  источники: 
+  элементы: Q. luinë, Q. nyellë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “bluebell” coined by Tamas Ferencz, a combination of <i><a l="q" v="luinë">luinë</a></i> “blue” and Q. <i><a l="q" v="nyellë">nyellë</a></i> “bell”. See also the attested form [ᴹQ.] <i><a l="mq" v="nil">nil</a></i> for “blue-bell” (PE21/26).</p>
+[528345191] Q. luinë «blue» (adj)
+  источники: LotR/0377.3302, PE17/066.1502, PE17/066.1601, PE17/066.1603, PE17/071.0405, RGEO/58.1002, RGEO/58.4805, SA/luin.001-1, VT48/23.1008, VT48/24.2011, VT48/28.3611
+  [3211227545] ᴹQ. lúne «blue» (adj)
+    источники: Ety/LUG².005, EtyAC/LUG².011
+    [2994039227] ᴱQ. lúne «blue, deep blue» (adj)
+      источники: LT1A/Nielluin.055, MC/213.2501-1, MC/220.3702-1, PE16/056.0205, PE16/057.2402, PE16/060.1802, PE16/062.1102-1, PE16/072.1502-1, PE16/074.1102-1, PE16/075.0301, PE16/077.0402-1, PME/041.5904 …
+[710844887] Q. nyellë «small bell» (n)
+  источники: PE19/078.0107
+  [1597929399] ᴹQ. nyelle «bell» (n)
+    источники: Ety/NYEL.012, EtyAC/NYEL.007, EtyAC/NYELED.003, PE22/023.1220, PE22/052.0515
+
+=== Z156 — разметка: балл 1, механизм img, мотив: открытый дом — общедоступный (public house); сочинено
+[4247017699] ᴺQ. látacar «pub, public house, (lit.) open-house» (n)
+  источники: 
+  элементы: Q. láta, ᴹQ. kar¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “pub, public house” appearing in the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of <i><a l="q" v="láta">láta</a></i> “open” and [ᴹQ.] <i><a l="mq" v="kar¹">car</a></i> (<i>card-</i>) “house”, so more literally “open house”.</p>
+[1876773471] Q. láta «open (not closed)» (adj)
+  источники: PE17/159.1216, VT39/23.2907, VT41/05.2902
+  заметка Eldamo (Пол Штрак): <p>An adjective meaning “open” (= not closed) appearing in the <i>Ósanwe-kenta</i> essay from 1959-60 (VT39/23) and associated etymological notes, where it was derived from √<i><a l="p" v="LAT¹">LAT</a></i> “open, unenclosed, free to entry” (VT41/5; PE17/159).</p>
+[733984981] ᴹQ. kar¹ «building, house» (n)
+  источники: Ety/KAR.035, Ety/KAR.036
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “building, house” under the root ᴹ√<i><a l="mp" v="KAR">KAR</a></i> “make, build, construct” (Ety/KAR).</p>

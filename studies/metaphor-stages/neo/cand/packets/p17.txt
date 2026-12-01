@@ -1,0 +1,262 @@
+=== Z193 — разметка: балл 1, механизм img, мотив: опоссум — сумчатая крыса, ср. нем. Beutelratte; сочинено
+[2811417043] ᴺQ. poco(lle)nyarro «opossum, (lit.) pouch-rat» (n)
+  источники: 
+  элементы: ᴺQ. pocollë, ᴹQ. nyarro
+  заметка Eldamo (Пол Штрак): <p>A neologism for “opossum” coined by Dírheron on Discord in 2019, a combination of [ᴺQ.] <i><a l="nq" v="pocollë">pocollë</a></i> “pouch” and [ᴹQ.] <i><a l="mq" v="nyarro">nyarro</a></i> “rat”, inspired by German “Beutelratte”.</p>
+[1698716097] ᴺQ. pocollë «pouch» (n)
+  источники: 
+  элементы: ᴺQ. poco
+  заметка Eldamo (Пол Штрак): <p>A neologism for “pouch” coined by Helge Fauskanger for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), a diminutive of [ᴱQ.] <i><a l="nq" v="poco">poco</a></i> “bag”.</p>
+[2033537777] ᴹQ. nyarro «rat» (n)
+  источники: Ety/NYAD.005, EtyAC/NYAD.008
+  заметка Eldamo (Пол Штрак): <p>A noun in <i>The Etymologies</i> of the 1930s glossed “rat” derived from primitive ᴹ✶<i><a l="mp" v="nyadrō">nyadrō</a></i> under the root ᴹ√<i><a l="mp" v="NYAD">NYAD</a></i> “gnaw” (Ety/NYAD). In <i>The Etymologies</i> as published in <i>The Lost Road</i>, the form was incorrectly given as <i>nyano</i> (LR/379), but Carl Hostetter and Patrick Wynne corrected this to <i>nyarro</i> in their <i>Addenda and Corrigenda to the Etymologies</i> (VT46/7).</p>
+
+=== Z194 — разметка: балл 1, механизм img, мотив: муравей — насекомое-работник (ср. труженик); сочинено
+[380833483] ᴺQ. pímótar «ant, (lit.) insect-worker» (n)
+  источники: 
+  элементы: Q. pí, ᴺQ. mótaro
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “ant” coined by Ellanto on 2023-05-29 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="q" v="pí">pí</a></i> “small insect” and [ᴺQ.] <i><a l="nq" v="mótaro">mótar(o)</a></i> “worker”, hence literally “insect-worker”.</p>
+[828644061] Q. pí «small insect, fly» (n)
+  источники: VT47/35.3505
+  заметка Eldamo (Пол Штрак): <p>A noun for a “small insect, fly” appearing in notes from 1968 as an example of a primitive monosyllabic noun that survived in modern Quenya (VT47/35). Its primitive form was originally glossed “small bird”. I think it might apply to other tiny insects like mites or gnats, based on its conceptual precursors. Likely it is related to the root √<i><a l="p" v="PI(N)">PI(N)</a></i> for tiny things.</p> <p><b>Conceptual Development:</b> In the <i>Qenya Lexicon</i> of the 1910s Tolkien had ᴱQ. <i><a l="eq" v="pí">pī</a></i> “speck, spot, dot, mote” and ᴱQ. <i><a l="eq" v="pin">pin</a></i> or <i>pink</i> “a little thing, mite”, the latter also serving as a diminutive ending, all under the early roots ᴱ√<i><a l="ep" v="PINI">PINI</a></i>, ᴱ√<i>PIKI</i>, or ᴱ√<i>PĪ</i> (QL/73). It is unclear whether or not ᴱQ. <i>pin(k)</i> “mite” could refer to an insect or only a tiny thing. In the <i>Declension of Nouns</i> of the early 1930s, Tolkien had ᴹQ. <i><a l="mq" v="mí">mí</a></i> “fly” (PE21/40).</p>
+  [169716095] ᴹQ. mí «small fly» (n)
+    источники: PE21/40.1807
+    [70282607] ᴱQ. pí «speck, spot, dot, mote» (n)
+      источники: QL/073.8201
+    [373152577] ᴱQ. pin «little thing, mite» (n)
+      источники: QL/073.7901, QL/073.7903, QL/074.2301-2, QL/094.1101-2
+      [4119151337] ᴱQ. pink «little thing, mite» (n)
+        источники: 
+        см.: ᴱQ. pin
+[1050179423] ᴺQ. mótaro «worker» (n)
+  источники: 
+  элементы: ᴹQ. móta-, Q. -r(o)
+  заметка Eldamo (Пол Штрак): <p>A neologism for “worker” coined by Sami Paldanius in the <i><a ref="1000W">1000 Words</a></i> project (1000W) as a combination of [ᴹQ.] <i><a l="mq" v="móta-">móta-</a></i> “to labour” and the agental suffix <i><a l="q" v="-r(o)">-r(o)</a></i>. Helge Fauskanger used ᴺQ. <i><a l="nq" v="molindo">molindo</a></i> “worker” in his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), an agental form of the later verb <i><a l="q" v="mol-">mol-</a></i> “labour”, but since the section where that verb appeared was rejected, I prefer Paldanius’s neologism.</p>
+  [3673933651] ᴺQ. molindo «worker» (n)
+    источники: 
+    элементы: Q. mol-
+
+=== Z195 — разметка: балл 1, механизм img, мотив: лёгкое как перо сердце (англ. featherbrained); сочинено
+[301367245] ᴺQ. quessehonda «frivolous; (lit.) feather-hearted» (adj)
+  источники: 
+  элементы: Q. quessë, Q. honda
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2023-11-21 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="quessë">quessë</a></i> “feather” and <i><a l="q" v="honda">honda</a></i> “hearted”.</p>
+[23535743] Q. quessë «feather» (n)
+  источники: LotR/1122.4602, PE17/123.3202, PE17/168.0703, WJ/417.0903
+  от: ᴹ✶ KWES
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “feather” and the name of tengwa #4 [<span class="tengwar">z</span>] (LotR/1122).</p> <p><b>Conceptual Development:</b> Some similar words appeared in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="QASA">QASA</a></i>: ᴱQ. <i><a l="eq" v="qasil">qasil</a></i> “arrow-feather, arrow” and ᴱQ. <i><a l="eq" v="qasilla">qasilla</a></i> “tuft, nodding spray, tassel, plume” (QL/76); <i>quasil</i> was only glossed “arrow” in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/76). ᴹQ. <i><a l="mq" v="qesse">qesse</a></i> “feather” first appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="KWES">KWES</a></i> (Ety/KWES), already the name of tengwa #4 (EtyAC/KWES). It was also the name of this tengwa in notes on the <i>Feanorian Alphabet</i> from the 1930s and 1940s (PE22/22, 51, 61), and remained so into the published version of <i>The Lord of the Rings</i>.</p>
+  [2061411103] ᴹQ. qesse «feather» (n)
+    источники: Ety/KWES.004, EtyAC/KWES.009, PE22/022.1703, PE22/051.0510, PE22/061.1407
+    [2776826705] ᴱQ. qasil «arrow, arrow-feather» (n)
+      источники: PME/076.6603, QL/076.6501
+[2581783165] Q. honda «hearted» (adj)
+  источники: LotR/0979.2506-2
+  элементы: Q. hón
+  заметка Eldamo (Пол Штрак): <p>An adjective form of <i><a l="q" v="hón">hón</a></i> appearing as an element of the word <i><a l="q" v="sincahonda">sincahonda</a></i> “flint-hearted” (LotR/979).</p> <p><b>Conceptual Development:</b> In 1940s <i>Lord of the Rings</i> drafts it first appeared as ᴹQ. <i><a l="mq" v="hondo">hondo</a></i> in ᴹQ. <i><a l="mq" v="tingahondo">tingahondo</a></i> “flint-hearted” (SD/68).</p>
+  [1449618973] ᴹQ. hondo «*hearted» (adj)
+    источники: SD/068.3105-2
+    элементы: ᴹQ. hón
+
+=== Z196 — разметка: балл 1, механизм img, мотив: словарь — земля слов; сочинено
+[2347136781] ᴺQ. quettasta «dictionary» (n)
+  источники: 
+  элементы: Q. quetta, Q. -sta¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for “dictionary” coined by Raccoon posted on 2024-11-08 in the Vinyë Lambengolmor Discord Server (VLDS), a collective noun form of <i><a l="q" v="quetta">quetta</a></i> “word”; compare [ᴺQ.] <i><a l="nq" v="quettaparma">quettaparma</a></i>.</p>
+[106071007] Q. quetta «word» (n)
+  источники: PE17/046.1512, PE17/091.2406, PE22/136.3612, SA/quen.063, WJ/391.3203
+  [3755282123] ᴱQ. qent «word» (n)
+    источники: LT2A/Tôn a Gwedrin.089, PME/077.1403, QL/077.1001
+  [1303805151] ᴱQ. qetta «word» (n)
+    источники: GL/28.5003, PE13/164.8805
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+
+=== Z197 — разметка: балл 1, механизм img, мотив: гений — пылающий ум, «блестящий ум»; сочинено
+[1161983667] ᴺQ. ruihandë «genius, blazing intellect» (n)
+  источники: 
+  элементы: ✶ RUY, ᴹQ. hande
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Tamas Ferencz in the “Neologism of the Day” (NotD) series on the Vinyë Lambengolmor Discord Server (VLDS) posted at 2023-05-30, a combination of √<i><a l="p" v="RUY">RUY</a></i> “blaze” and [ᴹQ.] <i><a l="mq" v="hande">hande</a></i> “knowledge”.</p>
+[3090645055] √RUY «blaze (red)» (root)
+  источники: PE17/183.1101, PE17/183.1401
+  заметка Eldamo (Пол Штрак): <p>The root ᴹ√<i><a l="mp" v="ROY²">ROY²</a></i> “ruddy, red” appeared in <i>The Etymologies</i> of the 1930s with Noldorin variant ᴹ√<i>GROJ</i> and derivatives ᴹQ. <i><a l="mq" v="roina">roina</a></i>/N. <i><a l="n" v="gruin">gruin</a></i> “ruddy” (Ety/ROY²). The latter seems to be an element in the names N. <i><a l="n" v="Dunruin">Dunruin</a></i> “Red Valley” and N. <i><a l="n" v="Ruinnel">Ruinnel</a></i> “Redway” from <i>Lord of the Rings</i> drafts from the 1940s (RS/464; TI/114). These names eventually became S. <i><a l="s" v="Nanduhirion">Nanduhirion</a></i> “Dimrill Dale” and S. <i><a l="s" v="Celebrant">Celebrant</a></i> “Silverlode” (LotR/283; LotR/341).</p> <p>A similar root √<i>RUYU</i> “blaze (red)” appeared in 1964 notes on <i>Dalath Dirnen</i> (DD), with derivatives like Q. <i><a l="q" v="ruinë">ruinë</a></i> “fire, blaze” and Q. <i><a l="q" v="ruimen">ruimen</a></i>/S. <i><a l="s" v="ruist">ruist</a></i> “fireplace, hearth”. In this note Tolkien contrasted Q. <i>ruine</i> “fire, blaze” with <i><a l="q" v="nár">nār-</a></i> “fire as an element”. The note seems to be inspired by a proposed alternate name S. <i><a l="s" v="Angruin">Angruin</a></i> “Iron Fire” for S. <i><a l="s" v="Glaurung">Glaurung</a></i>; this alternate name was rejected with an “X”, but the rest of the note was allowed to stand. It’s probable the element <i>-ruin</i> is the same one seen in S. <i><a l="s" v="Orodruin">Orodruin</a></i> “Mountain of Fire” (LotR/899), a name that dates back to <i>Lord of the Rings</i> drafts from the 1940s.</p> <p>The word <i>ruin</i> in turn was connected to the root √<i><a l="p" v="RUN¹">RUN</a></i> “red, glowing” in notes associated with <i>The Shibboleth of Fëanor</i> from 1968, having derivatives Q. <i><a l="q" v="runya">runya</a></i>/S. <i><a l="s" v …
+  [2420823089] ᴹ√ROY² «ruddy, red» (root)
+    источники: Ety/ROY².001, Ety/ROY².003
+[442832311] ᴹQ. hande «knowledge, understanding» (n)
+  источники: Ety/KHAN.014
+
+=== Z198 — разметка: балл 1, механизм img, мотив: дерево с огненными цветами — пламя (flame of the forest); сочинено
+[2200453439] ᴺQ. ruinalda «flame tree, peacock flower, royal poinciana, phoenix flower, flame of the forest, Delonix regia» (n)
+  источники: 
+  элементы: Q. ruinë, Q. alda
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2025-03-25 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="q" v="ruinë">ruinë</a></i> “flame” and <i><a l="q" v="alda">alda</a></i> “tree”.</p>
+[3064831821] Q. ruinë «fire, blaze» (n)
+  источники: PE17/183.1307
+  заметка Eldamo (Пол Штрак): <p>A noun glossed “a fire, a blaze” in etymological notes from around 1964 (DD), derived from the root √<i><a l="p" v="RUY">RUYU</a></i> “blaze (red)” (PE17/184). This word is for an individual fire in the physical world, as opposed to Q. <i><a l="q" v="nár">nár</a></i> for elemental fire, fire as a force or as an abstract concept.</p>
+  [852833463] ᴱQ. purma «blaze, flame» (n)
+    источники: PME/076.0203, QL/075.8401
+    заметка Eldamo (Пол Штрак): <p>A noun in the <i>Qenya Lexicon</i> of the 1910s glossed “flame, blaze” derived from the early root ᴱ√<i><a l="ep" v="PUÐU">PUŘU</a></i> [PUÐU] (QL/75), also appearing with the gloss “blaze” in the <i>Poetic and Mythological Words of Eldarissa</i> (PME/76).</p>
+[539805327] Q. alda «tree» (n)
+  источники: CPT/1296.3705, CPT/1298.0405, Let/426.3504, LotR/0377.2905, LotR/1113.2611, LotR/1123.0602, MR/100.2507-1, NM/352.0302, PE17/025.3901, PE17/050.0808, PE17/063.0802, PE17/063.0807 …
+  заметка Eldamo (Пол Штрак): <p>The basic Quenya word for “tree” (LotR/1113), derived from primitive ✶<i><a l="p" v="galadā">galadā</a></i> and very well attested. This word dates all the way back to the <i>Qenya Lexicon</i> of the 1910s where ᴱQ. <i><a l="eq" v="alda">alda</a></i> “tree” appeared under the early root ᴱ√<i><a l="ep" v="ALA²">ALA²</a></i> “spread” (QL/29). Tolkien seems to have switched its derivation to *<i>galadā</i> in <i>The Etymologies</i> of the 1930s, where ᴹQ. <i><a l="mq" v="alda">alda</a></i> “tree” appeared under the root ᴹ√<i><a l="mp" v="GALAD">GALAD</a></i> of the same meaning (Ety/GALAD). See also <i><a l="q" v="ornë">ornë</a></i> “(tall) tree” for a discussion of another similar word.</p> <p><b>Conceptual Development:</b> There were a few instances where the word <i>alda</i> had a different meaning. In Early Qenya Word-lists of the 1920s, <i>alda</i> was glossed “branch” (PE16/139). In notes from 1959 Tolkien said “*<i>galadā</i>, originally only large flourishing plant, as tree, and especially one that flowered, Q <i>alda</i>, S <i>galað</i>; the general word for ‘tree’ was Q <i>orne</i> ‘upstanding plant’ (PE17/153)”. But in its numerous appearance elsewhere, <i>alda</i> was simply a general word for “tree”.</p>
+  [4035412823] ᴹQ. alda «tree» (n)
+    источники: Ety/GALAD.004, Ety/GALAD.077, LR/041.3307, PE22/021.3301, PE22/022.1111, PE22/047.1207, PE22/051.0115, PE22/116.1104, PE22/124.0515, PE22/125.0505, PE23/083.2506, SD/302.3705 …
+    [3824712185] ᴱQ. alda «tree, branch» (n)
+      источники: CPT/0259.1305, GL/19.0906, LT1/085.1501, LT1A/Aldaron.011, LT2A/Galdor.054, PE13/159.1203, PE16/139.4001, PME/029.8702, PME/074.7906-2, QL/029.7601, QL/057.6002-1, VT40/08.1505
+
+=== Z199 — разметка: балл 1, механизм img, мотив: фанатик — слуга идеи (рус. раб идеи); сочинено
+[1561835655] ᴺQ. selmandur «fanatic, (lit.) servant of a fixed idea» (n)
+  источники: 
+  элементы: Q. selma, Q. -(n)dur
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Delle posted on 2024-05-27 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="selma">selma</a></i> “fixed idea” with the suffix <i><a l="q" v="-(n)dur">-(n)dur</a></i> “servant”.</p>
+[2871376991] Q. selma «fixed idea, will» (n)
+  источники: WJ/319.0309
+  от: ✶ STEL
+  [2056500985] Q. þelma «fixed idea, will» (n)
+    источники: 
+    см.: Q. selma
+[2761759351] Q. -(n)dur «servant; to serve» (suf)
+  источники: Let/386.3312, PE17/152.1506, PE17/152.1507, PE17/152.1508, SA/(n)dur.001
+  от: ✶ -ndūr
+  [904344051] ᴹQ. -(n)dur «*servant» (suf)
+    источники: Ety/NDŪ.077
+    [1105879509] ᴹQ. -dur «*servant» (suf)
+      источники: 
+      см.: ᴹQ. -(n)dur
+  [1276592119] Q. -dur «-servant» (suf)
+    источники: 
+    см.: Q. -(n)dur
+  [3606722275] Q. -nur «-servant» (suf)
+    источники: 
+    см.: Q. -(n)dur
+
+=== Z200 — разметка: балл 1, механизм img, мотив: накраситься — доделать лицо (make up); сочинено
+[524905461] ᴺQ. sirista- «to apply make-up to» (vb)
+  источники: 
+  элементы: ✶ STIR, ✶ SRIT, ✶ -tā
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2024-08-14 in the Vinyë Lambengolmor Discord Server (VLDS), derived from a combination of √<i><a l="p" v="STIR">STIR</a></i> “face”, √<i><a l="p" v="SRIT">SRIT</a></i> “complete a work” and the causative verbal suffix ✶<i><a l="p" v="-tā">-tā</a></i>. It is used with an accusative or reflexive pronoun: <i>siristan imni</i> “I apply make up [to] myself” vs. <i>siristenan i hína</i> “I applied make up [to] the child”. See also ᴺQ. <i><a l="nq" v="(sir)ritwa"></a></i> for a noun meaning “make up”.</p>
+[2015886571] √STIR «face» (root)
+  источники: 
+  от: ✶ TIR
+  заметка Eldamo (Пол Штрак): <p>The root *√<i>STIR</i> is implied by the names <i><a l="q" v="Elestirnë"/></i> “Star-brow” (UT/184) and <i><a l="q" v="Carnistir"/></i> “Red-face” (PM/353), as well as the primitive word ✶<i><a l="p" v="stīrē"/></i> “face” (VT41/10). It is probably an <a l="p" v="s-fortification"/> of the root <i><a l="p" v="TIR"/></i> “watch”. It likely replaces the root ᴹ√<i><a l="mp" v="THĒ">THĒ</a></i> “look (see or seem)” from <i>The Etymologies</i> of the 1930s with derivatives like N. <i><a l="n" v="thia-">thio</a></i> “to seem” and N. <i><a l="n" v="thîr">thîr</a></i> “look, face, expression, countenance”, the latter providing an earlier etymology for N. <i><a l="n" v="Cranthir">Cranthir</a></i> “Ruddy-face” (Ety/THĒ). The original gloss of this 1930s root was “perceive, see” (EtyAC/THĒ). This deleted gloss in turn indicates that 1930s ᴹ√<i>THĒ</i> was itself a later iteration of 1910s ᴱ√<i><a l="ep" v="SEHE">SEHE</a></i> [þeχe] from the <i>Qenya Lexicon</i>, which was mostly connected to eye-words but also had derivatives like ᴱQ. <i><a l="eq" v="sehta-">sehta-</a></i>/G. <i><a l="g" v="thê-">thê-</a></i> “see” (PE12/21; QL/82; GL/72); see the entry √<i><a l="p" v="KHEN">KHEN</a></i> for the later derivation of eye-words.</p>
+  [3966564743] ᴹ√THĒ «look (see or seem)» (root)
+    источники: Ety/GOS.042, Ety/KARÁN.017, Ety/THĒ.001, EtyAC/THĒ.001
+[1599566955] √SRIT «to complete a work or design» (root)
+  источники: PE17/145.4415, PE17/151.1104, PE17/182.3001, PE17/185.2201, PE17/185.2202, PE17/185.2901
+  заметка Eldamo (Пол Штрак): <p>A root appearing with variant form √<i>RIT</i> (marked with a “?”) in Quenya Notes (QN) from 1957 where it was contrasted with √<i><a l="p" v="DEL²">DEL</a></i> “fair” (PE17/151). Tolkien said it was a stem of varied significance and described its meaning as follows:</p> <blockquote>The basic sense being probably one of craft: “to complete a work or design, to add the final details and finishing touches”, hence to decorate, qualify, modify, variegate etc. Hence *<i>raitē</i> was used of all those details and special characteristics belonging to an individual of a sort; or to a subdivision of a kind. It could thus be translated often “peculiar hue”, (special) fashion - but it was only applied to details and characteristics that were fair (PE17/185).</blockquote> <p>The only derivatives of this root Tolkien gave were S. {<i>raed</i> &gt;&gt;} <i><a l="s" v="rhaed">rhaed</a></i> apparently also meaning “peculiar hue, (special) fashion” which in suffixal form <i>-r(h)ed</i> applied to colours and shapes, as well as the word <i>rhîd</i> of unclear meaning. Given the possible association with colours, it is conceivable this root is a later iteration of ᴹQ. <i><a l="mq" v="laite">laite</a></i> “colour” from the early 1930s (PE21/7), but that’s a pretty big stretch.</p>
+  [3508935249] √RIT «to complete a work or design» (root)
+    источники: 
+    см.: ✶ SRIT
+[2138392313] ✶ -tā «verb suffix (transitive), causative» (suf)
+  источники: PE17/076.0507, PE17/093.2203, PE17/180.0315, PE17/186.2605, PE18/106.0703, PE22/129.1110, PE22/135.1014, PE22/156.0407, PE22/157.0308, PE22/159.1402
+  [2594239685] ᴹ✶ -tā «causatives from adjectives» (suf)
+    источники: PE17/044.2004-1, PE22/098.2913
+    [899692229] ᴱN. -tha «causative suffix» (suf)
+      источники: PE13/153.7602, PE13/153.7604, PE13/153.7607, PE13/153.7701, PE13/153.7703
+      [211582795] G. -tha¹ «verb suffix» (suf)
+        источники: GL/21.0901-2, GL/22.6101-2, GL/22.7401-2, GL/22.8001-2, GL/23.0501-2, GL/23.8501-2, GL/23.9501-2, GL/24.0501-2, GL/24.5701-2, GL/24.6001-2, GL/24.6301-2, GL/24.7801-2 …
+        [1333859385] G. -sta «verb suffix» (suf)
+          источники: 
+          см.: G. -tha¹
+
+=== Z201 — разметка: балл 1, механизм img, мотив: енот — медведь-полоскун, ср. нем. Waschbär; сочинено
+[319202749] ᴺQ. sovamorco «raccoon, (lit.) wash-bear» (n)
+  источники: 
+  элементы: ᴺ✶ SOW, ᴹQ. morko
+  заметка Eldamo (Пол Штрак): <p>A neologism for “raccoon” coined by Dírheron on Discord in 2019, a combination of ᴺ√<i><a l="np" v="SOW">SOW</a></i> “wash” (&lt;&lt; ᴱ√<i><a l="ep" v="SOVO">SOVO</a></i>) and [ᴹQ.] <i><a l="mq" v="morko">morko</a></i> “bear”, inspired by German “Waschbär”.</p>
+[113668315] ᴺ✶ √SOW «wash, *bath» (root)
+  источники: 
+  [1475146029] ᴱ√SOVO «wash» (root)
+    источники: GL/68.2806, GL/68.4204, QL/086.4001, QL/086.4003
+    заметка Eldamo (Пол Штрак): <p>A root in the <i>Qenya Lexicon</i> of the 1910s with variants ᴱ√<i>SOVO</i> and ᴱ√<i>SOW̯O</i> glossed “wash”, having derivatives like ᴱQ. <i><a l="eq" v="sovo-">sovo-</a></i> “wash” and ᴱQ. <i><a l="eq" v="saune">saune</a></i> “bath” (QL/85), the latter a result of the Early Qenya sound change whereby <a l="eq" v="[ei], [ou] became [ai], [au]">[ei], [ou] became [ai], [au]</a> (in later Quenya phonology, these generally became [ī], [ū]). In the contemporaneous <i>Gnomish Lexicon</i>, the primitive form was given as <i>soƀ</i> with derivatives like G. <i><a l="g" v="sô-">sô-</a></i> “wash clean, bathe” and G. <i><a l="g" v="sôn¹">sôn</a></i> “pure, clean” from primitive ᴱ✶<i><a l="ep" v="souna">sou̯na</a></i> (GL/68). This last primitive form reappeared in Early Noldorin Word-lists from the 1920s where it had derivatives like ᴱQ. <i><a l="eq" v="sauna">sauna</a></i> “clean” and ᴱN. <i><a l="en" v="hûn">hûn</a></i> “polished, burnished, shining” (PE13/148).</p> <p><b>Neo-Eldarin:</b> I think it is worth positing an Neo-Root ᴺ√<i><a l="np" v="SOW">SOW</a></i> “wash, *bath” (and verbal variant ᴺ√<i>SOB</i> “*bathe”) to salvage various early nouns having to do with baths, but would use the later root √<i><a l="p" v="SWAL">SWAL</a></i> for the verb “wash”.</p>
+    [1278633485] ᴱ√SOWO «» (root)
+      источники: 
+      см.: ᴱ✶ SOVO
+[1805133179] ᴹQ. morko «bear» (n)
+  источники: Ety/MORÓK.005
+  заметка Eldamo (Пол Штрак): <p>A noun for “bear” in <i>The Etymologies</i> of the 1930s derived from primitive ᴹ✶<i><a l="mp" v="morókō">morókō</a></i> under the root ᴹ√<i><a l="mp" v="MOROK">MOROK</a></i> (Ety/MORÓK).</p>
+
+=== Z202 — разметка: балл 1, механизм img, мотив: основной капитал — корень богатства; нем. Grundkapital; сочинено
+[309263251] ᴺQ. sundoharmar «capital [funds], (lit.) base treasures» (n)
+  источники: 
+  элементы: Q. sundo, Q. harma
+  заметка Eldamo (Пол Штрак): <p>A neologism for “capital [funds]” coined by Sami Paldanius in the <i><a ref="1000W">1000 Words</a></i> project (1000W), a combination of <i><a l="q" v="sundo">sundo</a></i> “base” and the plural of <i><a l="q" v="harma">harma</a></i> “treasure”.</p>
+[689621907] Q. sundo «base, root, root-word» (n)
+  источники: PE18/084.0406, PE18/095.0608, UT/166.3504-2, WJ/319.0703
+  от: ᴹ✶ STUD
+  заметка Eldamo (Пол Штрак): <p>A word translated as “base” (PE18/33, 60, 84; WJ/319) or in its plural form as “roots” (PE18/95). In <i>The Etymologies</i> of the 1930s Tolkien had ᴹQ. <i><a l="mq" v="sundo">sundo</a></i> “base, root, root-word” under the root ᴹ√<i><a l="mp" v="STUD">SUD</a></i> “base, ground” (Ety/SUD). The word <i><a l="q" v="Sundocarmë">Sundokarme</a></i> “base structure” indicates a stem of <i>sundo-</i> (PE18/33, 84). In one place Tolkien gave its plural as <i>sundur</i> indicating a stem form of <i>sundu-</i> (PE18/95), but in another Tolkien had <i>sundar</i> “roots” indicating an alternate singular form <i>sunda</i> (UT/166). See S. <i><a l="s" v="thond">thond</a></i> “root” for a discussion of the vacillations on the possible etymologies of this word.</p> <p><b>Conceptual Development:</b> <i>The Etymologies</i> of the 1930s also had ᴹQ. <i><a l="mq" v="numbe">numbe</a></i> or <i>núve</i> “root, foundation” under the root {ᴹ√<i>(N)DUM</i> &gt;&gt;} ᴹ√<i><a l="mp" v="(N)DUB">(N)DUB</a></i> “lay base, foundation, root; found”, but this entry was deleted (EtyAC/NDUB).</p>
+  [2862091765] ᴹQ. sundo «base, root, root-word» (n)
+    источники: Ety/SUD.004, PE18/033.0301, PE18/060.2304
+    [224878729] ᴹQ. numbe «root, foundation» (n)
+      источники: EtyAC/NDUB.014, EtyAC/NDUB.015
+[405361249] Q. harma «treasure» (n)
+  источники: LotR/1123.0107
+  от: ᴹ✶ ƷAR
+  заметка Eldamo (Пол Штрак): <p>A word for “treasure” and name of tengwa #11 [<span class="tengwar">d</span>] in <i>The Lord of the Rings</i> Appendix E (LotR/1123). </p> <p><b>Conceptual Development:</b> In notes on <i>The Feanorian Alphabet</i> from the 1930s, <i>harma</i> “treasure” was the name of the tengwar <span class="tengwar">½</span> (later called <i><a l="q" v="halla">halla</a></i>) while <i><a l="mq" v="ohta">ohta</a></i> was the name of <span class="tengwar">d</span> (PE22/22). By the 1940s <i>harma</i> had become the name of <span class="tengwar">d</span> (PE22/51). In <i>The Etymologies</i> of the 1930s ᴹQ. <i><a l="mq" v="harma¹">harma</a></i> was glossed “treasure, a treasured thing” and derived from the root ᴹ√<i><a l="mp" v="ƷAR">ƷAR</a></i> “have, hold” (Ety/ƷAR).</p>
+  [479018591] ᴹQ. harma¹ «treasure, treasured thing» (n)
+    источники: Ety/ƷAR.022, PE22/022.1307, PE22/051.0212
+
+=== Z203 — разметка: балл 1, механизм img, мотив: лодыжка — звено ноги (нем. Fußgelenk); сочинено
+[3887181967] ᴺS. tallif «ankle» (n)
+  источники: 
+  элементы: S. tâl, S. lîf
+  [467795011] G. talgrin(d) «ankle» (n)
+    источники: GL/42.4402, GL/69.0101, GL/69.0102, GL/69.0201, GL/69.0202, GL/69.0303, GL/69.0305, GL/69.0306, LT2A/Talceleb.032, LT2A/Talceleb.033
+    элементы: G. tâl, G. grinn
+    заметка Eldamo (Пол Штрак): <p>A word appearing as G. {<i>talrid</i> &gt;&gt; <i>talrind</i> &gt;&gt;} <i><a l="g" v="talgrin(d)">talgrin(d)</a></i> “ankle” in the <i>Gnomish Lexicon</i> of the 1910s (along with a number of other rejected variants), a combination of G. <i><a l="g" v="tâl">tâl</a></i> “foot” and G. <i><a l="g" v="grinn">grinn</a></i> “ankle, wrist” (GL/69) and analogous to G. <i><a l="g" v="mabrin(d)">mabrin(d)</a></i> “wrist”.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would adapt this early word as ᴺS. <i><a l="ns" v="tallif">tallif</a></i> “ankle, (lit.) foot-link”, with a second element S. <i><a l="s" v="lîf">lîf</a></i> “link” as seen in the 1968 word S. <i><a l="s" v="molif">molif</a></i> “wrist, (lit.) hand link” (VT47/6).</p>
+[2760610079] S. tâl «foot; [lower] end» (n)
+  источники: PE23/136.0109, SA/celeb.056, SA/celeb.057, SA/tal.001, SA/tal.002, UT/313.3808-3
+  от: OS. tal
+  заметка Eldamo (Пол Штрак): <p>The Sindarin word for “foot”, derived from the root √<i><a l="p" v="TAL">TAL</a></i> of similar meaning (SA/celeb; Ety/TAL). As an element in compounds, it could also refer to the “end” of something, especially the lower end, as in <i><a l="s" v="Ramdal">Ramdal</a></i> “Wall’s End” (S/122; Ety/TAL). This word probably may be used metaphorically for the “foot” of things like mountains and pedestals.</p> <p><b>Conceptual Development:</b> This word dates all the way back to G. <i><a l="g" v="tâl">tâl</a></i> (<i>tald-</i>) “foot” in the <i>Gnomish Lexicon</i> of the 1910s (GL/68), clearly based on the early root ᴱ√<i><a l="ep" v="TALA">TALA</a></i> “support” as suggested by Christopher Tolkien (LT2A/Talceleb). Tolkien experimented with some variant forms like ᴱN. <i>tail</i> or <i><a l="en" v="taul">taul</a></i> in documents from the 1920s (PE13/123, 153), but N. <i><a l="n" v="tâl">tâl</a></i> “foot” was restored in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="TAL¹">TAL</a></i> “foot” (Ety/TAL) and Tolkien seems to have stuck with that form thereafter.</p>
+  [2115191679] N. tâl «foot; (lower) end» (n)
+    источники: Ety/TAL.008, Ety/TAL.010, Ety/TAL.042, PE22/067.1219, RS/351.0601-2, TAI/150.3702
+    [2597273299] ᴱN. taul «foot» (n)
+      источники: PE13/123.2301, PE13/123.2303, PE13/153.5301, PE13/153.5304
+      [660376581] ᴱN. tail «foot» (n)
+        источники: 
+        см.: ᴱN. taul
+      [1211461769] G. tâl «foot» (n)
+        источники: GG/10.3501, GG/10.3503, GG/11.0205, GG/15.2801-1, GG/15.2901-1, GL/68.8501, GL/68.8502, LT2A/Talceleb.016
+[2878447359] S. lîf «link» (n)
+  источники: VT47/06.3210-2
+  заметка Eldamo (Пол Штрак): <p>A noun for a “link” implied by S. <i><a l="s" v="molif">molif</a></i> “wrist = hand-link” with the primitive form ✶<i><a l="p" v="limi">limi</a></i> (VT47/6).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would also use this word for a joint of the body or a link in a chain.</p>
+  [654999647] G. grinn «ankle, wrist» (n)
+    источники: GL/42.4301, GL/42.4304, GL/55.7203, GL/69.0107
+    от: ᴱ✶ RIKI
+    заметка Eldamo (Пол Штрак): <p>A noun in the <i>Gnomish Lexicon</i> of the 1910s given as {<i>grind</i> &gt;&gt;} <i>grinn</i> “ankle, wrist”, an element in G. <i><a l="g" v="mabrin(d)">mabrin(d)</a></i> “wrist = *hand <i>grinn</i>” and G. <i><a l="g" v="talgrin(d)">talgrin(d)</a></i> “ankle = *foot <i>grinn</i>” (GL/42, 55, 69). As such, it seems to refer to a body joint, but specifically limited to wrists or ankles. It may be related to (a variant of) the element <i>rikta</i> in ᴱQ. <i><a l="eq" v="marikta">marikta</a></i> “wrist” under the early root ᴱ√<i><a l="ep" v="RIKI">RIKI</a></i> (QL/80).</p>
+    [1463723253] G. grind «ankle, wrist» (n)
+      источники: 
+      см.: G. grinn
+
+=== Z204 — разметка: балл 1, механизм img, мотив: лодыжка — звено ноги; ср. лат. articulus; сочинено
+[3556982983] ᴺQ. tallimë «ankle, (lit.) foot-link» (n)
+  источники: 
+  элементы: Q. tál, Q. limë
+  заметка Eldamo (Пол Штрак): <p>A neologism for “ankle” coined by Paul Strack in 2018 specifically for Eldamo inspired by Q. <i><a l="q" v="málimë">málimë</a></i> “wrist” = “hand-link”, a combination of Q. <i><a l="q" v="tál">tál</a></i> “foot” and Q. <i><a l="q" v="limë">limë</a></i> “link”.</p>
+[759632383] Q. tál «foot» (n)
+  источники: PE16/096.0901, PE17/130.2008, PE19/103.4312, VT43/16.2307, VT43/16.2404, VT43/16.2406, VT49/17.1102, VT49/17.2106
+  от: ✶ tāl
+  заметка Eldamo (Пол Штрак): <p>The Quenya word for “foot” derived from the root √<i><a l="p" v="TAL">TAL</a></i> of similar meaning (PE19/103; VT49/17; Ety/TAL). Given its Sindarin cognate S. <i><a l="s" v="tâl">tâl</a></i> (not **<i>taul</i>) its ancient stem form must have had a short vowel, with the long vowel in the uninflected form the result of the <a l="p" v="subjective">subjective</a> noun case which lengthened the base vowel of monosyllables (PE21/76). Q. <i>tál</i> could also refer to the bottom of things (PE21/21, 76) analogous to English “foot of the mountain” and similar phrases.</p> <p><b>Conceptual Development:</b> The earliest iteration of this word was ᴱQ. <i><a l="eq" v="tala¹">tala</a></i> “foot” in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="TALA">TALA</a></i> “support” (QL/88), a form also appearing in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> (PME/88). In the <i>Early Qenya Grammar</i> of the 1920s it became ᴱQ. <i>tál</i> with plural <i>tăli</i> indicating an ancient short vowel (PE14/43, 76). In the <i>Declension of Nouns</i> from the early 1930s, ᴹQ. <i><a l="mq" v="tál">tāl</a></i> had inflected forms with <i>tal-</i>, again indicating a short vowel in the stem (PE21/21), and likewise with the (1930s-style) genitive form <i>talen</i> in <i>The Etymologies</i> written around 1937 (Ety/TAL). Most of its later appearances also imply a short vowel in the stem, the main exception being the plural form <i>táli</i> in the 1950s version of the <i><a l="q" v="Nieninquë">Nieninquë</a></i> “poem”.</p>
+  [2802326945] ᴹQ. tál «foot; bottom» (n)
+    источники: Ety/TAL.004, Ety/TAL.006, PE21/19.2011, PE21/21.0504, PE21/21.0701, PE21/21.0702, PE21/21.0703, PE21/21.0704, PE21/21.0705, PE21/21.0706, PE21/21.0707, PE21/21.0708 …
+    [3777399555] ᴱQ. tala¹ «foot; bottom, lowest part» (n)
+      источники: LT2A/Talceleb.059, LT2A/Talceleb.061, MC/216.0301, PE14/043.0306, PE14/043.0309, PE14/047.0601, PE14/047.0701, PE14/047.0702, PE14/052.1001, PE14/072.0508, PE14/072.0511, PE14/076.1502 …
+      [2545334211] ᴱQ. tál «foot; bottom, lowest part» (n)
+        источники: 
+        см.: ᴱQ. tala¹
+[3747878839] Q. limë «link» (n)
+  источники: VT47/06.3304-2
+  заметка Eldamo (Пол Штрак): <p>A noun for a “link” implied by Q. <i><a l="q" v="málimë">málimë</a></i> “wrist = hand-link” with the primitive form ✶<i><a l="p" v="limi">limi</a></i> (VT47/6).</p> <p><b>Neo-Quenya:</b> Since a wrist is a joint, the noun <i>limë</i> might mean “*joint” as well, but I currently prefer to use [ᴱQ.] <i><a l="nq" v="oxa">oxa</a></i> for joints of the body.</p>

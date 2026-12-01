@@ -1,0 +1,292 @@
+=== Z097 — разметка: балл 1, механизм img, мотив: тактика — русло действия (англ. course of action); сочинено
+[2020463615] ᴺS. carrant «tactics, strategy, (lit.) action-course» (n)
+  источники: 
+  элементы: S. car-, S. rant
+  заметка Eldamo (Пол Штрак): <p>A neologism for “tactics, strategy” coined by Rínor posted on 2024-09-21 in the Vinyë Lambengolmor Discord Server (VLDS), inspired by ᴺQ. <i><a l="nq" v="carranta">carranta</a></i> of similar meaning and derivation.</p>
+[3736354243] S. car- «to do, make» (vb)
+  источники: PE17/068.1507, PE17/132.0802, PE17/132.0902, PE17/132.1002, PE17/132.1102, PE17/132.1302, PE17/132.1402, PE17/132.1602, PE17/132.1702, PE17/132.1802, PE17/132.1902, PE17/132.2002 …
+  от: ✶ kar-
+  заметка Eldamo (Пол Штрак): <p><i>Car-</i> is the Sindarin verb for “do, make”, derived from the root √<i><a l="p" v="KAR">KAR</a></i> of the same meaning. Tolkien often used it for examples of verb inflections in his writings.</p> <p><b>Conceptual Development:</b> The earliest iteration of this verb was G. {<i>car-</i> &gt;&gt;} <i><a l="g" v="cartha-">cartha-</a></i> “make, finish” in the <i>Gnomish Lexicon</i> of the 1910s with past tense <i>côri</i> (GL/25), reappearing as <i>cartha-</i> “to finish” in the <i>Gnomish Lexicon Slips</i> modifying that document with past tense <i>cair-</i> or <i>cawr-</i> (PE13/111). A set of rough verb forms <i>caron</i>, {<i>cur</i>}, <i>côr</i>, {<i>carn</i>}, <i>crantha</i>, <i>cor</i> and <i>cranthi</i> appear in the margin of a page of the <i>Early Noldorin Grammar</i>, which the editors suggested might be related to the (unglossed and rejected) sentence ᴱN. <i><a l="en" v="on gós i·bhelon ar cranthi gwaist ’worin o nomad othra">on gós i·bhelon ar cranthi gwaist ’worin o nomad othra</a></i>, perhaps meaning “*he made everyone aware of your sinking” (PE13/128 and note #76).</p> <p>In the Early Noldorin Dictionary, also from the 1920s, Tolkien had ᴱN. <i><a l="en" v="cara-">cara-</a></i> “to make, do, perform, act (trans. and absolute)” with a new past form <i>agor</i> (PE13/161). Hints of the verb N. <i><a l="n" v="car-">car-</a></i> can be found in <i>The Etymologies</i> of the 1930s in words like N. <i><a l="n" v="ceredir">ceredir</a></i> “doer, maker” and N. <i><a l="n" v="osgar-">osgar</a></i> “cut round, amputate” (Ety/DER, OS). The verb appeared regularly in conjugation charts and sentences Tolkien’s later writings of the 1950s and 60s (VT50/22; PE17/132).</p>
+  [1969179947] N. car- «to do, make» (vb)
+    источники: Ety/DER.055-1, Ety/OS.026-2
+    от: ᴹ✶ KAR
+    [4003808091] ᴱN. cara- «to make, do, perform, act (trans. and absolute)» (vb)
+      источники: PE13/161.0101, PE13/161.0202, PE13/161.0304, PE13/161.0306, PE13/161.0401, PE13/161.0403, PE13/163.3201-1
+      от: ᴱ✶ KARA
+      [890683259] ᴱN. car- «*to make» (vb)
+        источники: PE13/128.0706, PE13/128.2403, PE13/128.2404, PE13/128.2405, PE13/128.2406, PE13/128.2408, PE13/128.2409, PE13/128.2411
+        от: ᴱ✶ KARA
+        [2642488325] G. cartha- «to finish, make» (vb)
+          источники: GL/25.4701, GL/25.4705, GL/25.4706, PE13/111.4101, PE13/111.4105, PE13/111.4107
+          от: ᴱ✶ KARA
+[3361285405] S. rant «course, water-channel; lode» (n)
+  источники: NM/363.4101-2, RC/775.3805-2, SA/rant.001, TI/175.0606
+  заметка Eldamo (Пол Штрак): <p>The noun N. <i><a l="n" v="rant">rant</a></i> first appeared in <i>The Etymologies</i> of the 1930s with the gloss “lode, vein” under the root ᴹ√<i><a l="mp" v="RAT">RAT</a></i> “walk” (Ety/RAT). Most notably it was an element in the name <i><a l="n" v="Celebrant">Celebrant</a></i> “Silver Lode” flowing through Dimrill Dale, appearing in the form <i>Kelebrant</i> in <i>Lord of the Rings</i> drafts of the 1940s (TI/235) and as <i><a l="s" v="Celebrant">Celebrant</a></i> “Silverlode” in the finished version of <i>The Lord of the Rings</i> (LotR/341). In the “Unfinished Index” of <i>The Lord of the Rings</i> the name <i>Celebrant</i> was translated “silver-course” (RC/262).</p> <p>The translation “course” seems to be consistent with the river name <i><a l="s" v="Adurant">Adurant</a></i> “Double Stream” that was among the seven rivers of <i><a l="s" v="Ossiriand">Ossiriand</a></i> as mentioned in <i>The Silmarillion</i> (SI/Adurant). In the 1930s this river name was Ilkorin (Ety/AT(AT)), but by the 1950s or 60s the river name was probably Sindarin or Nandorin.</p> <p>In <i>Nomenclature of the Lord of the Rings</i> Tolkien indicated that the second element of Celeb-rant meant “lode” in the older English sense “course, water-channel” (RC/775). In notes from the late 1960s he said <i>rant</i> was derived from primitive ✶<i><a l="p" v="rantā">rantā</a></i> meaning “tracks and trails of travellers or explorers that had become habitual and could be followed by others ... also, especially in Sindarin, applied to streams and rivers in their courses” (NM/363). As an example of its use for a “trail” Tolkien gave the name <i><a l="s" v="Gondrant">Gondrant</a></i> “stone-trail” (NM/363).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would assume that <i>rant</i> is use …
+  [1594107359] N. rant «lode, vein» (n)
+    источники: Ety/RAT.042
+    [3489458601] ᴱN. lhant «path» (n)
+      источники: PE13/148.6901, PE13/148.6904, PE13/155.4101-2
+      заметка Eldamo (Пол Штрак): <p> G. <i><a l="g" v="lant">lant</a></i> “a level way, high road, street” appeared in the <i>Gnomish Lexicon</i> of the 1910s (GL/52), probably based on the early root ᴱ√<i><a l="ep" v="LATA">LATA</a></i> having to do with level and smooth things (QL/51). G. <i>lant</i> “a road” appeared on a slip illustrating vowel mutations, along with a plural form {<i>laint</i> &gt;&gt;} <i>leint</i> “roads” and its primitive form ᴱ✶<i><a l="ep" v="lanta">lanta</a></i> (PE13/116). ᴱN. <i><a l="en" v="lhant">lhant</a></i> “path” appeared in Early Noldorin Word-lists of the 1920s with plural <i>lhaint</i> (PE13/148). Possibly later variants include S. <i><a l="s" v="rant">rant</a></i> “course”; see that entry for details.</p>
+      [3029613417] G. lant «(high) road, level way, street» (n)
+        источники: GL/52.8301, PE13/116.0701, PE13/116.0801, PE13/116.2607
+
+=== Z098 — разметка: балл 1, механизм img, мотив: стратегия — прокладывание курса (ср. политический курс); сочинено
+[1796935711] ᴺQ. carranta «strategy, (lit.) action-course» (n)
+  источники: 
+  элементы: ✶ KAR, ᴺQ. ranta
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2023-11-04 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="p" v="KAR">KAR</a></i> “act[ion]” and [ᴹQ.] <i><a l="nq" v="ranta">ranta</a></i> “course”.</p>
+[443381331] √KAR «do, make, build» (root)
+  источники: PE17/084.1512, PE17/114.3110, PE17/150.3601, PE17/156.1401, PE18/095.2110, PE22/155.1808
+  заметка Eldamo (Пол Штрак): <p>Tolkien introduced the root √<i>KAR</i> with the sense “do, make” very early, and it retained this form and meaning for his entire life. It appeared as ᴱ√<i><a l="ep" v="KARA">KARA</a></i> “do, make” in the <i>Qenya Lexicon</i> of the 1910s (QL/45), as ᴹ√<i><a l="mp" v="KAR">KAR</a></i> “make, build, construct” in <i>The Etymologies</i> of the 1930s (Ety/KAR), and in numerous other places in various notes, including a last known appearance in verbal notes from 1969 as √<i>KAR</i> “do” (PE22/155). Though its exact set of derivatives varied over time, the root itself was extremely stable in Tolkien’s mind.</p>
+  [1588604145] ᴹ√KAR «make, build, construct» (root)
+    источники: Ety/KAR.001, Ety/KAR.030, Ety/KYAR.004, PE18/046.0906, PE22/103.1805, PE22/108.1604
+    [4031599969] ᴱ√KARA «do, make» (root)
+      источники: GL/26.8803, QL/045.2801
+[707351305] ᴺQ. ranta «course» (n)
+  источники: 
+  от: ✶ rantā
+  [1703500137] ᴹQ. ranta «course» (n)
+    источники: PE22/127.5009
+    заметка Eldamo (Пол Штрак): <p>The word ᴹQ. <i><a l="mq" v="ranta">ranta</a></i> “course” appeared in a page of verbal roots from <i>Quenya Verbal System</i> (QVS) written in 1948 as a derivative of ᴹ√<i><a l="mp" v="RAT">RAT</a></i> “go in a line (as a road)” (PE22/127), likely as a cognate to S. <i><a l="s" v="rant">rant</a></i> which Tolkien often translated as “course” or “lode” (LotR/341; RC/775). While the page of 1948 roots containing <i>ranta</i> was rejected, the Sindarin word <i>rant</i> survived, most notably as an element in <i><a l="s" v="Celebrant">Celebrant</a></i> “Silver Lode”. For “lode” compare Old English “lād”, basis for Modern English “lode”, which originally meant “way, course”.</p> <p><b>Conceptual Development:</b> A possible precursor is ᴱQ. <i><a l="eq" v="raume">raume</a></i> “running, course” in the <i>Qenya Lexicon</i> under the early root ᴱ√<i><a l="ep" v="RAẆA">RAẆA</a></i> having to do with running and chasing (QL/79).</p> <p><b>Neo-Quenya:</b> Notes from the late 1960s had S. <i><a l="s" v="rant">rant</a></i> “course” derived from primitive ✶<i><a l="p" v="rantā">rantā</a></i> meaning “tracks and trails of travellers or explorers that had become habitual and could be followed by others”, though in this note Tolkien said it “was also, especially in Sindarin, applied to the courses of rivers” (NM/363). In this document the root √<i><a l="p" v="RAT¹">RAT</a></i> meant “to find a way” and “applied to persons journeying in the wild; to travel in roadless land; and also to streams and rivers and their courses” (NM/363). All this seems to indicate [ᴺQ.] <i><a l="nq" v="ranta">ranta</a></i> “course” remains viable for purposes of Neo-Quenya, though unlike its Sindarin equivalent I would not use it for veins of ore.</p>
+    [1008525653] ᴱQ. raume «running, course» (n)
+      источники: QL/079.5801
+
+=== Z099 — разметка: балл 1, механизм img, мотив: спаржа — палец, торчащий из земли; сочинено
+[1728138545] ᴺQ. cemellet «asparagus, (lit.) earth-finger» (n)
+  источники: 
+  элементы: Q. cemen, ✶ lepetā
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Luinyelle posted on 2024-05-23 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="cemen">cemen</a></i> “earth” and a reduced form of <i><a l="p" v="lepetā">lepetā</a></i> “finger”.</p>
+[2394428783] Q. cemen «the earth; earth» (n)
+  источники: MR/387.2211, MR/471.0801, PE17/024.2506, SA/kemen.001, SDI2/Kemen.001, VT43/17.2601, VT43/17.2704, VT43/17.2708, VT44/34.3801, VT44/34.3808, VT44/34.4106, VT47/11.3206-1
+  от: ✶ kemen
+  заметка Eldamo (Пол Штрак): <p>Tolkien often used this Quenya word for “the Earth”, but in notes on <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s, he clarified that “<i>kemen</i> ‘the Earth’ [was] an apparent flat floor under <i>menel</i> [the Heavens]” (PE17/24). In <i>The Etymologies</i> of the 1930s, ᴹQ. <i><a l="mq" v="kemen">kemen</a></i> was glossed “soil, earth” (Ety/KEM), and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> had these same glosses in Early Qenya words lists from the 1910s and 20s (PE16/139; PME/46; QL/46). Thus it seems this term can be used of both “earth” in the ordinary sense of “soil” as well as “the earth”, but in the latter usage it referred more specifically to the habitable surface of the world rather than the entire planet, serving as its “floor” as opposed to the “roof” which was <i><a l="q" v="menel">menel</a></i>. More common terms for the entire world were <i><a l="q" v="Ambar">Ambar</a></i> and <i><a l="q" v="Arda">Arda</a></i>.</p> <p><b>Conceptual Development:</b> As indicated above, Tolkien introduced this term in the 1910s, already as a derivative for the root ᴱ√<i><a l="ep" v="KEME">KEME</a></i>, and it retained this form and meaning thereafter.</p>
+  [1937190037] ᴹQ. kemen «soil, earth; Great Lands» (n)
+    источники: Ety/KEM.005, Ety/KEM.006, RC/671.0607, SD/402.0601
+    от: ᴹ✶ kēm
+    [1318233561] ᴱQ. kemen «soil, earth» (n)
+      источники: LT1A/Kémi.009, PE16/139.0404, PME/046.4604, QL/046.4501
+    [1584307079] ᴱQ. kemi «earth, soil, land» (n)
+      источники: GL/42.6606, GL/42.6607, LT1A/Kémi.004, PME/046.4603, QL/046.4401
+      заметка Eldamo (Пол Штрак): <p>An Early Qenya word derived from the root ᴱ√<i><a l="ep" v="KEME">KEME</a></i> and translated “earth, soil, land” in the <i>Qenya Lexicon</i> of the 1910s (QL/46) and as “earth, soil” in <i>Poetic and Mythological Words of Eldarissa</i> from this same period (PME/46). While this form and derivation are compatible with Tolkien later notions of the Elvish languages, I think it is better to use the later terms <i><a l="q" v="cemen">cemen</a></i> for “earth, soil” and <i><a l="q" v="nór">nór</a></i> for “land”.</p>
+      [4290448549] ᴱQ. ken «*earth, soil» (n)
+        источники: 
+        см.: ᴱQ. kemi
+    [2185941559] ᴹQ. kén «soil, earth» (n)
+      источники: 
+      см.: ᴹQ. kemen
+[2953589645] ✶ lepetā «thumb, ‘picker’; finger» (n)
+  источники: PE19/084.3009, VT47/23.4105, VT47/27.3401, VT47/29.2409
+  [379113861] ᴹ✶ lepti «» (n)
+    источники: EtyAC/LEP.050, PE19/042.2117
+
+=== Z100 — разметка: балл 1, механизм img, мотив: земледелец — слуга земли; сочинено
+[162356279] ᴺQ. cemendur «farmer» (n)
+  источники: 
+  элементы: Q. cemen, Q. -(n)dur
+  заметка Eldamo (Пол Штрак): <p>A neologism for “farmer” coined by Helge Fauskanger for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), a combination of <i><a l="q" v="cemen">cemen</a></i> “earth” and <i><a l="q" v="-(n)dur">-(n)dur</a></i> “servant”, a suffix sometimes used in the names of professions such as <i><a l="q" v="arandur">arandur</a></i> “minister” and <i><a l="q" v="ornendur">ornendur</a></i> “forester”.</p>
+[2394428783] Q. cemen «the earth; earth» (n)
+  источники: MR/387.2211, MR/471.0801, PE17/024.2506, SA/kemen.001, SDI2/Kemen.001, VT43/17.2601, VT43/17.2704, VT43/17.2708, VT44/34.3801, VT44/34.3808, VT44/34.4106, VT47/11.3206-1
+  от: ✶ kemen
+  заметка Eldamo (Пол Штрак): <p>Tolkien often used this Quenya word for “the Earth”, but in notes on <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s, he clarified that “<i>kemen</i> ‘the Earth’ [was] an apparent flat floor under <i>menel</i> [the Heavens]” (PE17/24). In <i>The Etymologies</i> of the 1930s, ᴹQ. <i><a l="mq" v="kemen">kemen</a></i> was glossed “soil, earth” (Ety/KEM), and ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> had these same glosses in Early Qenya words lists from the 1910s and 20s (PE16/139; PME/46; QL/46). Thus it seems this term can be used of both “earth” in the ordinary sense of “soil” as well as “the earth”, but in the latter usage it referred more specifically to the habitable surface of the world rather than the entire planet, serving as its “floor” as opposed to the “roof” which was <i><a l="q" v="menel">menel</a></i>. More common terms for the entire world were <i><a l="q" v="Ambar">Ambar</a></i> and <i><a l="q" v="Arda">Arda</a></i>.</p> <p><b>Conceptual Development:</b> As indicated above, Tolkien introduced this term in the 1910s, already as a derivative for the root ᴱ√<i><a l="ep" v="KEME">KEME</a></i>, and it retained this form and meaning thereafter.</p>
+  [1937190037] ᴹQ. kemen «soil, earth; Great Lands» (n)
+    источники: Ety/KEM.005, Ety/KEM.006, RC/671.0607, SD/402.0601
+    от: ᴹ✶ kēm
+    [1318233561] ᴱQ. kemen «soil, earth» (n)
+      источники: LT1A/Kémi.009, PE16/139.0404, PME/046.4604, QL/046.4501
+    [1584307079] ᴱQ. kemi «earth, soil, land» (n)
+      источники: GL/42.6606, GL/42.6607, LT1A/Kémi.004, PME/046.4603, QL/046.4401
+      заметка Eldamo (Пол Штрак): <p>An Early Qenya word derived from the root ᴱ√<i><a l="ep" v="KEME">KEME</a></i> and translated “earth, soil, land” in the <i>Qenya Lexicon</i> of the 1910s (QL/46) and as “earth, soil” in <i>Poetic and Mythological Words of Eldarissa</i> from this same period (PME/46). While this form and derivation are compatible with Tolkien later notions of the Elvish languages, I think it is better to use the later terms <i><a l="q" v="cemen">cemen</a></i> for “earth, soil” and <i><a l="q" v="nór">nór</a></i> for “land”.</p>
+      [4290448549] ᴱQ. ken «*earth, soil» (n)
+        источники: 
+        см.: ᴱQ. kemi
+    [2185941559] ᴹQ. kén «soil, earth» (n)
+      источники: 
+      см.: ᴹQ. kemen
+[2761759351] Q. -(n)dur «servant; to serve» (suf)
+  источники: Let/386.3312, PE17/152.1506, PE17/152.1507, PE17/152.1508, SA/(n)dur.001
+  от: ✶ -ndūr
+  [904344051] ᴹQ. -(n)dur «*servant» (suf)
+    источники: Ety/NDŪ.077
+    [1105879509] ᴹQ. -dur «*servant» (suf)
+      источники: 
+      см.: ᴹQ. -(n)dur
+  [1276592119] Q. -dur «-servant» (suf)
+    источники: 
+    см.: Q. -(n)dur
+  [3606722275] Q. -nur «-servant» (suf)
+    источники: 
+    см.: Q. -(n)dur
+
+=== Z101 — разметка: балл 1, механизм img, мотив: картофель — земляное яблоко; фр. pomme de terre; сочинено
+[1173599507] ᴺQ. cemorva «potato, (lit.) earth-apple» (n)
+  источники: 
+  элементы: ᴹ✶ KEM, ᴺQ. orva
+  заметка Eldamo (Пол Штрак): <p>A neologism for “potato, (lit.) earth-apple” coined by Yitzik on the Vinyë Lambengolmor Discord Server (VLDS) in 2018, inspired by Gnomish G. <i><a l="g" v="grothorf">grothorf</a></i> (GL/42).</p>
+[2828293081] ᴹ√KEM «soil, earth» (root)
+  источники: Ety/KEM.001
+  заметка Eldamo (Пол Штрак): <p>This root was established as the basis for “earth” words early in Tolkien’s writing. It first appeared as ᴱ√<i><a l="ep" v="KEME">KEME</a></i> “soil” in the <i>Qenya Lexicon</i> of the 1910s, its most notable Qenya derivative being ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> “soil, earth” (QL/46). The root ᴹ√<i><a l="mp" v="KEM">KEM</a></i> “soil, earth” reappeared in <i>The Etymologies</i> of the 1930s along with ᴹQ. <i><a l="mq" v="kemen">kén</a></i> (<i>kem-</i>) or <i>kemen</i> “earth”, as well as various other Quenya and Noldorin derivatives (Ety/KEM). Tolkien’s continued use of Q. <i><a l="q" v="cemen">cemen</a></i> and S. <i><a l="s" v="ceven">ceven</a></i> for “earth” or “the Earth” in later writings indicates the continued validity of this root.</p>
+  [3599651977] ᴱ√KEME «soil» (root)
+    источники: LT1A/Kémi.013, QL/046.4301
+[3910325795] ᴺQ. orva «apple» (n)
+  источники: 
+  [4201854403] ᴱQ. orva «apple» (n)
+    источники: PE13/116.1906, PE13/116.3410
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. {<i>orvea</i> &gt;&gt;} <i><a l="eq" v="orva">orva</a></i> “apple” <i>Gnomish Lexicon Slips</i> of the 1910s (PE13/116), the cognate of G. <i><a l="g" v="orf">orf</a></i> “apple” (GL/63) and G. <i><a l="g" v="urf">urf</a></i> “apple tree” (PE13/116). The deleted Quenya form <i>orvea</i> was derived from primitive ᴱ✶<i><a l="ep" v="orbı̯a-">orbı̯a-</a></i>, but Tolkien did not provide a new primitive after he revised the Quenya form (PE13/116 note #9).</p> <p><b>Neo-Quenya:</b> I’d retain ᴺQ. <i><a l="nq" v="orva">orva</a></i> “apple” for purposes of Neo-Quenya since there are no later alternatives.</p>
+
+=== Z102 — разметка: балл 1, механизм img, мотив: земляное яблоко, ср. фр. pomme de terre; неологизировано с новой этимологией
+[3762028419] ᴺS. cevorf «potato, (lit.) earth-apple» (n)
+  источники: 
+  элементы: ᴹ✶ KEM, ᴺS. orf
+  [411965759] G. grothorf «potato» (n)
+    источники: GL/42.6801, GL/42.6806, GL/42.6901, GL/64.2903
+    заметка Eldamo (Пол Штрак): <p>The word for “potato” in the <i>Gnomish Lexicon</i> of the 1910s was G. <i><a l="g" v="grothorf">grothorf</a></i> (with a deleted alternate form {<i>grothor</i> &gt;&gt;} <i>grothrof</i>), a combination of G. <i><a l="g" v="groth">groth</a></i> “earth” and G. <i><a l="g" v="orf">orf</a></i> “apple”, similar to French “pomme de terre” (GL/42). This same document had another form G. <i><a l="g" v="podod">podod</a></i> for “potato” (GL/64), perhaps a phonetic adaptation of the European word.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would adapt this word as ᴺS. <i><a l="ns" v="cevorf">cevorf</a></i> “potato, (lit.) earth-apple” using the later element ᴹ√<i><a l="mp" v="KEM">KEM</a></i> for “earth”.</p>
+  [2926359259] G. podod «potato» (n)
+    источники: GL/64.2901
+[2828293081] ᴹ√KEM «soil, earth» (root)
+  источники: Ety/KEM.001
+  заметка Eldamo (Пол Штрак): <p>This root was established as the basis for “earth” words early in Tolkien’s writing. It first appeared as ᴱ√<i><a l="ep" v="KEME">KEME</a></i> “soil” in the <i>Qenya Lexicon</i> of the 1910s, its most notable Qenya derivative being ᴱQ. <i><a l="eq" v="kemen">kemen</a></i> “soil, earth” (QL/46). The root ᴹ√<i><a l="mp" v="KEM">KEM</a></i> “soil, earth” reappeared in <i>The Etymologies</i> of the 1930s along with ᴹQ. <i><a l="mq" v="kemen">kén</a></i> (<i>kem-</i>) or <i>kemen</i> “earth”, as well as various other Quenya and Noldorin derivatives (Ety/KEM). Tolkien’s continued use of Q. <i><a l="q" v="cemen">cemen</a></i> and S. <i><a l="s" v="ceven">ceven</a></i> for “earth” or “the Earth” in later writings indicates the continued validity of this root.</p>
+  [3599651977] ᴱ√KEME «soil» (root)
+    источники: LT1A/Kémi.013, QL/046.4301
+[3879038761] ᴺS. orf «apple» (n)
+  источники: 
+  [747655845] G. urf «apple (tree)» (n)
+    источники: PE13/116.1901, PE13/116.2104, PE13/116.3407
+    заметка Eldamo (Пол Штрак): <p>The word G. <i><a l="g" v="orf">orf</a></i> “apple” appeared in the <i>Gnomish Lexicon</i> of the 1910s with no clear derivation (GL/63). In <i>Gnomish Lexicon Slips</i> it became G. <i><a l="g" v="urf">urf</a></i> “apple” derived from primitive ᴱ✶<i><a l="ep" v="orbı̯a-">orbı̯a-</a></i>, but Tolkien revised this gloss to “apple tree” (PE13/116 and note #9).</p> <p><b>Neo-Quenya:</b> I’d use ᴺS. <i><a l="ns" v="orf">orf</a></i> “apple” for purposes of Neo-Sindarin for better compatibility with ᴱQ. <i><a l="eq" v="orva">orva</a></i> “apple”, my preferred Quenya word for that fruit.</p>
+    [3002447935] G. orf «apple» (n)
+      источники: GL/42.6801-2, GL/63.1101
+
+=== Z103 — разметка: балл 1, механизм img, мотив: флот — земля, удел кораблей; сочинено
+[3685662621] ᴺQ. ciryasta «fleet (of ships)» (n)
+  источники: 
+  элементы: Q. cirya¹, Q. -sta¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “fleet”, a combination of <i><a l="q" v="cirya¹">cirya</a></i> “ship” with the suffix <i><a l="q" v="-sta¹">-sta</a></i> used to indicate a grouping. As far as I can tell, this word was coined by Raccoon on 2021-11-08 in the Vinyë Lambengolmor Discord Server (VLDS), but it might have been created earlier. See also ᴺS. <i><a l="ns" v="cirias">cirias</a></i> “fleet”.</p>
+[2977430193] Q. cirya¹ «(sharp-prowed) ship; swift gliding» (n)
+  источники: Let/427.2015, MC/221.3904, MC/222.0304, MC/222.2904, PE17/058.1704, PE17/074.1009, PE17/147.1806-1, PE17/147.1901, PE21/80.0911, PE21/80.1009, PE21/80.1113, PE22/150.1905 …
+  от: ✶ kiryā
+  заметка Eldamo (Пол Штрак): <p><i>Cirya</i> has been the Quenya word for “ship” for much of Tolkien’s life, and is very well-attested with this meaning. ᴱQ. <i><a l="eq" v="kirya">kirya</a></i> “ship” first appeared in the <i>Early Qenya Grammar</i> of the 1920s (PE14/46, 79) and in the <i>English-Qenya Dictionary</i> of this same period, where Tolkien described it as the “general term” for a ship, as opposed to ᴱQ. <i><a l="eq" v="lunte">lunte</a></i> “boat” (PE15/77).</p> <p>Tolkien regularly used ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” in lists of noun declensions from the late 1920s and early 1930s (PE16/112-115; PE21/4, 46, 53). In one of these it was glossed “boat” rather than “ship” (PE21/53). ᴹQ. <i><a l="mq" v="kirya">kirya</a></i> “ship” appeared in <i>The Etymologies</i> from around 1937 under the root ᴹ√<i><a l="mp" v="KIR">KIR</a></i> (Ety/KIR), and it was derived from the root √<i><a l="p" v="KIR">KIR</a></i> in later notes as well (PE22/150). It continued to be used in declension examples all the way up to the famous <a ref="Plotz">Plotz letter</a> of 1966-7 (VT6/14).</p> <p>The second version of <i>Tengwesta Qenderinwa</i> (TQ2) from around 1950 specified that its primitive antecedent had two variants: noun ✶<i><a l="p" v="kiryā">kíryā</a></i> “small swift sailing ship” and adjective <i>kiryā́</i> “swift (especially of things that pass easily through obstacles)”, distinguished only by ancient patterns of stress (PE18/106). Hints of this second adjectival meaning can be seen in <i>Late Notes on Verb Structure</i> (LVS) from 1969, where Tolkien glossed <i>kirya</i> as an adjective meaning “swift gliding” in a note where he tried to distinguish the meaning of the roots √<i><a l="p" v="KIR">KIR</a></i> and √<i>KER</i> (PE22/150).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Qu …
+  [3243851509] ᴹQ. kirya «ship, boat» (n)
+    источники: Ety/KIR.003, PE19/060.1511, PE19/060.1512, PE19/060.1703, PE21/04.0403, PE21/04.0505, PE21/04.0604, PE21/04.0704, PE21/04.0804, PE21/04.0904, PE21/04.1004, PE21/04.1104 …
+    от: ᴹ✶ kiryā
+    [2514072513] ᴱQ. kirya «ship, boat» (n)
+      источники: MC/213.1903, MC/213.2303, MC/214.1204, MC/216.1201, MC/220.3502, MC/220.4101, MC/221.0801, PE14/046.2502, PE14/046.2504, PE14/046.2508, PE14/046.2510, PE14/046.2906 …
+      от: ᴱ✶ KIÐI
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+
+=== Z104 — разметка: балл 1, механизм img, мотив: год — солнечный круг (ср. лат. annus/anulus); сочинено
+[1463583327] ᴺS. coranor «solar year, (lit.) sun-round» (n)
+  источники: 
+  элементы: S. cor, S. Anor
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “(solar) year” coined by Shihali based on the assumption that <i><a l="s" v="în¹">în</a></i> is actually an “Elvish long year” of 144 solar years. It is a combination of <i><a l="s" v="cor">cor</a></i> “circle” and <i><a l="s" v="Anor">Anor</a></i> “Sun” and is inspired by Q. <i><a l="q" v="coranar">coranar</a></i> “sun-round”.</p>
+[1597654623] S. cor «ring, circle» (n)
+  источники: RC/625.3706
+  от: ✶ KOR
+  заметка Eldamo (Пол Штрак): <p>A word appearing as an element in <i><a l="s" v="Cormallen">Cormallen</a></i> and translated as either “circle” or “ring” (RC/625). It is probably based on √<i><a l="p" v="KOR">KOR</a></i> “round”.</p> <p><b>Conceptual Development:</b> The <i>Gnomish Lexicon</i> of the 1910s had G. <i><a l="g" v="corm">corm</a></i> “a ring, or circle; a disc” with a deleted gloss “a globe” (GL/26), likely derived from the early root ᴱ√<i><a l="ep" v="KORO">KORO</a></i>.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would only use <i>cor</i> as an element in compounds like <i><a l="s" v="echor">echor</a></i>. For stand-alone words, I would use <i><a l="s" v="corod">corod</a></i> for “circle” and [ᴺS.] <i><a l="ns" v="corf">corf</a></i> for “(finger) ring”.</p>
+  [1318311709] G. corm «ring, circle, disc» (n)
+    источники: GL/26.8401
+    от: ᴱ✶ KORO
+[1930217087] S. Anor «Sun» (n)
+  источники: LotRI/Anor.001, PE17/030.2502, PE17/038.1817, PE17/055.2105, RC/297.0901, SA/nár.060, SDI2/Anar.005, SI/Anor.001
+  заметка Eldamo (Пол Штрак): <p>The most common Sindarin name for the Sun derived from primitive ✶<i><a l="p" v="Anār">Anār</a></i>, an augmented form of the root √<i><a l="p" v="NAR">NAR</a></i> “fire” (PE17/38; Ety/ANÁR; SD/302-303, 306). The <i>o</i> is the result of <a l="os" v="[ā], [au] became [ǭ]">ancient <i>ā</i> becoming <i>au</i></a> and then this <a l="s" v="[au], [ae] became [o], [e] in polysyllables"><i>au</i> becoming <i>o</i> in polysyllables</a>.</p> <p><b>Conceptual Development:</b> The term <i>Anor</i> was first mentioned in conjunction with early tales of Númenor (LR/41). It briefly appeared as N. {<i>ánar</i> &gt;&gt;} <i><a l="n" v="Anor">Anar</a></i> “sun” in <i>The Etymologies</i> of the 1930s under the entry for ᴹ√<i><a l="mp" v="NAR¹">NAR¹</a></i> (Ety/NAR¹; EtyAC/NAR¹), but as <i>Anor</i> under ᴹ√<i>ANÁR</i> (Ety/ANÁR). In <i>The Notion Club Papers</i> of the 1940s it was <i>Anor</i>, archaic †<i>Anaur</i> (SD/302-303, 306) and it retained this form thereafter.</p>
+  [163041861] N. Anor «Sun» (n)
+    источники: Ety/ANÁR.011, Ety/NAR¹.018, EtyAC/NAR¹.045, LR/041.3605, LRI/Anar.013, LRI/Anor.001, SD/303.0101, SD/306.1106, SDI2/Anar.004
+    [1248540899] N. Anaur «Sun» (n)
+      источники: 
+      см.: N. Anor
+
+=== Z105 — разметка: балл 1, механизм img, мотив: том — свёрнутое, круглое; ср. лат. volumen; сочинено
+[1954645343] ᴺQ. corda² «volume, single book (from a series)» (n)
+  источники: 
+  элементы: ✶ KOR, ✶ -dā
+  заметка Eldamo (Пол Штрак): <p>Arael suggested <i>corda</i> = *<i>KOR-dā</i> as a neologism for a volume as a one book of a series inspired the etymology of the English word as a “thing rolled up”. This was posted on 2025-06-11 in the Vinyë Lambengolmor Discord Server (VLDS). Unfortunately this word conflicts with [ᴱQ.] <i><a l="nq" v="corda">corda</a></i> “temple”.</p>
+[3368191295] √KOR «round» (root)
+  источники: PE17/158.1201, PE17/184.3604
+  заметка Eldamo (Пол Штрак): <p>This was the Elvish root for round things throughout Tolkien’s life. It first appeared as ᴱ√<i><a l="ep" v="KORO">KORO</a></i> “be round, roll” in the <i>Qenya Lexicon</i> of the 1910s, and had Early Qenya and Gnomish derivatives like ᴱQ. <i><a l="eq" v="korima">korima</a></i> “round” and G. <i><a l="g" v="corm">corm</a></i> “ring, circle, disc” (GL/26). ᴹ√<i><a l="mp" v="KOR">KOR</a></i> “round” reappeared in <i>The Etymologies</i> of the 1930s with derivatives in both Quenya and Noldorin (Ety/KOR). √<i>KOR</i> “round” was also mentioned in etymological notes probably written in the early 1960s (PE17/184). Its derivatives like Q. <i><a l="q" v="corma">corma</a></i> “ring” (LotR/953) and S. <i><a l="s" v="cerin">cerin</a></i> “(circular) mound” (LotR/350; RC/309) appeared regularly in Tolkien’s later writings.</p>
+  [2063399813] ᴹ√KOR «round» (root)
+    источники: Ety/KOR.001, Ety/RIN.019
+    [1113898685] ᴱ√KORO «be round, roll» (root)
+      источники: LT1A/korin.010, QL/048.1801
+[23219073] ✶ -dā «product of an action» (suf)
+  источники: PE17/051.3214, PE17/052.0413, PE17/068.0901, PE17/106.1205, PE19/090.2306, PE19/090.4701
+
+=== Z106 — разметка: балл 1, механизм img, мотив: грецкий орех похож на череп; сочинено
+[152715899] ᴺQ. corpecco «walnut, (lit.) skull-nut» (n)
+  источники: 
+  элементы: ᴺQ. corpë, Q. pecco
+  заметка Eldamo (Пол Штрак): <p>A neologism for “walnut” coined by Angon posted on 2025-11-23 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of [ᴺQ.] <i><a l="nq" v="corpë">corpë</a></i> “skull” and <i><a l="q" v="pecco">pecco</a></i> “nut”.</p>
+[4096399935] ᴺQ. corpë «skull» (n)
+  источники: 
+  от: ✶ KOR
+  заметка Eldamo (Пол Штрак): <p>Helge Fauskanger proposed the neologism ᴺQ. <i><a l="nq" v="caraxo">caraxo</a></i> “skull = head bone” for his <i><a ref="NQNT">Neo-Quenya New Testament</a></i> (NQNT), but Damien Bador instead used ᴺQ. <i><a l="nq" v="coropë">coropë</a></i> &lt; √<i><a l="p" v="KOR">KOR</a></i> “round”, adapted from Gnomish G. <i><a l="g" v="corob">corob</a></i> “skull”. I prefer Bador’s solution, with the caveat that I think it would likely undergo the <a l="q" v="second short vowel of same quality lost">Quenya syncope</a> and become ᴺQ. <i><a l="nq" v="corpë">corpë</a></i> instead, as pointed out by Röandil in a Discord chat from 2021-06-08.</p>
+  [210920953] ᴺQ. caraxo «skull, *(lit.) head-bone» (n)
+    источники: 
+    элементы: Q. cas, Q. axo¹
+  [1995573995] ᴺQ. coropë «skull» (n)
+    источники: 
+    от: ✶ KOR
+[2248528883] Q. pecco «nut» (n)
+  источники: PE22/155.2608-1
+  заметка Eldamo (Пол Штрак): <p>In notes from 1969, Tolkien had a word Q. <i><a l="q" v="peccuvo">pekkuvo</a></i> “nut-hider” = “squirrel” (PE22/155). Since √<i><a l="p" v="KUB">KUB</a></i> was “hide” in that document, the element <i>pek-</i> must be “nut”. Its form outside of compounds is unclear; the form <i>pecco</i> is a guess, originally suggested in a conversation on Google+ from 2018: <a href="https://gilruin.gitlab.io/lome-archive/posts/9WrXJNLBNvm">https://gilruin.gitlab.io/lome-archive/posts/9WrXJNLBNvm</a>.</p> <p><b>Conceptual Development:</b> The only other “nut” words in Tolkien’s publish writings date back to the 1910s, where Tolkien had ᴱQ. <i><a l="eq" v="kote">kote</a></i> (<i>kotsi-</i>) “nut” in the <i>Qenya Lexicon</i> and <i>Poetic and Mythological Words of Eldarissa</i> of the 1910s (QL/48), probably derived from a (hypothetical) early root *ᴱ√<i><a l="ep" v="KOTO">KOTO</a></i> given G. <i><a l="g" v="cod">cod</a></i> “nut” (GL/26). This early root conflicts with later √<i><a l="p" v="KOT">KOT</a></i> that was the basis for <i><a l="q" v="ohta">ohta</a></i> “war” and <i><a l="q" v="cotto">cotto</a></i> “enemy”.</p>
+  [2353982247] ᴱQ. kote «nut» (n)
+    источники: PME/048.5603, QL/048.5201, QL/048.5202, QL/048.5205
+    от: ᴱ✶ KOTO
+
+=== Z107 — разметка: балл 1, механизм img, мотив: скрипка — арфа со смычком-луком; англ. bow; сочинено
+[2606725599] ᴺQ. cungandë «violin, (lit.) bow-harp» (n)
+  источники: 
+  элементы: ᴹQ. kú, ᴹQ. nande
+  [875548541] ᴱQ. salaqíne «violin, (lit.) thrumsqueak-er» (n)
+    источники: QL/081.4701, QL/081.4805, QL/081.4806
+    [162851275] ᴱQ. salaqintl «violin, (lit.) thrumsqueak-er» (n)
+      источники: 
+      см.: ᴱQ. salaqíne
+[3926616413] ᴹQ. kú «bow» (n)
+  источники: Ety/KUƷ.005
+  [2893773993] ᴱQ. kú «crescent moon» (n)
+    источники: LT1A/Uolë Kúvion.025, PME/049.5803, QL/048.2304, QL/049.5601, QL/056.7106
+[1704597773] ᴹQ. nande «harp» (n)
+  источники: Ety/ÑGAN.008, EtyAC/ÑGAN.015, EtyAC/ÑGAN.035, EtyAC/ÑGAN.037
+  [2580013255] ᴱQ. kantl «(large) harp» (n)
+    источники: PME/045.1603, QL/045.1201, QL/045.1501
+    заметка Eldamo (Пол Штрак): @@@ probably inspired by Finnish “kantele” as suggested by Draug in Discord, 2021-12-30
+
+=== Z108 — разметка: балл 1, механизм img, мотив: техника — область умения рук; сочинено
+[1788250563] ᴺQ. curwesta «technology» (n)
+  источники: 
+  элементы: Q. curwë, Q. -sta¹
+  заметка Eldamo (Пол Штрак): <p>A neologism for “technology” appearing in the <i><a ref="NQW">Neo-Quenya Wiki</a></i>, a combination of <i><a l="q" v="curwë">curwë</a></i> “technical skill” with the collective suffix <i><a l="q" v="-sta¹">-sta¹</a></i>.</p>
+[2240623431] Q. curwë «skill of the hand, technical skill and invention» (n)
+  источники: PM/344.0903, PM/360.0208, VT41/08.3912, VT41/10.2910
+  заметка Eldamo (Пол Штрак): <p>A word variously glossed “skill of the hand” (VT41/10), “technical skill and invention” (PM/360) and “craft” (Ety/KUR) based on the root √<i><a l="p" v="KUR">KUR</a></i>, which Tolkien contrasted with Q. <i><a l="q" v="nolmë">nolmë</a></i> “knowledge” from the root √<i><a l="p" v="ÑGOL¹">ÑGOL</a></i> (PM/344, 360). Thus it seems that <i>curwë</i> applies to practical knowledge and its use in the real world for tasks both physical and mental, as opposed to general knowledge for its own sake which is <i>nolmë</i>.</p>
+  [1845137111] ᴹQ. kurwe «craft» (n)
+    источники: Ety/KUR.004
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹

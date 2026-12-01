@@ -1,0 +1,175 @@
+=== Z061 — разметка: балл 2, механизм mtn, мотив: столь давний — с того самого дня; сочинено
+[2856717373] ᴺQ. tanaurëa «that old, that long lasting, (lit.) of that many days» (adj)
+  источники: 
+  элементы: ᴺQ. tanaurë
+  [3376994857] ᴹQ. tanárea «*that old, that long lasting» (adj)
+    источники: PE23/108.2010
+    элементы: ᴹQ. ta¹, ᴹQ. are
+    заметка Eldamo (Пол Штрак): <p>The <a l="q" v="correlatives">correlative</a> ᴹQ. <i><a l="mq" v="tanárea">tanárea</a></i> appeared in <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 (PE23/108), a combination of ᴹQ. <i><a l="mq" v="ta¹">ta</a></i> “that” and an adjectival form of ᴹQ. <i><a l="mq" v="are">are</a></i> “day”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would update this to ᴺQ. <i><a l="nq" v="tanaurëa">tanaurëa</a></i> “that old, that long lasting, (lit.) of that many days” using Q. <i><a l="q" v="aurë">aurë</a></i> for “day”.</p>
+[672463709] ᴺQ. tanaurë «on that day» (adv)
+  источники: 
+  элементы: Q. ta¹, Q. aurë
+  [1297109329] ᴹQ. tanar(yas) «*on that (past) day» (adv)
+    источники: PE23/109.1110, PE23/109.1111, PE23/110.3606
+    элементы: ᴹQ. ta¹, ᴹQ. -ar(yas)
+    заметка Eldamo (Пол Штрак): <p>The <a l="q" v="correlatives">correlatives</a> ᴹQ. <i><a l="mq" v="tanar(yas)">tanar</a></i> and <i>tanaryas</i> appeared in <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 (PE23/109), a combination of ᴹQ. <i><a l="mq" v="ta¹">ta</a></i> “that” and ᴹQ. <i><a l="mq" v="-ar(yas)">-ar(yas)</a></i> “day”.</p> <p><b>Conceptual Development:</b> <i><a l="mq" v="Fíriel’s Song">Fíriel’s Song</a></i> from the 1930s had untranslated ᴹQ. <i><a l="mq" v="táre">táre</a></i> in the phrases ᴹQ. <i><a l="mq" v="ananta úva táre fárea, ufárea">ananta úva táre fárea, ufárea</a></i> “but yet it will not be enough, not enough” and <i><a l="mq" v="man táre antáva nin Ilúvatar, Ilúvatar?">man táre antáva nin Ilúvatar, Ilúvatar?</a></i> “what will the Father, O Father, give me” (LR/72). It likely means “*[on] that day” = ᴹQ. <i><a l="mq" v="ta¹">ta</a></i> + ᴹQ. <i><a l="mq" v="are">are</a></i>; compare ᴹQ. <i><a l="mq" v="enyáre">enyáre</a></i> “in that day” = ᴹQ. <i><a l="mq" v="enya²">enya</a></i> + ᴹQ. <i><a l="mq" v="are">are</a></i> from the same poem.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would update this to ᴺQ. <i><a l="nq" v="tanaurë">tanaurë</a></i> “on that day” using Q. <i><a l="q" v="aurë">aurë</a></i> for “day”.</p>
+  [1138025593] ᴹQ. táre «*that day» (adv)
+    источники: LR/072.2003, LR/072.2102
+    элементы: ᴹQ. ta¹, ᴹQ. are
+
+=== Z062 — разметка: балл 2, механизм mph-s, мотив: гриб — накрытый кровлей (шляпка); сочинено
+[679976413] ᴺS. telum «mushroom» (n)
+  источники: 
+  от: ✶ TELU
+  [1208013727] G. clum(mi) «mushroom» (n)
+    источники: GL/26.3001, GL/26.3003, GL/26.3006
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as {<i>clumbi</i> &gt;&gt;} G. <i><a l="g" v="clum(mi)">clummi</a></i> or <i>clum</i> “mushroom” in the <i>Gnomish Lexicon</i> of the 1910s (GL/26), cognate to ᴱQ. <i><a l="eq" v="telumbe">telumbe</a></i> “mushroom” under the root ᴱ√<i><a l="ep" v="TELE">TELE</a></i> “cover in” in the contemporaneous <i>Qenya Lexicon</i> (QL/90). It is an example of the sound change whereby <a l="g" v="[tl], [dl], [ðl] became [kl], [gl]"><i>tl</i> became <i>cl</i></a> in Gnomish.</p> <p><b>Neo-Sindarin:</b> This sound change occurred in Noldorin of the 1930s but not Sindarin of the 1950s and 60s; compare N. <i><a l="n" v="eglenn">eglenn</a></i> to S. <i><a l="s" v="edlen(n)">edlen(n)</a></i> “exiled” (Ety/LED; PE17/51). To avoid these questions, I would adapt this Gnomish word as ᴺS. <i><a l="ns" v="telum">telum</a></i> “mushroom” for purposes of Neo-Sindarin.</p>
+[2968833565] √TELU «roof in, put the crown on a building» (root)
+  источники: WJ/411.3001, WJ/411.3704
+  элементы: ✶ TEL
+  [3365687279] ᴹ√TEL(U) «*roof» (root)
+    источники: Ety/TEL.001, Ety/TEL.002, EtyAC/PAL.021, PE21/16.4109
+    [662979175] ᴱ√TELE «cover in; close; finish» (root)
+      источники: GL/26.2904, GL/26.3005, GL/70.0201, GL/70.0301, GL/70.7203, LT1A/Teleri.071, LT1A/Teleri.090, LT1A/Telimektar.019, QL/090.7401, QL/091.3505, QL/093.4603, QL/095.6404
+
+=== Z063 — разметка: балл 2, механизм mph-f, мотив: утешить — сделать плотным, крепким; лат. confortare; неологизировано с новой этимологией
+[3938045535] ᴺQ. tiuta- «to corroborate, confirm; to comfort, console, *(orig.) to make firm; ⚠️to strengthen» (vb)
+  источники: 
+  от: ᴹ✶ TIW
+  [3203362055] ᴱQ. tiuta- «to strengthen; to corroborate, confirm; to comfort, console» (vb)
+    источники: QL/093.3401, QL/093.3403, QL/093.3405
+[2671994255] ᴹ√TIW «fat, thick» (root)
+  источники: Ety/TIW.001, EtyAC/TUY.031
+  заметка Eldamo (Пол Штрак): <p>The root ᴹ√<i>TIW</i> “fat, thick” appeared in <i>The Etymologies</i> of the 1930s with derivatives like ᴹQ. <i><a l="mq" v="tiuka">tiuka</a></i>/N. <i><a l="n" v="tûg">tûg</a></i> “thick, fat” and ᴹQ. <i><a l="mq" v="tiuko">tiuko</a></i> “thigh” (Ety/TIW). Tolkien said it may have been the basis for the root ᴹ√<i><a l="mp" v="TUY">TUY</a></i> “spring, sprout” via the sense “grow fat, swell” (Ety/TUY), perhaps as an abnormal vocalization: *<i>tiwy-</i> &gt; *<i>t(i)u̯y-</i>. Tolkien had a similar pair of related roots in the <i>Qenya Lexicon</i> of the 1910s: ᴱ√<i><a l="ep" v="TIW̯I">TIW̯I</a></i> “thick” and unglossed ᴱ√<i><a l="ep" v="TYU">TYU</a></i> which was the basis for words like ᴱQ. <i><a l="eq" v="tyú(ta)">tyû</a></i> “thigh” (GL/50, 93); that document also had ᴱ√<i><a l="ep" v="TUẎU">TUẎU</a></i> as the basis for “sprout” and “spring” words, but in the 1910s it seems to be unrelated. Also in the 1910s, Tolkien had unglossed ᴱ√<i><a l="ep" v="PIẆI">PIẆI</a></i> with derivatives like ᴱQ. <i><a l="eq" v="pingwa">pingwa</a></i> “fat, rich (of soil)” and ᴱQ. <i><a l="eq" v="piu">piu</a></i> “calf of leg” (QL/74), which might have been another precursor to ᴹ√<i>TIW</i> “fat, thick” from the 1930s.</p> <p>In the <i>Outline of Phonetic Development</i> (OP1) of the 1940s, Tolkien instead gave ᴹ√<i><a l="mp" v="KIWIK">KIWIK</a></i> as the basis for ᴹQ. <i><a l="mq" v="kiuka">ciuca</a></i> “thigh” (PE19/54). A similar etymology for Q. <i><a l="q" v="ciuca">kiuka</a></i> or <i>kyūka</i> “thigh” appeared in <i>Outline of Phonology</i> (OP2) of the early 1950s (PE19/107). Thus there was considerable variation in form for these roots.</p> <p><b>Neo-Eldarin:</b> For purposes of Neo-Eldarin, I’d stick with ᴹ√<i>TIW</i> “fat, thick” as the base root, as it has the largest c …
+  [2824169521] ᴱ√PIẆI «*fat» (root)
+    источники: QL/074.2006, QL/074.5801
+  [4038132879] ᴱ√TIW̯I «thick» (root)
+    источники: QL/050.0905, QL/093.2701
+  [91565149] ᴱ√TYU «» (root)
+    источники: QL/050.0901
+  [2107917857] ᴹ√KIWIK «*thigh» (root)
+    источники: PE19/054.3205
+
+=== Z064 — разметка: балл 2, механизм mtn, мотив: ползти — щекочущее движение по коже; сочинено
+[1815491119] ᴺQ. tixa- «to crawl» (vb)
+  источники: 
+  элементы: ᴺ✶ KIT
+  заметка Eldamo (Пол Штрак): <p>A neologism for “to crawl” coined by Luinyelle posted on 2024-11-08 in the Vinyë Lambengolmor Discord Server (VLDS), based on an inversion of ᴺ√<i><a l="np" v="KIT">KIT</a></i> “tickle”; cf. G. <i><a l="g" v="tisca-">tisca-</a></i> “tickle”.</p>
+[2550799343] ᴺ✶ √KIT «*tickle» (root)
+  источники: 
+  [809553457] ᴱ√KITI «*tickle» (root)
+    источники: QL/047.1301
+    заметка Eldamo (Пол Штрак): <p>An unglossed root in the <i>Qenya Lexicon</i> of the 1910s whose derivatives had to do with tickling such ᴱQ. <i><a l="eq" v="kitya-">kitya-</a></i> “tickle” and ᴱQ. <i><a l="eq" v="kityalea">kityalea</a></i> “ticklish, susceptible, sensitive” (QL/47). The contemporaneous <i>Gnomish Lexicon</i> contained a couple of possible Gnomish cognates: G. <i><a l="g" v="tisc">tisc</a></i> “ticklish” and G. <i><a l="g" v="tisca-">tisca-</a></i> “tickle” (GL/70). This kind of <i>k/t</i> variation is seen in a few other early Qenya and Gnomish forms, such as ᴱQ. <i><a l="eq" v="talqe">talqe</a></i> “glass” vs. G. <i><a l="g" v="celc">celc</a></i> (QL/88; GL/25) and probably represents variant roots in ancient Elvish.</p> <p>I think it is worth preserving this root for purposes of Neo-Eldarin, but the only way I see to preserve a similar <i>k/t</i> variation in the phonetic systems of later Quenya and Sindarin is to posit a root inversion to √<i>TIK</i> in the Sindarin branch, as in the inversion of the CE root √<i><a l="p" v="LED">LED</a></i>’s to √<i>DEL</i> in Quenya (WJ/363).</p>
+
+=== Z065 — разметка: балл 2, механизм mph-s, мотив: струп — кровля, крышка над раной; неологизировано с новой этимологией
+[3982889789] ᴺS. tîl «scab, cicatrice, healing of a wound» (n)
+  источники: 
+  от: ✶ TELU
+  [650349321] G. tîl «cicatrice, scab, healing of a wound» (n)
+    источники: GL/70.7201
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as G. <i><a l="g" v="tîl">tîl</a></i> “cicatrice, scab, healing of a wound” in the <i>Gnomish Lexicon</i> of the 1910s derived from the early root ᴱ√<i><a l="ep" v="TELE">TELE</a></i> “cover in” (GL/70), hence probably referring to the scab as the covering of a wound. Likely the primitive form was *<i>tēl-</i> since <a l="g" v="[ē], [ō] became [ī], [ū]">ancient <i>ē</i> became <i>ī</i></a> in Gnomish.</p> <p><b>Neo-Sindarin:</b> The root √<i><a l="p" v="TELU">TEL-U</a></i> was still associated with roofs and coverings in Tolkien’s later writings, and the sound change <i>ē</i> &gt; <i>ī</i> also remained a feature of Sindarin, so I’d retain this word as ᴺS. <i><a l="ns" v="tîl">tîl</a></i> “scab, cicatrice, healing of a wound” for purposes of Neo-Sindarin, perhaps from primitive *<i>tēlŭ</i>.</p>
+[2968833565] √TELU «roof in, put the crown on a building» (root)
+  источники: WJ/411.3001, WJ/411.3704
+  элементы: ✶ TEL
+  [3365687279] ᴹ√TEL(U) «*roof» (root)
+    источники: Ety/TEL.001, Ety/TEL.002, EtyAC/PAL.021, PE21/16.4109
+    [662979175] ᴱ√TELE «cover in; close; finish» (root)
+      источники: GL/26.2904, GL/26.3005, GL/70.0201, GL/70.0301, GL/70.7203, LT1A/Teleri.071, LT1A/Teleri.090, LT1A/Telimektar.019, QL/090.7401, QL/091.3505, QL/093.4603, QL/095.6404
+
+=== Z066 — разметка: балл 2, механизм mph-q, мотив: дым — сумеречная мгла; сочинено
+[1436657939] ᴺS. uitha- «to smoke (trans.)» (vb)
+  источники: 
+  от: ✶ USUK
+  заметка Eldamo (Пол Штрак): <p>A neologism coined Shihali in a Discord chat from 2018-04-20 as a transitive verb for “to smoke”, based on *<i>usuktā-</i> from the root √<i><a l="p" v="USUK">USUK</a></i> which is generally used for “smoke” words in Neo-Eldarin. In the phonetic development from ancient *<i>usuktā-</i>, <a l="os" v="intervocalic [s] became [h]">intervocalic [s] became [h] and then vanished</a> as usual, while the diphthong <i>ui</i> arose because of <a l="s" v="[x], [ɸ] vocalized between a vowel and [θ]">the vocalization of the spirant [x] to [i] before [θ]</a> after the <a l="os" v="voiceless stops aspirated after consonants except [s]">pair of stops [kt] became spirantal [xθ]</a>; compare S. <i><a l="s" v="nuitha-">nuitha-</a></i> &lt; ✶<i><a l="p" v="nuktā-">nuktā-</a></i> (WJ/413).</p>
+[3385955907] √USUK «dusk, evening» (root)
+  источники: PE18/100.1813, PE21/71.3504
+  заметка Eldamo (Пол Штрак): <p>This root has a long history in Tolkien’s Elvish languages, but its meaning shifted over time. The earliest iteration of this root was unglossed ᴱ√<i><a l="ep" v="ṢQṢ">ṢQṢ</a></i> in the <i>Qenya Lexicon</i> of the 1910s (marked by Tolkien with a “?”) with derivatives like ᴱQ. <i><a l="eq" v="usqe">usqe</a></i> “fog” and G. <i><a l="g" v="usc">usc</a></i> “fog, mist” (QL/98; GL/75). In <i>The Etymologies</i> of the 1930s Tolkien had unglossed ᴹ√<i><a l="mp" v="USUK">USUK</a></i> with derivatives like ᴹQ. <i><a l="mq" v="usqe">usqe</a></i> “reek” and N. <i><a l="n" v="osp">osp</a></i> “smoke” (Ety/USUK). In both the first and second version of <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1) and around 1950 (TQ2) Tolkien had √<i>USUK</i> &gt; Q. <i><a l="q" v="usquë">usquë</a></i> “dusk” (PE18/50, 100). In <i>Common Eldarin: Noun Structure</i> Tolkien had primitive ✶<i>usuk</i> “dusk, evening”, again with derivative Q. <i><a l="q" v="usquë">usquë</a></i> (PE21/71). For purposes of Neo-Eldarin, I would stick with the 1930s sense “*smoke, reek” for this root, as Elvish languages already have plenty of roots for “dusk”.</p>
+  [2071767617] ᴹ√USUK «*reek, smoke; dusk» (root)
+    источники: Ety/USUK.001, PE18/050.0603
+    [69862579] ᴱ√ṢQṢ «*fog, mist» (root)
+      источники: QL/098.7403
+
+=== Z067 — разметка: балл 2, механизм mph-f, мотив: растратить — наполнить дурно, впустую; сочинено
+[1370802239] ᴺQ. usquanta- «to squander» (vb)
+  источники: 
+  элементы: Q. us-, Q. quanta-
+  заметка Eldamo (Пол Штрак): <p>A neologism for “squander” coined by Christopher Gilson posted on 2025-06-22 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="us-">us-</a></i> “unsuitable” and <i><a l="q" v="quanta-">quanta-</a></i> “fill”.</p>
+[64743683] Q. us- «[wrong] with a bad sense; unsuitable, bad, improper, useless, wrong» (pref)
+  источники: PE17/151.2902, PE17/172.1303
+[2659335039] Q. quanta- «to fill» (vb)
+  источники: PE17/068.3411, PE17/068.3414, PE17/068.3805
+  заметка Eldamo (Пол Штрак): <p>A (probably transitive) verb for “to fill” derived from the root √<i><a l="p" v="KWAT">KWAT</a></i> of the same meaning, perhaps based more directly on the adjective <i><a l="q" v="quanta">quanta</a></i> “full” (PE17/68). See also the basic verb <i><a l="q" v="quat-">quat-</a></i> “fill”.</p> <p><b>Conceptual Development:</b> The <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="qanta-">qanta-</a></i> “fill, complete” under the early root ᴱ√<i><a l="ep" v="QṆTṆ">QṆTṆ</a></i> (QL/78), with perhaps “complete” = “*fulfill”.</p>
+  [390124747] ᴱQ. qanta- «to fill, complete» (vb)
+    источники: QL/078.2801, QL/078.2802, QL/078.2803
+
+=== Z068 — разметка: балл 2, механизм mph-q, мотив: дым — сумеречная мгла; сочинено
+[507679789] ᴺQ. ustya- «to smoke (intr.)» (vb)
+  источники: 
+  от: ✶ USUK
+  заметка Eldamo (Пол Штрак): <p>A neologism coined Shihali in a Discord chat from 2018-04-20 as an intransitive verb for “to smoke”, based on the root √<i><a l="p" v="USUK">USUK</a></i> which is generally used for “smoke” words in Neo-Eldarin. It is *<i>us(u)kya-</i> &gt; <i>ustya-</i> since <a l="aq" v="velars were dentalized before [j]"><i>ky</i> became <i>ty</i></a> in (Ancient) Quenya.</p>
+  [843546015] ᴱQ. ruku- «to steam, smoke, reek» (vb)
+    источники: QL/080.7101, QL/080.7102
+    заметка Eldamo (Пол Штрак): <p>An intransitive verb glossed “to steam, smoke, reek” appearing in the <i>Qenya Lexicon</i> of the 1910s, derived from the early root ᴱ√<i><a l="ep" v="RUKU">RUKU</a></i> “smoke, reek” (QL/80).</p>
+[3385955907] √USUK «dusk, evening» (root)
+  источники: PE18/100.1813, PE21/71.3504
+  заметка Eldamo (Пол Штрак): <p>This root has a long history in Tolkien’s Elvish languages, but its meaning shifted over time. The earliest iteration of this root was unglossed ᴱ√<i><a l="ep" v="ṢQṢ">ṢQṢ</a></i> in the <i>Qenya Lexicon</i> of the 1910s (marked by Tolkien with a “?”) with derivatives like ᴱQ. <i><a l="eq" v="usqe">usqe</a></i> “fog” and G. <i><a l="g" v="usc">usc</a></i> “fog, mist” (QL/98; GL/75). In <i>The Etymologies</i> of the 1930s Tolkien had unglossed ᴹ√<i><a l="mp" v="USUK">USUK</a></i> with derivatives like ᴹQ. <i><a l="mq" v="usqe">usqe</a></i> “reek” and N. <i><a l="n" v="osp">osp</a></i> “smoke” (Ety/USUK). In both the first and second version of <i>Tengwesta Qenderinwa</i> from the 1930s (TQ1) and around 1950 (TQ2) Tolkien had √<i>USUK</i> &gt; Q. <i><a l="q" v="usquë">usquë</a></i> “dusk” (PE18/50, 100). In <i>Common Eldarin: Noun Structure</i> Tolkien had primitive ✶<i>usuk</i> “dusk, evening”, again with derivative Q. <i><a l="q" v="usquë">usquë</a></i> (PE21/71). For purposes of Neo-Eldarin, I would stick with the 1930s sense “*smoke, reek” for this root, as Elvish languages already have plenty of roots for “dusk”.</p>
+  [2071767617] ᴹ√USUK «*reek, smoke; dusk» (root)
+    источники: Ety/USUK.001, PE18/050.0603
+    [69862579] ᴱ√ṢQṢ «*fog, mist» (root)
+      источники: QL/098.7403
+
+=== Z069 — разметка: балл 2, механизм mtn, мотив: изгой — связанный клятвой-заклятием, под запретом; сочинено
+[856406213] ᴺS. uwedhen «outlaw, outcast» (adj)
+  источники: 
+  элементы: ᴺS. gwedhen
+  [3697954449] G. uf(f)edhin «outlaw, outcast; one who changes his clan and goes to a new kinship» (adj n)
+    источники: GL/74.3601
+[1896342123] ᴺS. gwedhen «oath-bound, allied» (adj)
+  источники: 
+  элементы: N. gwedh
+  [3011035739] G. fedhin «bound by agreement; ally, friend» (n adj)
+    источники: GL/34.5501, GL/34.5701, GL/60.3301-2, GL/74.3601-2, LT2A/Ufedhin.015
+    элементы: ᴱ✶ FEDE, G. -(r)in
+
+=== Z070 — разметка: балл 2, механизм mtn, мотив: гордость — от сознания своего могущества; сочинено
+[2391782995] ᴺQ. valatë «pride» (n)
+  источники: 
+  от: ✶ BAL
+[2795505985] √BAL «power; powerful, mighty; have power» (root)
+  источники: PE17/048.1207, PE17/048.1506, PE17/149.3101, PE17/154.2604, SA/val.014
+  заметка Eldamo (Пол Штрак): <p>The root √<i>BAL</i> had to do with “power”, and in particular divine power. Its best known derivatives are <i><a l="q" v="Vala">Vala</a></i> and <i><a l="q" v="Valië">Valië</a></i>, the greatest of the <i><a l="q" v="Ainu">Ainur</a></i> and divine rulers of Arda. In Tolkien’s earliest writings, he describe the <i>Valar</i> as gods, but later he treated them more like “archangels” under the divine patronage of the one god <i><a l="q" v="Eru">Eru</a></i>.</p> <p>The earliest forms of this root were VALA in the <i>Qenya Lexicon</i> of the 1910s (QL/99) and GWAL in the contemporaneous <i>Gnomish Lexicon</i> (GL/44), so very likely the true early form of this root was *ᴱ√<i><a l="ep" v="WALA">WALA</a></i>. The Quenya form of this root VALA was unglossed, but the Gnomish form GWAL had the glosses “fortune, happiness”. At this early stage the root had additional derivatives like ᴱQ. <i><a l="eq" v="valin">valin</a></i> “happy” and G. <i><a l="g" v="gwaltha">gwaltha</a></i> “fortunate, happy” (QL/99; GL/44).</p> <p>By the time of <i>The Etymologies</i> of the 1930s, these “happy” derivatives had fallen away, and the new form of this root was ᴹ√<i><a l="mp" v="BAL">BAL</a></i> with new Noldorin forms like N. <i><a l="n" v="Balan">Balan</a></i> “Power, God” (Ety/BAL). The root √<i>BAL</i> reappeared in the 1950s and 60s with various glosses like “powerful, mighty” or “have power” (PE17/48, 154). One relatively late development was the transfer of the word S. <i><a l="s" v="Balrog">Balrog</a></i> “mighty demon” to this root (PE17/48; S/31); in earlier conceptions this word was tied to “torture” roots like ᴹ√<i><a l="mp" v="(Ñ)GWAL">ÑGWAL</a></i> “torment” or ᴱ√<i><a l="ep" v="MBALA">MBALA</a></i> “hurt, pain” (Ety/ÑGWAL; QL/63).</p>
+  [1490024387] ᴹ√BAL «*power» (root)
+    источники: Ety/BAL.001, Ety/BEL.004, Ety/KIRIK.012, Ety/SIL.057
+    [2464740927] ᴱ√WALA «fortune, happiness; *power» (root)
+      источники: GL/44.0101, LT1A/Valar.011, LT1A/Valar.075, QL/099.4701
+      [2777630347] ᴱ√GWALA² «» (root)
+        источники: 
+        см.: ᴱ✶ WALA
+      [2335657247] ᴱ√VALA «» (root)
+        источники: 
+        см.: ᴱ✶ WALA
+
+=== Z071 — разметка: балл 2, механизм feat, мотив: миска, лодка — вогнутое, внутренний угол; неологизировано с новой этимологией
+[3770451087] ᴺQ. venë «dish, [eating] vessel, ⚠️small boat» (n)
+  источники: 
+  от: ᴹ✶ BEN
+  [1447470591] ᴱQ. vene «small boat, vessel, dish» (n)
+    источники: LT1A/Glorvent.045, QL/100.8001, QL/100.8002
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱQ. <i><a l="eq" v="vene">vene</a></i> in the <i>Qenya Lexicon</i> of the 1910s, initially glossed “small boat” and then with the glosses “vessel, dish” added, listed under the early root ᴱ√<i><a l="ep" v="VENE">VENE</a></i> {“small boat” &gt;&gt;} “shape, cut out, scoop” (QL/100-101).</p> <p><b>Neo-Quenya:</b> I would retain ᴺQ. <i><a l="nq" v="venë">venë</a></i> for purposes of Neo-Quenya with the more limited meaning “[eating] vessel, dish”. I would reconceive of it as a derivative of the 1930s root ᴹ√<i><a l="mp" v="BEN">BEN</a></i> “corner, angle”.</p>
+[2041809317] ᴹ√BEN «corner (from inside), angle from inside» (root)
+  источники: Ety/BEN.001, EtyAC/BEN.008
+  заметка Eldamo (Пол Штрак): <p>A (Noldorin only?) root in <i>The Etymologies</i> of the 1930s glossed “corner (from inside), angle from inside” with only one derivative, N. <i><a l="n" v="bennas">bennas</a></i> “angle” (Ety/BEN). It might be a latter iteration of ᴱ√<i><a l="ep" v="VENE">VENE</a></i> “shape, cut out, scoop” from the <i>Qenya Lexicon</i> of the 1910s (originally glossed “small boat”) with derivatives like ᴱQ. <i><a l="eq" v="vene">vene</a></i>/G. <i><a l="g" v="bent">bent</a></i> “small boat” and ᴱQ. <i><a l="eq" v="venie">venie</a></i>/G. <i><a l="g" v="benn²">benn</a></i> “shape, cut” (QL/100-101; GL/22).</p>
+  [528179107] ᴱ√VENE «shape, cut out, scoop» (root)
+    источники: LT1A/Glorvent.033, QL/100.7901, QL/101.0101
+
+=== Z072 — разметка: балл 2, механизм mtn, мотив: ровесник — рождённый в тот же день; сочинено
+[812597333] ᴺQ. yanaurëa «as old as, (lit.) of the same days as» (adj)
+  источники: 
+  элементы: ᴺQ. yanaurë
+  [3950275407] ᴹQ. inárea «as old as» (pron conj)
+    источники: PE23/108.2012
+    элементы: ᴹQ. i², ᴹQ. are
+    заметка Eldamo (Пол Штрак): <p>The <a l="q" v="correlatives">correlative</a> ᴹQ. <i><a l="mq" v="inárea">inárea</a></i> “as old as” appeared in <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from 1948 (PE23/111), a combination of the relative pronoun ᴹQ. <i><a l="mq" v="i²">i</a></i> and an adjectival form of ᴹQ. <i><a l="mq" v="are">are</a></i> “day”.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya I would instead define a neologism ᴺQ. <i><a l="nq" v="yanaurë">yanaurë</a></i> “on the day when” using the relative pronoun <i><a l="q" v="ya">ya</a></i> and <i><a l="q" v="aurë">aurë</a></i>; compare Q. <i><a l="q" v="yallumë">yallumë</a></i> “in times when”. I would then use its adjectival form ᴺQ. <i><a l="nq" v="yanaurëa">yanaurëa</a></i> for “as old as”, more literally meaning “of the same days as”. For example: <i>nás yanaurëa ní</i> “he/she is as old as me, (lit.) he/she is of the same days as me”.</p>
+[4277037621] ᴺQ. yanaurë «on the day when» (adv)
+  источники: 
+  элементы: Q. ya, Q. aurë

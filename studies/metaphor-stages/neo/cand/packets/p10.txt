@@ -1,0 +1,248 @@
+=== Z109 — разметка: балл 1, механизм img, мотив: облегчение — ноша упала; ср. «гора с плеч»; сочинено
+[3136347151] ᴺQ. cólolante «relief, (lit.) fall of the burden» (n)
+  источники: 
+  элементы: Q. cólo, Q. lanta
+  заметка Eldamo (Пол Штрак): <p>A neologism for “relief” coined by Delle posted on 2024-11-08 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="cólo">cólo</a></i> “burden” and <i><a l="q" v="lanta">lanta</a></i> “fall”.</p>
+[1833310499] Q. cólo «burden» (n)
+  источники: VT39/10.1404
+[749112953] Q. lanta «fall; falling» (n adj)
+  источники: LotR/1107.4402-2, PE16/096.0902-1, PE16/096.1706-1
+  от: ✶ DAT
+  заметка Eldamo (Пол Штрак): <p>A noun for “a fall” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="DAT">DA(N)T</a></i> “fall down”, also appearing as an element in ᴹQ. <i><a l="mq" v="lasselanta">lasselanta</a></i> “leaf-fall, autumn” (Ety/DAT). Since <i><a l="q" v="lasselanta">lasse-lanta</a></i> “leaf-fall” appeared in <i>The Lord of the Rings</i> appendices, this noun probably remained valid in the 1950s and 60s (LotR/1107). As a noun, its use dates back to the <i>Qenya Lexicon</i> of the 1910s, where Tolkien had ᴱQ. <i><a l="eq" v="lanta">lanta</a></i> “a fall, falling” under the early root ᴱ√<i><a l="ep" v="LṆTṆ">LANTAN</a></i> [LṆTṆ] (QL/51).</p> <p>This word was also used adjectivally in the 1950s version of the <i><a l="q" v="Nieninquë">Nieninquë</a></i> poem in the phrase Q. <i><a l="q" v="táli lantalasselingië">táli <u>lanta</u>lasselingie</a></i> (PE16/96). Base on the circa-1930 version of the poem, this phrase can be loosely translated as “with feet like the music of <u>falling</u> leaves” (MC/216). It was also used adjectivally in the circa-1930 version of the ᴱQ. <i><a l="eq" v="Oilima Markirya">Oilima Markirya</a></i> poem, in the phrases ᴱQ. <i><a l="eq" v="lanta-ránar"><u>lanta</u>-ránar</a></i> “in the moon <u>falling</u>” and ᴱQ. <i><a l="eq" v="lante no lanta-mindon">lante no <u>lanta</u>-mindon</a></i> “falling upon <u>fallen</u> towers” (MC/214); the 1960s version of <i><a l="q" v="Markirya">Markirya</a></i> used different words than <i>lanta</i>.</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would assume <i>lanta</i> is primarily a noun meaning “a fall”, but could be used adjectivally in compounds like <i>lantalasselingëa</i> “*falling-leaf-musical”, especially in poetry. As a noun, it might just be the infinitive form of the similarly form …
+  [440928365] ᴹQ. lanta «fall» (n)
+    источники: Ety/DAT.020, Ety/TALÁT.066
+    [4116045455] ᴱQ. lanta «fall, falling; fallen, falling» (n adj)
+      источники: MC/214.0101, MC/214.1103, PE16/143.0701, QL/051.0701
+
+=== Z110 — разметка: балл 1, механизм img, мотив: жаждущий бойни; рус. кровожадный; сочинено
+[3502763731] ᴺS. dagrassaeb «bloodthirsty, (lit.) slaughter-hungry» (adj)
+  источники: 
+  элементы: ᴺS. dagras, ᴺS. saeb¹
+  [1927730211] G. magrusaig «bloodthirsty» (adj)
+    источники: GL/56.0601, LT1A/Meássë.047
+    элементы: G. magru, G. saig
+[1335066405] ᴺS. dagras «slaughter» (n)
+  источники: 
+  элементы: S. dagor, S. -as
+  [850237243] ᴱN. dagros «slaughter» (n)
+    источники: PE13/141.5701, PE13/141.5702, PE14/066.0306
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱN. <i><a l="en" v="dagros">dagros</a></i> “slaughter” in Early Noldorin Word-lists of the 1920s based on the verb ᴱN. <i><a l="en" v="dag-">(n)dag-</a></i> “to slay” (PE13/141). It also appeared in the contemporaneous <i>Early Qenya Phonology</i> (PE14/66).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would update this form to ᴺS. <i><a l="ns" v="dagras">dagras</a></i> using the later abstract noun suffix <i><a l="s" v="-as">-as</a></i>.</p>
+[857119833] ᴺS. saeb¹ «hungry» (adj)
+  источники: 
+  от: ᴺ✶ SAYAK
+  [3165667] ᴱN. haib «hungry» (adj)
+    источники: PE13/146.9301, PE13/146.9304, PE13/146.9407, PE13/153.0601, PE13/153.0707
+    от: ᴱ✶ SAẎA
+    заметка Eldamo (Пол Штрак): <p>The adjective G. <i><a l="g" v="saig">saig</a></i> “hungry” appeared in the <i>Gnomish Lexicon</i> of the 1910s (GL/66), clearly based on the early root ᴱ√<i><a l="ep" v="SAẎA">SAẎA</a></i> “hunger” which was mostly used in combination with <i>-kǝ</i> (QL/82). This word reappeared in Early Noldorin Word-lists, but was revised to ᴱN. <i><a l="en" v="haib">haib</a></i> (PE13/146, 153). Here the final <i>b</i> probably represents a shift of the ancient form to *<i>saik-wā</i>, while the initial <i>h</i> reflects the tendency of <a l="en" v="initial [s] often became [h]">initial <i>s</i> to become <i>h</i></a> in the Noldorin of the 1920s (HIPTN/§4.1.1).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I use ᴺS. <i><a l="ns" v="saeb¹">saeb</a></i> “hungry” as an update of the 1920s form to better fit Sindarin phonology. Fiona Jallings first coined this neologism based on ᴱQ. <i><a l="eq" v="saiqa">saiqa</a></i> (FJNS/352).</p>
+    [2601490679] G. saig «hungry» (adj)
+      источники: GL/66.7801
+      от: ᴱ✶ SAẎA
+
+=== Z111 — разметка: балл 1, механизм img, мотив: кровожадность — голод по резне, «жажда крови»; сочинено
+[2964966107] ᴺS. dagrassaeg «bloodthirstiness, (lit.) slaughter-hunger» (n)
+  источники: 
+  элементы: ᴺS. dagras, ᴺS. saeg
+  [1488429613] G. magrusaith «bloodthirstiness» (n)
+    источники: GL/56.0501
+    элементы: G. magru, G. saith
+[1335066405] ᴺS. dagras «slaughter» (n)
+  источники: 
+  элементы: S. dagor, S. -as
+  [850237243] ᴱN. dagros «slaughter» (n)
+    источники: PE13/141.5701, PE13/141.5702, PE14/066.0306
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as ᴱN. <i><a l="en" v="dagros">dagros</a></i> “slaughter” in Early Noldorin Word-lists of the 1920s based on the verb ᴱN. <i><a l="en" v="dag-">(n)dag-</a></i> “to slay” (PE13/141). It also appeared in the contemporaneous <i>Early Qenya Phonology</i> (PE14/66).</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would update this form to ᴺS. <i><a l="ns" v="dagras">dagras</a></i> using the later abstract noun suffix <i><a l="s" v="-as">-as</a></i>.</p>
+[480050499] ᴺS. saeg «hunger» (n)
+  источники: 
+  от: ᴺ✶ SAYAK
+  [3639039221] ᴱN. hais «hunger» (n)
+    источники: PE13/147.0101, PE13/147.0207, PE13/153.0901, PE13/153.1007
+    от: ᴱ✶ SAẎA
+    заметка Eldamo (Пол Штрак): <p>The noun G. <i><a l="g" v="saith">saith</a></i> “hunger” appeared in the <i>Gnomish Lexicon</i> of the 1910s (GL/66), likely based on the early root ᴱ√<i><a l="ep" v="SAẎA">SAẎA</a></i> “hunger” which was mostly used in combination with <i>-kǝ</i> (QL/82). In Early Noldorin Word-lists the word appeared as <i>sais</i>, revised to ᴱN. <i><a l="en" v="hais">hais</a></i> (PE13/147, 153) to reflect the fact that <a l="en" v="initial [s] often became [h]">initial <i>s</i> generally became <i>h</i></a> in the Noldorin of the 1920s (HIPTN/§4.1.1). In this 1920s document its Qenya equivalent was ᴱQ. <i><a l="eq" v="saike">saiste</a></i> indicating a primitive form of *<i>saistē</i>.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I use ᴺS. <i><a l="ns" v="saeg">saeg</a></i> for “hunger” based on the Neo-Root ᴺ√<i><a l="np" v="SAYAK">SAYAK</a></i>, a neologism coined by Fiona Jallings based on ᴱQ. <i><a l="eq" v="saike">saike</a></i> “hunger” (FJNS/352). An argument can also be made for ᴺS. <i>saeth</i> as a more direct update of G. <i>saith</i> (perhaps &lt; <i>sayak-tē</i> as suggested by Elaran in 2018), but I prefer <i>saeg</i> since its etymology is more transparent.</p>
+    [138626447] G. saith «hunger» (n)
+      источники: GL/51.4902, GL/66.7901
+      от: ᴱ✶ SAẎA
+
+=== Z112 — разметка: балл 1, механизм img, мотив: фонема — звук, скрытый за звучанием; сочинено
+[447157597] ᴺS. dollon «phoneme, underlying sound, (lit.) hidden-sound» (n)
+  источники: 
+  элементы: ᴹ✶ (N)DUL, S. lhôn
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Ellanto posted on 2024-05-07 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of ᴹ√<i><a l="mp" v="(N)DUL">(N)DUL</a></i> “hide, conceal” and <i><a l="s" v="lhôn">lhôn</a></i> “sound”.</p>
+[3134188749] ᴹ√(N)DUL «hide, conceal» (root)
+  источники: Ety/DUL.001, Ety/DUL.041, Ety/GOND.036, Ety/NDUL.001, Ety/NDUL.003, Ety/TER.048, Ety/TER.049
+  заметка Eldamo (Пол Штрак): <p>A root in <i>The Etymologies</i> of the 1930s given as ᴹ√<i>DUL</i> “hide, conceal” with a strengthened variant ᴹ√<i>NDUL</i> and derivatives like ᴹQ. <i><a l="mq" v="nulla">nulla</a></i>/N. <i><a l="n" v="doll">doll</a></i> “secret; dark, dusky, obscure” as well as N. <i><a l="n" v="delia-">delia-</a></i> “conceal” with past participle N. <i><a l="n" v="dolen">dolen</a></i> “hidden, secret” (Ety/DUL, NDUL). This root contributes to one of the meanings of N. <i><a l="n" v="Gondolin">Gondolin</a></i> = “(Heart of) Hidden Rock” = N. <i><a l="n" v="gonn">gonn</a></i> + <i><a l="n" v="dolen">dolen</a></i> or N. <i><a l="n" v="gonn">gonn</a></i> + <i><a l="n" v="doll">doll</a></i> + N. <i><a l="n" v="ind">ind</a></i> “heart” (EtyAC/GOND; Ety/DUL). Tolkien’s continued use of “Hidden Rock” as one of the translations of <i>Gondolin</i> in later writings indicates the ongoing validity of the root √<i>(N)DUL</i>:</p> <blockquote>Or so its name [Hidden Rock] was afterwards known and interpreted; but its ancient form and meaning are in doubt. It is said that the name was given first in Quenya (for that language was spoken in Turgon’s house), and was <i>Ondolindë</i>, the Rock of the Music of Water, for there were fountains upon the hill. But the people (who spoke only the Sindarin tongue) altered this name to <i>Gondolin</i> and interpreted [it] to mean Hidden Rock: <i>Gond dolen</i> in their own speech (WJ/201).</blockquote>
+  [3605690903] ᴹ√DUL «» (root)
+    источники: 
+    см.: ᴹ✶ (N)DUL
+[636208897] S. lhôn «noise» (n)
+  источники: PE17/138.3311
+  заметка Eldamo (Пол Штрак): <p>A word for “noise” appearing in a list of roots for sound words from 1959-60, derived from the root √<i><a l="p" v="SLON">(S)LON</a></i> (PE17/138).</p> <p><b>Neo-Sindarin:</b> In a post on 2024-05-07 from the Vinyë Lambengolmor Discord Server (VLDS), Luinyelle suggested this word could also mean “phone, speech sound”, based on Q. <i><a l="q" v="hlonitë">hlonitë</a></i> “phonetic”. I personally recommend fuller <i>paethlon</i> in cases where a simple <i>lhôn</i> would be ambiguous.</p>
+
+=== Z113 — разметка: балл 1, механизм img, мотив: канал — речная дорога (ср. англ. waterway); неологизировано с новой этимологией
+[1599382631] ᴺS. duidhrad «canal» (n)
+  источники: 
+  элементы: S. duin, S. râd
+  [1441340351] G. duivrad «canal» (n)
+    источники: GL/31.2101
+    заметка Eldamo (Пол Штрак): <p>A noun appearing as G. <i><a l="g" v="duivrad">duivrad</a></i> “canal” in the <i>Gnomish Lexicon</i> of the 1910s, a combination of G. <i><a l="g" v="duif">duif</a></i> “stream” and G. <i><a l="g" v="rada">rada</a></i> “path” (GL/31).</p> <p><b>Neo-Sindarin:</b> This word can be salvaged as ᴺS. <i><a l="ns" v="duidhrad">duidhrad</a></i> by switching the initial element to S. <i><a l="s" v="duin">duin</a></i> “river”.</p>
+[1696525921] S. duin «(large) river» (n)
+  источники: LotR/1138.2010, PE23/136.0202, PM/054.1310, RC/765.3911, S/123.0302, SA/duin.001, VT48/24.1607, VT48/30.1005, WJ/191.2909-1
+  заметка Eldamo (Пол Штрак): <p>A Sindarin word for river, more specifically a large one (LotR/1138; PM/54; RC/765; VT48/24), derived from primitive ✶<i><a l="p" v="duinē">duinē</a></i> and the root √<i><a l="p" v="DUY">DUY</a></i> “flow (strongly), flood, inundate” (RC/766; VT48/23-24).</p> <p><b>Conceptual Development:</b> The first precursor to this word seems to be G. <i><a l="g" v="duif">duif</a></i> “stream” from the <i>Gnomish Lexicon</i> of the 1910s, derived from primitive ᴱ✶<i><a l="ep" v="duiwe">duiwe</a></i> and related to G. <i><a l="g" v="duil¹">duil</a></i> “flight” (GL/31). <i>The Etymologies</i> of the 1930s had N. <i><a l="n" v="duin">duin</a></i> under the root ᴹ√<i><a l="mp" v="DUY">DUI̯</a></i>, but there it was a loan word from Ilk. <i><a l="ilk" v="duin">duin</a></i> “water, river”. After Tolkien abandoned Ilkorin, it became a native Sindarin word.</p>
+  [4224318891] N. duin «water, river» (n)
+    источники: EtyAC/DUI.010
+    [2410584923] G. duif «stream» (n)
+      источники: GL/31.1901, GL/31.1902
+[3570217533] S. râd «path, pass» (n)
+  источники: VT47/14.1204-2
+  от: ᴹ✶ RAT
+  заметка Eldamo (Пол Штрак): <p>G. <i><a l="g" v="rada">rada</a></i> “track, path, way” appeared in the <i>Gnomish Lexicon</i> of the 1910s under a root ᴱ√<i><a l="ep" v="RATA">rad·</a></i> [RATA] (GL/64). This became N. <i><a l="n" v="râd">râd</a></i> “path, track” in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="RAT">RAT</a></i> “walk”, where it was an element in the words N. <i><a l="n" v="ostrad">ostrad</a></i> “street [= city-path]” and N. <i><a l="n" v="athrad">athrad</a></i> “crossing, ford [= cross-path]” (Ety/RAT).</p> <p>S. <i><a l="s" v="athrad">athrad</a></i> “ford, crossing” survived in Tolkien’s later writings, but may have been reconceived as the gerund of the verb <i><a l="s" v="athra-¹">athra-</a></i> “to cross” (PE17/14). However, the word <i><a l="s" v="imrad">imrad</a></i> appeared in notes from the late 1960s with the gloss “a path or pass between mountains, hills or trackless forest [= between-path]” (VT47/14), indicating the ongoing validity of S. <i><a l="s" v="râd">râd</a></i> “path”.</p>
+  [2924800063] N. râd «path, track» (n)
+    источники: Ety/RAT.005
+    [2978670651] G. rada «track, path, way» (n)
+      источники: GL/31.2101-2, GL/64.7101
+
+=== Z114 — разметка: балл 1, механизм img, мотив: цветок-звёздочка — звезда-солнце; сочинено
+[3658867375] ᴺQ. elanar «pimpernel, (lit.) sun-star» (n)
+  источники: 
+  элементы: Q. él, Q. Anar
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Parmandil posted on 2024-05-07 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="él">él</a></i> “star” and <i><a l="q" v="Anar">Anar</a></i> “Sun”.</p>
+[1444210031] Q. él «star» (n)
+  источники: PM/340.3302, WJ/362.2302, WJ/362.2304
+  заметка Eldamo (Пол Штрак): <p>An archaic or poetic word for star (WJ/362), somewhat common in compounds but in ordinary speech typically appearing as <i><a l="q" v="elen">elen</a></i>. It was derived directly from the primitive root √<i><a l="p" v="EL">EL</a></i> “behold”, the basis for other star words (PM/340; WJ/360).</p> <p><b>Conceptual Development:</b> This word first appeared as poetical ᴹQ. <i><a l="mq" v="él">él</a></i> “star” in <i>The Etymologies</i> of the 1930s, already with the derivation given above, though in this document the root ᴹ√<i><a l="mp" v="EL">EL</a></i> meant “star” (Ety/EL), a common gloss for the root in later writings as well.</p>
+  [3005945183] ᴹQ. él «star» (n)
+    источники: Ety/EL.005
+[2475504767] Q. Anar «Sun» (n)
+  источники: Let/425.3805, MC/222.3201, MR/044.0903, MRI/Anar.001, NM/280.2109, NM/281.2107, PE17/038.1815, PE17/148.1011, PE17/152.2508, PE21/86.1015, S/099.3005, SA/nár.055 …
+  заметка Eldamo (Пол Штрак): <p><i>Anar</i> is the most common Quenya name for the Sun and was derived from primitive ✶<i><a l="p" v="Anār">Anār</a></i>, an augmented form of the root √<i><a l="p" v="NAR">NAR</a></i> “fire” (Let/425; PE17/38; Ety/ANÁR; SD/302, 306). In the uninflected form the <a l="q" v="long final vowels were shortened">long vowel shortens as usual in final syllables</a>, but its stem form is probably <i>Anár-</i> as with the name <i><a l="q" v="Anárion">Anárion</a></i> (LotR/1044) and the plural <i>coranári</i> of <i><a l="q" v="coranar">coranar</a></i> “sun-round” (PM/126). When suffixes with consonant clusters are added, however, the <i>á</i> shortens such as with <i>Anarinya</i> “my Sun” (LR/72).</p> <p><b>Conceptual Development:</b> This term appeared in <i>Silmarillion</i> drafts of the 1930s with the gloss “Heart of Flame” (LR/240) and as ᴹQ. <i><a l="mq" v="Anar">Anar</a></i> “sun” in <i>The Etymologies</i> of the 1930s, already with the derivation given above (Ety/ANÁR, NAR¹).</p>
+  [3912520739] ᴹQ. Anar «Sun» (n)
+    источники: Ety/ANÁR.008, Ety/NAR¹.010, EtyAC/ANÁR.007, LR/041.3601, LR/072.2206, LR/240.2211, LRI/Anar.001, PE22/019.1906, PE22/023.1804, SD/306.0809, SDI2/Anar.001
+
+=== Z115 — разметка: балл 1, механизм img, мотив: туманность — звёздный туман, ср. nebula; сочинено
+[3463648893] ᴺS. elchith «nebula, star cloud» (n)
+  источники: 
+  элементы: S. êl, S. hîth
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Ellanto in 2023-09-20 on the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="s" v="êl">êl</a></i> “star” with <i><a l="s" v="hîth">hîth</a></i> “mist”.</p>
+[1938686765] S. êl «star» (n)
+  источники: Let/281.2609, Let/281.2611, LotR/0238.0504, MR/373.2706, PE17/022.0104, PE17/024.4002, PE17/024.4110, PE17/024.4113, PE17/024.4114, PE17/025.0307, PE17/025.0601, PE17/025.1413 …
+  заметка Eldamo (Пол Штрак): <p>A Sindarin word for “star” that is largely archaic and poetic, and is mainly used as element in names like <i><a l="s" v="Elrond">Elrond</a></i> (Let/281; WJ/363; Ety/EL); the more usual word for “star” in ordinary speech was <i><a l="s" v="gil">gil</a></i> (RGEO/65). However, the collective form <i>elenath</i> is still used in common speech to refer to the entire host of stars (WJ/363). The plural of <i>êl</i> is <i>elin</i>, as this word was derived from ancient ✶<i><a l="p" v="elen">elen</a></i>, and the final <i>n</i> that was <a l="s" v="final nasals vanished after vowels">lost in the singular</a> was preserved in the plural. In some cases Tolkien posited a restored analogical singular <i>elen</i> from the plural form (PE17/24, 67, 139), but this isn’t in keeping with the notion that the word was archaic, so I would ignore this for purposes of Neo-Sindarin.</p> <p><b>Conceptual Development:</b> This word and its root first appeared in <i>The Etymologies</i> of the 1930s, where N. <i><a l="n" v="el">el</a></i> “star” was derived from the root ᴹ√<i><a l="mp" v="EL">EL</a></i> of similar meaning, but was “only [used] in names” (Ety/EL). It seems Tolkien introduced the root to give a new etymology for names like N. <i><a l="n" v="Elrond">Elrond</a></i> and N. <i><a l="n" v="Elwing">Elwing</a></i>, which initially appeared under the root ᴹ√<i><a l="mp" v="ƷEL">ƷEL</a></i> “sky” (Ety/ƷEL).</p>
+  [847374641] N. el «star» (n)
+    источники: Ety/EL.010, Ety/EL.035
+  [308881645] S. elen «star» (n)
+    источники: 
+    см.: S. êl
+[524936671] S. hîth «mist» (n)
+  источники: RC/328.0201-1, SA/hîth.001
+  от: ✶ KHITH
+  заметка Eldamo (Пол Штрак): <p>The Sindarin word for “mist”, an element in many names, derived from the root √<i><a l="p" v="KHITH">KHITH</a></i> of the same meaning (SA/hîth; PE17/73).</p> <p><b>Conceptual Development:</b> N. <i><a l="n" v="hîth">hîth</a></i> “mist” appeared in <i>The Etymologies</i> of the 1930s, already with the derivation given above (Ety/KHIS), though when Tolkien first defined the word, he first wrote (and then deleted) the gloss “fog” (EtyAC/KHIS). In <i>The Etymologies</i> as published in <i>The Lost Road</i>, Christopher Tolkien wrote <i>hith</i> (LR/364), but Carl Hostetter and Patrick Wynne confirmed that the actual form was <i>hîth</i> in their <i>Addenda and Corrigenda to the Etymologies</i> (VT45/22).</p>
+  [3052724991] N. hîth «mist» (n)
+    источники: Ety/KHIS.009, EtyAC/KHIS.018, EtyAC/KHIS.041, TI/124.1407-1
+
+=== Z116 — разметка: балл 1, механизм img, мотив: светлячок — муха-звезда; сочинено
+[3899728433] ᴺQ. elenitsë «firefly, (lit.) star-fly» (n)
+  источники: 
+  элементы: Q. elen, ᴺQ. itsë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Delle posted on 2024-04-23 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="elen">elen</a></i> “star” and [ᴺQ.] <i><a l="nq" v="itsë">itsë</a></i> “fly”.</p>
+[1319998893] Q. elen «star» (n)
+  источники: Let/265.0107-1, Let/385.3301, LotR/0081.0103-1, LotR/0377.3306, LotR/0720.2514, LotR/0915.2102, MC/222.2601, PE17/012.3702, PE17/012.3705, PE17/012.3708, PE17/012.3711, PE17/024.4117 …
+  заметка Eldamo (Пол Штрак): <p>The most common Quenya word for “star”, mentioned very frequently, derived from an extended form ✶<i><a l="p" v="elen">elen</a></i> of the root √<i><a l="p" v="EL">EL</a></i> “behold” (PE17/67; WJ/360, 362). Its usual plural form is <i>eleni</i>, but it has an archaic plural †<i>eldi</i> sometimes used in verse, the result of the Ancient Quenya sound whereby <a l="aq" v="[ln] became [ld]">[ln] became [ld]</a> after the ancient plural underwent the <a l="aq" v="second short vowel of same quality lost">Quenya syncope</a>, ✶<i>elenī</i> &gt; AQ. <i>elni</i>; its normal modern plural form <i>eleni</i> was actually a reformation from the singular (PE17/57, 151; WJ/362).</p> <p><b>Conceptual Development:</b> This word first appeared in <i>The Etymologies</i> of the 1930s, though in the original entry for the root ᴹ√<i><a l="mp" v="EL">EL</a></i> Tolkien said it was poetical and gave variants <i>ellen</i> and <i>elena</i> (Ety/EL).</p>
+  [2451608663] ᴹQ. elen «star» (n)
+    источники: Ety/EL.007, Ety/EL.028, Ety/EL.029, Ety/EL.031, PE17/014.1006, RS/324.4402, RS/324.4410, VT28/11.2607, VT28/11.2713, VT28/11.2806, WR/223.3410
+    [1890455863] ᴹQ. elena «star» (n)
+      источники: 
+      см.: ᴹQ. elen
+    [2788531749] ᴹQ. ellen «star» (n)
+      источники: 
+      см.: ᴹQ. elen
+[39949443] ᴺQ. itsë «fly» (n)
+  источники: 
+  от: ᴺ✶ ITITH
+  [1093184423] ᴹQ. tsette «fly» (n)
+    источники: PE22/051.2609
+    [1897450513] ᴱQ. itse «small fly» (n)
+      источники: QL/043.6001, QL/043.6002
+      заметка Eldamo (Пол Штрак): <p>The word ᴱQ. <i><a l="eq" v="itse">itse</a></i> “a small fly” appeared in the <i>Qenya Lexicon</i> of the 1910s derived from the early root ᴱ√<i><a l="ep" v="ITI¹">ITI</a></i> “peck, bite (of flies), annoy” (QL/43).</p> <p><b>Conceptual Development:</b> A similar (archaic) word ᴹQ. <i><a l="mq" v="tsette">tsette</a></i> “fly” appeared in notes on <i>The Feanorian Alphabet</i> from the 1940s (PE22/51). This word is questionable given that while <i>ps</i> and <i>ks</i> were listed among valid initial clusters in Quenya, <i>ts</i> was not (PE19/38, 80).</p> <p><b>Neo-Quenya:</b> I would retain the Early Qenya word as ᴺQ. <i><a l="nq" v="itsë">itsë</a></i> “small fly”.</p>
+
+=== Z117 — разметка: балл 1, механизм img, мотив: звездочёт — сказитель звёзд; сочинено
+[2753501445] ᴺQ. elenquenso «astrologer, (lit.) star-sayer» (n)
+  источники: 
+  элементы: Q. elen, Q. quenso
+  заметка Eldamo (Пол Штрак): <p>A neologism for “astrologer” coined by Laiqua posted on 2026-03-31 in the Vinyë Lambengolmor Discord Server (VLDS) as a combination of <i><a l="q" v="elen">elen</a></i> “star” and <i><a l="q" v="quenso">quenso</a></i> “sayer”.</p>
+[1319998893] Q. elen «star» (n)
+  источники: Let/265.0107-1, Let/385.3301, LotR/0081.0103-1, LotR/0377.3306, LotR/0720.2514, LotR/0915.2102, MC/222.2601, PE17/012.3702, PE17/012.3705, PE17/012.3708, PE17/012.3711, PE17/024.4117 …
+  заметка Eldamo (Пол Штрак): <p>The most common Quenya word for “star”, mentioned very frequently, derived from an extended form ✶<i><a l="p" v="elen">elen</a></i> of the root √<i><a l="p" v="EL">EL</a></i> “behold” (PE17/67; WJ/360, 362). Its usual plural form is <i>eleni</i>, but it has an archaic plural †<i>eldi</i> sometimes used in verse, the result of the Ancient Quenya sound whereby <a l="aq" v="[ln] became [ld]">[ln] became [ld]</a> after the ancient plural underwent the <a l="aq" v="second short vowel of same quality lost">Quenya syncope</a>, ✶<i>elenī</i> &gt; AQ. <i>elni</i>; its normal modern plural form <i>eleni</i> was actually a reformation from the singular (PE17/57, 151; WJ/362).</p> <p><b>Conceptual Development:</b> This word first appeared in <i>The Etymologies</i> of the 1930s, though in the original entry for the root ᴹ√<i><a l="mp" v="EL">EL</a></i> Tolkien said it was poetical and gave variants <i>ellen</i> and <i>elena</i> (Ety/EL).</p>
+  [2451608663] ᴹQ. elen «star» (n)
+    источники: Ety/EL.007, Ety/EL.028, Ety/EL.029, Ety/EL.031, PE17/014.1006, RS/324.4402, RS/324.4410, VT28/11.2607, VT28/11.2713, VT28/11.2806, WR/223.3410
+    [1890455863] ᴹQ. elena «star» (n)
+      источники: 
+      см.: ᴹQ. elen
+    [2788531749] ᴹQ. ellen «star» (n)
+      источники: 
+      см.: ᴹQ. elen
+[147983167] Q. quenso «minstrel, reciter» (n)
+  источники: PE19/083.2210
+  от: ✶ KWEN
+  [3975726839] ᴹQ. qenso «minstrel» (n)
+    источники: PE19/040.1204
+
+=== Z118 — разметка: балл 1, механизм img, мотив: туманность — звёздный туман (лат. nebula); сочинено
+[3443745601] ᴺQ. elhíse «nebula, star cloud» (n)
+  источники: 
+  элементы: Q. él, Q. hísë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Ellanto in 2023-09-20 on the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="él">él</a></i> “star” with <i><a l="q" v="hísë">hísë</a></i> “mist”, pronounced [ɛl̥.ˈl̥iː.θɛ] (with <i>lh</i> = long voiceless <i>l</i>).</p>
+[1444210031] Q. él «star» (n)
+  источники: PM/340.3302, WJ/362.2302, WJ/362.2304
+  заметка Eldamo (Пол Штрак): <p>An archaic or poetic word for star (WJ/362), somewhat common in compounds but in ordinary speech typically appearing as <i><a l="q" v="elen">elen</a></i>. It was derived directly from the primitive root √<i><a l="p" v="EL">EL</a></i> “behold”, the basis for other star words (PM/340; WJ/360).</p> <p><b>Conceptual Development:</b> This word first appeared as poetical ᴹQ. <i><a l="mq" v="él">él</a></i> “star” in <i>The Etymologies</i> of the 1930s, already with the derivation given above, though in this document the root ᴹ√<i><a l="mp" v="EL">EL</a></i> meant “star” (Ety/EL), a common gloss for the root in later writings as well.</p>
+  [3005945183] ᴹQ. él «star» (n)
+    источники: Ety/EL.005
+[4215180893] Q. hísë «mist» (n)
+  источники: PE17/060.4106-1
+  от: ✶ KHITH
+  заметка Eldamo (Пол Штрак): <p>A word for “mist” appearing as an element in several names. It is not directly attested in Tolkien’s later writings, but ᴹQ. <i><a l="mq" v="híse">híse</a></i> “mist, fog” appeared in <i>The Etymologies</i> of the 1930s derived from primitive ᴹ✶<i><a l="mp" v="khīthi">khīthi</a></i>, indicating a stem form of <i>hísi-</i> [†<i>híþi-</i>] (Ety/KHIS). Its continued appearance in words like Q. <i><a l="q" v="Hísilómë">Hísilómë</a></i> “Land of Mist” (S/118) and Q. <i><a l="q" v="hísilanya">hísilanya</a></i> “mist thread” (PE17/60) indicates its ongoing validity.</p> <p><b>Conceptual Development:</b> ᴱQ. <i><a l="eq" v="híse">hīse</a></i> appeared in the <i>Qenya Lexicon</i> of the 1910s as a derivative of the early root ᴱ√<i><a l="ep" v="HISI">HISI</a></i> alongside a variant ᴱQ. <i>histe</i>, but there it was glossed “dusk” (QL/40). In drafts of the <i><a l="eq" v="Oilima Markirya">Oilima Markirya</a></i> written circa 1930 it was glossed “haze” (PE16/62) or “mist” (PE16/75; MC/221), but in the final 1931 iteration of the poem it appeared only in the very-loosely translated phrase ᴱQ. <i><a l="eq" v="úri nienaite híse">úri nienaite híse</a></i> “a bleared sun”, perhaps literally “*sun [with a] tearful mist” (MC/214). In the <i>Declension of Nouns</i> from the early 1930s it was “mist” (PE21/32) and in <i>The Etymologies</i> of the late 1930s “mist, fog” as noted above, so Tolkien seems to have stuck with the meaning “mist” thereafter.</p>
+  [3594169179] ᴹQ. híse «mist, fog» (n)
+    источники: Ety/KHIS.007, EtyAC/KHIS.012, PE21/32.2009, PE21/32.2010
+    [3380555781] ᴱQ. híse «dusk, mist, haze; bleared» (n adj)
+      источники: LT1A/Hisilómë.008, LT1A/Hisilómë.009, MC/214.1503, MC/221.0903, PE16/062.2903, PE16/072.3303, PE16/074.3303, PE16/075.2901, PE16/077.1601-1, PE16/077.2203, PE16/081.0801, PME/040.7603 …
+      [3022663641] ᴱQ. histe «dusk» (n adj)
+        источники: 
+        см.: ᴱQ. híse
+
+=== Z119 — разметка: балл 1, механизм img, мотив: прогресс — шаг вперёд; ср. лат. progressus; сочинено
+[2523917705] ᴺQ. empatyellë «advancement, progress» (n)
+  источники: 
+  элементы: Q. epë, Q. tyellë
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Orondil and Lokyt posted on 2021-07-11 in the Vinyë Lambengolmor Discord Server (VLDS) as combination of <i><a l="q" v="epë">epë</a></i> “after” and <i><a l="q" v="tyellë">tyellë</a></i> “step”, with a variant form <i>pénatyellë</i>.</p>
+[3776181523] Q. epë «after (of time), following; before (in all relations but time)» (prep)
+  источники: PE17/056.2417, PE17/056.2902, PE17/057.0404, PE17/057.0604, PE22/168.1601, PE22/168.2001, VT42/32.3302, VT42/32.3503, VT49/08.0702, VT49/12.1508, VT49/12.1607, VTE/42.3201
+  от: ✶ epe
+  заметка Eldamo (Пол Штрак): <p>A word that was generally used to refer to “after (of time)” (PE22/168; PM/339; VT42/32; VT49/8) and “before (in all relations but time)” (PE17/56; VT42/32; VT49/12). This arrangement of temporal and spacial meanings is consistent with the idea appearing in 1968 notes that:</p> <blockquote>The Eldar regarded all that was past as behind them, their faces being towards the future. With reference to time therefore words with a basic sense “behind, at the back” = “before”; and those originally meaning “in front, ahead” = “after” (NM/162).</blockquote> <p>Tolkien’s arrangement of “before” and “after” words went through many revisions, however, and there were texts where <i>epe</i> meant “before (of time)” and “after (of place)” (CPT/1296; PE22/168). See <i><a l="q" v="apa¹">apa</a></i> and <i><a l="q" v="opo">opo</a></i> for words of similar form and meaning to <i>epe</i>, and my essay on <i><a href="../../elvish-essays/before-and-after-in-elvish.html">Before and After in Elvish</a></i> for a more extensive discussion.</p>
+  [205528829] Q. opo «in front (of place), before; after (of time)» (prep)
+    источники: VT49/12.2002, VT49/12.2609, VT49/12.2610, VT49/32.4204, VT49/32.4205, VT49/32.4206, VT49/32.4207
+    от: ✶ OPO
+    заметка Eldamo (Пол Штрак): <p>A word appearing as <i>opo, pō, pono, poto-</i> “in front, of place” in notes from the mid-1950s (VT49/32) and as <i>opo, pō</i> “before, in front of” in notes from 1969 associated with the <i><a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a></i> (VT49/32). In the latter notes, Tolkien said these were used to mean “after (of time)” in <i><a l="q" v="potai">potai</a></i> “therefore” from the first and third versions of the <i><a l="q" v="Ambidexters Sentence">Ambidexters Sentence</a></i>, but by the fourth and later versions this had become <i><a l="q" v="epetai">epetai</a></i> (VT49/6-8). The root √<i><a l="p" v="OPO">OPO</a></i> also appeared in <i>Late Notes on Verb Structure</i> (LVS) from 1969 with the glosses “before of place” (PE22/167 note #22) and “before, ahead, in front of place” (PE22/168).</p> <p><b>Conceptual Development:</b> As pointed out by Patrick Wynne (VT49/32), in Tolkien’s earliest writings ᴱQ. <i><a l="eq" v="pote">pote</a></i> meant “after, behind (of place)” based on the early root ᴱ√<i><a l="ep" v="POT-I">POT-I</a></i> (QL/72). At some point in the intervening decades <i>(O)PO</i> flipped from “behind” to “in front”. It thus had a form similar to <i><a l="q" v="epë">epë</a></i>, which likewise kept flipping between “before” and “after”.</p> <p><b>Neo-Quenya:</b> It is possible that <i>opo</i> was supplanted by <i><a l="q" v="epë">epë</a></i>, but I prefer to assume it was a variant used only for position in space but not time: “in front”. See also <i><a l="q" v="apa¹">apa</a></i>, another similar form that I assume is used only of time.</p>
+    [2999515967] ᴱQ. pote «after, behind (of place)» (adv)
+      источники: PE13/139.3707, PE13/139.3708, QL/075.4301, QL/075.4302
+    [1000418973] Q. pó «before, in front (of place); after (of time)» (prep)
+      источники: 
+      см.: Q. opo
+    [808064509] Q. pono «in front (of place)» (prep)
+      источники: 
+      см.: Q. opo
+    [2849164135] Q. poto «in front (of place)» (prep)
+      источники: 
+      см.: Q. opo
+[1166313405] Q. tyellë «grade, order, step (in a stairway or ladder)» (n)
+  источники: LotR/1118.3508, PE17/122.2502, PE17/122.2601, PE17/157.2515
+  заметка Eldamo (Пол Штрак): <p>A word appearing in its plural form <i>tyeller</i> “grades” in <i>The Lord of the Rings</i> Appendix E as applied to the rows of the <i>tengwar</i> chart (LotR/1118). In notes on <i>Words, Phrases and Passages from the Lord of the Rings</i> (WPP) from the late 1950s or early 1960s Tolkien said its proper meaning was “grade, order” (PE17/122), but in notes from the late 1960s Tolkien said it meant “grade, also a step in a stairway, ladder”, and was derived from the root √<i><a l="p" v="KYEL¹">KJEL</a></i> “go down slowly, especially go down by degrees” (PE17/157).</p>
+
+=== Z120 — разметка: балл 1, механизм img, мотив: слух — пересказанное снова (рус. «пересуды»); сочинено
+[3357905691] ᴺQ. eneques «rumor, (lit.) re-saying» (n)
+  источники: 
+  элементы: Q. en-, Q. eques
+[3090082541] Q. en- «re-, again» (pref)
+  источники: PE17/068.3502, PE17/068.3702, UT/317.0404, VT41/16.2608
+  от: ✶ EN
+  заметка Eldamo (Пол Штрак): <p>The usual Quenya prefix for “re-, again” (PE17/68; UT/317), used in words like <i><a l="q" v="enquanta-">enquanta-</a></i> “refill” (LotR/377) and <i><a l="q" v="entul-">entul-</a></i> “return” (S/195). It is derived from the root √<i><a l="p" v="EN">EN</a></i>.</p> <p><b>Conceptual Development:</b> The word ᴱQ. <i><a l="eq" v="antulu-">antulu-</a></i> “return” from the 1910s indicates that ᴱQ. <i><a l="eq" v="an-">an-</a></i> is a possible precursor to <i>en-</i>.</p>
+  [2567390943] ᴱQ. an- «re-» (pref)
+    источники: 
+[1476188487] Q. eques «saying, (current or proverbial) dictum, quotation from someone’s uttered words» (n)
+  источники: WJ/392.3511, WJ/392.3603, WJ/398.0104, WJ/419.3607
+  заметка Eldamo (Пол Штрак): @@@ gloss “statement” suggested by Sami Paldanius

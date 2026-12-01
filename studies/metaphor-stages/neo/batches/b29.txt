@@ -1,0 +1,100 @@
+TC7E9 [имя: человек] «Elf-man» ⟵ «Man (as a species)» + «Elf»
+K5010 [comp] «font, writing style» ⟵ «score, incise; write» + «*way, method, manner»
+0U3NC [deri] «nominal» ⟵ √ «name»  | гнездо: «*to name»
+5KOKT [comp] «emerald» ⟵ «green» + «brilliant (light), brilliance»
+4AAJH [имя: человек] «*River Lord» ⟵ «(large) river» + «lord, master»
+UEGF3 [comp] «single, alone, lonely» ⟵ «one, alone» + «adjective suffix»
+KEBA8 [от слова] «to cause interest, to interest (oneself)» ⟵ «enquire of, question, examine something»
+HMVDK [deri] «to show, indicate, point out» ⟵ √ «indicate, show»  | гнездо: «to show, indicate»
+RMMM9 [deri] «more» ⟵ √ «go up»  | гнездо: «hilly»; «mother»; «up»; «hill, mountain with steep sides; lump, clump, mass»
+VDKQE [comp] «patch» ⟵ «stop up, fill up hole» + «instrumental suffix»
+CL5DP [comp] «force field» ⟵ «oppress, crush, press» + «readiness; [physics] field»
+TJ7ES [имя: место] «? Water» ⟵ «water; lake, pool; (lesser) river»
+BNYEK [от слова] «tableware» ⟵ «table»
+FMPUI [comp] «to work (hard) for; to earn» ⟵ «to, towards, to a point near, alongside» + «to labour, be afflicted»
+7N1HE [имя: человек] «*Far-farer» ⟵ «far, distant, remote» + «agental suffix» + «to go, proceed, move (generally); to come, arrive»
+LTA6J [от слова] «inflammable» ⟵ «to kindle»
+AT2BW [comp] «astrologer» ⟵ «star» + «minstrel, reciter»
+H5Q65 [от слова] «miser, greedy one» ⟵ «greedy»
+X5D3W [deri] «*prince» ⟵ √ «lord; to lead»  | гнездо: «lord, guardian»; «prince, chief, head»
+J5ILH [от слова] «eighteenth» ⟵ «*eighteen»
+W6ZD7 [comp] «learned, educated» ⟵ «noun suffix» + «a letter, mark, sign»
+1P5M3 [comp] «on what day» ⟵ «interrogative particle» + «day (as opposed to night), daylight, sunlight, morning»
+Y9ZVE [deri] «kinship, kin, kindred, clan» ⟵ √ «kinsman, *cousin»  | гнездо: «related, of the same kin or clan»; «male cousin, kinsman, *relative»; «female cousin, kinsman, *relative»; «related»; «male cousin, relative»; «kinship, relation»; «female cousin, relative»
+32WOD [comp] «why» ⟵ «to, for» + «*what, who»
+N2O6M [comp] «cancer (disease)» ⟵ «very badly» + «clumsy piece or lump»
+BNJZ6 [deri] «golden» ⟵ √ «gold»  | гнездо: «yellow, of golden colour»
+HUHEE [comp] «crafter (f.)» ⟵ «to do, make» + «feminine agent»
+U0FVI [от слова] «to take action, step into action, begin to do, take something up» ⟵ «do, make, build»
+BCMHL [comp] «widowed; widow» ⟵ «husband» + «without, less»
+IRURS [от слова] «memorial» ⟵ «memory»
+670DS [deri] «*sibling» ⟵ √ «sibling, consanguinity»  | гнездо: «the nearest consanguinity»; «sibling»
+FKE7X [comp] «of no kind, of no sort» ⟵ «none, nothing» + «adjectival ending; [with verbs] capable of doing, generally (and naturally) doing»
+X1YWS [deri] «note, jot, scribbling» ⟵ √ «make a written mark, sign, write»  | гнездо: «(written) mark, sign, symbol, written letter»; «letter (epistola)»; «(written) letter; sign, token, indicator»; «sign, token, indication; writing»; «letter»; «writer»; «writer»
+ZWXAK [имя: человек] «Dark Finwë» ⟵ «dark, black; darkness, night»
+64X5B [deri] «cheese» ⟵ √ «curdle»  | гнездо: «to curdle (blood, milk, etc.), *congeal»; «curdled»; «sour (of milk), curdled»
+BS2T7 [comp] «solitude, oneness, loneliness» ⟵ «one, alone» + «abstract noun»
+0I9SW [deri] «to read» ⟵ √ «base of eye-words»  | гнездо: «eye»; «eye»; «eyesight, *(sense of) sight»
+KH63K [deri] «comb» ⟵ √ «comb»  | гнездо: «cox-comb, *crest (of birds), plume»; «to comb, card wool, tease»
+5X1B8 [comp] «from many places» ⟵ «(very) many» + «(movement) from; ablative suffix»
+5VSD3 [comp] «melliferous flower, any plant which supplies bees with a lot of nectar» ⟵ «honey» + «gift, (orig.) thing handed, brought or sent to a person»
+01KG2 [comp] «or else, otherwise» ⟵ «or» + «if»
+4HDIV [от слова] «to shine (frequentative)» ⟵ «to shine (white)»
+957RF [comp] «mould (mold), foul substance» ⟵ «disgusting, foul, vile; bad, unhealthy, ill, wretched» + «instrumental suffix»
+R77FP [comp] «carrot» ⟵ «horn» + «root (especially as edible)»
+SNAI6 [от слова] «murmuring» ⟵ «to murmur, grumble, mumble»
+VHGD9 [comp] «theater, observatory» ⟵ «to watch (over), guard, heed; to look (at), gaze, observe» + «place, spot»
+EO2V3 [имя: место] «*Island of Uinen» ⟵ «island, (steep) isle»
+IW7VD [deri] «to grind, *pulverize» ⟵ √ «grind (fine)»  | гнездо: «meal»; «powdery»; «fine flour»; «wheat»; «flour»; «to grind, pulverize»
+F3YEA [comp] «door-watcher» ⟵ «door» + «to watch (over), guard, heed; to look (at), gaze, observe»
+2OSUW [от слова] «to weave, wind, spin, twist» ⟵ «weave, twine, weaving with cross-threads or withes»
+H6XZ6 [comp] «workshop» ⟵ «construct» + «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region»
+LLX7B [от слова] «alteration, variation» ⟵ «to change, alter, vary»
+5JEZU [deri] «ram» ⟵ √ «can, have physical power and ability; large, big (strong); pound up, break up small, reduce to powder»  | гнездо: «*retrying, redoing, another attempt»; «can, to be (physically) able to»; «meal, grist»; «pig»; «hard, strongly»; «can, to be (physically) able to»
+WTA7Y [имя: человек] «*Axe-man» ⟵ «man» + «axe»
+FIYU6 [от слова] «stinking» ⟵ «to stink»
+YZI1Z [comp] «another place» ⟵ «other thing» + «place»
+436TD [от слова] «abhorred, aghast» ⟵ «to feel disgust at, abhor»
+VWYM1 [имя: прочее] «Bright (Angelic) Figure upon Uilos» ⟵ «Ever-snow» + «(white) cloud; veil, curtain; form or vision of a spiritual being; spirit [embodied]» + «snow» + «ever»
+6F10F [deri] «magic, *magical» ⟵ √ «know, understand»  | гнездо: «wise»; «wise»; «to teach, *train»; «to teach, *train»
+61KQT [comp] «arrow feathering» ⟵ «arrow, [G.] dart» + «feather»
+V0ZN4 [deri] «to urinate» ⟵ √ «mingere, *to urinate»
+H0AA6 [deri] «to hope, wish, desire, want» ⟵ √ «wish (for), want, desire»  | гнездо: «to hope»
+QM9FI [от слова] «*this day, today» ⟵ «now»
+WKLZB [deri] «fowl (domestic), *chicken» ⟵ √ «hen»  | гнездо: «hen, barn fowl, *chicken»; «fowl, hen»
+IETKS [имя: место] «South Ford» ⟵ «ford, crossing» + «southern, south»
+CZXRM [comp] «chanterelle (mushroom)» ⟵ «fox» + «horn, trumpet»
+QQA5M [имя: человек] «Arathorn’s son» ⟵ «Steadfast King» + «son»
+BG9XV [comp] «mean» ⟵ «centre, middle; three» + «number»
+63HAJ [comp] «noon» ⟵ «lofty, tall, high» + «Sun»
+H1WQ1 [comp] «envy» ⟵ «evil-» + «sight»
+2VQ55 [deri] «fly» ⟵ √ «annoy, *itch, irritate; peck, bite (of flies)»  | гнездо: «fly bite; *itch»; «itching»; «to itch, irritate»
+8QEXR [deri] «name» ⟵ √ «indicate, name»  | гнездо: «to call, *name»
+PRP55 [comp] «beautiful and beloved, elven-fair» ⟵ «dear, beloved» + «Elf» + «beautiful, fair»
+BES24 [deri] «where» ⟵ √ «interrogative base»  | гнездо: «interrogative particle»
+23PIQ [comp] «horse-boot» ⟵ «to cover» + «hoof»
+GLCJX [deri] «bath, small pool» ⟵ √ «wash, *bath»  | гнездо: «*to bathe»; «to cleanse, purify»; «washing, bathing, purification»; «cleansing, *purifying»; «bath water, hot water»; «to wash clean, bathe»; «bath»
+L6SY4 [deri] «merry, joyous, happy» ⟵ √ «joy, be glad»  | гнездо: «happiness»; «to be happy or merry, rejoice»; «to be merry, rejoice»; «marble»; «to make happy, cheer (up)»; «to be glad»; «marble»
+Z4F5Q [deri] «to run» ⟵ √ «run»
+P96SN [от слова] «curious, seeking, inquisitive» ⟵ «to seek, search for, look for»
+A0JGS [comp] «velvet» ⟵ «feather» + «silk»
+AWGOE [deri] «hunting, preying, the hunt» ⟵ √ «*hunt»  | гнездо: «fierce, savage (of beasts)»; «lion»; «prey, booty»; «prey, booty»; «to chase, hunt, pursue; to extirpate, exterminate; to steal»; «she-lion»; «lion»
+WVUPW [comp] «everywhere» ⟵ «every, *all» + «place»
+AY1XA [comp] «society» ⟵ «together» + «people, folk»
+4CJDT [имя: человек] «Fullwise» ⟵ «full» + «wise»
+N4J6L [от слова] «warlike» ⟵ «war, battle»
+UH017 [deri] «to make stick, attach» ⟵ √ «adhere, stick, cleave [to]»  | гнездо: «to stick to, adhere, cleave to, abide by»
+ZP2KN [comp] «kingsfisher» ⟵ «watch, guard» + «(small) fish» + «to watch»
+4J5VQ [deri] «centre» ⟵ √ «*centre; aim»  | гнездо: «to aim at»; «mark, aim, object»; «heart; centre»; «middle»; «centre»; «goal, intention»; «to aim at; to intend, mean»
+1GE3U [comp] «emergency exit, fire exit» ⟵ «to escape, get out» + «way»
+LNK23 [от слова] «influential» ⟵ «*might, mastery»
+C2PY9 [deri] «dense» ⟵ √ «thick, dense»  | гнездо: «to thicken, congeal»
+U417A [имя: место] «Twilit City, Starlit City» ⟵ «revolve on fixed point» + «sparkle, emit slender (silver pale) beams» + «walled house or village, town» + «(starry) twilight, dusk, early night (without moon)»
+FSRFD [comp] «tax» ⟵ «away, from, from among» + «to appraise, tax, assess, assay; to try, test, essay, endeavour; to feel with the hand, handle»
+NCIOL [comp] «thrust, push, shove» ⟵ «force, press(ure), thrust; will» + «product of an action»
+IQE0D [comp] «monsoon» ⟵ «rain» + «abstract noun»
+VZABX [deri] «itching» ⟵ √ «annoy, *itch, irritate; peck, bite (of flies)»  | гнездо: «fly bite; *itch»; «to itch, irritate»; «fly»
+P5Z7J [comp] «by that means» ⟵ «by that means» + «instrumental» + «that, it»
+XJ5TK [deri] «shawl, wrap, plaid» ⟵ √ «wrap»
+FATR5 [comp] «mile» ⟵ «league; stop, pause» + «three»
+60Z88 [deri] «to drip» ⟵ √ «drip»  | гнездо: «to (continuously) drip, drip-drop»; «[small] drop, drop of water»

@@ -1,0 +1,242 @@
+=== Z085 — разметка: балл 1, механизм img, мотив: несомое рядом — равноценное; лат. conferre; сочинено
+[3202643599] ᴺS. asgolui «equivalent, (lit.) beside-bear-able» (adj)
+  источники: 
+  элементы: ✶ AS², ᴺS. col-, S. -ui
+  [670684409] G. argulthion «equal, equivalent» (adj)
+    источники: GL/20.0801, GL/43.3308
+    заметка Eldamo (Пол Штрак): <p>A word appearing in the <i>Gnomish Lexicon</i> of the 1910s given as G. <i><a l="g" v="argulthion">argulthion</a></i> “equal, equivalent” combining G. <i><a l="g" v="ar-">ar-</a></i> “beside” and G. <i><a l="g" v="gultha-">gultha-</a></i> “bear up” (GL/20, 38), so meaning something like “*beside-bear-able”.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would update the word to ᴺS. <i><a l="ns" v="asgolui">asgolui</a></i> “equivalent, (lit.) beside-bear-able” based on later √<i><a l="p" v="AS²">AS</a></i> “beside” and √<i><a l="p" v="KOL">KOL</a></i> “bear”.</p>
+[1944887875] √AS² «beside» (root)
+  источники: VT47/31.0406, VT48/25.2810
+  заметка Eldamo (Пол Штрак): <p>As discussed in the entry for √<i><a l="p" v="AR">AR</a></i>, for a considerable time in Tolkien’s life the basis for the word “and” was the root √<i>AR</i> with the sense “beside”, so that Q. <i>A ar B</i> “A and B” originally had the sense “A beside B”. However, at some point during the writing of the <i>Lord of the Rings</i> he decided that the Sindarin word for “and” was <i><a l="s" v="a¹">a</a></i>, making √<i>AR</i> no longer suitable for its etymology.</p> <p>From this point forward Tolkien toyed with two possible roots for “beside; and”, either √<i>AD</i> and √<i>AS</i>, with another option √<i><a l="p" v="ÑAR">ÑAR</a></i> considered and rejected in 1957 (PE17/169). It seems Tolkien vacillated between the √<i>AD</i> and √<i>AS</i>, so an exact timeline is hard to nail down. Their primary difference would be in the prevocalic form of Sindarin “and”: either <i>edhil adh edain</i> [<i>ada</i> &gt; <i>aða</i>] or <i>edhil ah edain</i> [<i>asa</i> &gt; <i>aha</i>] for “elves and men”. The most detailed breakdown of these two possibilities appeared in Tolkien’s notes on words in <i>The Lord of the Rings</i>, probably written in the late 1950s (PE17/41). In these notes he kept flipping back and forth between ancient <i>asa</i> and <i>ada</i>, though ultimately settling on <i>ada</i>.</p> <p>However, <i>ah</i> appeared in the title of the document <i><a l="s" v="Athrabeth Finrod ah Andreth">Athrabeth Finrod ah Andreth</a></i> “The Debate of Finrod and Andreth” most likely written in 1959 (MR/329), and in a 1968 note Tolkien said the primitive form was <i>as</i> with S. <i>ah</i> “and” before vowels and <i>a</i> before consonants (VT43/30). So either Tolkien reversed himself again and adopted √<i>AS</i>, or he continued to vacillate. For purposes of Neo-Eldarin, I thi …
+  [1978287305] √AD(A) «by (the side of), beside, alongside; against, opposed to, opposite» (root)
+    источники: PE17/071.0808, PE17/145.2701, PE17/145.4701, VT43/33.1503, VT49/25.3001, VT49/25.3009
+    [3057626915] √ÑAR «by, beside, near» (root)
+      источники: PE17/169.2401, PE17/169.2601
+      [1270529817] ᴱ√ASA «*beside, close to» (root)
+        источники: GL/48.2510, QL/033.0701
+[1332357037] ᴺS. col- «to bear, carry, wear» (vb)
+  источники: 
+  от: ✶ KOL
+  заметка Eldamo (Пол Штрак): <p>A neologism based on the root √<i><a l="p" v="KOL">KOL</a></i> “bear, carry, wear”. I first saw it proposed by David Salo in the <i><a ref="VQP">VinQuettaParma Wiki</a></i> (VQP).</p>
+[2511870571] S. -ui «-ful, having quality, adjective suffix; [as verbal suffix] possibility, suitability, *-able» (suf)
+  источники: PE17/087.0604, PE17/144.4515, PE17/173.3302, RC/765.2005, RGEO/66.3407, VT41/10.0304-2, VT42/10.2011, VT42/10.2903, VT42/10.3401, VT42/25.1608, VT42/25.1608-2, VT42/26.1611 …
+  [1866456821] N. -ui «adjective suffix» (suf)
+    источники: Ety/BAN.061-2, Ety/GYEL.014-2, Ety/IS.030-2, Ety/KURÚM.009-2, Ety/MEL.047-2, Ety/MIL-IK.025-2, EtyAC/REG.029-3
+    [2503648991] ᴱN. -ui «adjective suffix» (suf)
+      источники: PE13/148.1701-1
+
+=== Z086 — разметка: балл 1, механизм img, мотив: побочное событие — боковой поток, ср. англ. sidebar; сочинено
+[4140997151] ᴺQ. assir «sideflow, sidebar, concurrent event, (lit.) by-flow» (n)
+  источники: 
+  элементы: Q. ar-, ✶ SIR
+  заметка Eldamo (Пол Штрак): <p>A neologism for a “sidebar, sideflow” coined by Röandil posted on 2026-04-18 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="ar-">ar-</a></i> “beside” and √<i><a l="p" v="SIR">SIR</a></i> “flow”, so more literally “by-flow”. Technically it refers to a sideflow or second channel of a river, but can be used for any concurrent event or side element, such as a sidebar in a body of text.</p>
+[111268799] Q. ar- «by-, beside, near» (pref)
+  источники: PE17/071.0904-1, PE17/169.2405, PE17/169.2603, VT42/17.2812
+  элементы: Q. ar(a)
+  заметка Eldamo (Пол Штрак): <p>This prefix appeared in <i>The Etymologies</i> of the 1930s as the prefixal form of the preposition ᴹQ. <i><a l="mq" v="ara">ara</a></i> under the root ᴹ√<i><a l="mp" v="AR²">AR²</a></i> “beside, outside”, most notably as an element in ᴹQ. <i><a l="mq" v="Arvalin">Arvalin</a></i> “Outside Valinor” (Ety/AR²). In this entry Tolkien said that “in Q this is purely local in sense”, which seems to mean <i>ar-</i> means “outside” only in the limited sense “*outside but nearby”. See also the later name <i><a l="q" v="Araman">Araman</a></i> “Outside Aman”, where the prefix also seems to mean “*just outside” (SA/ar).</p> <p>This prefix reappeared in Notes on Names (NN) written in 1957, where it was derived from √<i><a l="p" v="ÑAR">ÑAR</a></i> {“near, by, beside” &gt;&gt;} “by” (PE17/169). The prefix was mentioned again in notes from around 1964 where Tolkien said it was “equivalent more or less to English ‘by-’, as in <i>Arvernien</i> ‘(the land) beside the Verna’ (PE17/71)”. It appeared once more in notes from the late 1960s on <i>The Rivers and Beacon-hills of Gondor</i>, where Tolkien indicated it could be an element in <i><a l="s" v="Arnen">Arnen</a></i> “beside the water”, but said that “<i>ar-</i> in this sense is Quenya, not Sindarin” (VT42/17).</p> <p><b>Conceptual Development:</b> A prefixal form <i>ari-</i> of the adverb ᴱQ. <i><a l="eq" v="are¹">are</a></i> “beside, along” appeared in the <i>Qenya Lexicon</i> of the 1910s under the early root ᴱ√<i><a l="ep" v="ƷARA">ƷARA</a></i> “spread, extend sideways” (QL/32).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I think the primary meaning of this prefix is “beside, by, near”, but it can also mean “outside” in the limited sense “just outside, outside but near”.</p>
+  [4178013761] ᴹQ. ar- «outside, beside» (pref)
+    источники: Ety/AR².008
+[4221440689] √SIR «flow» (root)
+  источники: PE22/135.0112, SA/sîr.005
+  заметка Eldamo (Пол Штрак): <p>The root √<i>SIR</i> and similar roots meant “flow” for most of Tolkien’s life. The earliest form of this root was ᴱ√<i><a l="ep" v="SIÐI">SIŘI</a></i> [SIÐI] “flow” in the <i>Qenya Lexicon</i> of the 1910s with variant <i>sini</i> and derived forms like ᴱQ. <i><a l="eq" v="sindi">sindi</a></i> “river” and ᴱQ. <i><a l="eq" v="síre">síre</a></i> “stream” (QL/84). The latter word became “river” in Tolkien’s later writings, and words appearing in the contemporaneous <i>Gnomish Lexicon</i> like G. <i><a l="g" v="sîr">sîr</a></i> “river” and G. <i><a l="g" v="siriol">siriol</a></i> “flowing” (GL/67-68) rather than **<i>sidh-</i> indicate Tolkien very early revised the root to *ᴱ√<i>SIRI</i>. Indeed, the root was ᴹ√<i><a l="mp" v="SIR">SIR</a></i> “flow” in <i>The Etymologies</i> of the 1930s, and the root appeared with this form and essential meaning several times in Tolkien’s later writings (PE22/127, 135).</p>
+  [2744327251] ᴹ√SIR «flow» (root)
+    источники: Ety/ET.028, Ety/SIR.001, PE22/127.4913
+    [3244599467] ᴱ√SIÐI «flow» (root)
+      источники: LT1A/Sirion.004, QL/084.2001, QL/084.2003
+      [2288566699] ᴱ√SIŘI «flow» (root)
+        источники: 
+        см.: ᴱ✶ SIÐI
+
+=== Z087 — разметка: балл 1, механизм img, мотив: отомстить — сделать в ответ (ср. pay back); сочинено
+[2236455535] ᴺQ. atacar- «to revenge, (lit.) back-make» (vb)
+  источники: 
+  элементы: Q. at(a)-, Q. car-
+[2205424493] Q. at(a)- «double, second time» (pref)
+  источники: PE17/166.3912, PE17/166.3914, RC/728.1001-1, VT49/11.0203-1
+  заметка Eldamo (Пол Штрак): <p>A prefix for “double” based on √<i><a l="p" v="AT">AT</a></i> of similar meaning used in various words like <i><a l="q" v="atendëa">atendëa</a></i> “double-middle” (RC/728) and <i><a l="q" v="atamaitë">atamaitë</a></i> “two-handed” (PE17/162). In notes from around 1959 Tolkien said it could also be used for “again”, but “only in literal sense of second time, double” (PE17/166). Compare <i><a l="q" v="ataquanta-">ataquanta-</a></i> “refill” = “fill a second time” vs. the more ordinary word for “refill” = <i><a l="q" v="enquanta-">enquanta-</a></i>.</p> <p><b>Conceptual Development:</b> <i>The Etymologies</i> of the 1930s translated the prefix ᴹQ. <i><a l="mq" v="at(a)-">at(a)-</a></i> as “back, again, re-” under the root ᴹ√<i><a l="mp" v="AT">AT(AT)</a></i>, which in this document was glossed “again, back” (Ety/AT(AT)). This distinction can be seen in 1940s ᴹQ. <i><a l="mq" v="attul-">at-tul-</a></i> “return” vs. later <i><a l="q" v="entul-">entul-</a></i> from the 1950s and 60s. Earlier still the <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="at-">at-</a></i>, <i>att-</i>, or <i>atta-</i> “bi-, twi-” under the early root ᴱ√<i><a l="ep" v="ATA¹">ATA</a></i> “dual” (QL/33).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use <i>at(a)-</i> mainly in the sense “double, bi-, twi-”, and would only use it for the sense “re-” in the limited sense “do a second time” as described above. However, based on its meaning in <i>The Etymologies</i>, <i>at(a)-</i> is popular as a prefix for “re-” in many neologisms, but I would avoid this because these 1930s glosses predate Tolkien’s introduction of <i><a l="q" v="en-">en-</a></i> “re-”.</p>
+  [2331478487] ᴹQ. at(a)- «back, again, re-» (pref)
+    источники: Ety/AT(AT).007, Ety/AT(AT).008, Ety/TATA.033
+    [312598853] ᴱQ. at- «bi-, twi-» (pref)
+      источники: GL/17.2008, QL/033.2501, QL/033.2502, QL/033.2503
+      [1143759813] ᴱQ. att(a)- «bi-, twi-» (pref)
+        источники: 
+        см.: ᴱQ. at-
+[452504165] Q. car- «to do, make» (vb)
+  источники: NM/239.2612, PE17/058.1617, PE17/068.1405, PE17/068.1504, PE17/068.1805, PE17/068.2004, PE17/074.0902, PE17/094.0902, PE17/094.0903, PE17/129.2801, PE17/129.3714, PE17/129.3915 …
+  заметка Eldamo (Пол Штрак): <p><i>Car-</i> is the Quenya verb for “do, make”, derived from the root √<i><a l="p" v="KAR">KAR</a></i> of the same meaning, and was very well established in Tolkien’s mind. ᴱQ. <i><a l="eq" v="kara-">karin</a></i> “I do, make” dates back all the way to the <i>Qenya Lexicon</i> of the 1910s (QL/45), and appeared regularly in Tolkien’s writings thereafter. Tolkien frequently used <i>car-</i> in examples of conjugating <a l="q" v="basic verbs">basic verbs</a>, so the inflections of <i>car-</i> are pretty representative of Tolkien’s evolving notations of the Quenya verb system.</p> <p>The English verb “do” has many specialized functions, such as in the formation of questions like “do you want to go?”. Quenya <i>car-</i> does not share many of those functions. Quenya <i>car-</i> serves as a “generic action” verb, in some sense acting like verbal pronoun, which can be substituted for a more specific verb. For example, in phrases like <i><a l="q" v="A carnë ta yallë B (carnë)">A carnë ta yallë B (carnë)</a></i> “A did that as / like B (did)” (PE17/74) or <i><a l="q" v="ecuva nin carë sa nöa">ecuva nin carë sa nöa</a></i> “I may do that tomorrow” (VT49/20), the verb <i>car-</i> is a placeholder for the specific action done, in the same way that <i>ta</i> and <i>sa</i> is a pronominal placeholder for the action as a noun.</p> <p>The English verb “do” often requires a generic object like “it”, but that is not the case for Quenya <i>car-</i>: consider English “don’t do it” [with object] vs. Quenya <i><a l="q" v="áva carë">áva carë</a></i> [without object] (WJ/371) or the Quenya phrase <i><a l="q" v="á carë (sí) ancárië">á carë ancárië</a></i> “try harder” (PE17/94), more literally “*do [it] with more doing”. When <i>car-</i> has a specific direct object, it generally has the sen …
+  [2361973131] ᴹQ. kar- «to do, make, build» (vb)
+    источники: Ety/KAR.045, Ety/KAR.046, LR/047.03031, LR/056.29081, LR/072.0904, LR/072.1303, LR/072.3702, PE17/014.0901, PE22/097.1211, PE22/099.0505, PE22/099.0605, PE22/099.0812 …
+    [4019333623] ᴱQ. kara- «to do, make» (vb)
+      источники: PE14/058.1803, PE14/058.1805, PE14/084.2505, PE15/71.4406, PE15/71.4501, PE15/71.4602, PE15/71.4707, QL/045.3001, QL/045.3003, QL/045.3101-1
+
+=== Z088 — разметка: балл 1, механизм img, мотив: упомянуть — назвать ещё раз; сочинено
+[2642282523] ᴺQ. atesta- «to mention» (vb)
+  источники: 
+  элементы: Q. at(a)-, ᴹQ. esta-¹
+[2205424493] Q. at(a)- «double, second time» (pref)
+  источники: PE17/166.3912, PE17/166.3914, RC/728.1001-1, VT49/11.0203-1
+  заметка Eldamo (Пол Штрак): <p>A prefix for “double” based on √<i><a l="p" v="AT">AT</a></i> of similar meaning used in various words like <i><a l="q" v="atendëa">atendëa</a></i> “double-middle” (RC/728) and <i><a l="q" v="atamaitë">atamaitë</a></i> “two-handed” (PE17/162). In notes from around 1959 Tolkien said it could also be used for “again”, but “only in literal sense of second time, double” (PE17/166). Compare <i><a l="q" v="ataquanta-">ataquanta-</a></i> “refill” = “fill a second time” vs. the more ordinary word for “refill” = <i><a l="q" v="enquanta-">enquanta-</a></i>.</p> <p><b>Conceptual Development:</b> <i>The Etymologies</i> of the 1930s translated the prefix ᴹQ. <i><a l="mq" v="at(a)-">at(a)-</a></i> as “back, again, re-” under the root ᴹ√<i><a l="mp" v="AT">AT(AT)</a></i>, which in this document was glossed “again, back” (Ety/AT(AT)). This distinction can be seen in 1940s ᴹQ. <i><a l="mq" v="attul-">at-tul-</a></i> “return” vs. later <i><a l="q" v="entul-">entul-</a></i> from the 1950s and 60s. Earlier still the <i>Qenya Lexicon</i> of the 1910s had ᴱQ. <i><a l="eq" v="at-">at-</a></i>, <i>att-</i>, or <i>atta-</i> “bi-, twi-” under the early root ᴱ√<i><a l="ep" v="ATA¹">ATA</a></i> “dual” (QL/33).</p> <p><b>Neo-Quenya:</b> For purposes of Neo-Quenya, I would use <i>at(a)-</i> mainly in the sense “double, bi-, twi-”, and would only use it for the sense “re-” in the limited sense “do a second time” as described above. However, based on its meaning in <i>The Etymologies</i>, <i>at(a)-</i> is popular as a prefix for “re-” in many neologisms, but I would avoid this because these 1930s glosses predate Tolkien’s introduction of <i><a l="q" v="en-">en-</a></i> “re-”.</p>
+  [2331478487] ᴹQ. at(a)- «back, again, re-» (pref)
+    источники: Ety/AT(AT).007, Ety/AT(AT).008, Ety/TATA.033
+    [312598853] ᴱQ. at- «bi-, twi-» (pref)
+      источники: GL/17.2008, QL/033.2501, QL/033.2502, QL/033.2503
+      [1143759813] ᴱQ. att(a)- «bi-, twi-» (pref)
+        источники: 
+        см.: ᴱQ. at-
+[2392950285] ᴹQ. esta-¹ «to name» (vb)
+  источники: Ety/ES.005, EtyAC/ES.009, PE22/124.2206, PE22/124.2302-1, PE22/124.4014, PE22/124.4017
+
+=== Z089 — разметка: балл 1, механизм img, мотив: обсуждать — перекидываться словами туда-сюда; сочинено
+[1611937739] ᴺS. athrabed- «to discuss, exchange words» (vb)
+  источники: 
+  элементы: S. athra-¹, S. ped-
+[2801522269] S. athra-¹ «to cross (to and fro)» (vb)
+  источники: PE17/014.3402, PE17/014.3801, PE17/014.4001
+  заметка Eldamo (Пол Штрак): <p>A verb for “to cross (to and fro)” based on the root √<i><a l="p" v="THAR¹">THAR</a></i>, also used as a prefix (PE17/14).</p> <p><b>Conceptual Development:</b> The Early Noldorin Dictionary of the 1920s had ᴱN. <i><a l="en" v="athra-">athra-</a></i> “to face, look in a certain direction, oppose” &lt; ᴱON. <i>anthra-</i> based on ᴱN. <i><a l="en" v="ant">ant</a></i> “face, front”.</p> <p><b>Neo-Sindarin:</b> For purposes of Neo-Sindarin, I would assume this verb (and prefix) is used for either crossing back and forth as in <i><a l="s" v="athrabeth">athrabeth</a></i> “conversation”, or a static crossing such as <i>i iant athra i hîr</i> “the bridge crosses the river”. For crossing in a single direction, I would use [N.] <i><a l="n" v="athrada-">athrada-</a></i> “to cross, traverse”, as in <i>i adan athrada i eryd</i> “the man crosses the mountains [one way]”. For the Early Noldorin sense “to face” I would use ᴺS. <i><a l="ns" v="nevra-">nevra-</a></i>.</p>
+  [405874769] ᴱN. athra- «to face, look in a certain direction, oppose» (vb)
+    источники: PE13/160.1701, PE13/160.1703, PE13/160.1901, PE13/160.1903, PE13/160.1905, PE13/160.2001, PE13/160.2003, PE13/160.2005
+[599418975] S. ped- «to say, speak» (vb)
+  источники: Let/424.3601, LotR/0305.0502-1, LotR/0308.2311-1, PE17/018.1406, PE17/040.2602, PE17/040.2606, PE17/144.3806, PE17/145.0204-2, PE17/167.1004-2, PE23/143.1302, SA/quen.024, VT41/11.2503 …
+  [3127212035] N. ped- «to speak» (vb)
+    источники: TI/182.1705
+    [2429939679] ᴱN. ped- «to say» (vb)
+      источники: PE13/132.4205, PE13/152.1001, PE13/152.1004, PE13/152.1007, PE13/152.1102, PE13/152.1105, PE13/152.1107, PE13/152.1202, PE13/152.1204, PE13/164.8001, PE13/164.8101, PE13/164.8102 …
+      от: ᴱ✶ QETE
+      [2083592697] G. cwed- «to say, tell» (vb)
+        источники: GL/28.4801, GL/28.4803, GL/28.4806, LT2A/Tôn a Gwedrin.059, LT2A/Tôn a Gwedrin.061
+
+=== Z090 — разметка: балл 1, механизм img, мотив: музей — дом ушедшего, былого; сочинено
+[3989322505] ᴺQ. autamar «museum, (lit.) hall of the past» (n)
+  источники: 
+  элементы: Q. auta-¹, Q. mar(da)
+[3752445525] Q. auta-¹ «to go (away), depart, leave; to pass away, disappear, be lost» (vb)
+  источники: LotR/0377.3005, PE17/063.2102, PE17/063.2109, PE17/063.2112, PE17/063.2201, PE17/063.2205, PE17/063.2301, PE17/063.2402, PE17/063.2413-2, PE17/063.2802, PE17/063.2804, PE17/063.2806 …
+  заметка Eldamo (Пол Штрак): <p>A rather irregular verb whose base meaning is “go (away), depart, leave” and by extension with the senses “pass away, disappear, be lost”, derived from the invertible root √<i><a l="p" v="WĀ/AWA">WĀ/AWA</a></i> “away” (PE17/63; WJ/366). Its most notable use is in the <i><a l="q" v="Namárië">Namárië</a></i> poem where it appeared in its plural <a l="q" v="perfect">perfect</a> form <i>avánier</i> “have passed” (LotR/377). The related adjective <i><a l="q" v="vanwa">vanwa</a></i> “lost, departed, vanished” appeared in the same poem. Tolkien’s desire to retain the forms <i>avánie</i> and <i>vanwa</i> likely influenced his investigation of this verb; its conceptual development is quite complex (see below).</p> <p>The irregularity of this verb is due to some of its tenses being based on √<i>AW</i>, and others on √<i>WĀ</i>. Starting in the late 1950s he usually represent the base verb stem as <i>auta-</i> (PE17/63; PE22/164; WJ/366), such as in <i><a l="q" v="auta i lómë"><u>auta</u> i lómë</a></i> “the night <u>is passing</u>” from <i>The Silmarillion</i> (S/190). The stem form <i>auta-</i> was based on √<i>AW</i> + <i>tă</i>, similar to other verbs whose roots ended in <i>y/w</i> which usually required a formative suffix like ✶<i><a l="p" v="-tă">-tă</a></i> (PE22/156). Such <a l="q" v="half-strong verbs">“half-strong” verbs</a> normally had past forms with nasal-infixion before the formative suffix, in this case with primitive ✶<i><a l="p" v="awta-">áwa-n-tē</a></i> becoming modern <i>öante</i> because <a l="aq" v="[j], [w] often reduced between vowels">ancient <i>awa</i> become <i>öa</i></a> in Quenya’s phonetic history (WJ/366-367). Tolkien posited similar perfect forms <i>öantie</i> or <i>öávie</i> (WJ/366; PE17/148; PE22/164).</p> <p>In the <i>Quendi and Eldar</i> e …
+  [864466721] Q. ava-³ «to depart, go away, disappear, be lost» (vb)
+    источники: PE17/063.3106, PE17/063.3202, PE17/063.3204, PE17/063.3207, PE17/063.3209, PE17/063.3211
+    [3040707703] ᴹQ. auta-¹ «to go away» (vb)
+      источники: PE19/045.1712, PE19/045.1811
+[131359355] Q. mar(da) «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home» (n)
+  источники: MR/385.1602, PE17/064.0210, PE17/064.0212, PE17/064.0214, PE17/064.0902, PE17/064.0906, PE17/064.3102-1, PE17/107.1708, PE17/107.3208, PE17/163.3417, PE17/163.3417-2, PE17/163.3501 …
+  заметка Eldamo (Пол Штрак): <p>A word for “dwelling, mansion, hall” derived from √<i><a l="p" v="MBAR">MBAR</a></i> “dwell” (PE17/64), most notably as an element in <i><a l="q" v="oromar">oromardi</a></i> “lofty halls” in the <i><a l="q" v="Namárië">Namárië</a></i> “poem” (LotR/377). Its plural <i>mardi</i> indicates a stem form of <i>mard-</i>, but its uninflected form appeared as both short <i>mar</i> (PE17/64, 163-4; PE21/80) and longer <i>marda</i> (PE17/107; PE21/76). Tolkien described its meaning more precisely in some notes from the 1960s:</p> <blockquote>The derivative form *<i>mbardā</i> became in Quenya <i>marda</i>: “a thing or place dwelt in, dwelling” and since it could be applied to the actual dwelling-places or buildings (alone or grouped) approached the sense “house”. Though it did not in fact refer to “buildings”, and could equally well be applied to dwelling-places of natural origin, such as caves or groves (PE17/107).</blockquote> <p>And in an earlier version of these notes:</p> <blockquote>The usual word in Eldarin for a “home”, as the established residence of a family consisting of one or more associated buildings, was *<i>mbā̆r</i> (stem <i>mbăr-</i>), and *<i>mbardā</i> (an adjectival formation). In Q <i>mar</i> (stem <i>mard-</i>), a blending of the two, was used like “residence”, usually with a defining genitive, for the “great house” of a family (PE17/164).</blockquote> <p>In Tolkien’s later writings, it seems this word was distinct from and coexisted with Q. <i><a l="q" v="már">már</a></i> (<i>mar-</i>) “home” (PE17/106, 164).</p> <p><b>Conceptual Development:</b> This word for “dwelling” was often intermingled and confused with <i><a l="q" v="már">már</a></i> “home”, making its conceptual development difficult to trace. There are some other earlier words for which some  …
+  [4517513] ᴹQ. marta² «home» (adv)
+    источники: PE21/25.3210, PE21/27.0402
+    от: ᴹ✶ MBAR
+    [2812135357] ᴱQ. marda «world» (n)
+      источники: GL/18.3602, LT1A/Eldamar.046, PE12/024.1309, PE12/024.1311, PE15/79.2004
+      [2097643605] ᴱQ. mára² «*world» (n)
+        источники: 
+        см.: ᴱQ. marda
+
+=== Z091 — разметка: балл 1, механизм img, мотив: избегать — отказываться повернуться навстречу; сочинено
+[1275104577] ᴺQ. avanev- «to avoid, (lit.) refuse to face» (vb)
+  источники: 
+  элементы: Q. ava-¹, ✶ NEB
+[2904641837] Q. ava-¹ «to refuse, forbid» (vb)
+  источники: PE22/162.4915, PE22/162.4916, PE22/162.4917, PE22/162.4918, PE22/162.4919, PE22/162.4920, PE22/162.4921, PE22/163.2105, PE22/164.0407, PE22/164.0408, PE22/164.0409, PE22/164.0410 …
+[677126175] √NEB «turn towards (speaker)» (root)
+  источники: PE17/027.1412, PE17/027.1902, PE17/167.3201
+  заметка Eldamo (Пол Штрак): <p>A root glossed “turn towards (speaker)” appearing in notes on the words and phrases in <i>The Lord of the Rings</i> from the late 1950s or early 1960s serving as the basis for <i><a l="s" v="nef">nef</a></i> “on this (the speaker’s) side” (PE17/27). It replaced a deleted form √<i>NIB</i>, indicating it likely replaced the root ᴹ√<i><a l="mp" v="NIB">NIB</a></i> “face, front” from <i>The Etymologies</i> of the 1930s which had derivatives like Dor. <i><a l="ilk" v="nef">nef</a></i> “face”, Dor. <i><a l="ilk" v="nivra-">nivra-</a></i> “to face, go forward”, and N. <i><a l="n" v="nîf">nîf</a></i> “front, face” (Ety/NIB); the last of these could still be derived from √<i>NEB</i> &gt; <i>nēbe</i> &gt; S. <i>nîf</i>.</p>
+  [1604995621] ᴹ√NIB «face, front» (root)
+    источники: Ety/NIB.001, Ety/RAD.011, Ety/ROS².011, Ety/RĪ.012, EtyAC/NIB.018
+
+=== Z092 — разметка: балл 1, механизм img, мотив: скелет — костяная земля тела; сочинено
+[1263421713] ᴺQ. axosta «skeleton» (n)
+  источники: 
+  элементы: Q. axo¹, Q. -sta¹
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Ellanto posted on 2024-01-17 in the Vinyë Lambengolmor Discord Server (VLDS), a combination of <i><a l="q" v="axo¹">axo</a></i> “bone” with the collective suffix <i><a l="q" v="-sta¹">-sta¹</a></i>.</p>
+[2818364785] Q. axo¹ «bone» (n)
+  источники: MC/222.3301, MC/223.3102
+  от: ᴺ✶ askō
+  заметка Eldamo (Пол Штрак): <p>A word for “bone” appearing in the <i><a l="q" v="Markirya">Markirya</a></i> poem from the 1960s in its plural form <i>axor</i> (MC/222-223). It might be related (conceptually if not etymologically) to the root √<i><a l="p" v="AKAS">AKAS</a></i> “neck, ridge” (PE17/92).</p> <p><b>Conceptual Development:</b> A similar word ᴱQ. <i><a l="eq" v="as">as</a></i> (<i>ass-</i>) bone dates all the way back to the <i>Qenya Lexicon</i> of the 1910s (QL/33). The locative plural of this noun <i>assari</i> “of bones” appeared in the <i><a l="eq" v="Oilima Markirya">Oilima Markirya</a></i> poem written around 1930. The form ᴹQ. <i><a l="mq" v="asto²">astŭ-</a></i> “bone” appeared in the <i>Declension of Nouns</i> from the early 1930s (PE21/27).</p> <p><b>Neo-Quenya:</b> While this word could be derived from *<i>aksō</i>, I prefer to assume it is derived from *ᴺ✶<i><a l="np" v="askō">askō</a></i> with metathesis <i>sk</i> &gt; <i>ks</i> in Quenya. This makes it more etymologically distinct from <i><a l="q" v="axë">axë</a></i> “neck” and also allows a (Neo) Sindarin form ᴺS. <i><a l="ns" v="asg">asg</a></i> “bone”, since a Sindarin derivative of *<i>aksō</i> would collide with S. <i><a l="s" v="ach¹">ach</a></i> “neck”.</p>
+  [4124171555] ᴹQ. asto² «bone» (n)
+    источники: PE21/27.1506
+    [3091502115] ᴱQ. as «bone» (n)
+      источники: MC/214.1602, QL/033.0101, QL/033.0102
+[3478821551] Q. -sta¹ «land, *part» (suf)
+  источники: UT/165.2608-2, UT/165.2701-2, UT/165.2703-3, UT/165.2705-3, VT39/16.2402-1, VT39/20.3209, VT42/30.1812
+  от: ✶ -stā
+  заметка Eldamo (Пол Штрак): <p>A collective suffix appearing in words like <i><a l="q" v="quentasta">quentasta</a></i> “historical account” = “any particular arrangement (by some author) of a series of records or evidences” (VT39/16). In 1998 Carl Hostetter suggested it was connected to the Sindarin class plural suffix <i><a l="s" v="-ath">-ath</a></i> (VT39/20 note #27), a suggestion that was confirmed by the 2013 publication of <i>Primitive Quendian Structure</i> (written by Tolkien in 1936), which had <i>-tta</i>, <i>-sta</i> being Quenya suffixes for “close grouping” connected to the Ilkorin and Noldorin class plural <i><a l="n" v="-ath">-ath</a></i>, both vaguely related to duals (PE21/57).</p> <p>However, the root √<i><a l="p" v="SAT">SAT</a></i> also meant “space, place; divide, mark off” (VT42/19) or “divide, apportion”, and as such <i>-sta</i> sometimes meant “part” as in fraction words like <i><a l="q" v="nel(d)esta">nel(d)esta</a></i> “one third”, or in names of the regions within Númenor such as <i><a l="q" v="Orrostar">Orrostar</a></i> “Eastlands” or <i><a l="q" v="Forostar">Forostar</a></i> “Northlands” (UT/165), more literally “*East-parts” and “*North-parts”. Compare also <i><a l="q" v="asta">asta</a></i> “month” = “*year-part” (LotR/1108; VT48/11). That means the suffix <i>-sta</i> sometimes means “collection” and sometimes means “division”, depending on context.</p> <p><b>Conceptual Development:</b> Fraction words in the 1920s used ᴱQ. <i><a l="eq" v="-sto">-sto</a></i> or <i><a l="eq" v="-nto">-nto</a></i> (PE14/51, 84).</p>
+  [3453792349] ᴹQ. -sta¹ «close grouping» (suf)
+    источники: PE18/035.0712, PE21/57.2106, PE21/57.2107
+    [1035611751] ᴱQ. -sto «fraction suffix» (suf)
+      источники: PE14/084.3003-2, PE14/084.3503-2, PE14/084.3603-2
+      [1430402179] ᴱQ. -nto «fraction suffix» (suf)
+        источники: PE14/051.2202-2, PE14/085.0503-2
+    [3460856881] ᴹQ. -esta «*close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+    [3275126639] ᴹQ. -tta «close grouping» (suf)
+      источники: 
+      см.: ᴹQ. -sta¹
+
+=== Z093 — разметка: балл 1, механизм img, мотив: послушный — прилипающий к приказу, ср. англ. adhere; сочинено
+[3923884485] ᴺQ. canwahimya «obedient» (adj)
+  источники: 
+  элементы: Q. canwa¹, ᴹQ. him-
+  [3727159461] ᴺQ. canwacimya «obedient» (adj)
+    источники: 
+    элементы: Q. canwa¹, ᴱQ. kim-
+[3579488663] Q. canwa¹ «announcement, order» (n)
+  источники: PM/362.0311
+[1472988455] ᴹQ. him- «to adhere» (vb)
+  источники: PE22/103.0811, PE22/103.0813, PE22/103.0814, PE22/107.1704
+
+=== Z094 — разметка: балл 1, механизм img, мотив: большая пила — пила с клыками (зубья); неологизировано с новой этимологией
+[1290847851] ᴺQ. carcasarma «large saw» (n)
+  источники: 
+  элементы: Q. carca, ᴺQ. sarma
+  [2380796443] ᴱQ. karkasarma «large saw» (n)
+    источники: QL/048.7901
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="karkasarma">karkasarma</a></i> “a large saw” in the <i>Qenya Lexicon</i> of the 1910s, a combination of ᴱQ. <i><a l="eq" v="karka">karka</a></i> “fang” and ᴱQ. <i><a l="eq" v="sarma">sarma</a></i> “saw” (QL/48).</p> <p><b>Neo-Quenya:</b> Since Q. <i><a l="q" v="carca">carca</a></i> “fang” appears in Tolkien’s later writings and I retain ᴺQ. <i><a l="nq" v="sarma">sarma</a></i> “saw” for purposes of Neo-Quenya, I would retain ᴺQ. <i><a l="nq" v="carcasarma">carcasarma</a></i> “large saw” as well.</p>
+[3837352769] Q. carca «fang; [sharp] rock» (n)
+  источники: MC/222.1302, SA/carak.008
+  заметка Eldamo (Пол Штрак): <p>A word for “fang” (CA/carak), “tooth” (Ety/KARAK), or “tusk” (QL/48), derived from the root √<i><a l="p" v="KARAK">KARAK</a></i> of similar meaning (Ety/KARAK). In the <i><a l="q" v="Markirya">Markirya</a></i> poem from the 1960s, this word was used for “rocks” in the phrase <i><a l="q" v="ninqui carcar yarra">ninqui carcar yarra</a></i> “the white rocks snarling” (MC/222), but very likely this use was metaphorical for sharp rocks; in the version of the poem from around 1930, the phrase used the more ordinary word for “rocks”: ᴱQ. <i><a l="eq" v="ondo">ondoli</a></i> (MC/213). Likely the word <i>carca</i> is used mainly for the sharp teeth (fangs) of carnivorous animals, as opposed to ᴹQ. <i><a l="mq" v="nelet">nelet</a></i> (<i>nelc-</i>) as the more ordinary word for “tooth”.</p> <p><b>Conceptual Development:</b> The word ᴱQ. <i><a l="eq" v="karka">karka</a></i> dates all the way back to the <i>Qenya Lexicon</i> of the 1910s where it was glossed “fang, tooth, tusk” and derived from the early root ᴱ√<i><a l="ep" v="KṚKṚ">KṚKṚ</a></i> (QL/48). It also appeared in the contemporaneous <i>Poetic and Mythological Words of Eldarissa</i> with the gloss “fang” (PME/48). ᴹQ. <i><a l="mq" v="karka">karka</a></i> “tooth” appeared in <i>The Etymologies</i> of the 1930s under the root ᴹ√<i><a l="mp" v="KARAK">KARAK</a></i> “sharp fang, spike, tooth” (Ety/KARAK); an earlier version of this entry gave the root (and <i>karka</i>?) the glosses “tooth, spike, peak” (EtyAC/KARAK).</p> <p>The noun <i>carca</i> is only directly attested in later writings in the 1960s <i><a l="q" v="Markirya">Markirya</a></i> poem, as noted above, but other √<i><a l="p" v="KARAK">KARAK</a></i> derivatives appeared regularly in the 1950s and 60s, such as S. <i><a l="s" v="carch">carch</a></i> “fang” and S …
+  [454526847] ᴹQ. karka «tooth» (n)
+    источники: Ety/KARAK.035, EtyAC/KARAK.021
+    [4130595327] ᴱQ. karka «fang, tooth, tusk» (n)
+      источники: LT2A/Karkaras.043, PME/048.8302, QL/048.7501
+[410957659] ᴺQ. sarma «saw» (n)
+  источники: 
+  от: ✶ THAR¹
+  [787256285] ᴱQ. sarma «saw» (n)
+    источники: QL/048.7901-2, QL/082.1901
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="sarma">sarma</a></i> “a saw” in the <i>Qenya Lexicon</i> of the 1910s, a noun form of ᴱQ. <i><a l="eq" v="sara-">sara-</a></i> “saw” under the root ᴱ√<i><a l="ep" v="ÞARA">SARA</a></i> of the similar meaning (QL/82).</p> <p><b>Neo-Quenya:</b> Since I retain ᴺQ. <i><a l="nq" v="sara-">sara-</a></i> “to saw [wood]” for purposes of Neo-Quenya, I would retain the noun ᴺQ. <i><a l="nq" v="sarma">sarma</a></i> “saw” as well.</p>
+
+=== Z095 — разметка: балл 1, механизм img, мотив: рецепт — направление делания, ср. directions; сочинено
+[2160741295] ᴺQ. carmen «recipe» (n)
+  источники: 
+  элементы: ✶ KAR, ✶ MEN
+  заметка Eldamo (Пол Штрак): <p>A neologism for “recipe” by Orondil posted on 2023-04-30 in the Vinyë Lambengolmor Discord Server (VLDS) and originally proposed on 2022-11-17, a combination √<i><a l="p" v="KAR">KAR</a></i> “make” and ᴹ√<i><a l="p" v="MEN">MEN</a></i> “way”.</p>
+[443381331] √KAR «do, make, build» (root)
+  источники: PE17/084.1512, PE17/114.3110, PE17/150.3601, PE17/156.1401, PE18/095.2110, PE22/155.1808
+  заметка Eldamo (Пол Штрак): <p>Tolkien introduced the root √<i>KAR</i> with the sense “do, make” very early, and it retained this form and meaning for his entire life. It appeared as ᴱ√<i><a l="ep" v="KARA">KARA</a></i> “do, make” in the <i>Qenya Lexicon</i> of the 1910s (QL/45), as ᴹ√<i><a l="mp" v="KAR">KAR</a></i> “make, build, construct” in <i>The Etymologies</i> of the 1930s (Ety/KAR), and in numerous other places in various notes, including a last known appearance in verbal notes from 1969 as √<i>KAR</i> “do” (PE22/155). Though its exact set of derivatives varied over time, the root itself was extremely stable in Tolkien’s mind.</p>
+  [1588604145] ᴹ√KAR «make, build, construct» (root)
+    источники: Ety/KAR.001, Ety/KAR.030, Ety/KYAR.004, PE18/046.0906, PE22/103.1805, PE22/108.1604
+    [4031599969] ᴱ√KARA «do, make» (root)
+      источники: GL/26.8803, QL/045.2801
+[249819983] √MEN «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region» (root)
+  источники: PE17/093.2401, PE17/143.0311, PE17/165.0601, PE17/165.0801, PE17/165.1001, PE21/79.3001, PE21/79.4006, RGEO/64.4909, VT39/11.3910, VT41/06.0301, VT42/32.2001, VT43/15.4109 …
+  заметка Eldamo (Пол Штрак): <p>This root first appeared as unglossed ᴹ√<i><a l="mp" v="MEN">MEN</a></i> in <i>The Etymologies</i> of the 1930s, where it seemed to be stationary in nature given its derivatives ᴹQ. <i><a l="mq" v="men">men</a></i> “place, spot” and ᴹQ. <i><a l="mq" v="ména">ména</a></i> “region” (Ety/MEN). It was an element in direction words like ᴹQ. <i><a l="mq" v="formen">formen</a></i>/N. <i><a l="n" v="forven">forven</a></i>, apparently meaning “*north place” at this conceptual stage. In <i>Demonstrative, Relative, and Correlative Stems</i> (DRC) from the late 1940s, Tolkien first glossed ᴹ√<i><a l="mp" v="MEN">MEN</a></i> as “place, spot”, but that instance of the root was revised to ᴹ√<i><a l="mp" v="NOM">NOM</a></i> (PE23/112 and note #12), and a bit later in the same document Tolkien gave a new meaning to ᴹ√<i><a l="mp" v="MEN">MEN</a></i> as “purpose, aim” (PE23/112).</p> <p>In the <i>Quenya Verbal System</i> (QVS) from 1948, Tolkien first gave ᴹ√<i><a l="mp" v="MEN">MEN</a></i> the gloss “aim at, intend, purpose” with the more specific sense “make for, proceed towards” when used with the allative, but then crossed this out and simply made the gloss “go, proceed” (PE22/103 and note #21). In <i>Common Eldarin: Noun Structure</i> of the early 1950s, Tolkien first gave √<i>MEN</i> the gloss as “place, situation, site”, then revised it to “direction, object, point moved toward” (PE21/79 and note #39).</p> <p>Thereafter Tolkien mostly gave this root the basic sense “go” (PE17/93, 143, 165; VT39/11; VT42/32). Tolkien gave a somewhat lengthy description of the root in <i>Definitive Linguistic Notes</i> (DLN) from 1959:</p> <blockquote>√<i>MEN</i> go, move, proceed in any direction (irrespective of speaker’s position, or assumed point of thought). <i>mēn-</i> a way, a going, a mov …
+  [4178136949] ᴹ√MEN «go, proceed; purpose, aim (at), intend; [rejected] place, spot» (root)
+    источники: Ety/MEN.001, Ety/NDŪ.025, Ety/PHOR.015, Ety/RŌ.010, PE22/103.1105, PE22/103.3811, PE23/112.1304, PE23/112.1809
+
+=== Z096 — разметка: балл 1, механизм img, мотив: цветок-шапка, ср. тюльпан ⟵ тур. «тюрбан»; сочинено
+[500830969] ᴺQ. carpalos «tulip, (lit.) hat-flower» (n)
+  источники: 
+  элементы: ᴺQ. carpë, ✶ LOT(H)
+  заметка Eldamo (Пол Штрак): <p>A neologism coined by Valerie posted on 2024-05-07 in the Vinyë Lambengolmor Discord Server (VLDS), a variant form of <i><a l="nq" v="carpë">carpë</a></i> “hat” combined with <i><a l="p" v="LOT(H)">LOTH</a></i> “flower”. Thus its more archaic form would be <i>maltaloþ</i>.</p>
+[2372856703] ᴺQ. carpë «hat» (n)
+  источники: 
+  от: ᴹ✶ KARPA
+  заметка Eldamo (Пол Штрак): <p>A neologism for “hat” coined by Verilme in 2020-02-14 on the Vinyë Lambengolmor Discord Server (VLDS), the equivalent of N. <i><a l="n" v="carab">carab</a></i> “hat”.</p>
+  [3347252409] ᴱQ. táta «hat» (n)
+    источники: GL/71.2404
+    заметка Eldamo (Пол Штрак): <p>A word appearing as ᴱQ. <i><a l="eq" v="táta">tâta</a></i> in the <i>Gnomish Lexicon</i> of the 1910s as a cognate of G. <i><a l="g" v="tôd">tôd</a></i> “hat” (GL/71).</p>
+[3921937245] √LOT(H) «flower» (root)
+  источники: PE17/026.1604, PE17/026.1605, PE17/160.2801, PE17/160.2802, PE17/160.3102, PE17/160.3103, PE17/161.1602, PE17/161.1603, VT42/18.2113
+  заметка Eldamo (Пол Штрак): <p>This root and ones like it were connected to flowers for all of Tolkien’s life. The earliest manifestation of this root was ᴱ√<i><a l="ep" v="LOHO">LOHO</a></i> or ᴱ√<i>LO’O</i> from the <i>Qenya Lexicon</i> of the 1910s; the entry for ᴱ√<i>LOHO</i> appears immediately below ᴱ√<i>LO’O</i>, and Tolkien indicates they are related roots, both extended from ᴱ√<i><a l="ep" v="OLO¹">OLO</a></i> “tip” (QL/55). These roots include derivatives like ᴱQ. <i><a l="eq" v="lóte">lōte</a></i> “flower”, ᴱQ. <i><a l="eq" v="lotórea">lotōrea</a></i> “flourishing” and ᴱQ. <i><a l="eq" v="lokta-">lokta-</a></i> “sprout, bud, put forth leaves or flowers”. There are also derivatives of these roots in the contemporaneous <i>Gnomish Lexicon</i>: G. <i><a l="g" v="lost">lost</a></i> “blossom, bloom”, G. <i><a l="g" v="lothli">lothli</a></i> “floret”, G. <i><a l="g" v="luitha-">luitha-</a></i> “to bloom” (GL/54-55), though G. <i><a l="g" v="lôs">lôs</a></i> “flower” was said to be unrelated, connected to G. <i><a l="g" v="lass">lass</a></i> “leaf” instead (GL/55). ᴱQ. <i><a l="eq" v="losse">losse</a></i> “rose” probably had a similar derivation (QL/56).</p> <p>This confusion of √<i>LOT(H)</i> and √<i>LOS</i> carried forward into Tolkien’s later writings. In <i>The Etymologies</i> of the 1930s ᴹ√<i><a l="mp" v="LOT(H)">LOT(H)</a></i> was given as the root for “flower” (Ety/LOT(H)), but this entry originally included a variant ᴹ√<i>LOS</i> (EtyAC/LOT(H)). Tolkien then said ᴹQ. <i><a l="mq" v="losse">losse</a></i> “blossom” (&lt; ᴹ√<i>LOT(H)</i>) was “usually, owing to association with <i>olosse</i> snow, only used of white blossom” (Ety/LOT(H)), where ᴹQ. <i><a l="mq" v="olos(se)">olosse</a></i> was derived from ᴹ√<i><a l="mp" v="GOLOS">GOLOS</a></i> “*snow, white” (Ety/GOLÓS). This intermingli …
+  [4003770087] ᴹ√LOT(H) «flower» (root)
+    источники: Ety/GOLÓS.042, Ety/GOLÓS.056, Ety/LOT(H).001-1, Ety/LOT(H).001-2, Ety/WIG.021, EtyAC/LOT(H).001, EtyAC/LOT(H).086
+    [3119455555] ᴱ√LOHO «*flower» (root)
+      источники: GL/52.9004, GL/52.9005, LT1A/Lindelos.082, LT1A/Lindelos.117, QL/055.2601, QL/055.8101
