@@ -4,7 +4,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from pathlib import Path
 D = Path(__file__).resolve().parent / 'drift'
-items = {i['card']: i for i in json.load(open(D / 'items.json'))}; rows = json.load(open(D / 'rows.json'))
+items = {i['card']: i for i in json.load(open(D / 'items.json')) + json.load(open(D / 'near' / 'items.json'))}; rows = json.load(open(D / 'rows.json'))
 STEP = {'EM': 'ранняя → средняя', 'ML': 'средняя → поздняя', 'EL': 'ранняя → поздняя'}
 KIND = {'word': 'слово', 'root': 'корень', 'name': 'имя'}
 CLS = {'none': 'нет сдвига', 'shift': 'сдвиг', 'repl': 'замена', 'e': 'оценить нельзя'}
@@ -25,9 +25,9 @@ for r in rows:
 T.freeze_panes = 'B2'
 for col, w in zip('ABCDEFGHIJKLMNOPQRST', [8, 14, 5, 30, 14, 5, 30, 18, 8, 8, 6, 12, 16, 9, 7, 7, 9, 34, 12, 30]): T.column_dimensions[col].width = w
 n = T.max_row; R = lambda c: f"'Смена значения — разметка'!${c}$2:${c}${n}"
-S.append(['Смена значения одной формы между концепциями: 5875 пар Eldamo 0.8.14, размечено 2032 (все изменившиеся глоссы и 10% почти совпавших)'])
+S.append(['Смена значения одной формы между концепциями: 5875 пар Eldamo 0.8.14, размечены все (1605 с изменившейся глоссой и 4270 почти совпавших)'])
 S['A1'].font = Font(bold=True, size=12)
-S.append(['Доли — формулы по листу разметки с весами (близкие пары весят ≈10); «оценить нельзя» исключено из знаменателя.'])
+S.append(['Доли — формулы по листу разметки (вес у всех пар 1); «оценить нельзя» исключено из знаменателя.'])
 S.append([])
 S.append(['Шаг / тип', 'Пар (вес)', 'Сдвиг', 'Замена', 'Далёкий сдвиг (≥2)', 'Из сдвигов: смежность', 'Из сдвигов: сходство'])
 for c in S[S.max_row]: c.font = hdr; c.fill = fill
