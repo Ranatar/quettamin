@@ -15,6 +15,7 @@ _Пути и команды — от корня исследования (`studi
 06-homonyms/hom_run.py build|check|merge         20 партий, все прошли проверку; двойные 288: класс κ 0,89, bright κ 0,87;
                                                    16 расхождений -> 06-homonyms/adj_mine.tsv
 06-homonyms/hom_analyze.py -> 06-homonyms/results.txt, final.json, candidates.json -> mode/homonyms/ (TASK_hom.md, out/) -> 21 запись
+06-homonyms/hom_xlsx.py   -> 06-homonyms/homonyms.xlsx  листы «Омонимы — сводка / пары», «Паронимы»
 ```
 
 **Итоги.**

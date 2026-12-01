@@ -45,8 +45,8 @@ for st in STEP.values():
         for x in S[S.max_row][2:7]: x.number_format = '0.0%'
 S.append([])
 for line in open(D / 'agreement.txt'): S.append(['Согласие двойных: ' + line.strip()])
-S.append([]); S.append(['Полный вывод анализа (с доверительными интервалами) — drift/results.txt'])
-for line in open(D / 'results.txt'): S.append([line.rstrip()])
+S.append([]); S.append(['Полный вывод анализа (с доверительными интервалами) — 03-drift/results.txt'])
+for line in open(D / 'results.txt'): S.append([line.rstrip()]); S.cell(S.max_row, 1).data_type = "s"  # «== …» is text, not a formula
 S.column_dimensions['A'].width = 40
 for c in 'BCDEFG': S.column_dimensions[c].width = 14
 wb.save(D / 'drift.xlsx'); print(n)

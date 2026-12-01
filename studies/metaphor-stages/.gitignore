@@ -3,3 +3,7 @@ common/frame.json
 03-drift/pairs.json
 03-drift/rows.json
 __pycache__/
+W.pkl
+W2.pkl
+comp.pkl
+der.pkl

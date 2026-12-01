@@ -1,0 +1,167 @@
+eq halda «wide, broad»; mq halda² «tall»; q halda «tall» :: Измерение повернулось на девяносто градусов: ранняя ᴱQ. halda значила «широкий, просторный», а уже ᴹQ. halda и поздняя Q. halda — «высокий».
+eq nó «after (of place), behind; after (only of time); than»; mq nó¹ «yester-, *after»; q nó¹ «before (of time); at back (of place)» :: Смысл перевернулся: ранняя ᴱQ. nó — «после, позади», ᴹQ. nó — «вчера-, *после», а поздняя Q. nó — «до (о времени); сзади (о месте)».
+eq vorima «everlasting»; mq vórima «continuous, enduring, repeated»; q vórima «faithful» :: Вечность обернулась верностью: ᴱQ. vorima «вечный», ᴹQ. vórima «непрерывный, длительный, повторяющийся», Q. vórima «верный».
+g band «hell»; en band «hell»; n bann «duress, prison»; s band «prison, custody, duress» :: Ад сменился темницей: G. band и ᴱN. band значили «ад», N. bann — «принуждение, тюрьма», а поздняя S. band — «тюрьма, заточение, неволя».
+g teloth «roofing, canopy, shelter»; en teloth «plain» :: Кровля легла на землю: G. teloth «кровля, навес, укрытие» превратилось в ᴱN. teloth «равнина».
+eq Ainu «a (pagan) God»; mq Ainu «holy one, angelic spirit»; q Ainu «holy one, spirit» :: Языческий бог стал ангельским духом: ранняя ᴱQ. Ainu — «(языческий) бог», ᴹQ. Ainu — «святой, ангельский дух», Q. Ainu — «святой, дух».
+eq en «that by you; thereupon»; eq enta «that there (emphatic)»; q enta «another, one more» :: Указание превратилось в счёт: ранние ᴱQ. en «то, что у тебя; затем» и ᴱQ. enta «вон то (усилительное)» дали позднюю Q. enta «ещё один, другой».
+mq en «there, yonder, far away; look yon(der); that; in that (future) case»; q en «then soon» :: Пространство перешло во время: ᴹQ. en «там, вдали; вон то» стала поздней Q. en «вскоре затем».
+mq holmo «from the middle»; q holmo «sincerely, heartily» :: Середина стала сердечностью: ᴹQ. holmo «из середины» в поздней концепции — Q. holmo «искренне, от души».
+eq ilu «ether»; mq ilu «universe, world»; q ilu «everything, all, the whole» :: Эфир разросся до целого: ᴱQ. ilu «эфир», ᴹQ. ilu «вселенная, мир», Q. ilu «всё, целое».
+eq kú «crescent moon»; mq kú «bow» :: Месяц стал оружием: ранняя ᴱQ. kú «серп луны» превратилась в ᴹQ. cú «лук».
+eq kuru «magic, wizardry»; q curu «skill» :: Чародейство стало ремеслом: ранняя ᴱQ. kuru «магия, волшебство» и поздняя Q. curu «умение».
+eq liante «tendril, vine»; mq liante «spider» :: Растение стало пауком: ранняя ᴱQ. liante «усик, лоза» — и ᴹQ. liantë «паук».
+eq mai¹ «too much»; q mai «well» :: Избыток стал благом: ранняя ᴱQ. mai «слишком много» и поздняя Q. mai «хорошо».
+eq marda «world»; q mar(da) «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home» :: Мир сузился до дома: ранняя ᴱQ. marda «мир» и поздняя Q. mar(da) «жилище, (большой) дом, обиталище».
+eq mart- «to happen (impers.)»; eq marta- «to chance»; q marta- «to define, decree, destine» :: Случай стал предначертанием: ранние ᴱQ. mart- «случаться» и ᴱQ. marta- «выпадать (о случае)» дали позднюю Q. marta- «определять, предрешать, предназначать».
+mq motto «blot»; q motto «fen, marsh» :: Клякса растеклась болотом: ᴹQ. motto «пятно, клякса» и поздняя Q. motto «топь, болото».
+eq nan «woodland, *land»; q nan(do) «(wide) valley, vale» :: Лес сменился долиной: ранняя ᴱQ. nan «лесная страна, *земля» и поздняя Q. nan(do) «(широкая) долина».
+eq palta «shelf»; q palta «flat of the hand» :: Полка стала ладонью: ранняя ᴱQ. palta «полка» и поздняя Q. palta «ладонь, плоская сторона руки».
+eq panya- «to plan, arrange, intend, mean»; mq panya- «to fix, set» :: Замысел стал закреплением: ранняя ᴱQ. panya- «замышлять, устраивать, намереваться» и ᴹQ. panya- «закреплять, устанавливать».
+mq raf- «to snatch, seize»; q raf- «to wave, brandish» :: Хватание стало размахиванием: ᴹQ. raf- «выхватывать, хватать» и поздняя Q. raf- «махать, потрясать».
+mq ranya «free»; q ranya «erratic wandering» :: Свобода стала блужданием: ᴹQ. ranya «свободный» и поздняя Q. ranya «беспорядочное странствие».
+eq silme «gleaming, silver»; mq silme «moonlight, light of Silpion, †silver»; q silmë «starlight» :: Один свет сменял другой: ранняя ᴱQ. silme — «сияние, серебро», ᴹQ. silme — «лунный свет, свет Сильпиона», поздняя Q. silmë — «звёздный свет».
+eq tengwe «knowledge, understanding; idea, notion, thought»; mq tengwe «writing»; q tengwë «sign, token, indication; writing» :: Мысль стала письмом: ранняя ᴱQ. tengwe — «знание, понимание; идея, понятие», ᴹQ. tengwe — «письмо», поздняя Q. tengwë — «знак, примета; письмо».
+eq tengwele «sense»; q tengwelë «language (general term)» :: Чувство стало языком: ранняя ᴱQ. tengwele «смысл, чувство» и поздняя Q. tengwelë «язык (общее понятие)».
+eq tille «eyelash»; q tillë «tip, point; [within compounds] finger, toe» :: Ресница стала пальцем: ранняя ᴱQ. tille «ресница» и поздняя Q. tillë «кончик, острие; в сложениях — палец руки или ноги».
+eq vanya «good (not evil), holy»; mq vanya «beautiful, fair»; q vanya «fair, beautiful, unmarred; fair-haired (yellow to golden)» :: Святость стала красотой: ранняя ᴱQ. vanya — «добрый (не злой), святой», ᴹQ. vanya — «прекрасный», поздняя Q. vanya — «прекрасный, незапятнанный; светловолосый».
+g ai «oh!»; en ai «cry of pain or woe»; n ai «hail»; s ai¹ «hail; ha, there you are» :: Стон стал приветствием: G. ai — «о!», ᴱN. ai — «крик боли или скорби», N. ai — «привет», S. ai — «привет; вот ты где».
+g ammos «byrne, hauberk, cuirass»; ns ammos «*breast, chest; ⚠️breastplate» :: Доспех стал телом: G. ammos «кольчуга, панцирь, кираса» в поздней реконструкции ᴺS. ammos — «*грудь».
+en celeg «lambent»; n celeg «swift, agile»; s celeg «*hasty» :: Свет стал скоростью: ᴱN. celeg «мерцающий, играющий светом», N. celeg «быстрый, проворный», S. celeg «*поспешный».
+en faug «thirsty»; n faug «thirsty»; s faug «gape» :: Жажда стала зиянием: ᴱN. faug и N. faug значили «жаждущий», а поздняя S. faug — «зияние, зев».
+g glâm «hatred, loathing, fierce hate»; en glam(m) «hatred»; n glamm «shouting, confused noise; barbarous speech»; s glam «din, uproar, the confused yelling and bellowing of beasts» :: Ненависть стала шумом: G. glâm и ᴱN. glam(m) — «ненависть», N. glamm — «крик, нестройный шум; варварская речь», S. glam — «гам, рёв зверей».
+en gûl «wisdom»; n gûl «magic»; s gûl «black arts, sorcery, (evil) knowledge» :: Мудрость потемнела: ᴱN. gûl — «мудрость», N. gûl — «магия», поздняя S. gûl — «чёрное искусство, колдовство, (злое) знание».
+g ist «feeling, sensation; notion»; n ist «lore, knowledge» :: Ощущение стало учёностью: G. ist «чувство, ощущение; понятие» и N. ist «знание, учение».
+n lith «sand»; s lith «ash» :: Песок обратился пеплом: N. lith «песок» и поздняя S. lith «пепел».
+g maitha- «to rule, govern, wield control, hold»; en maitha- «to ravish» :: Власть стала насилием: G. maitha- «править, владеть, держать» и ᴱN. maitha- «похищать, насиловать».
+g ness «water meadow; long grass»; s ness «headland» :: Луг стал мысом: G. ness «заливной луг; высокая трава» и поздняя S. ness «мыс».
+n penn² «Elf»; s pen² «one, somebody, anybody» :: Эльф стал кем угодно: N. penn «эльф» и поздняя S. pen «некто, кто-нибудь, один».
+g plados «oar»; en plados «surf, land’s edge» :: Весло стало прибоем: G. plados «весло» и ᴱN. plados «прибой, край земли».
+n rath «course, river-bed»; s rath «street» :: Река стала улицей: N. rath «русло, ложе реки» и поздняя S. rath «улица».
+n rond «cave»; s rond «(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]» :: Пещера раскрылась небом: N. rond «пещера» и поздняя S. rond «сводчатая кровля, сводчатый покой; небеса как кровля мира».
+g tavor «wood fay»; n tavor «woodpecker, knocker» :: Лесная фея стала дятлом: G. tavor «лесная фея» и N. tavor «дятел, стукач».
+g thang «a crowd, crush, herd»; n thang «compulsion, duress, need, oppression»; s thang «oppression, pressure» :: Толпа стала гнётом: G. thang «толпа, давка, стадо», N. thang «принуждение, нужда, угнетение», S. thang «гнёт, давление».
+n thû «stench»; s thû¹ «horrible darkness, black mist» :: Запах стал тьмой: N. thû «смрад» и поздняя S. thû «ужасная тьма, чёрная мгла».
+en úr «sun»; n ûr¹ «fire»; s ûr «fire» :: Солнце стало огнём: ᴱN. úr — «солнце», а N. ûr и S. ûr — «огонь».
+mp BARATH «*queen»; p BARATH «height combined with strength/size/majesty» :: Королева стала высотой: ᴹ√BARATH «*королева» и поздний √BARATH «высота в соединении с силой, величиной, величием».
+mp DAY «shadow»; mp DAƷ «great»; p DAY «*great» :: Тень стала величием: ᴹ√DAY значил «тень», ᴹ√DAƷ — «великий», а поздний √DAY — «*великий».
+ep NDOÐO «*oak»; mp DORON «oak»; p DOR «hard, tough, dried up, unyielding» :: Дерево стало свойством: ранний ᴱ√NDOÐO и средний ᴹ√DORON — «дуб», поздний √DOR — «твёрдый, жёсткий, иссохший, неподатливый».
+ep DYELE «*cold»; mp DYEL «feel fear and disgust; abhor» :: Холод стал отвращением: ранний ᴱ√DYELE «*холодный» и ᴹ√DYEL «испытывать страх и омерзение; гнушаться».
+mp (L)ALAM «elm-tree»; p GALAB «flower» :: Вяз стал цветком: ᴹ√(L)ALAM «вяз» и поздний √GALAB «цветок».
+ep AYA(LA) «lake»; p AY(AR) «sea»; p GAY(AR) «awe, dread; astound, make aghast; sea» :: Вода стала ужасом: ранний ᴱ√AYA(LA) — «озеро», поздний √AY(AR) — «море», а √GAY(AR) — «трепет, ужас; поражать; море».
+ep ILI¹ «shine oily»; np ILIM «milk» :: Масляный блеск стал молоком: ранний ᴱ√ILI «блестеть маслянисто» и поздний ᴺ√ILIM «молоко».
+ep INI «small»; mp ING «first, foremost»; p ING «*highest, top» :: Малое стало высшим: ранний ᴱ√INI — «малый», ᴹ√ING — «первый, передний», поздний √ING — «*высший, вершина».
+mp KAN «dare»; p KAN «cry aloud; (Q. only) command; lead, rule» :: Дерзость стала приказом: ᴹ√KAN «сметь» и поздний √KAN «громко кричать; повелевать; вести, править».
+ep KṚPṚ «pluck»; p KARAP «*talk, speech» :: Щипок стал речью: ранний ᴱ√KṚPṚ «щипать» и поздний √KARAP «*разговор, речь».
+mp KHAW «rest, lie at ease»; p KHAW¹ «cover up, hide away, lay in store» :: Покой стал тайником: ᴹ√KHAW «отдыхать, лежать спокойно» и поздний √KHAW «укрывать, прятать, откладывать про запас».
+ep HILI «*youth, offspring»; mp KHIL «follow»; p KHIL «follow (behind)» :: Потомство стало следованием: ранний ᴱ√HILI — «*юность, потомство», а ᴹ√KHIL и √KHIL — «следовать (за)».
+ep KILI «edge»; mp KIL «divide»; p KIL «choose, select» :: Край, деление, выбор: ранний ᴱ√KILI — «край», ᴹ√KIL — «делить», поздний √KIL — «выбирать».
+ep GIMI «*heed, pay attention»; mp KIM «light on, find, come by»; p KIM «edge, brink of» :: Внимание, находка, край: ранний ᴱ√GIMI — «*внимать», ᴹ√KIM — «натыкаться, находить», поздний √KIM — «край, кромка».
+mp KWEN(ED) «Elf»; p KWENED «spoken, articulate» :: Народ стал речью: ᴹ√KWEN(ED) «эльф» и поздний √KWENED «произнесённый, членораздельный».
+ep LAMA «*animal»; mp LAM «*sound»; p LAM «(inarticulate voiced) sound» :: Зверь стал звуком: ранний ᴱ√LAMA — «*животное», а ᴹ√LAM и √LAM — «звук (нечленораздельный)».
+ep LAPA «enfold»; mp LAP «*babe»; p LAP «fold, bend, [ᴱ√] enfold» :: Объятие, младенец, сгиб: ранний ᴱ√LAPA — «обёртывать», ᴹ√LAP — «*младенец», поздний √LAP — «складывать, сгибать».
+ep LEFE² «half»; ep LEHE² «half»; ep LEǶE «half; *five»; mp LEPEN «five»; p LEPEN «five» :: Половина стала пятёркой: ранние ᴱ√LEFE и ᴱ√LEHE — «половина», ᴱ√LEǶE — «половина; *пять», а ᴹ√LEPEN и √LEPEN — «пять».
+ep LEFE¹ «*heart»; np LEPH «liver» :: Сердце стало печенью: ранний ᴱ√LEFE «*сердце» и поздний ᴺ√LEPH «печень».
+ep LIPI «*drip, drop»; mp LIP «*wine»; p LIP «oil» :: Капля, вино, масло: ранний ᴱ√LIPI — «*капать», ᴹ√LIP — «*вино», поздний √LIP — «масло».
+ep LOKO «twine, twist, curl»; mp LOK «great serpent, dragon»; p LOK «bend, loop» :: Изгиб стал драконом и снова изгибом: ранний ᴱ√LOKO — «вить, закручивать», ᴹ√LOK — «великий змей, дракон», поздний √LOK — «сгибать, петля».
+ep ULUN(T) «*camel»; mp LUB² «lump»; p LUB³ «lump» :: От верблюда остался лишь горб: ранний ᴱ√ULUN(T) — «*верблюд», а ᴹ√LUB и √LUB — «ком, глыба».
+ep LUKU «*slime, mud»; mp LUK «magic, enchantment»; p LUK «haul, drag» :: Слизь, чары, тяга: ранний ᴱ√LUKU — «*слизь, грязь», ᴹ√LUK — «магия, чары», поздний √LUK — «тащить, волочить».
+mp MAG «use, handle»; p MAG «good (physically); to thrive, be in a good state» :: Пользование стало благополучием: ᴹ√MAG «пользоваться, обращаться» и поздний √MAG «хороший (телесно); процветать».
+ep M(B)ṚTṚ «chance»; mp MBARAT «fate»; p M(B)ARAT «doom, fate» :: Случай стал роком: ранний ᴱ√M(B)ṚTṚ — «случай», ᴹ√MBARAT — «судьба», поздний √M(B)ARAT — «рок, судьба».
+ep (M)BELEKE «*flame»; p MELEK «great, mighty, powerful, strong»; p MBELEK «mighty, powerful, strong; power as force or strength; great, large» :: Пламя стало мощью: ранний ᴱ√(M)BELEKE — «*пламя», поздние √MELEK и √MBELEK — «могучий, сильный, великий».
+ep MBAÞA «*dusk»; mp MBOTH «*pool»; p MOT «fen, marsh» :: Сумерки стали трясиной: ранний ᴱ√MBAÞA — «*сумерки», ᴹ√MBOTH — «*лужа, пруд», поздний √MOT — «топь, болото».
+ep MĪ¹ «*one»; ep MINI² «*tower»; mp MIN «stand alone, stick out»; p MIN «one, first of a series» :: Башня стала единицей: ранние ᴱ√MĪ — «*один» и ᴱ√MINI — «*башня», ᴹ√MIN — «стоять особняком, выдаваться», поздний √MIN — «один, первый в ряду».
+ep MIRI «smile»; mp MIR «*precious»; p MIR «precious; esteem, value» :: Улыбка стала ценностью: ранний ᴱ√MIRI — «улыбка», ᴹ√MIR — «*драгоценный», поздний √MIR — «драгоценный; ценить».
+ep NDOLO «delve»; mp NDOL «*head» :: Рытьё стало головой: ранний ᴱ√NDOLO «копать» и ᴹ√NDOL «*голова».
+mp N(D)UR «bow down, bend (low), obey, serve; grow/be dark»; p (N)DUR «love, feeling of special concern with, care for, or interest in things» :: Покорность стала любовью: ᴹ√N(D)UR «склоняться, повиноваться, служить; темнеть» и поздний √(N)DUR «любовь, особая забота».
+ep NELE «point»; mp NEL «three»; p NEL «three» :: Острие стало тройкой: ранний ᴱ√NELE — «остриё», а ᴹ√NEL и √NEL — «три».
+ep NINI «*blue»; mp NINDI «fragile, thin» :: Цвет стал хрупкостью: ранний ᴱ√NINI «*синий» и ᴹ√NINDI «хрупкий, тонкий».
+ep NUSU «*smell»; ep NUFU «*smell»; mp NUS «sense, wisdom» :: Обоняние стало мудростью: ранние ᴱ√NUSU и ᴱ√NUFU — «*запах», ᴹ√NUS — «смысл, мудрость».
+ep POT-I «*back, behind, after»; p OPO «before of place, ahead, in front» :: Зад стал передом: ранний ᴱ√POT-I «*сзади, позади, после» и поздний √OPO «впереди, перед (о месте)».
+ep OTO «knock»; mp OT/OTOS/OTOK «seven»; p OTOS/OTOK «seven» :: Стук стал семёркой: ранний ᴱ√OTO — «стучать», а ᴹ√OT/OTOS/OTOK и √OTOS/OTOK — «семь».
+ep PAKA «*pavement»; p PAK «close, shut» :: Мостовая стала затвором: ранний ᴱ√PAKA «*мостовая» и поздний √PAK «закрывать, запирать».
+mp PHAY «radiate, send out rays of light»; p PHAY «spirit» :: Сияние стало духом: ᴹ√PHAY «излучать, испускать лучи света» и поздний √PHAY «дух».
+ep ǶUẎU «*darkness»; mp PHUY «*darkness»; p PHUY «breathe out» :: Тьма стала выдохом: ранний ᴱ√ǶUẎU и средний ᴹ√PHUY — «*тьма», поздний √PHUY — «выдыхать».
+ep RAÞA «*arch, bridge»; mp RAP² «climb (as a tree by clinging[?])»; p RAP «climb» :: Мост стал восхождением: ранний ᴱ√RAÞA — «*арка, мост», а ᴹ√RAP и √RAP — «карабкаться».
+ep RAVA «*hunt»; ep RAẆA «*rush, run, chase»; mp RAW «*roar» :: Охота стала рёвом: ранние ᴱ√RAVA «*охотиться» и ᴱ√RAẆA «*мчаться, гнаться» и ᴹ√RAW «*рёв».
+mp SAR «*stone»; p SYAR «score, incise; write»; p SAR «score, incise; write» :: Камень стал письмом: ᴹ√SAR — «*камень», поздние √SYAR и √SAR — «процарапывать, надрезать; писать».
+ep LIYA «unite many as one»; mp SLIG «*entwine, thread; spider» :: Единение стало пауком: ранний ᴱ√LIYA «соединять многое в одно» и ᴹ√SLIG «*сплетать, нить; паук».
+mp SPAN «white»; p SPAN «cover, veil, cloak, conceal» :: Белизна стала покровом: ᴹ√SPAN «белый» и поздний √SPAN «покрывать, завешивать, скрывать».
+ep SAMA «*chamber; arrange»; mp STAB «*wood» :: Покой стал древесиной: ранний ᴱ√SAMA «*комната; устраивать» и ᴹ√STAB «*дерево (древесина)».
+ep TENE «touch, feel»; p TEN «direction; point (toward); end (in sense of point aimed at)» :: Осязание стало направлением: ранний ᴱ√TENE «трогать, ощущать» и поздний √TEN «направление; указывать; цель».
+ep TEŊE «know, understand»; p TEW «show, sign, indicate»; p TEÑ «indicate, signify, show, represent, betoken, mark, to point at» :: Знание стало знаком: ранний ᴱ√TEŊE — «знать, понимать», поздние √TEW и √TEÑ — «показывать, обозначать, указывать».
+mp THA «forward»; p THĀ/ATHA «ease, comfort, heal; be helpful; be willing to assist (in any work, etc.), agree, consent» :: Движение вперёд стало помощью: ᴹ√THA «вперёд» и поздний √THĀ/ATHA «облегчать, утешать, исцелять; помогать, соглашаться».
+ep SṆTYṆ «twinkle»; mp TINKŌ «metal» :: Мерцание стало металлом: ранний ᴱ√SṆTYṆ «мерцать» и ᴹ√TINKŌ «металл».
+ep GUŊU «*spider»; mp UÑG «*gloom»; p UÑG «spider» :: Паук стал мраком и снова пауком: ранний ᴱ√GUŊU — «*паук», ᴹ√UÑG — «*мрак», поздний √UÑG — «паук».
+n bregol «violent, sudden, *fierce»; s bregol «quick, sudden» :: Из ярости в быстроту: N. bregol «неистовый, внезапный, *свирепый» в «Этимологиях» становится S. bregol «быстрый, внезапный» в поздней концепции.
+g alfuil(in) «swan»; en alfuilin «large white sea-bird, albatross, †swan» :: Лебедь уступает место альбатросу: G. alfuil(in) «лебедь» в ранней концепции превращается в ᴱN. alfuilin «большая белая морская птица, альбатрос», а «лебедь» остаётся лишь устаревшим значением.
+g esc «sharp point, sharp edge»; en esg «sharp upstanding rock in water» :: Остриё становится скалой: G. esc «острый кончик, острый край» в ранней концепции оборачивается ᴱN. esg «острая скала, торчащая из воды».
+eq Elda «Elf; beach-fay»; mq Elda «Elf»; q Elda «Elf, (lit.) one of the Star-folk» :: Эльф берега и эльф звёзд: ранее ᴱQ. Elda — «эльф; береговая фея», в «Этимологиях» ᴹQ. Elda — просто «эльф», а в поздней концепции Q. Elda — «эльф, (букв.) один из Звёздного народа».
+mq faire¹ «radiance»; q fairë «spirit (disembodied), phantom; †radiance» :: Сияние становится призраком: ᴹQ. faire «сияние» в «Этимологиях» в поздней концепции превращается в Q. fairë «бесплотный дух, призрак», а «сияние» уходит в устаревшее значение.
+eq fanya «cloud»; mq fanya «sky; white»; q fanya «(white) cloud, white and shining [thing]» :: Облако, небо и снова облако: ранее ᴱQ. fanya — «облако», в «Этимологиях» ᴹQ. fanya — «небо; белый», а в поздней концепции Q. fanya — опять «(белое) облако, белое и сияющее».
+mq ingole «deep lore, magic»; q ingolë «lore, science, philosophy» :: Магия становится наукой: ᴹQ. ingole «глубокое знание, магия» в «Этимологиях» превращается в поздней концепции в Q. ingolë «знание, наука, философия».
+eq limpe «drink of the fairies, fairy-drink, elfwine»; mq limpe «wine, drink of the Valar» :: Напиток переходит от фей к Валар: ранее ᴱQ. limpe — «напиток фей, эльфийское вино», а в «Этимологиях» ᴹQ. limpë — «вино, напиток Валар».
+eq miruvóre «nectar, drink of the Valar, sweet drink»; q miruvórë «mead, nectar, special wine or cordial, drink of the Elves, (lit.) precious juice» :: И обратный ход: ранее ᴱQ. miruvóre — «нектар, напиток Валар, сладкий напиток», а в поздней концепции Q. miruvórë — «мёд, нектар, особое вино или настойка, напиток эльфов».
+n bár «home; earth»; s bâr «house, dwelling, home» :: То же у синдарского слова: N. bár «дом; земля» в «Этимологиях» в поздней концепции становится S. bâr «дом, жилище», без земли.
+eq mára¹ «mighty, power[ful], doughty; good, excellent, useful (of things)»; mq mára «good (of things), useful, fit»; q mára «good, proper» :: Мощь уступает добру: ранее ᴱQ. mára — «могучий, сильный, доблестный; хороший, превосходный», в «Этимологиях» ᴹQ. mára — «хороший (о вещах), полезный, годный», а в поздней концепции Q. mára — «хороший, надлежащий».
+mq né «ago»; q né «ago, behind (earlier time); yes (it was so)» :: Из «тому назад» в «да»: ᴹQ. né «тому назад» в «Этимологиях» в поздней концепции становится Q. né «тому назад, позади; да (так было)».
+eq parma «skin, bark; parchment; book, writings»; mq parma «book»; q parma «book, writing, composition, written document of some size» :: Книга из коры: ранее ᴱQ. parma — «кожа, кора; пергамент; книга», в «Этимологиях» ᴹQ. parma — уже просто «книга», а в поздней концепции Q. parma — «книга, сочинение, письменный документ».
+mq rondo «roof; cave, cavern»; q rondo¹ «vaulted or arched roof, vaulted hall» :: Пещера становится залом: ᴹQ. rondo «крыша; пещера» в «Этимологиях» в поздней концепции превращается в Q. rondo «сводчатая или арочная крыша, сводчатый зал».
+mq rosse «fine rain, dew»; q rossë «rain; foam» :: Роса становится пеной: ᴹQ. rosse «мелкий дождь, роса» в «Этимологиях» в поздней концепции оборачивается Q. rossë «дождь; пена».
+mq silma «silver, shining white»; q silma «crystal (white)» :: Серебро становится кристаллом: ᴹQ. silma «серебро, сияющий белым» в «Этимологиях» в поздней концепции превращается в Q. silma «кристалл (белый)».
+n silef «silver, shining white»; s silef «crystal (white)» :: Тот же сдвиг в синдарине: N. silef «серебро, сияющий белым» в «Этимологиях» становится S. silef «кристалл (белый)» в поздней концепции.
+eq tirion «(great or mighty) tower; city on a hill»; mq tirion «watch-tower, tower»; q tirion «watch-tower» :: Город на холме сжимается до дозорной башни: ранее ᴱQ. tirion — «(великая или могучая) башня; город на холме», в «Этимологиях» ᴹQ. tirion — «дозорная башня, башня», а в поздней концепции Q. tirion — только «дозорная башня».
+mq yén «year»; q yén «Elvish long year (144 solar years)» :: Год длиной в полтора века: ᴹQ. yén «год» в «Этимологиях» в поздней концепции становится Q. yén «долгий эльфийский год (144 солнечных года)».
+n rant «lode, vein»; s rant «course, water-channel; lode» :: Рудная жила становится руслом: N. rant «рудная жила, жила» в «Этимологиях» в поздней концепции превращается в S. rant «течение, водный канал; жила».
+mp EL «star, starry sky»; p EL «lo, behold; star» :: Звезда как восклицание: в «Этимологиях» корень ᴹ√EL значит «звезда, звёздное небо», а в поздней концепции √EL — «вот, узри!; звезда».
+mp GWEN «*fresh, green»; p GWEN «fair, beautiful; (probably originally) fresh, fair, unblemished (especially of beauty of youth)» :: Зелень становится красотой: в «Этимологиях» корень ᴹ√GWEN — «*свежий, зелёный», а в поздней концепции √GWEN — «прекрасный, красивый; (изначально) свежий, безупречный».
+ep TYAVA «to savour, taste»; p KYAB «taste»; p KYAW «taste, select, choose» :: Вкус становится выбором: ранний корень ᴱ√TYAVA значил «смаковать, пробовать на вкус», поздний √KYAB — «вкус», а итоговый √KYAW — «пробовать, отбирать, выбирать».
+ep MANA «*good (moral)»; mp MAN «holy spirit»; p MAN «good (morally), blessed, holy, unmarred, free from evil» :: Святой дух между двумя «добрыми»: ранний корень ᴱ√MANA значил «*добрый (нравственно)», в «Этимологиях» ᴹ√MAN — «святой дух», а в поздней концепции √MAN — снова «добрый (нравственно), благословенный, святой, свободный от зла».
+ep MBARA «dwell, live»; mp MBAR «dwell, inhabit»; p MBAR «settle, dwell; establish, fix, decide, determine, make a decision» :: Жить — значит решать: ранний корень ᴱ√MBARA — «обитать, жить», в «Этимологиях» ᴹ√MBAR — «обитать, населять», а в поздней концепции √MBAR — «селиться, обитать; утверждать, определять, принимать решение».
+mp ÑGAW «howl»; p ÑGAW «howl; falsify, deform, disguise» :: Вой становится обманом: в «Этимологиях» корень ᴹ√ÑGAW — «выть», а в поздней концепции √ÑGAW — «выть; искажать, уродовать, маскировать».
+mp UB² «ponder, have in mind»; p UB «have in mind, consider, ponder; impend, be imminent, approach, draw near» :: Раздумье становится угрозой: в «Этимологиях» корень ᴹ√UB — «обдумывать, иметь в виду», а в поздней концепции √UB — «иметь в виду, обдумывать; нависать, быть неминуемым, приближаться».
+ep KAMA² «*red flower»; mp KAM «bind, join»; p KAM «fit, suit, be agreeable, agree» :: Цветок, узел, согласие: ранний ᴱ√KAMA — «*красный цветок», ᴹ√KAM — «связывать, соединять», поздний √KAM — «подходить, быть приятным, соглашаться».
+mp LANK «swallow»; mp LAK¹ «swallow»; p LAG «*neck»; p LAÑ «*beyond»; p LAƷ «cross, pass over, go beyond» :: Глоток стал переходом: средние ᴹ√LANK и ᴹ√LAK — «глотать», поздний √LAG — «*шея», √LAÑ — «*за пределами», √LAƷ — «пересекать, переходить».
+mp LUR «be quiet, still, calm»; mp LOD «*pass, path»; mp LON «*island»; p LON¹ «*haven, harbour» :: Тишина, проход, остров, гавань: ᴹ√LUR — «быть тихим, спокойным», ᴹ√LOD — «*проход, путь», ᴹ√LON — «*остров», поздний √LON — «*гавань».
+ep SATA «value»; p SAT(AR) «faithful, trust, loyal, rely, steadfast»; p SAT «divide, apportion, mark off; space, place» :: Ценность, верность, место: ранний ᴱ√SATA — «ценность», поздние √SAT(AR) — «верный, надёжный» и √SAT — «делить, отмерять; пространство, место».
+mq indo «heart, mood»; q indo «(state of) mind, (inner) thought, mood; will, resolve» :: От сердца к уму и воле: ᴹQ. indo «сердце, настроение» в «Этимологиях» становится в поздней концепции Q. indo «ум, (внутренняя) мысль, настроение; воля, решимость».
+mq káno «chief»; q cáno «commander, chief(tain), ruler, governor; †crier, herald» :: Вождь, бывший глашатаем: ᴹQ. káno «вождь» в «Этимологиях» в поздней концепции становится Q. cáno «командир, вождь, правитель» с устаревшим исходным значением «глашатай, вестник».
+eq mar¹ «house, home, dwelling (of men); -land, the Earth»; mq mar «home, dwelling, house, habitation; earth»; q már «home, dwelling, habitation» :: Дом, бывший целой Землёй: ранее ᴱQ. mar — «дом, жилище (людей); -земля, Земля», в «Этимологиях» ᴹQ. mar — «дом, жилище; земля», а в поздней концепции Q. már — лишь «дом, жилище, обиталище».
+eq vanima «proper, right, as it should be, fair»; mq vanima «fair»; q vanima¹ «beautiful, fair» :: От должного к прекрасному: ранее ᴱQ. vanima — «подобающий, правильный, такой, как должно быть, пригожий», в «Этимологиях» ᴹQ. vanima — «прекрасный», а в поздней концепции Q. vanima — «красивый, прекрасный».
+g tîr¹ «†straight, upright, honest (aj.); esteem, regard, honour»; n tîr «straight, right» :: Честь выпрямляется в прямую: ранее G. tîr — «прямой, честный; уважение, почёт», а в «Этимологиях» N. tîr — лишь «прямой, правильный».
+ep WALA «fortune, happiness; *power»; mp BAL «*power»; p BAL «power; powerful, mighty; have power» :: Счастье уступает власти: ранний корень ᴱ√WALA значил «удача, счастье; *власть», в «Этимологиях» ᴹ√BAL — «*власть», а в поздней концепции √BAL — «власть; могучий, сильный».
+eq Aini «(pagan) goddess»; mq Aini «holy one, angelic spirit (f.)» :: Язычество отступило: ᴱQ. Aini «(языческая) богиня» ранней концепции стала в ᴹQ. Aini «святая, ангельский дух (жен.)».
+eq man «who»; mq man «what»; q man «who» :: Вопрос о лице и о вещи менялись местами: ᴱQ. man «кто» в ранней концепции, ᴹQ. man «что» в «Этимологиях» и снова Q. man «кто» в поздней.
+mq onna «creature»; q onna «child» :: Тварь стала ребёнком: ᴹQ. onna «существо, тварь» в «Этимологиях» и Q. onna «дитя» в поздней концепции.
+n -gon «valour»; s -gon «lord, prince» :: Доблесть стала титулом: N. -gon «доблесть» в «Этимологиях» и S. -gon «владыка, князь» в поздней концепции.
+n naeth «biting, gnashing of teeth»; s naeth «woe» :: Телесное стало душевным: N. naeth «кусание, скрежет зубовный» в «Этимологиях» и S. naeth «горе» в поздней концепции.
+n nîdh «honeycomb»; s nîdh¹ «juice» :: Соты истекли соком: N. nîdh «медовые соты» в «Этимологиях» и S. nîdh «сок» в поздней концепции.
+n Hador «Thrower»; s Hador «Warrior» :: Имя героя переосмыслено: N. Hador «Метатель» в «Этимологиях» и S. Hador «Воин» в поздней концепции.
+g hû «dog»; n hû «dog»; s hû² «hound (or ?heart)» :: Собака, ставшая, быть может, сердцем: G. hû и N. hû «собака» в ранних концепциях — и S. hû «гончий пёс (или ?сердце)» в поздней.
+n ceber «?limestone, -rock»; s ceber «stake, spike» :: Камень стал колом: N. ceber «?известняк, скала» в «Этимологиях» и S. ceber «кол, шип» в поздней концепции.
+ep KURU «*magic»; mp KUR «craft»; p KUR «have power, strength, ability inherent physically or mentally; skill» :: Магия, расколдованная в умение: ᴱ√ KURU «магия» в ранней концепции, ᴹ√ KUR «ремесло» в «Этимологиях» и √ KUR «врождённая сила, способность, мастерство» в поздней.
+ep NYE(NE) «bleat»; ep NYEHE «weep»; mp NEY «tear» :: Из блеяния — слеза: ᴱ√ NYE(NE) «блеять» и ᴱ√ NYEHE «плакать» в ранней концепции слились в ᴹ√ NEY «слеза» «Этимологий».
+ep ÞORO «eagle»; ep ŠORO «»; mp THOR(ON) «come swooping down» :: Птица стала движением: ᴱ√ ÞORO «орёл» ранней концепции превратился в ᴹ√ THOR(ON) «стремительно падать вниз» «Этимологий».
+ep LOPO «*run (of animals), lope»; mp LOP «horse» :: Бег стал бегуном: ᴱ√ LOPO «бежать (о животных), скакать» в ранней концепции и ᴹ√ LOP «конь» в «Этимологиях».
+ep MISI «mingere, *to urinate»; mp MIS² «*wet» :: Смысл облагорожен: ᴱ√ MISI «мочиться» в ранней концепции и ᴹ√ MIS «мокрый» в «Этимологиях».
+mp KAB¹ «hollow»; p KAB «hold, contain, retain, possess, have in hand» :: Пустота стала обладанием: ᴹ√ KAB «полый» в «Этимологиях» и √ KAB «держать, вмещать, владеть» в поздней концепции.
+ep HAYA «go, fare»; mp KHAY «far, distant, remote» :: Путь стал расстоянием: ᴱ√ HAYA «идти, странствовать» в ранней концепции и ᴹ√ KHAY «далёкий, отдалённый» в «Этимологиях».
+ep M(B)ṆÐṆ «bind»; mp (M)BAD «duress, prison, doom, hell» :: Узы стали адом: ᴱ√ M(B)ṆÐṆ «связывать» в ранней концепции и ᴹ√ (M)BAD «принуждение, темница, рок, ад» в «Этимологиях».
+mp RUS «flash, glitter of metal»; p URUN «copper»; p RUS «brownish red» :: Блеск стал цветом: ᴹ√ RUS «вспышка, блеск металла» в «Этимологиях» вместе с √ URUN «медь» слились в √ RUS «буровато-красный» поздней концепции.
+mp RUN «flat of hand or sole of foot»; p RUN² «rub, grind, smooth, polish» :: Часть тела стала действием: ᴹ√ RUN «ладонь или подошва» в «Этимологиях» и √ RUN «тереть, молоть, гладить, полировать» в поздней концепции.
+mp SAM «unite, join»; p SAM¹ «to have» :: Союз стал обладанием: ᴹ√ SAM «соединять, объединять» в «Этимологиях» и √ SAM «иметь» в поздней концепции.
+mp STELEG «*point (of spear)»; p STEL «remain firm» :: Остриё стало стойкостью: ᴹ√ STELEG «наконечник (копья)» в «Этимологиях» и √ STEL «стоять твёрдо» в поздней концепции.
+ep SULU «*support»; mp SULUK «*root (especially as edible)» :: Опора ушла в землю: ᴱ√ SULU «опора» в ранней концепции и ᴹ√ SULUK «корень (особенно съедобный)» в «Этимологиях».
+mq inga «first»; q inga «top, highest point» :: Первенство во времени стало вершиной в пространстве: ᴹQ. inga «первый» в «Этимологиях» и Q. inga «верх, высшая точка» в поздней концепции.
+eq lú «24 hours, day»; mq lú «a time, occasion» :: Сутки растворились в «разе»: ᴱQ. lú «сутки, день» в ранней концепции и ᴹQ. lú «раз, случай» в «Этимологиях».
+n glawar «sunlight, radiance of Laurelin»; s glawar «gold (light or colour)» :: Свет Древа стал золотом: N. glawar «солнечный свет, сияние Лаурелин» в «Этимологиях» и S. glawar «золото (свет или цвет)» в поздней концепции.
+ep TAVA «beam»; mp TAWAR «wood, forest»; p TAW «wood» :: Из бревна вырос лес: ᴱ√ TAVA «балка» в ранней концепции, ᴹ√ TAWAR «лес, чаща» в «Этимологиях» и √ TAW «дерево (древесина)» в поздней.
+eq talma² «end»; mq talma «base, foundation, root»; q talma¹ «basis» :: Конец стал основанием: ᴱQ. talma «конец» в ранней концепции, ᴹQ. talma «основание, фундамент, корень» в «Этимологиях» и Q. talma «основа» в поздней.
+n di «in»; s di¹ «beneath (not touching), under» :: Внутри стало внизу: N. di «в» в «Этимологиях» и S. di «под (не касаясь)» в поздней концепции.
+ep MAẎA «*excessive»; p MAY «excellent, admirable, beautiful; make [art]; suitable, useful, proper, serviceable; right» :: Избыток стал совершенством: ᴱ√ MAẎA «чрезмерный» в ранней концепции и √ MAY «превосходный, прекрасный, пригодный» в поздней.
+g thloss «breaker»; en thlos «shore» :: Волна стала берегом: G. thloss «бурун» в ранней концепции и ᴱN. thlos «берег» в раннем нолдорине.
+s fuir «north»; ns fuir «[N.] right (hand); ⚠️north» :: Одно слово между рукой и стороной света: в «Этимологиях» N. fuir значит «правая (рука)», а в поздней концепции S. fuir — «север», и неосиндаринское fuir хранит оба смысла.
+g plador «oar»; ns plador «[G.] oar; ⚠️[ᴱN.] surf, land’s edge» :: Из лодки на берег: гномское G. plador значит «весло», а раннее нолдоринское plador — «прибой, край земли», и неосиндаринское plador совмещает оба значения.
+ep PIRI «*spin»; p PIR «close eyes, blink, wink»; np PIR «*cylinder; ⚠️[ᴱ√] spin; [√]close eyes, blink, wink» :: Один корень, два несвязанных движения: ранний ᴱ√PIRI значит «вращаться», поздний √PIR — «закрывать глаза, моргать, подмигивать», а неоэльдаринское √PIR вбирает и «цилиндр», и «вращение», и «моргание».
+ep KANGA «weave»; ep KAŊA «weave, twine»; np KANGA «*tangle; ⚠️[ᴱ√] weave, twine» :: От ремесла к путанице: ранние ᴱ√KANGA и ᴱ√KAŊA значат «ткать, сплетать», а неоэльдаринский √KANGA — уже «запутывать», так что ткачество обернулось клубком.
+g a² «of»; n a(n) «of»; s an «to, for» :: Родительный предлог превратился в направительный: G. a и N. a(n) «(принадлежащий) чему-л., из» в ранних концепциях — и S. an «к, для» в поздней.

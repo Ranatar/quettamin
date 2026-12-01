@@ -20,6 +20,7 @@ python3 01-sample/anchors.py     # эталонные карточки -> anchor
 #                                два свежих агента на 100 карточках вне эталонов -> 01-sample/data/ann_v2_agentA.tsv, 01-sample/data/ann_v2_agentB.tsv
 python3 01-sample/agree_v2.py    # их согласие с эталоном и между собой -> 01-sample/data/agreement_v2.txt
 python3 01-sample/notes.py       # второй проход: чем заметка объясняет сдвиг -> 01-sample/data/notes_cls.tsv
+#                                (заметки, по которым эвристика проверена вручную, — 01-sample/data/notes_pass.txt)
 python3 01-sample/analyze.py     # итоги v2 с 95% бутстреп-интервалами -> 01-sample/data/results_v2.txt (ann.tsv первым аргументом — итоги v1)
 python3 01-sample/to_xlsx.py     # сводка и таблица разметки v2 (с v1 в последних столбцах) -> 01-sample/data/metaphor-stages.xlsx
 ```

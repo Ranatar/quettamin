@@ -46,7 +46,7 @@ block('Нарицательные', [(st, [('K', st), ('M', 'нарицател�
       [('   ' + c, [('L', c), ('M', 'нарицательное')]) for c in ['QL', 'GL', 'PME', 'LT/PE13-16', 'Ety', 'M-прочее', 'WPP', 'LotR/S/UT', 'поздние эссе', 'L-прочее']])
 block('Имена', [(st, [('K', st), ('M', 'имя')]) for st in STN.values()])
 block('Нарицательные: с заметкой Штрака и без', [(f'{st}, заметка {nb}', [('K', st), ('M', 'нарицательное'), ('O', nb)]) for st in STN.values() for nb in ('да', 'нет')])
-for line in open(C / 'agreement.txt'): S.append([line.strip()])
+for line in open(C / 'agreement.txt'): S.append([line.strip()]); S.cell(S.max_row, 1).data_type = "s"  # «== …» is text, not a formula
 S.column_dimensions['A'].width = 52
 for c in 'BCD': S.column_dimensions[c].width = 12
 K = wb.create_sheet('Кандидаты')

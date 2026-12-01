@@ -1,0 +1,4 @@
+E 11528 compounds 3699 derived 4277 notes>0 3630 mean notes chars 131
+M 8734 compounds 2780 derived 3837 notes>0 2929 mean notes chars 178
+L 10519 compounds 4027 derived 3585 notes>0 5415 mean notes chars 705
+N 5163 compounds 2923 derived 1686 notes>0 2226 mean notes chars 111

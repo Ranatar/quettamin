@@ -12,6 +12,7 @@ _Пути и команды — от корня исследования (`studi
                                             размеченные) + 10 скрытых проверочных; 20% дважды; автор и помета нео не видны
 05-neo/neo_check.py, 05-neo/neo_merge.py, 05-neo/adj_mine.tsv (мои решения по 58 расхождениям) -> 05-neo/neo_analyze.py -> 05-neo/results.txt
 05-neo/regloss.txt -> regloss_A/B.tsv -> regloss_final.json (схема D, оба агента на всех 57)
+05-neo/neo_xlsx.py -> 05-neo/neo.xlsx (листы «Нео — сводка / разметка»)
 mode/neo_packets.py, mode/neo/ (TASK_neo.md, style_neo.md, out/), mode/neo_apply.py -> 54 записи в режиме (Quettamin 3.30.2)
 ```
 

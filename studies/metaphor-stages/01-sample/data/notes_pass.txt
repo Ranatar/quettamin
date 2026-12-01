@@ -1,0 +1,362 @@
+C002 [M ilk Brilthor «Glittering Torrent» | lit=False slit=False] NOTE: —
+
+C003 [E g raina- «to return» | lit=False slit=False] NOTE: A verb in the Gnomish Lexicon of the 1910s appearing as raina- “return” or rinta- (GL/64), probably based on the early root ᴱ√RINI having to do with circles (QL/80).
+
+C004 [L q Angamaitë «Iron-handed» | lit=False slit=False] NOTE: A descendant of , who warred against Gondor from Umbar in the middle of the Third Age (LotR/1048). The name was also the  (adopted name) of  (PM/347). This name is a compound of  “iron” (PM/347) and  “handed” (PE17/162).
+Conceptual Development: In the drafts of the Lord of the Rings appendices Castamir’s descendant was named Angomaitë (PM/199) and in the 1st edition of The Lord of the Rings as well, but this was changed in the 2nd edition to Angamaitë (PM/215).
+
+C005 [E g fileg «fern» | lit=False slit=False] NOTE: A noun appearing as G. fileg or filc “fern” in the Gnomish Lexicon of the 1910s (GL/35), cognate to ᴱQ. filqe “fern” under the early root ᴱ√FILI “fine, thin” (GL/35).
+Neo-Sindarin: In Tolkien’s later writing, N. fileg was “small bird”, so I would adapt this Gnomish word as ᴺS. fileb “fern”, assuming a primitive form of *philikwe with kw becoming p (and then b) as usual for Sindarin of the 1950s and 60s. I would also assume that, like N. fileg “small bird”, the singular fileb “fern” was reconstructed based on the plural filib “ferns”.
+
+C006 [M n luithia- «to quench» | lit=False slit=False] NOTE: A verb for “to quench” appearing only as an element in uluithiad “unquenchable” in Lord of the Rings drafts of the 1940s (SD/62). Patrick Wynne suggested it might be related to Q. luita- “flood, drench” and the root √LUY (VT48/31). The problem with this theory is that there is no obvious reason for the suffix -thia.
+Another derivation might be from primitive *luktya-, which seems to be the theory behind Helge Fauskanger’s neologism ᴺQ. luhtya- “extinguish”. Alternately, its derivation might be similar to Exhilic Noldorin leithia- “release” from The Etymologies of the 1930s under the root ᴹ√LEK, whose Quenya cognate ᴹQ. lehta- indicates a primitive form of *lekta-. Leithia- had an (archaic?) 
+
+C009 [M mq ambal «shaped stone, flag [stone]» | lit=False slit=False] NOTE: A noun in The Etymologies of the 1930s glossed “shaped stone, flag” under the root ᴹ√MBAL (Ety/MBAL).
+
+C010 [E g godaithri(o)n «learned, educated» | lit=False slit=False] NOTE: —
+
+C014 [M mq ontale «descent» | lit=False slit=False] NOTE: —
+
+C018 [L q tára¹ «lofty, tall, high» | lit=False slit=False] NOTE: A word for “lofty, tall, high” appearing regularly in Tolkien’s writings throughout his life, usually derived from √TĀ/TAƷ “high” (PE17/186; Ety/TĀ), but sometimes for √TAR “stand” (PE17/186; WJ/417). This word dates back to the Qenya Lexicon of the 1910s where ᴱQ. tāra “lofty” appeared under the early root ᴱ√TAHA (QL/87).
+In the English-Qenya Dictionary of the 1920s, Tolkien said this word was used “of objects that stand high or tall, not of those merely in lofty position” (PE15/74). For “up high” I would instead use adverb [ᴹQ.] orro and adjective orwa from √OR “up; rise”.
+
+C025 [L q torna «hard» | lit=False slit=False] NOTE: —
+
+C026 [E eq tombo «gong» | lit=False slit=False] NOTE: —
+
+C027 [E g ilbar «heaven, the uttermost region beyond the world» | lit=False slit=False] NOTE: —
+
+C028 [E eq óma «voice» | lit=False slit=False] NOTE: —
+
+C029 [E eq sorin «throne» | lit=False slit=False] NOTE: —
+
+C030 [M mq tári «queen» | lit=False slit=False] NOTE: —
+
+C031 [L q ecet «short stabbing sword» | lit=False slit=False] NOTE: —
+
+C037 [L s Durthang «Dark Oppression» | lit=False slit=False] NOTE: An orc-fortress in Mordor (LotR/928), translated “Dark Press or Oppression” (RC/610). This name is a compound of  “dark” and  “oppression” (SA/dûr, thang).
+Conceptual Development: This name was already N.  when it first appeared in Lord of the Rings drafts from the 1940s (SD/33).
+
+C039 [L s aduial «(evening) twilight» | lit=False slit=False] NOTE: Sindarin equivalent of Q. undómë “(evening) twilight”, a combination of ad- “again” and uial “twilight”, so more literally “*again twilight” or “*second twilight”. I think this word may also be used for “evening” as the period after sunset, but see also N. †thîn “evening”.
+
+C047 [E g mavri «appetite» | lit=False slit=False] NOTE: A noun appearing as G. mavri “appetite” in the Gnomish Lexicon of the 1910s, an abstract noun formation based on the early root ᴱ√MAɃA “something nice” (GL/57).
+Neo-Sindarin: For purposes of Neo-Sindarin, I adapt this word as ᴺS. mavor “appetite”, perhaps an ancient agental formation (“that which likes”) from the Neo-Root ᴺ√MAB.
+
+C048 [L s Borlach «?Steadfast-flame» | lit=False slit=False] NOTE: Son of , an Easterling in Beleriand (S/157). His name is appears to be a combination of [N.]  “steadfast” and  “flame” “flame” (as suggested by David Salo, GS/344). As this name was Sindarin, it was probably not his true name.
+Conceptual Development: In Silmarillion drafts from the 1930s, this name first appeared as N. , changed to Borlach in Silmarillion revisions from the 1950s-60s (LR/134, WJ/240).
+
+C052 [M mq Rana «Moon, (lit.) Wayward» | lit=True slit=False] NOTE: —
+
+C053 [L q cesya- «to cause interest, interest (oneself), (lit.) to cause one to enquire» | lit=True slit=False] NOTE: —
+
+C054 [E eq tongwa «like iron» | lit=False slit=False] NOTE: A rejected word in the Qenya Lexicon of the 1910s glossed “like iron”, adjectival form of the also-rejected noun ᴱQ. tongo “iron” (QL/94).
+
+C057 [E eq pumpole «bubble; merboy» | lit=False slit=False] NOTE: A noun in the Qenya Lexicon of the 1910s glossed “bubble”, an elaboration of pumpo “bubble; bladder; blister” (QL/75). In the contemporaneous Poetic and Mythological Words of Eldarissa the word pumpole was glossed “bubble (a merboy)” (PME/75). It isn’t clear whether “a merboy” indicates that it was also the name of a character Tolkien intended to introduce (such as ᴱQ. Nardi “a flower fairy”, a name appearing in QL but nowhere else), or whether pumpole was term for a kind of sea-fairy, a masculine equivalent of ᴱQ. oaris “mermaid” or ᴱQ. wingild- “[sea] nymph”. I think the second scenario is more likely.
+
+C060 [L s Anfang «Longbeard» | lit=False slit=False] NOTE: The Dwarvish tribe of northwestern Middle-earth, also known as Durin’s Folk (PM/321). The name translates as “Longbeard”, a compound of  “long” and  “beard” (PM/321). The name also appears in its plural form Enfeng and its class-plural Anfangrim (PM/321, WJ/10).
+Conceptual Development: In the Lost Tales and the earliest Silmarillion drafts this tribe was called the G.  (LT2/68, SM/104). In the Gnomish Lexicon from the 1910s, the variant form G.  or Fangsur also appeared (GL/68). The name was later changed to N. Enfeng (plural) in Silmarillion drafts from the 1930s (LR/274), and the singular form N.  appeared in The Etymologies (Ety/ÁNAD, SPÁNAG).
+The name S. Enfeng appeared in Silmarillion r
+
+C063 [E g lais «green sward, glade» | lit=False slit=False] NOTE: A noun in the Gnomish Lexicon of the 1910s glossed “green-sward, glade” from primitive ᴱ✶leχ-sa (GL/53), where the diphthong ei &gt; ai arose from G. the vocalization of the spirant χ.
+
+C064 [E eq varne¹ «strangeness, estrangement» | lit=False slit=False] NOTE: —
+
+C066 [M mq kalmatéma «k-series» | lit=False slit=False] NOTE: —
+
+C067 [E g ûthi «outside» | lit=False slit=False] NOTE: A word appearing as G. ûthi “outside” in the Gnomish Lexicon of the 1910s based on G. uf¹ “out of, forth, from” (GL/74).
+Neo-Sindarin: For purposes of Neo-Sindarin, I would use ᴺS. eth “outside”, a neologism coined by Elaran inspired by later ᴹQ. ette “outside”.
+
+C069 [L s laeg «fresh and green, viridis, green (of leaves/herbiage)» | lit=False slit=False] NOTE: —
+
+C070 [E eq nóla «summit, head, top (only used of mountains etc.); (round) hill; crown of head» | lit=False slit=False] NOTE: —
+
+C071 [E eq Morion «Son of the Dark» | lit=False slit=False] NOTE: —
+
+C075 [E eq nyéni «she-goat» | lit=False slit=False] NOTE: The word ᴱQ. nyēni “she-goat” appeared in the Qenya Lexicon of the 1910s as a feminized form of ᴱQ. nyé “bleat” (QL/68). It also appeared in the Poetic and Mythological Words of Eldarissa (PME/68).
+Neo-Quenya: I’d retain ᴺQ. nyéni for “(she) goat” for purposes of Neo-Quenya; see ᴺQ. nyé “bleat” for the rationale, and ᴺQ. naico “goat” for possible alternatives.
+
+C076 [E eq lalle «pebble» | lit=False slit=False] NOTE: A word for “pebble” the Qenya Lexicon of the 1910s appearing under the root ᴱ√LALA, though Tolkien marked it with a “?” and other derivatives of the root had to do with “babble” (QL/50). This word was also mentioned in the contemporaneous Poetic and Mythological Words of Eldarissa (PME/50).
+
+C077 [L s Iorhael «Frodo» | lit=False slit=False] NOTE: A Sindarin translation of the name of Sam’s son Frodo appearing in Tolkien’s unpublished epilogue to The Lord of the Rings and in the  (SD/126, 129), distinct from Frodo Baggin’s Sindarin name: . The name of Sam’s son appears to be a combination of the prefixal form ior- of  “old” and the lenited form of  “wise”, also seen in the Sindarin translation of the name Samwise (Halfwise): .
+Conceptual Development: In earlier versions of the epilogue the name appeared as N.  (SD/117), which seems to contain an earlier word N.  “wise” based on Noldorin phonology: see N. .
+
+C078 [L s Gil-Orrain «Star of High Hope» | lit=False slit=False] NOTE: The earliest form of  with the same translation “Star of High Hope” (WJ/246). The second element might begin with Or- &lt;  “high”, but the origin of the final -rain is unclear.
+
+C079 [L q tauca «stiff, wooden» | lit=False slit=False] NOTE: A word in a list of “large &amp; small” roots from around 1968 glossed “stiff, wooden” and derived from the root √TAW “wood” (PE17/115). Its Sindarin cognate S. taug was gloss “firm, strong”, so its ancient sense was probably something like “stiff like wood”.
+
+C083 [E g Nínin-Udathriol «Unnumbered Tears» | lit=False slit=False] NOTE: —
+
+C084 [E eq moar(do) «shepherd» | lit=False slit=False] NOTE: —
+
+C085 [M mq mennai «until» | lit=False slit=False] NOTE: —
+
+C086 [L t mapa «hand» | lit=False slit=False] NOTE: —
+
+C089 [L s nathal «guest» | lit=False slit=False] NOTE: —
+
+C090 [E g rath «the full arm, the extent of one’s arm, one’s reach; a measure = 2 feet» | lit=False slit=False] NOTE: —
+
+C093 [L s sammar «*neighbor» | lit=False slit=False] NOTE: —
+
+C095 [L q Sindel «Grey-elf» | lit=False slit=False] NOTE: —
+
+C096 [L s im³ «valley» | lit=False slit=False] NOTE: An archaic element meaning “valley” that survived only in compounds, a derivation of ✶imbi “between” (VT47/14). The basic sense “valley” was transferred to its more elaborate form imlad as in Imladris “Rivendell”, and †im “valley” fell out of use due to its conflicted with other words like the reflexive pronoun im.
+Conceptual Development: N. imm “dell, deep vale” was mentioned in The Etymologies of the 1930s as a derivative of the root ᴹ√IMBE, alongside its elaboration N. imlad of the same meaning (Ety/IMBE).
+
+C099 [L q tercen «insight, *(lit.) through-sight» | lit=False slit=True] NOTE: —
+
+C104 [L q calmatéma «k-series» | lit=False slit=False] NOTE: —
+
+C108 [E g criscolas «holly, (lit.) *sharp-leaf» | lit=True slit=False] NOTE: —
+
+C114 [E eq lá¹ «moor, heath, open space» | lit=False slit=False] NOTE: A noun in the Qenya Lexicon of the 1910s given as lā “open space, moor, heath” and derived from the root ᴱ√LAHA (QL/50). It also appeared in the Poetic and Mythological Words of Eldarissa with the gloss “moor, heath” (PME/50).
+
+C118 [E eq sapsa «pit, grave» | lit=False slit=False] NOTE: —
+
+C119 [L t nícë «little finger» | lit=False slit=False] NOTE: —
+
+C124 [E eq mantl «glove» | lit=False slit=False] NOTE: A noun appearing as ᴱQ. mantl “glove” in the Qenya Lexicon of the 1910s under the early root ᴱ√MAHA “grasp” that was the basis for hand words (QL/57).
+Neo-Quenya: I would adapt this word as ᴺQ. mantal “glove” using the later syllabification of final ḷ: compare to Q. tancal from primitive ✶tankḷ (PE18/100).
+
+C127 [L q námo¹ «person, somebody (unnamed)» | lit=False slit=False] NOTE: —
+
+C128 [L q niquë «cold» | lit=False slit=False] NOTE: —
+
+C130 [E eq qeluva «original» | lit=False slit=False] NOTE: A word in the Qenya Lexicon of the 1910s appearing as ᴱQ. {qĕlūva &gt;&gt;} qĕlŭva “original” under the early root ᴱ√QEL+U as an adjective form of ᴱQ. qelu “source” (QL/76).
+Neo-Quenya: Since I update qelu to ᴺQ. celu “source, origin” for purposes of Neo-Quenya, I would update the adjective to ᴺQ. celuva “original” as well.
+
+C131 [M mq heri «lady» | lit=False slit=False] NOTE: —
+
+C135 [L q cáno «commander, chief(tain), ruler, governor; †crier, herald» | lit=False slit=False] NOTE: —
+
+C138 [E g elegrin «different, strange» | lit=False slit=False] NOTE: A word appearing as G. elegrin {“singular, unique” &gt;&gt;} “different, strange” in the Gnomish Lexicon of the 1910s based on G. eleg {“single, only, unique” &gt;&gt;}  “other, else” (GL/32). It was accompanied by G. elfel {“unique, unparalled” &gt;&gt;}  “different, like something else”.
+Neo-Sindarin: Since I update G. eleg to ᴺS. egel “other” for purposes of Neo-Sindarin, I would revise both these adjectives to to ᴺS. egelren “different, strange”.
+
+C140 [M mq Telumehtar «Warrior of the Sky» | lit=False slit=False] NOTE: —
+
+C143 [E g gulin «enduring, patient, long suffering; (lit.) burdened» | lit=True slit=False] NOTE: A word in the Gnomish Lexicon of the 1910s glossed “enduring, patient, long suffering” as an adjectival form of G. gaul “burden”, so more literally “burdened” (GL/38, 43). In one place it was marked with a “†” indicating it was archaic (GL/38).
+
+C144 [E eq Vansil «Fairgleam» | lit=False slit=False] NOTE: Qenya cognate of G.  from an early name list (PE13/103) perhaps a combination of the root ᴱ√ with  “Moon”.
+
+C152 [L s Eladar «Starfather» | lit=False slit=False] NOTE: A sobriquet of Tuor on a genealogy chart from 1959, translated “Starfather” (WJ/234-5), obviously a combination of  “star” and  “father”.
+
+C157 [E eq ravenne «she-lion» | lit=False slit=False] NOTE: A word appearing as ᴱQ. ravenne “she-lion” in the Qenya Lexicon of the 1910s, a feminine variant of ᴱQ. rau “lion” (QL/79). It was also mentioned in the Poetic and Mythological Words of Eldarissa (PME/79).
+Neo-Quenya: This word could plausibly be derived from the root ᴹ√RAW that was the basis for later “lion” words, so I would retain this word as ᴺQ. ravennë “she-lion, *lioness” for purposes of Neo-Quenya.
+
+C162 [E en crigen «circular» | lit=False slit=False] NOTE: A word for “circular” in Early Noldorin word-lists of the 1920s (PE13/141), probably based on the early root ᴱ√KṚKṚ given ᴱN. craith “circle” &lt; ᴱ✶kṛkta from the same document (PE13/140).
+
+C164 [L q turco¹ «chief» | lit=False slit=False] NOTE: —
+
+C171 [E g fasca- «to splash, sprinkle» | lit=False slit=False] NOTE: A verb in the Gnomish Lexicon of the 1910s glossed “to splash, sprinkle”, related to the noun G. fôs “a bath” (GL/34).
+
+C175 [M mq mírinda- «*to admire» | lit=False slit=False] NOTE: —
+
+C176 [E eq palis(te) «sward, green, lawn» | lit=False slit=False] NOTE: A word appearing as ᴱQ. palis (palist-) or paliste “sward, green, lawn” in the Qenya Lexicon under the early root ᴱ√PALA (QL/71).
+Neo-Quenya: Since the root √PAL survived in Tolkien’s later writings with a similar sense, I think ᴺQ. palis (palist-) “sward, green, lawn” can be retained for purposes of Neo-Quenya. Boris Shapiro instead suggested the neologism ᴺQ. paswa “sward” in Parma Penyanë Quettaron (PPQ) from the early 2000s, derived from ᴹ✶pathmā, but I prefer to use an attested word.
+
+C177 [L s lam¹ «(physical) tongue; language» | lit=False slit=False] NOTE: —
+
+C178 [L q Hávanissi «Bread-women» | lit=False slit=False] NOTE: A term for the women responsible for grinding flour and baking bread, a combination of háva “bread” and the plural of nissë “woman”, a notion tied to the mythical origin of lembas (NM/295). A similar term was Massánië “Breadgiver” (PM/404), but that was limited to noble elf women.
+
+C179 [L q cambë «hand» | lit=False slit=False] NOTE: —
+
+C182 [E eq irin «town» | lit=False slit=False] NOTE: —
+
+C185 [M n lhant «clearing in the forest» | lit=False slit=False] NOTE: A word given as N. lhant “clearing in the forest” in The Etymologies of the 1930s as a derivative of the root ᴹ√LAT “lie open” (Ety/LAT).
+Neo-Sindarin: If adapted to Neo-Sindarin, this word would be ᴺS. lant as suggested in Hiswelókë’s Sindarin Dictionary (HSD).
+
+C189 [L q tollë¹ «island, (steep) isle» | lit=False slit=False] NOTE: The most common Quenya word for isle or island, appearing in both a short form tol (toll-) and longer form tolle, an element in many names. Strictly speaking it only “applied to those [islands] that rose up from the water with sudden and sheer sides” (VT47/28), but in practice it seems to have been used for all kinds of islands. Its short form tol was used as pseudo-prefix in names (VT47/13, 28) such as Tol Eressëa and Tol Uinen, and thus in more ordinary phrases its longer form tolle is more likely.
+Conceptual Development: This word dates all the way back to the Qenya Lexicon of the 1910s where ᴱQ. tol (toll-) appeared with the gloss “an island, any rise standing alone in water, plain of gr
+
+C192 [E g tir- «to look (out) for, watch for, await, expect» | lit=False slit=False] NOTE: —
+
+C195 [L t urus «copper» | lit=False slit=False] NOTE: —
+
+C199 [E eq Kalmaliondo «Son of Light» | lit=False slit=False] NOTE: —
+
+C206 [E eq Silindo «Jupiter» | lit=False slit=False] NOTE: A Qenya name for Jupiter in the Qenya Lexicon and Poetic and Mythological Words of Eldarissa from the 1910s, actually glossed “Juppiter” (QL/83; PME/83). It was a derivative of the root ᴱ√ having to do with white and shining things.
+
+C211 [E eq taule¹ «great tree» | lit=False slit=False] NOTE: —
+
+C214 [E eq Varavilindo «*Birdwarden» | lit=False slit=False] NOTE: Qenya cognate of G.  in the Gnomish Lexicon from the 1910s (GL/70) perhaps a combination of the roots ᴱ√ “guard” and ᴱ√ “flight” with  “singer”.
+
+C219 [L s hû¹ «spirit, shadow» | lit=False slit=False] NOTE: —
+
+C220 [L s niphredil «white flower (similar to a snowdrop); *(lit.) pale point» | lit=False slit=True] NOTE: Name of a pale flower growing in Lórien and elsewhere (LotR/350). Tolkien described it as “a pale white flower (like snowdrop)” or “a delicate kin of a snowdrop” (PE17/55; Let/248). It is a combination of niphred “pallor” and -til “point” (PE17/55).
+Conceptual Development: In Lord of the Rings drafts of the 1940s Tolkien first gave N. nifredil as the name of “a green snowdrop” (TI/233). In The Etymologies of the 1930s, Tolkien gave N. nínim “snowdrop” under the root ᴹ√NEI̯ “tear”, but nifredil was written beside it, perhaps a later addition (Ety/NEI). The first element of nínim is N. nîn “tear”, and the second element might be N. nimp “pale” from ᴹ√NIK-W (Ety/NIK-W); see below.
+In the Gnomis
+
+C221 [L q cirya² «cleft, pass» | lit=False slit=False] NOTE: A noun for a “cleft”, most notably in Calacirya “Light-cleft” as mentioned in the Namárië poem (RGEO/62; LotR/377).
+Conceptual Development: In Silmarillion drafts from the 1930s, this name was ᴹQ. Kalakilya (LR/173; MR/102), and the word ᴹQ. kilya “cleft, pass between hills, gorge” appeared in The Etymologies of the 1930s as a derivative of the root ᴹ√KIL “divide” (Ety/KIL). The word kilya also appeared with the gloss “chasm” in Lament of Atalante from the 1930s and 40s (LR/47, 56; SD/247, 310), but at some point when composing the final versions of the Namárië poem Tolkien switched to Calacirya, and he made the same change in later versions of Silmarillion drafts (MR/102).
+Neo-Quenya: I’d a
+
+C240 [L q astarindo «bystander; supporter» | lit=False slit=False] NOTE: —
+
+C242 [M mq kumba «*bellied» | lit=False slit=False] NOTE: An adjective for “bellied” appearing as an element in ᴹQ. saurikumba “*foul-bellied” (SD/68).
+
+C249 [M mq malo² «rust» | lit=False slit=False] NOTE: —
+
+C251 [L q opo «in front (of place), before; after (of time)» | lit=False slit=False] NOTE: A word appearing as opo, pō, pono, poto- “in front, of place” in notes from the mid-1950s (VT49/32) and as opo, pō “before, in front of” in notes from 1969 associated with the Ambidexters Sentence (VT49/32). In the latter notes, Tolkien said these were used to mean “after (of time)” in potai “therefore” from the first and third versions of the Ambidexters Sentence, but by the fourth and later versions this had become epetai (VT49/6-8). The root √OPO also appeared in Late Notes on Verb Structure (LVS) from 1969 with the glosses “before of place” (PE22/167 note #22) and “before, ahead, in front of place” (PE22/168).
+Conceptual Development: As pointed out by Patrick Wynne (VT49/32), in Tolkien’
+
+C257 [L q cam- «to receive» | lit=False slit=False] NOTE: —
+
+C259 [E g drô «wheel track, rut» | lit=False slit=False] NOTE: A word appearing as G. drô “wheel track, rut” in the Gnomish Lexicon related to G. norn “wheel” and derived from the early root ᴱ√nor- (GL/31); the root was glossed “run, go smoothly, ride, spin, etc.” in the contemporaneous Qenya Lexicon (QL/67). As for G. drô, Tolkien initially glossed it as “(same)” indicating it had the same meaning as the entry G. dronn “race, course, track” above it, but this gloss was deleted and replaced by “wheel track, rut”.
+Neo-Sindarin: The root √NOR was associated with both “run” and “roll” as late as 1948 (PE22/127), so I would retain ᴺS. drô “wheel track, rut” for purposes of Neo-Sindarin. For a similar development, compare N. draug “wolf” &lt; ᴹ✶d’rāk based o
+
+C261 [L wes Bralda-hîm «Brandywine, (lit.) Heady Ale» | lit=True slit=False] NOTE: —
+
+C272 [E eq akairis «bride, wife» | lit=False slit=False] NOTE: A word in the Qenya Lexicon of the 1910s glossed “bride” or “wife” based on the early root ᴱ√KAYA “lie, rest; dwell” (QL/30, 46), also mentioned in the Poetic and Mythological Words of Eldarissa with the gloss “wife, bride” (PME/30). Tolkien said it was used as a name of ᴱQ. Erinti (QL/36; PME/30).
+
+C274 [E eq lunde «(lunar) month; (lit.) period» | lit=True slit=False] NOTE: —
+
+C276 [E eq enya «device (method, trick), machine, engine» | lit=False slit=False] NOTE: A word in the Qenya Lexicon of the 1910s glossed “device (method, trick), machine, engine”, based on ᴱ√ENE¹ + ᴱ✶-yǝ whose derivatives had to do with devising and invention (QL/35). The parenthetical comment “device (method, trick)” seems to be for distinguishing its meaning from ᴱQ. enyarin “device, escutcheon, blazon” in the same entry.
+Neo-Quenya: For purposes of Neo-Quenya I would update this word to ᴺQ. indya “device, machine, engine” as an elaboration of √IN(ID) “mind, thought”.
+
+C278 [L s mŷl «gull» | lit=False slit=False] NOTE: A word for “gull” in the name S. Bar-in-Mŷl “Home of the Gulls” (WJ/379); its singular and plural forms would be the same. It might be derived from *miulē &lt; ᴹ√MIW “whine”, the basis for other “gull” words, since iu became ȳ in Sindarin. I’d recommend using the better attested S. maew “gull” for purposes of Neo-Sindarin.
+
+C279 [L q (a)nacca «narrows, defile, pass, cut» | lit=False slit=False] NOTE: A noun appearing in etymological notes from around 1964 (DD) with the glosses “narrows, defile, pass, cut” as a derivative of √NAKH “narrow, thin” (PE17/166).
+
+C280 [E eq penda¹ «bridge» | lit=False slit=False] NOTE: —
+
+C283 [L nan lego «green» | lit=False slit=False] NOTE: —
+
+C284 [L s gorn¹ «revered» | lit=False slit=False] NOTE: —
+
+C285 [E eq tarasse «hawthorn» | lit=False slit=False] NOTE: —
+
+C286 [E eq tarwa¹ «garden, enclosure» | lit=False slit=False] NOTE: A word appearing as ᴱQ. tarwa “garden, enclosure” in the Qenya Lexicon of the 1910s under the early root ᴱ√TAÐA (QL/87). The Qenya Phonology from this period had [unglossed] tarva, the form in the Cortirion dialect where rw &gt; rv (PE12/24). The Gnomish Lexicon of the 1910s had ᴱQ. tarwa as a cognate to G. taru “horned” but both these words were deleted (GL/69).
+Neo-Quenya: I personally would retain ᴺQ. tarwa “garden, enclosure” for purposes of Neo-Quenya based on a Neo-Root ᴺ√TAD “enclosure”. For example, Helge Fauskanger used this word in his Neo-Quenya New Testament (NQNT). If, however, you find it dubious you might instead use the neologism ᴺQ. santa for “garden”, inspired by S. sant fr
+
+C291 [M mq alma «good fortune, weal, wealth, *well-being» | lit=False slit=False] NOTE: —
+
+C294 [E eq talka¹ «smith» | lit=False slit=False] NOTE: —
+
+C304 [E eq lis «grace, blessing» | lit=False slit=False] NOTE: —
+
+C305 [E g naur¹ «ill-tempered, sour, grumbling» | lit=False slit=False] NOTE: —
+
+C308 [M ilk Umboth Muilin «Twilight Meres, Veiled Pool» | lit=False slit=False] NOTE: Doriathrin precursor to S.  translated “Twilight Meres” (LR/262). In The Etymologies, it was translated “Veiled Pool” and given as a combination of  “large pool” and  “veiled” (Ety/MBOTH, MUY).
+
+C309 [L q amba² «more» | lit=False slit=False] NOTE: An adjective or (pro)noun for “more” along with an adverbial form ambë derived from √AMA “addition, increase, plus” (PE17/91). These words were part of a (brief?) conceptual framework around 1967 in which the intensive prefix am- was derived from this root. Elsewhere the root √AM generally meant “up”, and Tolkien seems to have reverted to an-intensives by 1969 as evidenced by anírime “most beautiful” (PE23/133).
+Neo-Quenya: Despite these conceptual changes, I think it is worth retaining amba and ambe “more”, perhaps based on *an-bā and *an-bē. The first of these would clash with amba “up”, but I think it could usually be distinguished by context: á anta amba nin “give more to me” vs. mennes 
+
+C321 [E eq marin «(ripe) fruit (of apple type)» | lit=False slit=False] NOTE: A word for a “(ripe) fruit” in the Qenya Lexicon of the 1910s under the early root ᴱ√MARA¹ having to do with ripeness (QL/59). Tolkien clarified that it was used for fruits “esp. [from] trees of the apple type” (QL/59) and “with pulp firm [and] seeds like apple” (QL/61). In the contemporaneous Poetic and Mythological Words of Eldarissa the word was simply glossed “fruit” (PME/59).
+
+C322 [M n loer «summer» | lit=False slit=False] NOTE: —
+
+C327 [E g teraith «waste, ruin, destruction» | lit=False slit=False] NOTE: A noun appearing as G. teraith or tereth “waste, ruin, destruction” in the Gnomish Lexicon related to the verb G. tertha- “devour, destroy” (GL/70).
+Neo-Sindarin: Since I retain ᴺS. tertha- “destroy” for purposes of Neo-Sindarin, I would adapt this noun as ᴺS. terthas “waste, ruin, destruction” to more closely align to the verb.
+
+C328 [E g sû «noise of wind» | lit=False slit=False] NOTE: A noun appearing as G. sû “noise of wind” in the Gnomish Lexicon of the 1910s (GL/68), probably derived from the early root ᴱ√SUHYU “air, breath, exhale, puff” as suggested by Christopher Tolkien (LT1A/Súlimo; QL/86).
+Neo-Sindarin: Since Q. sú “sound of wind” appears in Tolkien’s later writings (VT47/12), I think ᴺS. sû “noise of wind” still works for Neo-Sindarin.
+
+C331 [L q undulav- «to drown, swallow, submerge, (lit.) lick down» | lit=True slit=False] NOTE: A verb whose past form appears in the Namárië poem in the phrase ar ilyë tier undulávë lumbulë “and all paths are drowned deep in shadow” (LotR/377; RGEO/58). It is a combination of undu “down” and lav- “lick” (PE17/72). Thus, its literal meaning is “lick down” and it has various other less-literal translations such as “swallow, wash down, submerge” (PE17/72).
+I suspect this verb is purely poetic and not used in ordinary speech, but if it is used outside of poetry I believe its closest meaning would be “swallow, *engulf”. This is because in Notes on Galadriel’s Song (NGS) from the late 1950s or early 1960s Tolkien glossed it “down-lick = swallow” (PE17/72), and similarly translated its past 
+
+C340 [E en lamthanc «snake, *(lit.) forked tongue» | lit=False slit=True] NOTE: —
+
+C342 [E eq anta «cheek; jaw(s)» | lit=False slit=False] NOTE: —
+
+C345 [E eq teste «small worm» | lit=False slit=False] NOTE: A noun in the Qenya Lexicon of the 1910s glossed “small worm” from the early root ᴱ√TEŘE [TEÐE] “pierce, boring” (QL/91).
+
+C352 [L q an «for, but, then, or; moreover, furthermore» | lit=False slit=False] NOTE: —
+
+C354 [E eq Fâ «Lowest Air» | lit=False slit=False] NOTE: Another name for the “lowest air” appearing in the Qenya and Gnomish Lexicons from the 1910s as a derivative of ᴱ√ (QL/37, GL/33).
+
+C355 [E eq kuptulo «camel» | lit=False slit=False] NOTE: —
+
+C357 [L q tolbo «big toe; stump, stub; thumb» | lit=False slit=False] NOTE: A word for the “big toe” in notes on Eldarin Hands, Fingers and Numerals from the late 1960s, an elaboration of √TOL “stand up” (VT47/10). It was originally written as (deleted) taltolpe (VT47/27 note #37). It appeared beside similarly derived {tolpe &gt;&gt;} taltol “big toe” with an initial element of tál “foot”. It seems tolbo was a “play name”, while taltol was a more ordinary word.
+Conceptual Development: In drafts of these notes, {tolpe &gt;&gt;} tolbo was used for “thumb”, along with an alternate meaning “a stump, stub (as of a truncated arm or branch)” (VT47/28 note #40). I would discard “thumb” as a possible meaning, but would retain “stump, stub” as a valid meaning for purposes of 
+
+C363 [L q olva «plant, growing things with roots in the earth» | lit=False slit=False] NOTE: A word for plants appearing only in its plural form olvar “plants” (S/45; NM/270). It may be related to the roots √OLOB “branch” and √OL “grow”, hence “growing thing” as opposed to a celva = “moving thing” (WJ/341). For purposes of Neo-Quenya, I think this word refers mainly to plants as a category of beings (as in the Plant Kingdom), as opposed to an individual plant which would laima.
+
+C366 [E eq varivoite «foreign» | lit=False slit=False] NOTE: —
+
+C367 [E g hamra- «to abase, abash; to humble oneself» | lit=False slit=False] NOTE: —
+
+C368 [E g halm «draught, draft, drawing (of fishes etc.)» | lit=False slit=False] NOTE: A noun in the Gnomish Lexicon of the 1910s glossed “draught, draft, drawing (of fishes, etc.)”, clearly related to G. hala- “drag, draw, pull” (GL/47). It was also an element in various Gnomish words for “Yule” such as G. G. Duruchalm or Halmadhurwion (LT1/244; GL/31).
+
+C372 [E eq Silmo «the Moon» | lit=False slit=False] NOTE: Guardian of Silpion, one of the Two Trees, in the earliest Lost Tales (LT1/73). In the Qenya Lexicon his name was glossed “the Moon” and given as a derivative of the root ᴱ√ (QL/83).
+
+C376 [M mq fas «fringe, border» | lit=False slit=False] NOTE: A word appearing as fas (fass-) in the Declension of Nouns (DN) from the early 1930s glossed “fringe, border” (PE21/19) and “fringe” (PE21/26). ᴱQ. fas “tassel” also appeared in Qenya Lexicon of the 1910s, but there its stem form was fats- (QL/37), and in the contemporaneous Gnomish Lexicon its form was fatse (GL/34). Based on its Gnomish cognate fath (GL/34), its 1910s root was probably something like *ᴱ√FAÞA.
+Neo-Quenya: I would use this word as “fringe, tassel”, but only as “border” in the sense of a tasseled border for cloth, for which I would probably use the more elaborate form ᴺQ. fassalë instead. I would also assume a derivation from the 1930s root ᴹ√PHAS having to do with shaggy or 
+
+C377 [E eq tende «sense of touch, sense, sensation, feeling» | lit=False slit=False] NOTE: —
+
+C381 [E g sithaling «fly snake, dragonfly» | lit=False slit=False] NOTE: A word for “dragonfly” in the Gnomish Lexicon of the 1910s, a combination of G. sitha “fly” and ling “snake”, hence more literally “fly snake” (GL/68).
+
+C385 [L s gûl «black arts, sorcery, (evil) knowledge» | lit=False slit=False] NOTE: —
+
+C393 [E eq malu- «to devour» | lit=False slit=False] NOTE: —
+
+C396 [L q arata «high, noble, exalted, lofty» | lit=False slit=False] NOTE: —
+
+C413 [L ad rôth «foam, white crest of waves» | lit=False slit=False] NOTE: An element appearing in the name  “Foam-flower”, attested in later writings (1968) as roth (PM/369, 376). This later form is incompatible with the earlier phonetic rules of Lowdham’s Report from the 1940s, which allowed only long  in Adûnaic words. If this word were used in the phonetic context of Lowdham’s Report (Middle Adûnaic), it should be rôth, and in these earlier texts, the Adûnaic name of Eärendi’s ship was Rôthinzil with a long ô (SD/360). Even in later writings, Tolkien lists róþ ([rōθ] = rôth) as one of its possible forms (PM/369). See the entry on  for further discussion.
+
+C414 [E g turwin «queen» | lit=False slit=False] NOTE: —
+
+C419 [E eq kere «earthenware; earthen jar» | lit=False slit=False] NOTE: —
+
+C425 [M n ubed «denial» | lit=False slit=False] NOTE: —
+
+C430 [E eq nénu «yellow water lily» | lit=False slit=False] NOTE: A word for a “yellow water lily” in the Qenya Lexicon and Poetic and Mythological Words of Eldarissa of the 1910s derived from the early root ᴱ√NENE “flow” that was the basis for river and water words (QL/65; PME/65). In the Qenya Lexicon it had a variant form nenyu.
+
+C432 [L s elanor «pimpernel, small golden star-shaped flower, (lit.) sun-star» | lit=True slit=False] NOTE: The name of a flower in Lórien translated “sun-star” also given as the name of the first daughter of Samwise (LotR/1026). It is a combination of el “star” and Anor “sun” (PE17/55). In notes for the tale of Aldarion and Erendis, Tolkien said it also grew in Númenor and “was a small golden star-shaped flower” (UT/216 note #20). In a letter to Amy Ronald from 1969, Tolkien described it as “a pimpernel (perhaps a little enlarged) growing sun-golden flowers and star-silver ones on the same plant, and sometimes the two combined” (Let/402). Thus it was either a golden star-shaped flower or a pimpernel-like plant growing both sun-coloured and star-coloured flowers.
+
+C434 [L q nís «woman (of any kindred: elf, human or dwarf)» | lit=False slit=False] NOTE: The usual Quenya word for “woman” or more exactly a “female person” of any kindred (PE23/87), in later writings appearing as both nís (MR/213, 226, 229) and nisse (VT47/18, 33). Even in the cases where its singular was nís, its plural form was given as nissi, indicating a stem form of niss-. In rough notes from 1968 Tolkien said “The monosyllabic nouns (especially those with only one stem-consonant) were a small dwindling class often replaced by strengthened forms (as nis- was [by] nisse)” (VT47/18).
+Thus it seems the ancient form was *nis- from the root √NIS, which like its male counterpart Q. nér “man” inherited a long vowel from the ancient subjective form *nīs. But the voiceless s was fe
+
+C435 [E eq tyulusse «poplar» | lit=False slit=False] NOTE: —
+
+C441 [M mq alla¹ «hail!» | lit=False slit=False] NOTE: —
+
+C442 [M n calen «green, (orig.) bright-coloured» | lit=False slit=False] NOTE: —
+
+C444 [E eq róma «upward path, mountain side, (mountain) slope, alp» | lit=False slit=False] NOTE: A noun in the Qenya Lexicon of the 1910s appearing as rōma “an upward path, mountain side, slope, alp”, derived from the root ᴱ√RŌ (QL/80). The word rōma “mountain-slope” also appeared in the Poetic and Mythological Words of Eldarissa (PME/80).
+
+C449 [E eq fandor «monster» | lit=False slit=False] NOTE: —
+
+C452 [E g lind «twine» | lit=False slit=False] NOTE: —
+
+C453 [L q laita- «to praise, bless» | lit=False slit=False] NOTE: —
+
+C460 [L q hecil «one lost or forsaken by friends, waif, outcast, outlaw» | lit=False slit=False] NOTE: —
+
+C469 [E en cû «bay, cove» | lit=False slit=False] NOTE: —
+
+C472 [E g ammogrint «red-breast[ed]» | lit=False slit=False] NOTE: —
+
+C483 [E eq (a)kainu- «to wed» | lit=False slit=False] NOTE: A verb for “to wed” in the Qenya Lexicon of the 1910s with variants kainu- and akainu- under the early root ᴱ√KAYA “lie, rest; dwell”, so perhaps originally meaning “*to come to lie together”, but Tolkien marked the entire entry with a “?” (QL/46).
+
+C484 [E g cwathli «plume, spray, tassel» | lit=False slit=False] NOTE: A noun appearing as cwathli “plume, spray, tassel” in the Gnomish Lexicon of the 1910s, related to G. cwas- “wag, shake, flap” (GL/28) and thus almost certainly derived from the early root ᴱ√QASA which likewise was the basis for “shake” and “plume” words (QL/76). It appeared as cwathil “a plume” on a different page of the Gnomish Lexicon (GL/28).
+
+C486 [M n nesta- «to heal» | lit=False slit=False] NOTE: A verb implied by N. nestad “healing” in Bair Nestad “Houses of Healing” from Lord of the Rings drafts of the 1940s (WR/380).
+
+C488 [E eq rinku «orb of Moon» | lit=False slit=False] NOTE: A word for the “orb of the Moon” appear in Qenya Lexicon of the 1910s and the Poetic and Mythological Words of Eldarissa of the 1910s derived from the early root ᴱ√RINI, except that the form was erased from the Qenya Lexicon (QL/80; PME/80). A variant of it seems to appear in the 1920s, the final dual element -ringwi in the word ᴱQ. ránuringwi “sun and moon” (PE14/76; PE15/75).
+
+C490 [E eq otoke «wailing, beating of breasts» | lit=False slit=False] NOTE: —
+
+C494 [E eq qiqilla «Lily of the Valley» | lit=False slit=False] NOTE: A word for “Lily of (the) Valley” in the Qenya Lexicon and Poetic and Mythological Words of Eldarissa of the 1910s, an elaboration of ᴱQ. qiqi- “hang, droop” (PME/77; QL/77).
+
+C496 [L q úvanimo «monster, corrupt or evil creature» | lit=False slit=False] NOTE: —
+
+C503 [E g môs «food (of men)» | lit=False slit=False] NOTE: —
+
+C510 [E eq milt «semen» | lit=False slit=False] NOTE: A word appearing as ᴱQ. milt “semen” under the early root ᴱ√MILI which had various “seed” derivatives (QL/61).
+Neo-Quenya: I’d adapt this word as ᴺQ. miltë (milti-) “semen” for purposes of Neo-Quenya, though its etymology in Tolkien’s later conceptions of the language isn’t clear (&lt; *ᴺ√MILIT?).
+
+C512 [M mq qel- «†to fail» | lit=False slit=False] NOTE: —
+
+C513 [E g laus «juice, sap; energy, vitality; (aj.) fresh» | lit=False slit=False] NOTE: —
+
+C516 [E eq hakka «the hams, buttocks» | lit=False slit=False] NOTE: A word appearing as ᴱQ. hakka in the Gnomish Lexicon of the 1910s as a cognate to  G. hacha “the hams, buttocks” (GL/47).
+Neo-Quenya: For purposes of Neo-Quenya, I would adapt this word as ᴺQ. hacca “the hams, buttocks” from a Neo-Root ᴺ√KHAK “squat”.
+
+C531 [E eq niqilis «fine snow» | lit=False slit=False] NOTE: A noun in the Qenya Lexicon of the 1910s glossed “fine snow” derived from the early root ᴱ√NIQI “white” (QL/66).
+
+C533 [M mq avaqet- «to refuse, forbid» | lit=False slit=False] NOTE: —
+
+C534 [M mq halatir(no) «kingsfisher, (lit.) fish-watcher» | lit=True slit=False] NOTE: A noun in The Etymologies of the 1930s appearing as halatir(no) “fish-watcher, kingsfisher”, a combination of ᴹQ. hala “fish” and an agental form ᴹQ. tirno “watcher” of the root ᴹ√TIR “watch” (Ety/SKAL², TIR). Fish-watcher is the literal translation of the name, and kingfisher is the name of the terrestrial species.
+
+C536 [E eq ráma «wing; arm» | lit=False slit=False] NOTE: —

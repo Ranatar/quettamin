@@ -1,0 +1,430 @@
+q formen «north»; q hyarmen «south, (lit.) left-hand direction» :: Север — «правая сторона», юг — «левая»: стороны света названы, глядя на запад (PE17/18).
+q Atan «Man, (lit.) the Second (People)» :: Люди — «Вторые»: второй народ после эльфов.
+q Engwar «Men, (lit.) The Sickly»; n ingem «old (in mortal sense), suffering from old age, decrepit, (lit.) year-sick» :: Люди — «Хворые»; старость смертных — «годо-болезнь» (Ety/GENG-WĀ).
+q Attalyar «Bipeds, (lit.) The Two-footed»; s Levain Tad-dail «Petty Dwarves, (lit.) Two-legged Animals» :: Люди — «Двуногие»; мелкие гномы — «двуногие звери»: синдар сперва сочли их животными (WJ/388).
+q Fírima «Mortal, (lit.) One Apt to Die» :: Смертный — «склонный умереть».
+q Hildor «Men, Aftercomers, (lit.) Followers»; s Aphadon «Men, (lit.) Followers» :: Люди — «Следующие», пришедшие после.
+q Nandor «Silvan Elves, (lit.) Those who go back» :: Нандор — «повернувшие назад».
+q Isil «Moon, (lit.) Sheen»; q Rána «Moon, (lit.) Wayward» :: Луна — «Сияние» и «Блуждающая».
+q Ambar «The World, Earth, (lit.) Habitation, Settlement»; s amar «world, the Earth, (lit.) settlement, the great habitation» :: Земля — «обиталище, поселение».
+q penna «vowel; (orig.) lacking» :: Гласный — «недостающий».
+q imbë² «deep valley, wide ravine, (lit.) tween-land» :: Глубокая долина — «междуземье».
+q nápo «thumb, (lit.) picker» :: Большой палец — «хвататель».
+mq heren «fortune, (lit.) governance» :: Удача — «управление».
+q lepetta «Gondorian hardwood»; s lebethron «Gondorian hardwood, *(lit.) finger tree» :: Дерево lebethron — «пальцевое»: «вероятно, потому что его листья… похожи на руку с пальцами» (PE17/89).
+q niquessë «frost-patterns; snowflake, ice-flake; (lit.) chill feather» :: Морозные узоры, снежинка — «холодное перо».
+n gilhof «dew, *(lit.) star-juice» :: Роса — «звёздный сок».
+q súriquessë «species of grass, (lit.) wind feather» :: Вид травы — «перо ветра».
+q lómelindë «nightingale, (lit.) dusk-singer»; mq Tindómerel «Nightingale, (lit.) Daughter of Twilight»; s Tinúviel «Nightingale, (lit.) Daughter of Twilight» :: Соловей — «певец сумерек», «дочь сумерек».
+mq tuilindo «swallow, (lit.) spring-singer»; n tuilinn «swallow, (lit.) spring-singer» :: Ласточка — «певец весны».
+eq Telimektar «Orion, (lit.) Swordsman of Heaven»; q Telumehtar «Orion, (lit.) Warrior of the Sky»; s Menelvagor «Orion, (lit.) Swordsman of the Sky» :: Орион — «Мечник Небес».
+eq Itselokte «Pleiades, (lit.) Cluster of (Silver) Flies»; g Sithaloth «Pleiades (lit.) Fly-cluster» :: Плеяды — «гроздь (серебряных) мух».
+mq helyanwe «rainbow, (lit.) sky-bridge»; on elyanme «rainbow, (lit.) sky-bridge» :: Радуга — «небесный мост».
+q Lestanórë «Doriath, *(lit.) Land of the Girdle» :: Дориат — «Земля Пояса» (Завесы Мелиан).
+q Ondolindë «Rock of the Music of Water, (lit.) Singing Stone» :: Гондолин — «Поющий камень».
+s amdir «hope [based on reason], (lit.) looking up»; s estel «hope, trust» :: Две надежды: amdir — «взгляд вверх», надежда по разумению, estel — «стойкость», вера.
+s tarlang «proud, (lit.) stiff-necked; stiff neck (a nickname applied to men of haughty carriage or mood); the stiff/tough passage» :: Гордый — «жестковыйный».
+n dannas «autumn, (lit.) *the fall» :: Осень — «падение», как английское fall.
+g Durufui «Yule, (lit.) Log-night» :: Святки — «ночь полена».
+nq harnalasse «schadenfreude, malicious enjoyment derived from observing someone else’s misfortune, (lit.) wound-joy» :: Злорадство — «радость раны».
+nq cöacolindo «snail, (lit.) house-bearer» :: Улитка — «носящая дом».
+nq carcaran «crocodile, (lit.) toothed-beam» :: Крокодил — «зубастое бревно».
+nq filiculumpe «ostrich, (lit.) sparrow-camel» :: Страус — «воробей-верблюд», как греческое στρουθοκάμηλος.
+ns medli «bear, (lit.) honey-eater» :: Медведь — «медоед», как русское «медведь».
+nq hlócihonda «greedy, miserly, niggardly, ungenerous, not apt to share, loan, or give, (lit.) serpent-hearted» :: Скупой — «змеиносердый».
+nq serrafila «uncanny, (lit.) peace-stealing» :: Жуткий — «крадущий покой».
+nq sarrer- «to do something useless or futile, to waste effort, (lit.) sow stone» :: Делать бесполезное — «сеять камень».
+nq tinwerúmë «starling, (lit.) abundance of stars» :: Скворец — «множество звёзд».
+ns nennibis «waterlily, (lit.) water snowflake» :: Кувшинка — «водяная снежинка».
+nq nurunyel «foxglove, (lit.) death-bell» :: Наперстянка — «колокол смерти».
+nq ítaquanta- «to charge (an electrical device), (lit.) to fill with lightning» :: Зарядить прибор — «наполнить молнией».
+p EL «lo, behold; star»; ep ELE² «?wonder» :: Звезда — из возгласа: по эльфийскому преданию, ELE было первобытным восклицанием «вот! смотрите!», которое вырвалось у эльфов, когда они впервые увидели звёзды (WJ/360).
+p HEK «aside, apart, separate»; s Eglan «Forsaken (Elf)»; g Egla «fairy, (lit.) being from outside»; ilk Egla «Star-folk, Elf» :: Эльфы, называвшие себя покинутыми: S. †Eglan «Покинутый (эльф)» от √HEK «в сторону, прочь» — имя, которым синдар Кирдана звали себя (WJ/364-5); у слова долгая история: G. Egla «пришелец извне», Ilk. Egla «звёздный народ».
+p KEW «new, fresh; anew, repeated; live of vegetables»; q minquë «eleven» :: Одиннадцать — «новая единица»: последний элемент Q. minquë восходит к √KEWE «новый», так что число значило примерно «новый „один“, как во втором круге счёта» (VT48/7-8).
+s Maglor «*Forging Gold»; p MAK «strike; cut, hew with a sharp edge; kill, slay; forge metal» :: Певец, названный кузнецом: в 1968 году Толкин объяснил имя S. Maglor как переделку Q. Makalaure «Кующий золото» от maka- «ковать металл» (PM/353; VT41/10).
+p MBELEK «mighty, powerful, strong; power as force or strength; great, large»; q Melkor «He who arises in Might; (lit.) Mighty Arising» :: Мелькор — «Восстающий в Мощи»: имя выводится из ✶Mbelekōre, где √MBELEK означает силу как напор и крепость (WJ/402; MR/350).
+p N(D)IL «to love (as a friend or equal), be devoted to»; q Meneldil «*Lover of the Heavens» :: Астроном — «влюблённый в небеса»: суффикс -(n)dil от √N(D)IL Толкин сравнил с древнеанглийским -wine «друг», и Q. Meneldil значит «астроном» (Let/386).
+p NE «scent»; q alanessë «nicotiana, pipeweed»; s galenas «pipeweed, nicotiana, *tobacco» :: Табак — «благоуханная поросль»: Q. alanessë и S. galenas восходят к nes- «сладко пахнущий» от √NE «запах» (PE17/100).
+q undulav- «to drown, swallow, submerge, (lit.) lick down»; p NŪ/UNU «down, under; go down, sink» :: Поглотить — «слизнуть вниз»: в «Намариэ» Q. undulav- «поглотить, затопить» сложено из undu «вниз» и «лизать» (LotR/377; RGEO/58).
+p OP «(opening of) mouth»; q úpa «dumb [unable to speak]» :: Немой — «безротый»: Q. úpa «немой» из ✶ū-opa, то есть «без раскрытого рта», от √OP «раскрытый рот» (PE17/126).
+q málimë «wrist, (lit.) hand-link»; s molif «wrist, (lit.) hand-link» :: Запястье — «звено руки»: Q. málimë и S. molif буквально значат «связка, сочленение кисти» (VT47/6).
+p RON¹ «arch over, roof in»; mp ROD «roof, cave»; ilk rond «domed roof»; s rond «(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]»; s Elrond «Star-dome» :: Элронд — «звёздный свод»: в 1930-х имя толковалось как «небесный купол» от Ilk. rond «купольная крыша», а в 1959–60 годах — через S. rond «сводчатая крыша, видимая снизу; так перекрытый чертог» (Ety/ROD; WJ/414).
+mp SKAL² «small fish»; mq halatir(no) «kingsfisher, (lit.) fish-watcher» :: Зимородок — «рыбный дозорный»: ᴹQ. halatir(no) и N. heledir от ᴹ√SKAL «мелкая рыба» буквально значат «наблюдающий за рыбой» (Ety/SKAL²).
+s Narwain «January, *(lit.) New Fire»; p WIN «young» :: Январь — «новый огонь»: синдаринское название месяца Narwain сложено из «огонь» и gwain «новый, юный» от √WIN (LotR/1110).
+mq yúkale «twilight»; p YU «both» :: Сумерки — «двойной свет»: ᴹQ. yúkale «сумерки» сложено из ᴹ√YŪ «два, оба» и ᴹ√KAL «свет» (Ety/KAL, YŪ).
+eq akaire «‘living beside’, wedded life»; eq (a)kainu- «to wed»; ep KAYA «lie, rest; dwell» :: Супружество — «жизнь бок о бок»: ранние ᴱQ. akaire «супружеская жизнь», буквально «жизнь рядом», и kainu- «вступать в брак» восходят к ᴱ√KAYA «лежать, покоиться; жить» (QL/46).
+q ambalotsë «uprising-flower»; s amloth «helm crest, (orig.) uprising flower» :: Гребень шлема — «восходящий цветок»: Q. ambalotsë и S. amloth (в Ægamloth «Острый гребень шлема») — это цветок или цветочное навершие на острие высокого шлема (WJ/318).
+q Ambaróna «Eastern (Land)» :: Лес, названный зарёй: Ambaróna, старое имя Фангорна, — прилагательное от «рассвет», то есть «рассветная, восточная (земля)» (PE17/82).
+q ataformaitë «ambidextrous»; q formaitë «righthanded» :: «Двуправорукий»: Q. ataformaitë «одинаково владеющий обеими руками» сложено из at(a)- «двойной» и formaitë «праворукий», как латинское ambidexter (VT49/9); Страк замечает, что эльфы от природы владели обеими руками, так что слово, вероятно, появилось после встречи с людьми.
+q carrëa «tressure»; p KAS «head»; p RAY¹ «net, knit, contrive network or lace; involve in a network, enlace» :: Головная сетка: Q. carrëa «трессюр» восходит к ✶cas-raya, то есть к √KAS «голова» и √RAY «сеть, кружево», — головной убор в среднеанглийском смысле слова (VT42/12).
+q coranar «[sidereal] year, (lit.) sun-round»; p KOR «round»; q Anar «Sun» :: Год как «солнечный круг»: Q. coranar сложено из √KOR «круглый» и Anar «Солнце» и обозначает год, понятый астрономически, в отличие от löa — года роста и цветения (LotR/1107).
+nq filihta- «to squabble, (lit.) sparrow-quarrel»; p PHILIK «finch» :: Неоквенийское filihta- «препираться, браниться по мелочам» — глагол от √PHILIK «пташка», буквально «ссориться по-воробьиному».
+nq eccahasta- «to hatch, incubate [eggs], (lit.) sit them out»; p KHAD «sit»; p ET «out, forth» :: Неоквенийское eccahasta- «высиживать яйца» — учащательная форма √KHAD «сидеть» с приставкой √ET «вон», буквально «пересидеть их».
+eq eldasilqe «maidenhair fern, (lit.) elf tress»; q Elda «Elf, (lit.) one of the Star-folk»; eq silqe «tress of hair; (glossy) hair» :: Папоротник «венерин волос» в раннем квенья — eldasilqe, «локон (морской) эльфийки», от Elda «эльф» и silqe «прядь волос» (QL/35).
+nq inwissar «opal, (lit.) mood-change stone»; q inwis «change of mind/mood» :: Неоквенийский «опал» inwissar — буквально «камень перемены настроения», от inwis «перемена мысли, настроения» и sar «камень».
+eq kankale-malina «daffodil, (lit.) yellow laughter»; eq kankale «laughter»; eq malina «yellow» :: Нарцисс в раннем квенья — kankale-malina, буквально «жёлтый смех», от kankale «смех» и malina «жёлтый» (QL/44).
+q massánië «Lady, breadgiver»; q massa «bread» :: Massánië «госпожа» — буквально «подательница хлеба», от massa «хлеб» и anta- «давать»: так звали знатных эльфиек, хранительниц рецепта лембаса. Кристофер Толкин видел здесь отзвук английского Lady, древнеанглийского hlæfdige (PM/404–405).
+q Linda «Singer»; p LIN² «sing, make a musical sound» :: Lindar «Певцы» — так телери звали себя сами, потому что, по преданию, запели прежде, чем научились говорить словами (WJ/382).
+eq lindelokte «laburnum, (lit.) singing cluster»; q Laurelin «Song of Gold, Singing Gold» :: Ракитник (золотой дождь) в раннем квенья — lindelokte, «поющая гроздь», от lin «певучий голос» и lokte «соцветие»; так же сперва звалось и древо, ставшее Лаурелин (QL/55; LT1/22).
+eq lintuilindórea «of autumn; when many swallows congregate and sing at dawn»; eq tuilindo «swallow, (lit.) spring-singer» :: Раннеквенийское lintuilindórea «осенний» — буквально «когда многие ласточки собираются и поют на заре», от li(n)- «много», tuilindo «ласточка» и óre «заря» (QL/53).
+q maqua «hand-full, group of five (similar) things; hand (colloquial); closing or closed [hand] (facing down) for taking»; q má «hand» :: Maqua «пригоршня» от má «рука» + ✶kwā «полный» служило счётным словом «пятёрка» (а maquat — «десяток»), как английское dozen; в разговоре оно иногда заменяло и само слово «рука» (VT47/6–7).
+q maica² «blade of a cutting tool or weapon (especially sword-blade)»; p MAK «strike; cut, hew with a sharp edge; kill, slay; forge metal» :: Клинок maica от √MAK «рубить»: некоторые знатоки преданий видели в нём древнее желательное образование, «жаждущий, готовый рубить», в духе старинных сказаний о жадных и алчущих мечах (VT39/11).
+eq mapalin «plane [tree], sycamore»; ep PALA «flatness» :: Платан, или явор, в раннем квенья — mapalin, по-видимому, от má «рука» и корня «плоскость»: «рука-плоскость», по пятилопастным, похожим на ладонь листьям (QL/57, 71).
+q nattira- «to despise»; p DAT «fall down, fall to ground»; p TIR «watch (over), look at, observe, gaze at» :: «Презирать» — буквально «смотреть сверху вниз»: по мнению издателей, nattira- сложено из √DAT «вниз» (усиленного до ✶ndat-) и √TIR «смотреть» по образцу английского и латинского despise (VT44/8).
+q nieninquë «snowdrop»; mq nie «tear»; mq ninqe «white» :: Подснежник nieninquë — буквально «белая слеза»: nie «слеза» + ninqe «белый» (Ety/NEI, NIK-W); слово и его толкование не менялись с 1910-х годов.
+q rómen «east, uprising, sunrise»; p RŌ/ORO «up(wards); rise (up), go high, mount»; p MEN «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region» :: Восток rómen — «направление восхода»: √RŌ «подниматься» + men «путь», связано с восходящим солнцем; связь востока с рассветом была у Толкина с самых ранних текстов (QL/70).
+eq oryat «badger»; ep ORO¹ «steepness, rising»; ep YAPA «snarl, snap, bark ill-temperedly» :: Барсук oryat (основа oryap-) может значить «высокий тявкун»: ᴱ√ORO «высокий» + звукоподражательный ᴱ√YAPA «огрызаться» — по высокому лаю барсука (догадка Lokyt, 2021, принятая Страком).
+eq paptaqelasta «fall, *leaf dying»; eq pat «small leaf» :: Осень paptaqelasta — буквально «умирание листьев»: pat (papt-) «лист» + имя от qele- «гибнуть, увядать» (QL/72).
+eq Sahóra «the South»; ep SAH(Y)A «be hot» :: Юг Sahóra в 1910-х — от ᴱ√SAH(Y)A «быть горячим»; праформа ✶saχ-sōđa была пояснена как «дом огня» (PE12/18).
+nq saláma «shibboleth, (lit.) þ/s-sound»; q láma «sound» :: Неологизм saláma «шибболет» — буквально «звук þ/s»: þa/sa + láma «звук», по приверженности сторонников Феанора к архаичному звуку þ (Delle, 2026).
+eq silqeléni «silver birch, (lit.) long tresses»; eq silqe «tress of hair; (glossy) hair» :: Серебристая берёза silqeléni — буквально «[госпожа] длинных кос»: silqe «прядь волос» + -léni «длинный» (QL/53, 83).
+p TIN «sparkle, spark»; q tinwë «spark, [apparent] star» :: tinwë собственно значит «искра», но часто прилагалось к звёздам (PE17/66, RGEO/61): звёзды для эльфов — искры; значение и происхождение слова держались с 1910-х.
+eq tapatenda mavoisi «Spanish [chestnut]»; eq tapatenda «taper fingered, light fingered, long fingered»; eq mavoisi «chestnut» :: Испанский каштан tapatenda mavoisi — «длиннопалый каштан»: tapatenda «длиннопалый» + mavoisi «каштан», вероятно по длинным узким листьям (QL/57).
+q únehta «*atom»; p NEK² «divide, separate, part; deprive» :: Únehtar — «мельчайшие возможные количества» вещества; по догадке Карла Хостеттера, это отрицание корня √NEK «делить», то есть «неделимое», как и греческий «атом» (NM/250).
+eq ulumpingwe «caterpillar»; eq ulumpe «camel»; eq lingwe «snake, worm» :: Гусеница в «Лексиконе квенья» — ulumpingwe, по-видимому «верблюжий червь»: ulumpe «верблюд» + lingwe «змея, червь» (QL/97).
+mq vorongandele «continual repetition, (lit.) harping on one tune»; mq voro «ever, continually»; mq nandele «harping» :: Vorongandele «непрестанное повторение» — буквально «тянуть на арфе один напев»: voro «вечно» + nandele «игра на арфе» (Ety/BOR).
+nq virsúre «gauze, muslin, (lit.) woven wind»; p WIR «weave, twine, weaving with cross-threads or withes»; q súrë «wind, breeze» :: Неологизм virsúre «газ, муслин» — «сотканный ветер»: √WIR «ткать» + súrë «ветер».
+s aduial «(evening) twilight»; s ad- «re-»; s uial «twilight, evendim» :: Вечерние сумерки, aduial, — «снова сумерки», «вторые сумерки»: ad- «снова» + uial «сумерки»; утренние же — minuial, «первые сумерки».
+g blantos «sycamore»; g blant «flat, open, expansive; candid, blunt (of words)» :: Явор (sycamore) в гномском — blantos, по-видимому от blant «плоский», то есть по его листьям (GL/23).
+g sithaling «fly snake, dragonfly»; g sithagong «dragonfly»; g ling «small snake» :: Стрекоза в гномском — sithaling «мушиная змея» (sitha «муха» + ling «змея») или sithagong «мушиный гоблин» (gong «гоблин») (GL/41, 68).
+g grothorf «potato»; g groth «earth, soil»; g orf «apple» :: Картофель в гномском — grothorf, «земляное яблоко»: groth «земля» + orf «яблоко», как французское pomme de terre (GL/42).
+s Deldúwath «Deadly Nightshade, (lit.) Horror of Night-shadow» :: Испорченный Морготом лес Дортониона звался Deldúwath — буквально «Ужас ночной тени», а Толкин передавал это как Deadly Nightshade, то есть названием ядовитого паслёна (WJ/282).
+g hetheglon «daisy»; s eirien «daisy» :: Маргаритка в гномском — hetheglon, буквально «белый глаз дня»: heth «белый» + thed «глаз» + glôn «дня»; одуванчик glonthen — тоже «глаз дня» (GL/49, 40).
+s Erui «»; s er «one, alone» :: Река Эруи названа от er «один», хотя er не значило «первый» и не было обычным «одинокий»; имя дано потому, что она коротка, быстра и единственная из больших рек Гондора без притоков (VT42/10).
+s felagund «den-dweller; brock, badger»; s Felagund «Lord of Caves; Hewer of Caves; Den Dweller» :: В заметках 1969 года felagund — «живущий в норе», то есть «барсук»: так сыновья Фэанора насмешливо прозвали Финрода, укрывшегося в Нарготронде; в «Сильмариллионе» же имя гномье и значит «Пещеротёс» (NM/304; PM/352).
+g gogail «mouth»; g cail «lip» :: Рот в гномском — gogail, из go- «вместе» и cail «губа»: «губы вместе» (GL/40).
+g gwin «woman, female»; g dod «berry»; g gwindod «elder tree; elderberry» :: Бузина по-гномски gwindod — сложение gwin «женщина» и dod «ягода», буквально «женская ягода» (GL/45).
+g uin «whale, †wave»; g moth «sheep»; g uimoth «whale, (lit.) sheep of the waves» :: Кит по-гномски uimoth — «овца волн»: uin «волна» (архаичное значение) + moth «овца»; само uin в обиходе стало значить «кит» по имени великого кита Уин (GL/74).
+ep OHO² «cry»; p KHOL² «crow, cry aloud»; p kholyē «hen»; g uil «hen» :: Курица — «крикунья»: гномское uil «курица» родственно раннеквэнийскому oi «птица, курица», которое Толкин думал вывести из OHO «кричать»; позже праформа ✶kholjē «курица» стояла под корнем KHOL «кукарекать, громко кричать» (QL/69; PE21/82).
+s ifant «*aged»; n în «year»; n pant «full» :: Ifant «престарелый, проживший долго» — сложение în «год» и pant «полный», буквально «полный годов»; в отличие от ingem «годами больной», оно говорит о старости без немощи (Ety/GENG-WĀ, YEN).
+en lamthanc «snake, *(lit.) forked tongue»; n Lhamthanc «Forked Tongue» :: Змея — «раздвоенный язык»: в ранненолдоринских списках lamthanc «змея» — сложение lam «язык» и thanc «расщеплённый, раздвоенный»; в «Этимологиях» Lhamthanc «Раздвоенный Язык» уже змеиное имя (PE13/154, 165; Ety/STAK).
+mp LUR «be quiet, still, calm»; n Harlorn «South Haven»; s lond «(land-locked) haven» :: Гавань как «тихая вода»: в «Этимологиях» слово для гавани, lhorn, шло от корня LUR «быть тихим, спокойным» с полным толкованием «тихая вода, якорная стоянка, гавань»; отсюда ранние Forlorn и Harlorn, позже переделанные в Forlond и Harlond (EtyAC/LUR; TI/301).
+g hûm «sleep, slumber»; g lôs «flower»; g hum(i)los «(red) poppy»; eq fúme «(deep) sleep»; eq fumella «(red) poppy, *(lit.) flower of sleep» :: Мак в ранних языках — «цветок сна»: гномское hum(i)los — по-видимому, hûm «сон» + lôs «цветок», ранний квенийский fumella — от fúme «(глубокий) сон»; так звались красные маки, росшие во множестве в садах Лориэна (GL/49; QL/39; PE15/14).
+ep MAWA «‽cry, bleat»; g moth «sheep» :: Гномское moth «овца» восходит, вероятно, к раннему корню MAWA «кричать, блеять», на котором строились «овечьи» слова раннего квэнья: овца — «блеющая» (GL/58; QL/60).
+n mad- «to eat»; n glî «honey»; n megli «bear, (lit.) honey-eater» :: Медведь по-нолдорински megli — «медоед»: mad- «есть» + glî «мёд», с переходом dl > gl (Ety/LIS, MAT).
+g malon «yellow»; g maloglin «yellow song, daffodil» :: Нарцисс по-гномски maloglin — «жёлтая песня»: malon «жёлтый» и, вероятно, корень LIÐI «петь» (GL/56).
+s minuial «(dawn) twilight»; g nuimath «‘second twilight’, first signs of dawn» :: Рассветные сумерки по-синдарински minuial — «первые сумерки» (min «один» + uial «сумерки»); в гномском, наоборот, nuimath «вторые сумерки, первые признаки зари» — сумерки, что следуют за ночью (GL/61).
+ns mornechui «coffee» :: Неосиндаринское mornechui «кофе», приписываемое Роману Раушу, — буквально «чёрное пробуждение»: morn «чёрный» + echui «пробуждение».
+g naugla «of or belonging to the dwarves»; g nauglafel «mean, avaricious, (lit.) dwarf-natured» :: Гномское nauglafel «скупой, корыстный» — буквально «гномьего нрава»: naugla «гномий» + fel «подобный»; Толкин приписал к нему греческое αἰσχροκερδής, «постыдно жадный до наживы» (GL/59).
+ep NAQA «steal, take; get by stealth, unlawfully»; g nig- «to steal, creep, do or go by stealth»; g nig(la) «mouse» :: Мышь — «воришка»: гномские nig, nigla «мышь» стоят над глаголами nigla- «воровать» и nig- «красть, красться», вероятно от варианта корня NAQA «красть» (GL/60).
+s niphred «pallor»; s niphredil «white flower (similar to a snowdrop); *(lit.) pale point»; eq nieninqe «snowdrop, (lit.) white tear» :: Niphredil, бледный цветок Лориэна, — niphred «бледность» + -til «острие», «бледное острие»; а его ранний квэнийский предок nieninqe «подснежник» значил «белая слеза» (PE17/55; QL/66, 68).
+p NIM «seem, appear»; s nivol «phantom, (lit.) a seeming» :: Синдаринское nivol «призрак» — буквально «кажимость», от корня NIM «казаться»: образ, не существующий в мире, но живущий в одном уме и передаваемый прямо в другой (NM/238).
+mp TAM «knock»; mp tamrō «woodpecker, knocker»; n tavor «woodpecker, knocker» :: Дятел по-нолдорински tavor — «стукач»: из праформы ✶tamrō «стучащий» от корня TAM «стучать»; в гномском tavor было именем лесной феи (Ety/TAM; GL/69).
+g glâ «day, daytime»; g hen «eye»; g glonthen «dandelion, (lit.) eye of the day» :: Одуванчик по-гномски glonthen — «око дня»: родительный glôn от glâ «день» и hen «глаз» (GL/40).
+s morchant «shadow cast by light, (lit.) dark shape»; s gwath «shadow, dim light» :: Синдарин различает тени: gwath — не тень предмета, а сумрак «от облаков или тумана, или в глубоких долинах», тогда как отброшенная светом тень зовётся morchant, буквально «тёмный облик» (VT42/9; UT/261).
+eq Fatanyu «Hell»; eq Fâ «Lowest Air»; eq tan(y)a «fire» :: Ад — «огонь Нижнего Воздуха»: Fatanyu = Fâ «Нижний Воздух» + tan(y)a «огонь».
+eq fuiyáru «deadly nightshade»; eq Fui «Death-goddess, Nienna»; eq yara «a gloom, blight, lowering darkness» :: Белладонна — «мгла Фуи»: fuiyáru = Fui «богиня смерти, Ниэнна» + yara «мгла, порча, нависшая тьма».
+eq iluqinga «rainbow»; eq ilu «ether»; eq qinga «bow» :: Радуга — «лук эфира»: iluqinga = ilu «эфир» + qinga «лук».
+eq ingwil(in) «eel»; eq ingwe «fish»; eq lin² «snake» :: Угорь — «рыба-змея»: ingwil(in) = ingwe «рыба» + lin «змея».
+eq kulmarin «orange»; eq kulu «gold»; eq marin «(ripe) fruit (of apple type)» :: Апельсин — «золотой плод»: kulmarin = kulu «золото» + marin «спелый плод (вроде яблока)».
+eq otsola «week»; eq otso «seven»; mq kala «light» :: Неделя — «семь светов»: otsola = otso «семь» + kala «свет».
+eq poimine «lather, foam; mermaid»; eq poime «soap»; eq -ine «noun suffix» :: Пена, а заодно и русалка, — буквально «мыльная»: poimine = poime «мыло» + именной суффикс -ine.
+eq qildare «bat»; eq qilda «quiet, hushed, still»; eq -re «noun suffix» :: Летучая мышь — «безмолвная»: qildare = qilda «тихий, притихший, безмолвный» + именной суффикс -re.
+eq qiqilla «Lily of the Valley»; eq qiqi- «to hang, droop»; eq -lla «diminutive» :: Ландыш — «поникшенький»: qiqilla = qiqi- «свисать, никнуть» + уменьшительное -lla.
+eq markirya «ark»; eq mar¹ «house, home, dwelling (of men); -land, the Earth»; eq kirya «ship, boat» :: Ковчег — «дом-корабль»: markirya = mar «дом, жилище» + kirya «корабль».
+eq letinwesse «constellation»; eq le² «with (accompaniment)»; eq tinwe «star»; eq -sse² «abstract noun» :: Созвездие — «совместность звёзд»: letinwesse = le «с, вместе» + tinwe «звезда» + отвлечённый суффикс -sse.
+eq salqin «viola»; ep SALA «*harp(ing), lyre»; ep QINI «*squeak» :: Виола — «пищащая арфа»: salqin = SALA «арфа, лира» + QINI «пищать».
+eq vaskelu «fountain»; ep VASA «*wing»; ep KELE «flow, run; ooze, trickle» :: Фонтан — «крылатое течение»: vaskelu = VASA «крыло» + KELE «течь, струиться».
+mp Olosphantur «Lórien»; mp (O)LOS «sleep; dream»; mp SPAN «white» :: Лориэн — «белый сон»: Olosphantur = (O)LOS «сон, сновидение» + SPAN «белый».
+mq andamunda «elephant»; mq anda «long»; mq mundo «snout, nose; cape [of land]» :: Слон — «длинный нос»: andamunda = anda «длинный» + mundo «морда, нос».
+mq enar «tomorrow»; mq en «there, yonder, far away; look yon(der); that; in that (future) case»; mq are «day» :: Завтра — «тот, дальний день»: enar = en «там, вдали» + are «день».
+mq Ilumíre «Silmaril»; mq ilu «universe, world»; mq míre «jewel, precious thing, treasure» :: Сильмарил — «самоцвет вселенной»: Ilumíre = ilu «вселенная, мир» + míre «самоцвет, сокровище».
+mq Narqelie «October»; mq nár(e) «flame»; mq qelie «*fading» :: Октябрь — «угасание пламени»: Narqelie = nár(e) «пламя» + qelie «угасание».
+mq neltil «triangle»; mq nel- «tri-»; mq tilde «spike, horn» :: Треугольник — «трёхрогий»: neltil = nel- «трёх-» + tilde «шип, рог».
+mq onóro «kinsman; brother»; mp WO «together»; mp NŌ/ONO «beget» :: Брат и родич — «со-рождённый»: onóro = WO «вместе» + NŌ/ONO «рождать».
+mq koromindo «cupola, dome»; mq koron «globe, ball»; mq mindon «(isolated) tower» :: Купол — «башня-шар»: koromindo = koron «шар» + mindon «одинокая башня».
+mq qelle «Autumn»; mq qel- «†to fail»; mq -le «abstract noun» :: Осень — «оскудение»: qelle = qel- «иссякать, изменять» + отвлечённый суффикс -le.
+mq Ungoliante «Gloomweaver»; mq ungo «cloud, dark shadow»; mq liante «spider» :: Унголиант, «Ткачиха мрака», — буквально «паук-туча»: Ungoliante = ungo «туча, тёмная тень» + liante «паук».
+mq Árien «Sun-maiden»; mp AR¹ «day»; mq -ien¹ «daughter» :: Ариэн, дева Солнца, — «дочь дня»: Árien = AR «день» + -ien «дочь».
+mq úvanimo «monster»; mq ú- «not, un-, in-»; mq Vanimo «The Beautiful; Fair Folk» :: Чудовище — «не-Дивный», не из Прекрасного народа: úvanimo = ú- «не-» + Vanimo «Прекрасный; Дивный народ».
+nq aldalin «lichen»; q alda «tree»; mq líne «cobweb» :: Лишайник — «паутина деревьев»: aldalin = alda «дерево» + líne «паутина».
+nq ardahyalma «[planetary] crust»; q Arda «The World, (lit.) Realm»; mq hyalma «conch, shell, horn of Ulmo» :: Земная кора — «раковина Арды»: ardahyalma = Arda «Мир» + hyalma «раковина, рог Ульмо».
+nq ataquer «bike, bicycle»; q at(a)- «double, second time»; p KWER «revolve» :: Велосипед — «дважды-вертун»: ataquer = at(a)- «двойной» + KWER «вращаться».
+nq enwacuvindo «liar, cheater»; mq enwa «existent, real, true; fact»; q cuv- «to conceal, hide» :: Лжец — «прячущий правду»: enwacuvindo = enwa «истинный; факт» + cuv- «прятать».
+nq eretildo «unicorn»; q er «one, alone»; q tildë «a fine sharp point» :: Единорог — «одноострый»: eretildo = er «один» + tildë «тонкое острие».
+q fantercenya «perspicacious, penetrating of sight or understanding»; q fana «raiment, veil; (bright) shape or figure; bodily form of an angelic spirit»; q tercenya «of insight, *perceptive» :: Проницательный — «прозревающий покровы»: fantercenya = fana «одеяние, покров» + tercenya «прозорливый».
+nq findimaitar «barber, hairdresser»; q findë «hair (especially of the head), tress or plait of hair»; q maitar «artist; poet» :: Цирюльник — «поэт волос»: findimaitar = findë «волосы, коса» + maitar «художник; поэт».
+nq findori «barley»; q findë «hair (especially of the head), tress or plait of hair»; nq ori «grain, ⚠️seed» :: Ячмень — «волосатое зерно»: findori = findë «волосы» + ori «зерно».
+nq hastarya- «verschlimmbessern, to make something worse while trying to improve it»; q hasta- «to mar»; q arya- «to excel» :: Verschlimmbessern, «ухудшить, желая улучшить», — буквально «испортить-превзойти»: hastarya- = hasta- «портить» + arya- «превосходить».
+nq hentópa «eyelid»; q hen «eye»; mq tópa «roof» :: Веко — «крыша глаза»: hentópa = hen «глаз» + tópa «крыша».
+nq hexan «toilet, lavatory»; q heca «be gone!, stand aside!»; mq sambe «room, chamber» :: Уборная — «комната „прочь!“»: hexan = heca «прочь!, отойди!» + sambe «комната».
+nq hlónemma «phoneme»; q hlón(a) «noise, sound»; q emma «*picture» :: Фонема — «картинка звука»: hlónemma = hlón(a) «шум, звук» + emma «картина».
+nq hwinquetë «confused talk, nonsense»; mp SWIN «whirl, eddy»; p KWET «say, speak, utter words» :: Вздор — «вихревая речь»: hwinquetë = SWIN «вихрь, водоворот» + KWET «говорить».
+nq híniquetta «derivative, derivate»; p KHIN «child»; q quetta «word» :: Производное слово — «слово-дитя»: híniquetta = KHIN «дитя» + quetta «слово».
+nq imbacindë «harlot»; q im- «same, self»; mp MBAKH «exchange»; q -ndë «feminine agent» :: Блудница — «та, что торгует собой»: imbacindë = im- «сам, себя» + MBAKH «обмен» + -ndë «деятельница».
+nq imnetyando «hypocrite»; q im- «same, self»; q netya- «to trim, adorn» :: Лицемер — «украшающий себя»: imnetyando = im- «сам» + netya- «подравнивать, украшать».
+nq hwat- «to spill»; p S- «privative»; p KWAT «fill; full» :: Пролить — «раз-наполнить»: hwat- = S- «лишительное» + KWAT «наполнять; полный».
+nq aromundo «auroch, kine of Araw»; val Arǭmēz «Oromë»; q mundo «bull, ox» :: Тур, «скот Арава», — «бык Оромэ»: aromundo = Arǭmēz «Оромэ» + mundo «бык».
+nq laiquelis «rue (plant)»; q laiquë «herb»; q lissë² «grace» :: Рута — «трава благодати»: laiquelis = laiquë «трава» + lissë «благодать».
+nq lambelanga «translation»; q lambë «language, tongue, dialect»; q langa «thing that crosses, ferry, ford, crossway, bridge, cross-bar» :: Перевод — «мост языка»: lambelanga = lambë «язык» + langa «переправа, брод, мост».
+nq lanaxa «shed (the gap between upper and lower yarns in weaving)»; mp LAN «weave»; mq aksa «ravine, narrow path; edge» :: Зев в ткачестве, просвет между нитями основы, — «ущелье ткани»: lanaxa = LAN «ткать» + aksa «ущелье, узкая тропа».
+nq lialóra «cordless, wireless»; mq lia² «fine thread, spider filament»; mq -lóra «without, less» :: Беспроводной — «без паутинки»: lialóra = lia «тонкая нить, паутинка» + -lóra «без».
+nq lustindo «ennui»; mq lusta «void, empty»; q indo «(state of) mind, (inner) thought, mood; will, resolve» :: Скука — «пустой ум»: lustindo = lusta «пустой» + indo «ум, настроение».
+nq malima «ripe, mature [of plants]»; p MAL «gold»; q -ima «-able, possibility» :: Спелый — «могущий озолотиться»: malima = MAL «золото» + -ima «-имый».
+nq melinólë «philosophy»; q mel- «to love»; q nólë «lore, knowledge, long study» :: Философия — «любовь к знанию»: melinólë = mel- «любить» + nólë «знание, долгое учение».
+nq nannem- «to disappear»; q nan- «back (again)»; q nem-² «*to seem, appear» :: Исчезнуть — «появиться назад»: nannem- = nan- «назад» + nem- «казаться, являться».
+nq nendalaurë «golden water-flower, yellow iris»; q nenda «wet»; q laurë «gold (light or colour)» :: Жёлтый ирис — «мокрое золото»: nendalaurë = nenda «мокрый» + laurë «золото».
+nq noremma «map»; q nórë «land, country; †people, race, tribe»; q emma «*picture» :: Карта — «портрет земли»: noremma = nórë «земля, страна» + emma «картина».
+nq osquetië «context»; mp OS «round, about»; p KWET «say, speak, utter words» :: Контекст — «околоречие»: osquetië = OS «вокруг» + KWET «говорить».
+nq otolmië «keyboard»; q o- «together»; q tolma «protuberance contrived to serve a purpose, knob, short rounded handle»; q -ië¹ «abstract noun, adverb» :: Клавиатура — «сборище шишечек»: otolmië = o- «вместе» + tolma «выступ, шишка, ручка» + -ië.
+nq pellopë «donkey, ass»; q per- «half-»; mp LOP «horse» :: Осёл — «полуконь»: pellopë = per- «полу-» + LOP «конь».
+nq picara «leopard»; on pika «small spot, dot»; q rá¹ «lion» :: Леопард — «крапчатый лев»: picara = pika «пятнышко» + rá «лев».
+nq rassulca «carrot»; p RAS «horn»; mq sulka «root (especially as edible)» :: Морковь — «рог-корень»: rassulca = RAS «рог» + sulka «съедобный корень».
+nq rimpeccuvo «chipmunk»; eq rimpe «stripe, strip»; q peccuvo «squirrel, (lit.) nut-hider» :: Бурундук — «полосатый прятальщик орехов»: rimpeccuvo = rimpe «полоса» + peccuvo «белка, (букв.) прячущий орехи».
+nq rotsenca «waistcoat, vest»; nq rotsë «pipe, tube»; q -enca «without, -less» :: Жилет — «беструбный»: rotsenca = rotsë «труба» + -enca «без».
+nq ruscuromba «chanterelle (mushroom)»; q rusco «fox»; q romba «horn, trumpet» :: Лисичка (гриб) — «лисий рог»: ruscuromba = rusco «лиса» + romba «рог, труба».
+nq talmacasta «upside down, *topsy-turvy, head over foot»; q talma¹ «basis»; q cas(ta) «to the top» :: Вверх тормашками — «основанием к макушке»: talmacasta = talma «основание» + cas(ta) «к верху».
+nq velyávë «gourd, Cucurbitaceae, the gourd family»; np WEL «*boil, bubble»; q yávë «fruit» :: Тыква — «бурлящий плод»: velyávë = WEL «кипеть, пузыриться» + yávë «плод».
+nq váravalmë «scandal»; mq vára «soiled, dirty»; q valmë «excitement, emotion» :: Скандал — «грязное волнение»: váravalmë = vára «грязный» + valmë «волнение, чувство».
+nq ítacelmë «electricity»; q íta¹ «flash»; p KEL «flow (down or away), run (of water or rivers), go away» :: Электричество — «течение вспышки»: ítacelmë = íta «вспышка» + KEL «течь».
+p labmē «*language»; p LAB «lick, move the tongue»; p -(u)mē «denoting a (single) action» :: Язык-речь — «лизание», движение языка: labmē = LAB «лизать, двигать языком» + -(u)mē «единичное действие».
+p SKAL «cover, veil, cloak, conceal»; p S- «privative»; p KAL «light; shine, be bright» :: Скрыть, завесить — «обессветить»: SKAL = S- «лишительное» + KAL «свет; сиять».
+p STIN «grey»; p S- «privative»; p TIN «sparkle, spark» :: Серый — «без искры»: STIN = S- «лишительное» + TIN «искриться, искра».
+q Amanar «Yule»; q am- «up»; q Anar «Sun» :: Йоль — «солнце вверх»: Amanar = am- «вверх» + Anar «Солнце».
+q atartil «thumb [nursery rhymes]»; q atar¹ «father»; q tillë «tip, point; [within compounds] finger, toe» :: Большой палец в детских стишках — «палец-отец»: atartil = atar «отец» + tillë «кончик; палец».
+q cendelë «face»; q cenda- «to watch (intensively), observe (for some time); to read»; q -lë «abstract noun, adverb» :: Лицо — «то, во что вглядываются и что читают»: cendelë = cenda- «пристально смотреть; читать» + -lë.
+q Hröambari «Incarnate[s]»; q hröa «body, bodily form, flesh; physical matter»; p MBAR «settle, dwell; establish, fix, decide, determine, make a decision» :: Воплощённые — «обитатели тел»: Hröambari = hröa «тело» + MBAR «селиться, обитать».
+q insangarë «*temptation»; q indo «(state of) mind, (inner) thought, mood; will, resolve»; q sanga «throng, press, pressure»; q -rë «abstract noun» :: Искушение — «давка в уме»: insangarë = indo «ум, мысль» + sanga «толпа, давка, напор» + -rë.
+q maquanotië «decimal system»; q maqua «hand-full, group of five (similar) things; hand (colloquial); closing or closed [hand] (facing down) for taking»; q notië «*counting» :: Десятичная система — «счёт горстями»: maquanotië = maqua «горсть, пятёрка; кисть руки» + notië «счёт».
+q palanyantië «telepathy»; q palan «far (and wide), afar, distant»; q yanta «bridge» :: Телепатия — «дальний мост»: palanyantië = palan «далеко» + yanta «мост».
+q vardarianna «fragrant evergreen tree»; q Varda «Exalted, Lofty, Sublime»; q ría «wreath, garland»; q anna «gift, (orig.) thing handed, brought or sent to a person» :: Душистое вечнозелёное дерево — «венок-дар Варды»: vardarianna = Varda + ría «венок» + anna «дар».
+q ólama «consonant»; q o- «together»; q láma «sound» :: Согласный звук — «со-звук»: ólama = o- «вместе» + láma «звук».
+g amosgarn «robin»; g ammos «byrne, hauberk, cuirass»; g carn(in) «scarlet» :: Малиновка — «алая кольчуга»: amosgarn = ammos «кольчуга, кираса» + carn(in) «алый».
+g cailtha- «to kiss»; g cail «lip»; g -tha¹ «verb suffix» :: Целовать — значит просто «действовать губой»: cailtha- = cail «губа» + глагольный суффикс -tha.
+g codwalion «walnut, chestnut»; g cod «nut»; g Gwala «one of the gods» :: Грецкий орех и каштан — «божий орех»: codwalion = cod «орех» + Gwala «один из богов».
+g fengvain «quiver»; g feng «arrow, war arrow»; g bain «clad» :: Колчан — «одетый стрелами»: fengvain = feng «боевая стрела» + bain «одетый».
+g gobos «haven»; g gob «hollow of hand»; g -os¹ «abstract noun» :: Гавань — «горсть», ладонь ковшиком: gobos = gob «ковшик ладони» + -os.
+g hauthwaid «consort, wife or husband»; g haus «bed»; g gwaid «kinsmen, relations; companion» :: Супруг или супруга — «спутник по ложу»: hauthwaid = haus «ложе» + gwaid «родня; спутник».
+g helfileg «frost on panes, etc.»; g hel- «to freeze»; g fileg «fern» :: Морозный узор на стёклах — «ледяной папоротник»: helfileg = hel- «замерзать» + fileg «папоротник».
+g helfingl «icicle»; g hel- «to freeze»; g fingl «tress» :: Сосулька — «ледяная коса»: helfingl = hel- «замерзать» + fingl «коса, локон».
+g lempachùn «wishbone»; g lempa- «to beckon, crook the finger»; g hûn «bone» :: Птичья дужка-вилочка — «манящая кость»: lempachùn = lempa- «манить, сгибая палец» + hûn «кость».
+g Morwinthi «Arcturus»; ep MORO «*black, dark»; ep GWINI «sparkle» :: Арктур — «тёмная искра»: Morwinthi = MORO «чёрный, тёмный» + GWINI «искриться».
+g orfing «pear»; g orf «apple»; g fing «narrow» :: Груша — «узкое яблоко»: orfing = orf «яблоко» + fing «узкий».
+g tuthlos «a teazle»; g tûs- «to tease wool, comb out»; g lôs «flower» :: Ворсянка — «чесальный цветок»: tuthlos = tûs- «чесать шерсть» + lôs «цветок».
+g uchir «recklessness; carelessness; security»; g u- «negative prefix»; g hîr «care, anxiety; heed» :: Беспечность — и заодно безопасность — «без-заботность»: uchir = u- «не-» + hîr «забота, тревога».
+n crumguru «wiley, sinister, guilty»; n crum «left hand»; n curu «cunning» :: Коварный, зловещий — «левая хитрость»: crumguru = crum «левая рука» + curu «хитрость».
+n nínim «snowdrop»; n nîn «tear»; n nimp «pale» :: Подснежник — «бледная слеза»: nínim = nîn «слеза» + nimp «бледный».
+n nírnaeth «lamentation»; n nîr «tear, weeping»; n naeth «biting, gnashing of teeth» :: Плач — «слёзы и скрежет зубовный»: nírnaeth = nîr «слеза, плач» + naeth «кусание, скрежет зубов».
+ns budhulug «dragonfly»; s budhu «large fly»; s lhûg «reptile, snake, serpent, worm» :: Стрекоза — «муха-змей»: budhulug = budhu «большая муха» + lhûg «змей, червь».
+ns gwilwist «weather»; mp WIL «fly, float in air»; ns gwist «change» :: Погода — «перемены в вышине»: gwilwist = WIL «летать, парить в воздухе» + gwist «перемена».
+ns mawedh «glove»; s maw «hand»; n gwedh «bond» :: Перчатка — «узы руки»: mawedh = maw «рука» + gwedh «узы».
+ns nelio «buckwheat»; n nel- «tri-»; n iau¹ «corn» :: Гречиха — «трёхзерно»: nelio = nel- «трёх-» + iau «зерно».
+ns píeg «mosquito»; p pī «small insect, fly»; p EK «sharp point» :: Комар — «муха-игла»: píeg = pī «мошка» + EK «острие».
+ns raegdan «sinner»; ns raeg «wrong, [G.] awry, twisted, distorted, perverse, leering (of face)»; s tân «builder, smith, wright, artificer» :: Грешник — «мастер кривды»: raegdan = raeg «неправый, кривой» + tân «строитель, кузнец, мастер».
+ns redrath «ladder»; p RET «climb»; s rath «street» :: Лестница — «улица для лазанья»: redrath = RET «лезть» + rath «улица».
+ns saerlin «urine»; n saer «bitter»; p LIN¹ «pool, mere, lake» :: Моча — «горькое озерцо»: saerlin = saer «горький» + LIN «пруд, озеро».
+ns tallam «conlang»; p TAN¹ «construct, make with tools»; s lam¹ «(physical) tongue; language» :: Искусственный язык — «сработанный язык»: tallam = TAN «строить, мастерить» + lam «язык».
+ns thindrostir «badger»; s thind «grey»; n rosta- «to hollow out, excavate» :: Барсук — «серый копатель»: thindrostir = thind «серый» + rosta- «выдалбливать, рыть».
+s glamog «orc»; s glam «din, uproar, the confused yelling and bellowing of beasts»; s -og «singular suffix» :: Орк — это «гвалт»: glamog = glam «гвалт, нестройный рёв и вой зверей» + единичный суффикс -og.
+s henneth «window»; s hen(d) «eye»; s -th «abstract noun» :: Окно — буквально «глазность»: henneth = hen(d) «глаз» + отвлечённый суффикс -th.
+s neldor «beech»; n nel- «tri-»; s orn «(tall straight) tree» :: Бук — «трёхдерево»: neldor = nel- «трёх-» + orn «дерево».
+s ninniach «rainbow»; s nîn¹ «wet, *watery»; s iach «ford, *crossing» :: Радуга — «мокрая переправа»: ninniach = nîn «мокрый» + iach «брод, переправа».
+s tinnu «*twilight»; p TIN «sparkle, spark»; s dû «night, dimness; dim, dark» :: Сумерки — «искристая тьма»: tinnu = TIN «искра» + dû «ночь, сумрак».
+nq ailindo «loon [bird], (lit.) lake-singer»; q ailin «a large lake»; mq lindo «singer, singing bird» :: Гагара по-квенийски — «певица озера»: ailindo = ailin «большое озеро» + lindo «певец, певчая птица».
+nq andanyarro «weasel, ferret, mink, stoat, polecat, (lit.) long-rat»; q anda «long, far»; mq nyarro «rat» :: Ласка, хорёк и горностай названы «длинной крысой»: andanyarro = anda «длинный» + nyarro «крыса».
+nq amanorva «tomato, (lit.) Aman-apple»; q Aman «Blessed Realm»; nq orva «apple»; ns orf Avon «tomato, (lit.) Aman-apple»; ns orf «apple»; s Avon «Unmarred State» :: Помидор — «яблоко Амана», плод Благословенного края, в обоих языках: ᴺQ. amanorva = Aman «Благословенное царство» + orva «яблоко», ᴺS. orf Avon = orf «яблоко» + Avon «Неискажённое состояние».
+nq árasar «age (of a person), (lit.) day-tally»; mq ára «dawn, day»; nq sár «(incised) mark, notch, tally; (generalized) score (of game or contest)» :: Возраст человека — «счёт дней», будто зарубки на бирке: árasar = ára «день» + sár «зарубка, метка, счёт».
+nq aurehen «dandelion, (lit.) day-eye»; q aurë «day (as opposed to night), daylight, sunlight, morning»; q hen «eye» :: Одуванчик — «око дня»: aurehen = aurë «день, дневной свет» + hen «глаз».
+nq carcatangwa «zip fastener, zipper, (lit.) tooth-clasp»; q carca «fang; [sharp] rock»; mq tangwa «hasp, clasp» :: Застёжка-молния — «клыкастая застёжка»: carcatangwa = carca «клык» + tangwa «застёжка, пряжка».
+q cöacalina «light of the house, indwelling spirit»; q cöa «house; outhouse, shed, hut, booth; building used for a dwelling or other purposes; †body»; q calina «light, bright, sunny, (lit.) illumined» :: Дух, обитающий в теле, — «свет дома»: cöacalina = cöa «дом» + calina «светлый, озарённый».
+nq ëarsil «pearl, (lit.) sea-sheen»; q ëar «sea, great sea»; p SIL «shine (white or silver)» :: Жемчужина — «отблеск моря»: ëarsil = ëar «море» + √SIL «сиять белым или серебряным светом».
+nq ehtipolca «porcupine, (lit.) spike-pig»; mq ehte «spear»; nq polca «pig» :: Дикобраз — «копейная свинья»: ehtipolca = ehtë «копьё» + polca «свинья».
+nq eldafindë «maidenhair fern, (lit.) elf tress»; q Elda «Elf, (lit.) one of the Star-folk»; q findë «hair (especially of the head), tress or plait of hair» :: Папоротник венерин волос — «эльфийская коса»: eldafindë = Elda «эльф» + findë «волосы, коса».
+q Elerondo «Elrond, (lit.) Star-dome»; q elen «star»; q rondo¹ «vaulted or arched roof, vaulted hall» :: Имя Элронда, Elerondo, значит «звёздный купол»: elen «звезда» + rondo «сводчатая крыша, сводчатый зал».
+nq falmafilit «budgie, (lit.) wave-bird»; q falma «(crested or foaming) wave, breaker»; mq filit «small bird, sparrow» :: Волнистый попугайчик — «птичка-волна»: falmafilit = falma «гребень волны» + filit «птичка, воробей».
+q Helcaraxë «Grinding Ice»; q helca «icy, ice-cold»; q caraxë «*jagged hedge of spikes» :: Хелкараксэ, «Скрежещущий лёд», буквально — «ледяная ограда из зазубренных шипов»: Helcaraxë = helca «ледяной» + caraxë «зазубренная ограда из шипов».
+q hísilanya «mist thread, grey elvish rope»; q hísë «mist»; q lanya «thread, warp»; s hithlain «mist thread, grey elvish rope»; s hîth «mist»; s lain «thread, warp, ‽twine» :: Серая эльфийская верёвка — «нить из тумана» в обоих языках: hísilanya = hísë «туман» + lanya «нить», S. hithlain = hîth «туман» + lain «нить».
+nq hondacil «belladonna, (lit.) heartsbane»; q hón «heart (physical organ)»; q -ndacil «-victor, -slayer» :: Белладонна — «губительница сердца»: hondacil = hón «сердце» + -ndacil «победитель, убийца».
+eq I Vene Kemen «*Shape of the Earth, Vessel of the Earth»; eq i¹ «the»; eq vene «small boat, vessel, dish»; eq kemen «soil, earth» :: «Облик Земли» в раннем квенья — I Vene Kemen, «ладья Земли»: vene «лодочка, сосуд, чаша» + kemen «земля».
+eq Ilsalunte «Silver Boat, Moon»; eq ilsa «(mystic name of) silver»; eq lunte «ship, boat» :: Луна — «серебряная ладья»: Ilsaluntë = ilsa «серебро» + lunte «корабль, лодка».
+nq lairemírë «daisy, (lit.) meadow-jewel *(or summer-jewel)»; eq laire «meadow»; q mírë «jewel, gem, precious thing, treasure; precious» :: Маргаритка — «самоцвет луга»: lairemírë = lairë «луг» + mírë «самоцвет».
+nq langandë «stringed instrument with a neck (lute, guitar, etc.)»; q lango «neck»; mq nande «harp» :: Лютня или гитара — «арфа с шеей»: langandë = lango «шея» + nandë «арфа».
+mq Laurelin «Song of Gold»; mq laure «gold»; mq linde¹ «air, tune» :: Золотое Древо Лаурелин зовётся «песнью золота»: Laurelin = laure «золото» + linde «напев, мелодия».
+nq lindelos «laburnum, (lit.) singing cluster»; q lindë «singing, song, musical sound»; q lós «inflorescence, mass of flowers» :: Золотой дождь (лабурнум) — «поющая гроздь»: lindelos = lindë «пение, песня» + lós «соцветие».
+nq lórelot «poppy, *(lit.) flower of sleep»; q lórë «dream»; q lótë «flower, single blossom»; ns lurloth «poppy, (lit.) flower of sleep»; ns lûr «sleep, slumber»; s loth «flower, single blossom; inflorescence, head of small flowers» :: Мак — «цветок сна» и в квэнья, и в синдарине: ᴺQ. lórelot = lórë «сон, сновидение» + lótë «цветок», ᴺS. lurloth = lûr «сон» + loth «цветок».
+nq macilindil «gladiolus, (lit.) sword lily»; q macil «sword, forged sword blade, cutting sword»; q indil «lily, other large single flower» :: Гладиолус — «лилия-меч»: macilindil = macil «меч» + indil «лилия».
+nq maicahausta «truce, (lit.) blade-resting»; q maica² «blade of a cutting tool or weapon (especially sword-blade)»; mp khaustā «rest-ing» :: Перемирие — «отдых клинка»: maicahausta = maica «клинок» + khaustā «отдых».
+nq malcúne «banana, (lit.) yellow-arch»; p MAL «gold»; nq cúnë «crescent, arch, ⚠️bow» :: Банан — «жёлтая дуга»: malcúnë = √MAL «золото» + cúnë «полумесяц, дуга».
+nq meluquetya «sweet-speaking person, flatterer»; q melu «honey»; q quet- «to say, speak, tell» :: Льстец — тот, кто «говорит мёдом»: meluquetya = melu «мёд» + quet- «говорить».
+nq míritsettë «dragonfly, (lit.) jewel-fly»; q mírë «jewel, gem, precious thing, treasure; precious»; mq tsette «fly» :: Стрекоза — «муха-самоцвет»: míritsettë = mírë «самоцвет» + tsettë «муха».
+nq mirumírë «amethyst, (lit.) wine-jewel»; nq miru «wine»; q mírë «jewel, gem, precious thing, treasure; precious» :: Аметист — «винный самоцвет»: mirumírë = miru «вино» + mírë «самоцвет».
+nq nelecco «fork, (lit.) three-thorn»; mq nel- «tri-»; mq ekko «spine, thorn, point» :: Вилка — «трёхшип»: nelecco = nel- «три-» + ecco «шип, колючка, остриё».
+eq Nielluin «Bee of Azure, Blue Bee, Sirius»; eq nier «(honey) bee»; eq lúne «blue, deep blue» :: Сириус — «лазурная пчела»: Nielluin = nier «пчела» + lúne «синий, тёмно-синий».
+nq niermelda «linden tree, (lit.) beloved by the bee»; nq nier «(honey) bee»; q melda «dear, beloved» :: Липа — «любимица пчёл»: niermelda = nier «пчела» + melda «милый, любимый».
+nq niltelmë «(sun)bonnet, (lit.) harebell-hood»; mq nil «blue-bell, harebell»; mq telme «hood, covering» :: Капор от солнца — «колокольчиков капюшон»: niltelmë = nil «колокольчик» + telmë «капюшон, покров».
+nq nastalaima «thistle, (lit.) spear plant»; mq nasta «spear-head, spear-point, gore, triangle»; q laima «plant» :: Чертополох — «растение-копьё»: nastalaima = nasta «наконечник копья» + laima «растение».
+q ondórëa «hard-hearted, pitiless»; q ondo «stone (as a material), (large mass of) rock»; q órë «heart (inner mind); warning, caution, (pre)monition» :: Безжалостный — значит «с каменным сердцем»: ondórëa = ondo «камень» + órë «сердце».
+nq ondosercë «stonecrop, plant with red flowers, (lit.) blood of stone»; q ondo «stone (as a material), (large mass of) rock»; q sercë «blood»; s seregon «stonecrop, plant with red flowers, (lit.) blood of stone»; s sereg «blood»; s gond «stone, rock» :: Очиток с красными цветами — «кровь камня» в обоих языках: ᴺQ. ondosercë = ondo «камень» + sercë «кровь», ᴺS. seregon = sereg «кровь» + gond «камень».
+nq orolahtalë «challenge, difficult or terrifying task, (lit.) mountain-crossing»; q oro «mount, mountain, hill»; q lahta- «to cross, pass over, go over; to surpass, excel» :: Трудная, пугающая задача — «переход через гору»: orolahtalë = oro «гора» + lahta- «переходить, пересекать».
+nq paltalda «palm tree»; q palta «flat of the hand»; q alda «tree» :: Пальма — «дерево-ладонь»: paltalda = palta «ладонь, плоскость кисти» + alda «дерево».
+nq parmaxë «spine (of a book)»; q parma «book, writing, composition, written document of some size»; q axë «neck (vertebrae), rock ridge» :: Корешок книги — её «шея»: parmaxë = parma «книга» + axë «шея, шейные позвонки».
+eq polisimpe «shepherd’s pipe, Pan-pipes»; eq pole «oats, grain (unground kernels of oats, wheat, etc.); flour»; eq simp(in)a «pipe, flute, flageolet» :: Пастушья свирель — «овсяная дудка»: polisimpë = pole «овёс» + simpa «дудка, флейта».
+nq quessamin «velvet, (lit.) downy silk»; q quessë «feather»; nq samin «silk» :: Бархат — «перьевой шёлк»: quessamin = quessë «перо» + samin «шёлк».
+nq quettalcar «renown, (lit.) word-glory»; q quetta «word»; q alcar «glory, splendour, radiance, brilliance» :: Слава — «сияние слова»: quettalcar = quetta «слово» + alcar «слава, сияние».
+nq renquenna «riddle, (lit.) snare-saying»; p REM «entangle, snare, trap (as hunters or fishers) with lines or nets»; nq quenna «saying, proverb» :: Загадка — «изречение-силок»: renquenna = √REM «опутывать, ловить в силки» + quenna «изречение».
+nq sartoquenta «fan-fiction, (lit.) follower-story»; q satar «trusty follower, loyal companion»; q quenta «story, narrative, account, history» :: Фанфик — «повесть верного спутника»: sartoquenta = satar «верный спутник, последователь» + quenta «повесть».
+nq sauroryat «skunk, (lit.) stink-badger»; q saura «cruel, evil, vile; stinking, foul; bad, unhealthy, ill, wretched»; nq oryat «badger» :: Скунс — «вонючий барсук»: sauroryat = saura «зловонный» + oryat «барсук».
+nq serciril «ruby, (lit.) blood-glitter»; q sercë «blood»; p RIL «brilliant (light), brilliance» :: Рубин — «блеск крови»: serciril = sercë «кровь» + √RIL «сверкающий свет».
+nq silmóna «nacre, mother-of-pearl, (lit.) pearl-womb»; nq ëarsil «pearl, (lit.) sea-sheen»; q móna «*womb» :: Перламутр — «чрево жемчуга»: silmóna = ëarsil «жемчуг» + móna «чрево».
+nq solba «coral, (lit.) tide-branch»; mp SOL «*surf»; q olba «branch» :: Коралл — «ветвь прибоя»: solba = √SOL «прибой» + olba «ветвь».
+nq súlendil «kite, (lit.) friend of the wind»; q súlë «breath; (movement of) spirit, emission of power (of will or desire)»; q -(n)dil «-friend, -lover; devotion, disinterested love» :: Воздушный змей — «друг ветра»: súlendil = súlë «дыхание, дуновение» + -(n)dil «друг».
+nq tarmon «basalt, (lit.) pillar-rock»; q tarma «pillar»; q ondo «stone (as a material), (large mass of) rock» :: Базальт — «столбовой камень»: tarmon = tarma «столп» + ondo «камень».
+nq tixipi «ladybug, (lit.) insect of [many] dots»; mq tikse «dot, tiny mark, point»; q pí «small insect, fly» :: Божья коровка — «мошка в точках»: tixipi = tixë «точка» + pí «мошка».
+q Turuphanto «Wooden-whale»; eq turu «wood (as material), (orig.) firewood»; q fanto «whale» :: Корабль Turuphanto — «деревянный кит»: turu «дерево» + fanto «кит».
+nq umberóma «alarm, siren, (lit.) threat-trumpeting»; q umbë «imminence, threat; premonition, fear, unwelcome expectation»; q róma «horn» :: Сирена тревоги — «рог угрозы»: umberóma = umbë «угроза, предчувствие беды» + róma «рог».
+nq vanwiémar «museum, (lit.) hall of the past»; mq vanwie «the past, past time»; q mar(da) «dwelling, (great) house, residence, mansion, a thing or place dwelt in, home» :: Музей — «чертог прошлого»: vanwiémar = vanwië «прошлое» + mar(da) «дом, чертог».
+s aeglos «icicle, (lit.) snow-point; snowthorn (a plant)»; s aeg «sharp; *point»; s loss «snow» :: Сосулька — «снежное остриё», «снежный шип»: aeglos = aeg «острый, остриё» + loss «снег».
+n Ancalagon «Biting-Storm»; n anc «jaw, row of teeth»; n alagos «storm (of wind)» :: Дракон Анкалагон — «кусающая буря»: anc «челюсть» + alagos «буря».
+n camland «palm of hand»; n cam «hand»; n lhann «wide; shire» :: Ладонь — «ширь руки»: camland = cam «рука» + lhann «широкий; край».
+g gumlaith «weariness of spirit, depression, grief»; g gûm «burden»; g blaith «spirit» :: Тоска — «ноша духа»: gumlaith = gûm «ноша» + blaith «дух».
+ns cungan(d) «viol(in), (lit.) bow-harp»; s cû «bow»; mp ÑGAN(AD) «play (on stringed instrument)» :: Скрипка — «арфа со смычком-луком»: cungan(d) = cû «лук» + √ÑGAN «играть на струнах».
+ns cúron «crescent moon»; s cû «bow»; s Raun «Moon» :: Молодой месяц — «лук луны»: cúron = cû «лук» + Raun «Луна».
+s dírnaith «wedge-shaped battle-formation, (lit.) man-spearhead»; s dîr¹ «man»; s naith «spearhead, gore, wedge, narrow promontory; angle» :: Боевой клин — «наконечник копья из людей»: dírnaith = dîr «муж» + naith «наконечник, клин».
+ns ecthelorn «spruce, fir-tree»; n ecthel «?point (of spear)»; s orn «(tall straight) tree» :: Ель — «дерево-остриё копья»: ecthelorn = ecthel «остриё копья» + orn «дерево».
+s elanor «pimpernel, small golden star-shaped flower, (lit.) sun-star»; s êl «star»; s Anor «Sun» :: Эланор, золотой звёздчатый цветок, — «солнце-звезда»: êl «звезда» + Anor «Солнце».
+s Ephel Dúath «Mountains of Shadow; (lit.) Fence of Shadow»; s ephel «outer fence, surrounding ring»; s dúath «night shadow, dark/black shadow» :: Эфель Дуат, Горы Тени, — буквально «ограда тени»: ephel «внешняя ограда» + dúath «ночная тень».
+g fuglas «tobacco, *(lit.) smoke leaf»; g fug- «to smoulder»; g lass «leaf; petal» :: Табак — «лист, что тлеет»: fuglas = fug- «тлеть» + lass «лист».
+ns gaessarn «pearl, (lit.) sea-pebble»; s gaear «sea»; s sarn «(small) stone, pebble, gem; stony (place)» :: Жемчужина — «морской камешек»: gaessarn = gaear «море» + sarn «камешек».
+ns glorchadhu «lotus, (lit.) golden seat»; s glaur «gold [light or colour]»; s hadhu «seat» :: Лотос — «золотое сиденье»: glorchadhu = glaur «золото» + hadhu «сиденье».
+g glo(r)nethlin «meadowgold, buttercup»; g glôr «gold»; g nethli «long lush grass, little meadow» :: Лютик — «золото луга»: glo(r)nethlin = glôr «золото» + nethli «луговая трава».
+ns golain «connection, relation, context, (lit.) threadage»; s go- «together, co-, com-»; s lain «thread, warp, ‽twine» :: Контекст — «сплетение нитей»: golain = go- «вместе» + lain «нить».
+g gwerb(e)lin «top, whirligig, *(lit.) wind-unwind»; g gwer- «to wind, turn, bend (tr.); to weave»; g belin «expanded, unrolled, unfurled, set (of sails)» :: Волчок — «завей-развей»: gwerb(e)lin = gwer- «вить, крутить» + belin «развёрнутый».
+ns gwimmaf «whale, (lit.) sheep of the waves»; s gwing «foam, spindrift»; ns maf «sheep» :: Кит — «овца волн»: gwimmaf = gwing «пена, брызги» + maf «овца».
+g gwingil «foam maiden, mermaid»; g gwing «wave-crest, crest, foam»; g -(r)il «feminine agent» :: Русалка — «пенная дева»: gwingil = gwing «гребень волны, пена» + -(r)il «женский суффикс».
+g ilwint «sky, heavens; (lit.) face of god»; ep ILU «ether, the slender airs among the stars»; g gwint «face» :: Небо — буквально «лик бога»: ilwint = √ILU «эфир, тонкие воздухи меж звёзд» + gwint «лицо».
+ns indram «shock, (lit.) mind-blow»; s ind «some particular purpose or intention of an individual; heart»; n dram «heavy stroke, heavy blow» :: Потрясение — «удар по разуму»: indram = ind «сердце, намерение» + dram «тяжкий удар».
+s ithildin «magical alloy that glows in moonlight, (lit.) moon-star»; s Ithil «Moon»; s tîn¹ «spark, sparkle, twinkle of stars» :: Итильдин, сплав, светящийся под луной, — «луна-звезда»: Ithil «Луна» + tîn «искра, мерцание звёзд».
+ns melillin «daffodil, (orig.) yellow song»; n malen «yellow»; s lind¹ «song, chant, singing; singer» :: Нарцисс — «жёлтая песнь»: melillin = malen «жёлтый» + lind «песнь».
+s minlamad «?alliteration, (lit.) first-echoing»; s min¹ «one»; s lammad «*echoing» :: Аллитерация — «эхо начала»: minlamad = min «один, первый» + lammad «отзвук».
+n ingem «old (in mortal sense), suffering from old age, decrepit, (lit.) year-sick»; mp GENGWA «sick» :: Старость как болезнь годами: нолдоринское ingem «старый, дряхлый» буквально значит «больной годами» (EtyAC/YEN).
+p KWE «vocal speech»; p KWEN «speak with rational words»; q Quendë «Elf, (lit.) One That Speaks» :: Эльфы — «говорящие»: Q. quend- первоначально значило «произносящий, членораздельный», а не «эльфийский», ведь в пору его создания квенди были единственными, кто владел членораздельной речью (PE19/92).
+q menel «the heavens, firmament, sky»; p MENEL «heavens, firmament»; p MEN «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region»; p EL «lo, behold; star» :: Menel «небосвод», возможно, сложено из √MEN «направление» и √EL «звезда», то есть «сторона звёзд»: квенийское изобретение, как пояснил Толкин (RGEO/64–65).
+q númen «west, direction or region of the sunset, occident, (lit.) going down»; mp NDŪ «go down, sink, set (of Sun, etc.)»; p MEN «go, move, proceed (in any direction); make for, go towards; have as object, (in)tend; direction, object, point moved toward; region» :: Запад númen — «путь вниз»: √N(D)Ū «опускаться» + √MEN «путь», то есть «путь заходящего солнца» (Let/361), совсем как латинское occidens.
+s besain «the Lady, breadgiver»; q massánië «Lady, breadgiver» :: Besain «Госпожа» — титул знатных эльфийских дам, буквально «хлебодательница»: они хранили и раздавали лембас; переложение квенийского massánië (PM/404).
+mp KHAL¹ «(small) fish»; mp TIR «watch, guard»; n heledir(n) «kingsfisher, (lit.) fish-watcher» :: Зимородок по-нолдорински heledir(n) — из праформы ✶khalatirnō «рыбосмотритель», «тот, кто высматривает рыбу» (Ety/KHAL¹, SKAL², TIR).
+s lebent «fourth finger»; p lepe «finger»; q net(ë) «one more beyond [the middle]» :: Безымянный палец по-синдарински lebent: первая часть — ✶lepe «палец», вторая, по догадке Патрика Уинна, родственна квэнийскому net(ë) «ещё один [за средним]» — палец, следующий за средним (VT48/5, 14–15).
+q peccuvo «squirrel, (lit.) nut-hider»; ns pechof «squirrel» :: Белка по-квэнийски peccuvo — «прячущая орехи»; от него неосиндаринское pechof.
+eq Ambalar «the East»; eq am(u)- «up(wards)»; eq lá² «day» :: Восток — «восход дня»: Ambalar = am(u)- «вверх» + lá «день».
+q yúyal «twilight»; q yu- «both»; p GAL¹ «light; shine, be bright» :: Сумерки — «оба света»: yúyal = yu- «оба» + GAL «свет».
+q firya «mortal; human»; p PHIR «exhale, expire, breathe out»; q -ya¹ «adjective suffix» :: Смертный, человек — «испускающий дух»: firya = PHIR «выдыхать, испускать дух» + -ya.
+q lirulin «lark»; p liru- «to sing gaily»; p LIN² «sing, make a musical sound» :: Жаворонок — «распевающий певун»: lirulin = liru- «весело петь» + LIN «петь».
+g Duruchalm «Yule»; g duru «wood; pole, beam, log»; g halm «draught, draft, drawing (of fishes etc.)» :: Йоль — «волочение бревна»: Duruchalm = duru «бревно, полено» + halm «волочение, тяга».
+q nendil «beast that lives in the water»; q nén «water»; q -(n)dil «-friend, -lover; devotion, disinterested love» :: Водный зверь — «друг воды»: nendil = nén «вода» + -(n)dil «-друг, -любец».
+eq Salkinóre «Africa, *(lit.) Grass Land»; eq salki «grass»; eq nóre «(native) land, nation, family, country» :: Африка в раннем квенья — «Травяная земля»: Salcinórë = salci «трава» + nóre «земля».
+nq vilwis(të) «weather, (lit.) turn of air»; q vilya «air, sky»; q vistë «change» :: Погода — «перемена воздуха»: vilwistë = vilya «воздух, небо» + vistë «перемена».
+ns dúvechuior «nocturnal animal, (lit.) night-waker»; s dû «night, dimness; dim, dark»; s echui «awakening» :: Ночной зверь — «бодрствующий в ночи»: dúvechuior = dû «ночь» + echui «пробуждение».
+mq Helkarakse «Grinding Ice»; mq helka «ice-cold»; mq karakse «jagged hedge of spikes» :: Хелкараксэ, «Скрежещущий лёд», буквально — «ледяная изгородь из шипов»: Helcaraxë = helka «ледяной» + karakse «зубчатая изгородь из шипов».
+eq Qerkaringa «Chill Gulf»; eq qerka «throat»; eq ringa «cold, damp, chilly» :: Кверкаринга, «Студёный залив», — буквально «холодная глотка»: Qercaringa = querca «горло» + ringa «холодный, сырой».
+nq rácumbar «aconitum, wolfsbane, (lit.) wolf-doom»; mq ráka «wolf»; q umbar «fate, doom, curse» :: Аконит, волчья отрава, — «волчий рок»: rácumbar = ráca «волк» + umbar «судьба, рок, проклятие».
+nq attindo «doubt, (lit.) two mind»; q atta «two»; q indo «(state of) mind, (inner) thought, mood; will, resolve» :: Сомнение — «два ума»: attindo = atta «два» + indo «ум, мысль, настрой».
+q lassewinta «leaf fall, autumn, *(lit.) leaf blowing»; q lassë «leaf»; q vinta- «to scatter, blow about» :: Листопад, осень, — «разметание листьев»: lassewinta = lassë «лист» + vinta- «разбрасывать, развеивать».
+q Narquelië «October, Sun-fading»; q nár «fire (as an element)»; q quelië «*fading» :: Октябрь, Наркуэлиэ, — «угасание огня»: Narquelië = nár «огонь (как стихия)» + quelië «угасание».
+nq quettapano «morpheme, (lit.) word-element»; q quetta «word»; mq pano «piece of shaped wood» :: Морфема — «словесная плашка»: quettapano = quetta «слово» + pano «кусок обтёсанного дерева».
+nq sangapsa «sausage, (lit.) compressed meat»; q sanga «throng, press, pressure»; mq apsa¹ «meat, cooked food» :: Колбаса — «мясо в давке»: sangapsa = sanga «толпа, давка, давление» + apsa «мясо, варёная пища».
+eq Peksiporoku «Chantecler, (lit.) Cox-comb»; eq pekte «plume, cox-comb»; eq poroke «barn fowl, hen» :: Шантеклер, петух, — «гребень-курица»: Pexiporocu = pectë «султан, петушиный гребень» + poroke «домашняя птица, курица».
+nq nwátengwë «irony, (lit.) disguise-token»; p ÑGAW «howl; falsify, deform, disguise»; q tengwë «sign, token, indication; writing» :: Ирония — «знак под личиной»: nwátengwë = √ÑGAW «искажать, обезображивать, маскировать» + tengwë «знак, примета».
+nq calatengwë «photograph, (lit.) light-writing»; q cala «light»; q tengwë «sign, token, indication; writing» :: Фотография — «письмо светом»: calatengwë = cala «свет» + tengwë «знак; письмо».
+nq morteccon «graphite, (lit.) black writing rock»; q morë «dark, black; darkness, night»; mq tek- «to write»; q ondo «stone (as a material), (large mass of) rock» :: Графит — «чёрный пишущий камень»: morteccon = morë «чёрный» + tec- «писать» + ondo «камень».
+nq orvamir «chrysoprase, (lit.) apple-jewel»; nq orva «apple»; q mírë «jewel, gem, precious thing, treasure; precious» :: Хризопраз — «яблочный самоцвет»: orvamir = orva «яблоко» + mírë «драгоценный камень».
+nq falmaril «aquamarine, (lit.) wave-crystal»; q falma «(crested or foaming) wave, breaker»; mq maril «glass, crystal» :: Аквамарин — «кристалл волны»: falmaril = falma «пенный гребень волны» + maril «стекло, кристалл».
+nq laicelumir «malachite (lit.) green-flowing-jewel»; q laica «green»; q celumë «flowing, flood (tide), stream»; q mírë «jewel, gem, precious thing, treasure; precious» :: Малахит — «самоцвет зелёного потока»: laicelumir = laica «зелёный» + celumë «течение, поток» + mírë «драгоценный камень».
+nq eripsinwa «simple, (lit.) single-threaded»; q er «one, alone»; q ipsin «fine thread» :: Простой — значит «однонитный»: eripsinwa = er «один, единственный» + ipsin «тонкая нить».
+nq sanwelunga «serious, (lit.) thought-heavy»; q sanwë «thought, an act of thinking»; mq lunga «heavy; fraught» :: Серьёзный — «отяжелевший от мысли»: sanwelunga = sanwë «мысль» + lunga «тяжёлый».
+nq lapselunga «pregnant, (lit.) baby-heavy»; mq lapse «babe»; mq lunga «heavy; fraught» :: Беременная — «отяжелевшая младенцем»: lapselunga = lapsë «младенец» + lunga «тяжёлый».
+nq hórista «citation, quotation, (lit.) something cut out»; q hó- «away, from, from among»; mq rista «cut» :: Цитата — «вырезанное прочь»: hórista = hó- «прочь, из» + rista «разрез».
+q nortil «cape (of land)»; q nór «land»; p TIL «point, horn» :: Мыс — «рог земли»: nortil = nór «земля» + √TIL «острие, рог».
+nq móletyeller «career, (lit.) work-steps»; nq mólë «labour, *work»; q tyellë «grade, order, step (in a stairway or ladder)» :: Карьера — «ступени труда»: móletyeller = mólë «труд» + tyellë «ступень лестницы».
+nq lúmesar «age (of long-lasting objects), (lit.) time-tally»; q lúmë¹ «time; period of time; hour»; nq sár «(incised) mark, notch, tally; (generalized) score (of game or contest)» :: Возраст долговечной вещи — «зарубки времени»: lúmesar = lúmë «время» + sár «зарубка, бирка, счёт».
+eq nanqete «speaking down the nose»; eq nang- «I have a cold»; eq qet- «to speak, talk» :: Говорить в нос — буквально «говорить простуженно»: nanquetë = nang- «я простужен» + qet- «говорить».
+nq Foralcar «aurora, (lit.) northern radiance»; mp PHOR «right-hand»; q alcar «glory, splendour, radiance, brilliance» :: Северное сияние — «сияние правой руки»: Foralcar = √PHOR «правая рука» + alcar «слава, блеск, сияние».
+q tyelpetéma «palatal series»; q tyelpë «silver»; q téma «series» :: Палатальный ряд тенгв в квенья зовётся tyelpetéma — буквально «серебряный ряд»: tyelpë «серебро» + téma «ряд».
+ns alfuil «large white sea-bird, albatross, ⚠️†swan»; s alph «swan»; n uil «seaweed» :: Альбатрос, большая белая морская птица, — alfuil, «лебедь водорослей»: alph «лебедь» + uil «морская водоросль».
+ns faegol «depression, grief, (lit.) spirit-burden»; s fae «incarnate spirit»; s caul «great burden, affliction» :: Подавленность и горе — faegol, «бремя духа»: fae «воплощённый дух» + caul «тяжкое бремя, скорбь».
+s forvo «right hand, right side»; s for- «north»; s maw «hand» :: Правая рука по-синдарински — forvo, «северная рука»: for- «север» + maw «рука».
+np womātē «*community, (lit.) eating-together»; p WO «together»; p MAT «eat» :: Община — womātē, буквально «совместная трапеза»: √WO «вместе» + √MAT «есть».
+n Deldúwath «Deadly Nightshade»; n del «horror»; n dû «night, night-fall, late evening»; n gwath¹ «shade» :: Смертоносный паслён — Deldúwath, «тень ночного ужаса»: del «ужас» + dû «ночь» + gwath «тень».
+g sarothod «voyager, seafarer, (lit.) foreigner from overseas»; g saros «surf, sea»; g gwâd «stranger, foreigner, traveller» :: Мореход — sarothod, «чужак из-за прибоя»: saros «прибой, море» + gwâd «чужак, странник».
+ns ruindol «flame tree, peacock flower, royal poinciana, phoenix flower, flame of the forest, Delonix regia, (lit.) blazing-head»; s ruin «red flame; fiery red»; s dol(l) «head, hill» :: Огненное дерево, королевская делоникс, — ruindol, «пламенная голова»: ruin «красное пламя» + dol «голова, холм».
+s atheg «[little] father; thumb»; s adar «father»; s -eg¹ «diminutive/singular ending» :: Большой палец — atheg, «отченька, маленький отец»: adar «отец» + уменьшительное -eg.
+n meglin «*bear-like»; n megli «bear, (lit.) honey-eater»; n -en «adjective suffix» :: Meglin — «медвежий», от megli «медведь», а буквально «пожиратель мёда», + суффикс -en.
+nq ólav- «to compromise»; p WO «together»; mp DAB «give way, make room, permit, allow» :: Пойти на компромисс — «уступить вместе», когда обе стороны дают дорогу: ólav- = WO «вместе» + DAB «уступать, давать место».
+nq pahtalanga «interpretation»; q pahta² «speech»; q langa «thing that crosses, ferry, ford, crossway, bridge, cross-bar» :: Толкование — «мост речи»: pahtalanga = pahta «речь» + langa «то, что пересекает: паром, брод, мост».
+nq tengwelanga «transcription»; q tengwë «sign, token, indication; writing»; q langa «thing that crosses, ferry, ford, crossway, bridge, cross-bar» :: Транскрипция — «переправа письма»: tengwelanga = tengwë «письмо, знак» + langa «паром, брод, мост».
+nq sauluppo «cancer (disease) »; q sau- «very badly»; q luppo «clumsy piece or lump» :: Рак (болезнь) — «очень дурной ком»: sauluppo = sau- «очень дурно» + luppo «бесформенный кусок, ком».
+nq lómaril «jade»; nq lóma «moss»; mq maril «glass, crystal» :: Нефрит — «моховое стекло»: lómaril = lóma «мох» + maril «стекло, кристалл».
+nq helissar «amethyst»; eq helin «pansy»; q sar «stone (small)» :: Аметист — «камень-анютины глазки»: helissar = helin «анютины глазки» + sar «камешек».
+nq sanyengolmo «lawyer»; mq sanye «rule, law»; q ingolmo «loremaster, wizard, one with very great knowledge» :: Юрист — «чародей закона»: sanyengolmo = sanye «правило, закон» + ingolmo «знаток, мудрец, чародей».
+nq sinyarna «novel»; mq sinya «new»; q nyarna «long epic tale, story, legend» :: Роман — «новая сага», с той же игрой, что в английском novel: sinyarna = sinya «новый» + nyarna «долгое эпическое сказание».
+nq mélacárië «pastime, hobby»; q méla «loving, affectionate»; q carië «doing, making» :: Увлечение — «любовное делание», труд из любви: mélacárië = méla «любящий» + carië «делание».
+eq fenume «dragon»; eq heno «venom, poison»; eq -me «abstract noun» :: Дракон — само «ядовитость», яд, ставший существом: fenume = heno «яд» + -me «отвлечённое имя».
+eq ulban «monster, giant»; eq ul- «negative prefix; mis-»; ep VANA «*beauty» :: Чудовище, великан — «не-красота»: ulban = ul- «не-, дурно-» + VANA «красота».
+mq Elessar «Elfstone»; mq elen «star»; mq sar «stone (small)» :: «Эльфийский камень» Элессар буквально — «звёздный камешек»: Elessar = elen «звезда» + sar «камешек».
+nq inwista- «to persuade, convince»; q indo «(state of) mind, (inner) thought, mood; will, resolve»; q vista- «to change [something]» :: Убедить — «переменить ум»: inwista- = indo «ум, мысль, настрой» + vista- «изменить».
+nq nyarrincë «mouse»; mq nyarro «rat»; q -incë «diminutive ending» :: Мышь — просто «крысонька»: nyarrincë = nyarro «крыса» + -incë «уменьшительный суффикс».
+nq quitulma «scenario»; q qui «if»; mq tulma «event» :: Сценарий — «событие-если»: quitulma = qui «если» + tulma «событие».
+nq malma¹ «lemon»; p MAL «gold»; q ma¹ «something, a thing; anything» :: Лимон — «золотая вещица»: malma = MAL «золото» + ma «вещь».
+p yuyuñal «twilight»; p YU «both»; p Ñ(G)AL «gleam, sheen, shine (by reflection)» :: Сумерки — «двойное сияние»: yuyuñal = YU «оба» + Ñ(G)AL «отблеск, сияние».
+q terpellië «*temptation»; q ter «through»; p PEL «fence, border, edge; bound, limit; go round, encircle»; q -ië¹ «abstract noun, adverb» :: Искушение — это «прохождение сквозь ограду»: terpellië = ter «сквозь» + PEL «ограда, граница» + -ië.
+q óricuvoitë «uncommunicative, keeping one’s own counsel (not necessarily sinister)»; q órë «heart (inner mind); warning, caution, (pre)monition»; q cuvoitë «hiding, secretive; treacherous» :: Неразговорчивый, «себе на уме» — буквально «сердцем скрытный»: óricuvoitë = órë «сердце» + cuvoitë «скрытный».
+q lambetengwë «consonant»; q lambë «language, tongue, dialect»; q tengwë «sign, token, indication; writing» :: Согласный звук — «знак языка»: lambetengwë = lambë «язык» + tengwë «знак».
+g ammogrint «red-breast[ed]»; g ammos «byrne, hauberk, cuirass»; g crintha «rosy, pink» :: «Красногрудый» — буквально «в розовой кольчуге»: ammogrint = ammos «кольчуга, панцирь» + crintha «розовый».
+g elfeg «half»; g elf(in) «five»; g -og «adjectival suffix» :: Половина в гномском — «пятёрочная»: elfeg = elf(in) «пять» + -og.
+g gobli «dell»; g gob «hollow of hand»; g -li «noun suffix» :: Лощина — «пригоршня» земли: gobli = gob «впадина ладони» + -li.
+g hauthwais «matrimony, conjugal rights»; g haus «bed»; g gwais «kinship, relation» :: Супружество — «родство ложа»: hauthwais = haus «постель» + gwais «родство».
+g orcômin «fierce and bloody minded»; g orc «goblin»; g ôm «mind, heart, thought»; g -in² «adjective ending» :: Свирепый и кровожадный — «с душой орка»: orcômin = orc «гоблин» + ôm «ум, сердце» + -in.
+g niost «hive»; g nio(s) «bee»; g ost¹ «enclosure, yard; town» :: Улей — «пчелиный город»: niost = nio(s) «пчела» + ost «ограда, двор; город».
+n cennan «potter»; n cef «soil»; n tân «builder, smith» :: Гончар — «кузнец земли»: cennan = cef «почва» + tân «строитель, кузнец».
+n harfen «*south-region»; mp KHYAR «left hand»; mp MEN «go, proceed; purpose, aim (at), intend; [rejected] place, spot» :: Юг — «сторона левой руки»: harfen = KHYAR «левая рука» + MEN «место, направление».
+n pelthaes «pivot»; mp PEL(ES) «revolve on fixed point»; n taes «nail» :: Ось вращения — «гвоздь кружения»: pelthaes = PEL(ES) «вращаться вокруг неподвижной точки» + taes «гвоздь».
+g Halm na-dhuruthon «Yule»; g halm «draught, draft, drawing (of fishes etc.)»; g na «of (the)»; g duru «wood; pole, beam, log» :: Святки, Йоль — «волочение бревна»: Halm na-dhuruthon = halm «волочение, тяга» + na «(того)» + duru «бревно, дерево».
+ns eiliant «rainbow»; n ell «sky»; s iant «bridge» :: Радуга — «небесный мост»: eiliant = ell «небо» + iant «мост».
+ns mablanthos «sycamore»; s mâb «hand»; ns plant «flat, open, expansive; candid, blunt (of words)» :: Явор — «раскрытая ладонь»: mablanthos = mâb «рука» + plant «плоский, раскрытый».
+ns narvaenas «firework»; s naur «fire»; n maenas «craft, handicraft, art» :: Фейерверк — «огненное ремесло»: narvaenas = naur «огонь» + maenas «ремесло, искусство».
+ns rhufaug «drunken»; s rhu- «evil-»; n faug «thirsty» :: Пьяный — «худо-жаждущий»: rhufaug = rhu- «злой, дурной» + faug «жаждущий».
+g Inthanfog «Hell»; g in- «house of»; g Tanfa «lowest of all airs, hot air of the deep places» :: Ад — «дом Танфы», самого нижнего, горячего воздуха глубин: Inthanfog = in- «дом» + Tanfa «нижайший из воздухов».
+g aibin «cherry (tree)»; ep AYA¹ «honour, revere»; g pibin «small berry, haw» :: Вишня — «почитаемая ягода»: aibin = AYA «чтить» + pibin «ягодка».
+ns minol «ingot»; p MI/IMI «in, within, [ᴹ√] inside»; p UL «pour (out), flow» :: Слиток — «влитое внутрь»: minol = MI «внутри» + UL «лить».
+g fuglathrod «pipe»; g fuglas «tobacco, *(lit.) smoke leaf»; g rod «tube, stem» :: Курительная трубка — «стебель дымолиста»: fuglathrod = fuglas «табак, дымный лист» + rod «трубка, стебель».
+n gonod- «to count (up), reckon, sum up»; n go- «together»; n nod-² «to tie» :: Считать — «связывать вместе»: gonod- = go- «вместе» + nod- «вязать».
+g salfinc «spoon»; g salf «bowl, basin»; g inc «little» :: Ложка — «мисочка»: salfinc = salf «миска, чаша» + inc «маленький».
+q Fairondi «Incarnates»; q fairë «spirit (disembodied), phantom; †radiance»; q hrondo «(physical) body, corporeal form» :: Воплощённые — «духи-тела»: Fairondi = fairë «дух» + hrondo «тело».
+n Nerwinien «January»; n naur «flame»; n gwîn¹ «young» :: Январь — «юное пламя»: Nerwinien = naur «пламя» + gwîn «юный».
+p AK «hostile return»; p AT «two, double, bi-, di-; back, re-; across, over, lying from side to side»; p OKO «evil, wicked, bad» :: Корень √AK «ответный удар» для синдаринских слов мести: Толкин объяснил его как сплав приставочного √AT «снова, вторично» и √OKO «зло», так что месть буквально — «зло, возвращённое назад»; прежнее выведение прямо из √AT он, по-видимому, отверг, потому что at-kar- значило лишь «делать снова», а не «мстить» (PE17/166–167).
+p ƷAN «adorn; extend; long»; q antil «*middle finger» :: Средний палец, Q. antil, Толкин в 1968 году вывел из √ƷAN «украшать»: это, вероятно, тот палец, на котором обычно носили кольца (VT47/26).
+mq ahtumat «supper»; mq ahto «wright, maker»; mq mat «food, meal» :: Ужин, ᴹQ. ahtumat, — сложение ahto «мастер, работник» и mat «еда», то есть буквально «трапеза мастера», вероятно, еда после рабочего дня (PE21/33, 37).
+p AM² «go up»; q Ambarussa «Top-russet» :: Ambarussa, материнское имя близнецов Амрода и Амраса, значит «Верх-рыжий»: am- «вверх» и russa «рыжеволосый» — по рыжим волосам близнецов (PM/353–354).
+eq karkapolka «boar, *(lit.) tusk-pig» :: Вепрь в раннем квенья — karkapolka, буквально «клык-свинья»: karka «клык, бивень» и polka «свинья» (QL/48).
+eq Poldórien «Sunday» :: Воскресенье в раннем эльфийском семидневье — Poldórien; этот день был связан с мужеством и силой и, вероятно, назван от pol(d)- «сила» (PE14/21).
+eq Ion «*Christ»; eq yondo «son, male descendant, (great) grandson» :: Ion в Лексиконе квенья 1910-х — «мистическое имя Бога как второго лица Святой Троицы», то есть Христа; само имя значит просто «сын» (QL/43, 106).
+nq itanqualë «aconite, (lit.) sparkling death torment»; q ita- «to sparkle»; q unqualë «death agony» :: Неоэльдаринское itanqualë «аконит» буквально значит «искрящаяся смертная мука»: из ita- «искриться» и unqualë «предсмертная агония» — растение названо по признакам отравления им.
+eq málos «forest»; ep ALA² «spread‽» :: Лес, málos (ранний квенья), восходит к ᴱ✶ŋgua-aloþ-: вероятно, «вместе» плюс производное от ᴱ√ALA² «простираться», основы слов для дерева, — то есть нечто вроде «вместе раскинувшиеся» (GL/41).
+mq manárea «how old, how long lasting, (lit.) lasting or living how many days» :: Вопрос «сколько лет?» по-квенийски — manárea, буквально «сколько дней длящийся, живущий»: вопросительное ma и прилагательное от are «день» (PE23/108).
+p NOR «run (or leap) of animals or men»; q norta- «to ride, [lit.] make run (specially used of riding horses or other animals)» :: «Ехать верхом» по-квенийски — буквально «заставлять бежать»: norta- есть каузатив от √NOR «бежать», и всадник тем самым «пускает коня бегом» (PE17/168).
+q olva «plant, growing things with roots in the earth»; q celva «animal, living thing that moves» :: Растения и животные названы попарно: olvar — «растущее», с корнями в земле, а celvar — «движущееся»; так эльфы делили живое (WJ/341).
+eq Silindrin «Moon-cauldron» :: Луна как «лунный котёл»: в самых ранних «Утраченных сказаниях» Луна зовётся Silindrin, что Кристофер Толкин передаёт как «Moon-cauldron» (LT1A/Silindrin).
+eq tala² «sail» :: Паруса — крылья корабля: в «Oilima Markirya» talainen значит «на крыльях», но в глоссарии Толкин перевёл tala как «парус», так что «крылья» тут — метафора парусов (PE16/75).
+q Tannacolli «Signifer» :: Звезда-«знаменосец»: Tannacolli, переведённое латинским Signifer, состоит из tanna «знак» и формы colla «несомый», то есть буквально «знаконосица» (MR/385).
+q ter «through»; q termar- «to stand, *endure, last, (lit.) through-abide» :: «Стоять, пребывать» — буквально «пере-быть»: termar- во фразе «эта клятва будет стоять» складывается из ter «сквозь» и mar- «пребывать», то есть устоять сквозь время (UT/317).
+p TIL «point, horn»; q Tilion «Horned» :: Майа, правящий Луной, зовётся Tilion «Рогатый» (древнеангл. Hyrned) — от √TIL «острие, рог» (MR/130, 136).
+p TUY «sprout, bud»; q tuilë «spring» :: Весна — «распускание почек»: tuilë от √TUY «пускать ростки», а в «Лексиконе квенья» буквально значило «бутонизация», собирательно — «почки, молодые побеги, свежая зелень» (QL/96).
+p RIK² «twist»; nq ricci «wasp, (lit.) she of sudden moves» :: Оса — «та, что дёргается»: неоквенийское ricci выведено из √RIK² «крутить, рывок, внезапное движение» и буквально значит «она, порывистая».
+nq pérappa «bridle, (lit.) lip-rope» :: Узда — «губная верёвка»: неологизм Фаускангера pérappa складывается из pé «губа» и rappa «верёвка».
+q Vása «Consumer» :: Vása — одно из нолдорских имён Солнца, в переводе «Пожирающее», «Поглотитель» (S/99; MR/130); этимология неясна, возможно, связь с корнем «жар».
+g argulthion «equal, equivalent»; g ar- «beside, along with, compared with»; g gultha- «to bear up; to weigh, balance it on scales; to be worth, value or be equivalent to; to endure» :: Гномское argulthion «равный, равноценный» сложено из ar- «рядом» и gultha- «выдерживать, взвешивать, стоить», так что буквально это нечто вроде «выдерживающий рядом», то есть тянущий на весах столько же (GL/20, 38).
+s cenedril «mirror, looking-glass, (lit.) looking-crystal»; s cen- «to see, perceive, look»; ilk bril «glass, crystal» :: S. cenedril «зеркало» Толкин переводит как «смотровое стекло», букв. «смотровой кристалл»: cened «смотрение» (от cen- «видеть») и -ril «кристалл» (PE17/37).
+g glissith «sugar»; g glist «sugar»; g thith «dust» :: Гномский «сахар» glissith — это glist «сахар» (от ᴱ√LISI «сладость») с thith «пыль», то есть «сладкая пыль» (GL/39).
+s Emeldir «Manhearted, *Manly-mother» :: Имя Emeldir переведено «Мужественносердая» (S/155); по догадке Патрика Уинна, оно сложено из emel «мать» и dîr «мужчина» — «мать с мужским мужеством» (VT48/17–18).
+q ul- «to rain»; mp KEL «flow, flow away (downhill), run (of water or rivers), run away especially downwards or at end» :: В «Глагольной системе квенья» 1948 года безличный глагол «идёт дождь» — ᴹQ. kelya, «(оно) посылает бегущим вниз» от √KEL «течь, сбегать вниз» (PE22/114).
+ns aetha- «to narrow (intr.); to besiege [with o(h)]»; mp AK «narrow, confined» :: Неосиндаринское aetha- «сужаться» (от ᴹ√AK «узкий») с o(h) «вокруг» значит «осаждать»: aethasser oh Ost-in-Edhil, букв. «они сузились вокруг города» (Ellanto).
+mp WO «together»; mp NOT «count, reckon»; n gwanod «tale, number» :: Gwanod значит сразу «рассказ» и «число»: это «счёт вместе» — ᴹ√WO «вместе» и ᴹ√NOT «считать», существительное к gonod- «пересчитывать» (Ety/NOT).
+s Lachend «Flame-eyed» :: Lachend «Огнеглазые» — так синдар звали эльфов Амана за пронзительный блеск их глаз (WJ/384).
+s Minlamad Thent «mode of Elvish verse»; s thent «short» :: Minlamad thent, лад эльфийского стиха: thent — «краткий», а minlamad, возможно, «перво-эхо», то есть аллитерация; Толкин сравнивал этот стих с тем, что знал Эльфвине (WJ/311).
+s mith «grey, light grey, pale grey»; s Mithrim «»; n rhim² «cold pool or lake (in mountains)» :: Озеро Митрим названо по жившим у него «серым» эльфам (mith + собирательное -rim), и это имя подсказало Q. Sindar; в Этимологиях то же имя было «озером туманов» с rhim «холодное горное озеро» (WJ/378; Ety/MITH, RINGI).
+s Perhael «Samwise, (lit.) Half-wise» :: Синдаринское имя Сэма, Perhael, — буквально «Полу-мудрый», перевод английского Samwise (PE17/102).
+s thond «root»; s Morthond «Blackroot» :: Река Мортонд, «Чёрный Корень», названа так потому, что исток её — в тёмных пещерах Мёртвых (RC/766).
+s ýneg «twelve» :: Синдаринское ýneg «двенадцать» — из ✶yūnekē, то есть «две шестёрки» (VT47/41; VT48/6).
+s Ancalagon «Biting-Storm»; n anc «jaw, row of teeth»; n alagos «storm (of wind)» :: Имя дракона Ancalagon значит «кусачая буря» — «челюсть-ураган»: anc «челюсть, ряд зубов» + alagos «буря».
+nq russambos «robin»; q russa «red-haired»; eq ambos «breast» :: Малиновка — «рыжая грудь»: russambos = russa «рыжий» + ambos «грудь».
+eq aryúlima «equal, equivalent»; g argulthion «equal, equivalent»; eq yulu- «to carry» :: Ранний квенийский aryúlima «равный, равноценный» (родственный гномскому argulthion) построен на yulu- «нести»: равное — то, что «можно нести рядом», «рядом-носимое» (GL/20, 38).
+g goloth «forest»; ep ALA² «spread‽» :: Гномское goloth «лес» — из ᴱ✶ŋgua-aloþ-, по-видимому ✶ŋu̯a «вместе» и производное ᴱ√ALA² «простираться», основы «древесных» слов, то есть изначально «вместе раскинувшиеся» (GL/41).
+s estolad «encampment»; p ET «out, forth»; p TOL «stick up or out, stand up (out and above neighboring things), raise the head» :: S. estolad «стоянка, лагерь» (имя края, где осели беоринги) похоже на отглагольное имя от *estola- «становиться лагерем»: √ET «наружу» + √TOL «торчать вверх», то есть установка шатров; Страк оговаривает, что это догадка.
