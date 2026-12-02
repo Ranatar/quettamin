@@ -1,14 +1,16 @@
 """Where everything lives. Each script puts this folder on sys.path (see the line at its top) and imports from here.
-QUETTAMAR — a clone of Ranatar/quettamar (the unexpected-etymology list, 01-sample/data/unexpected.json); by default the
-folder next to the Quettamin clone, or set the QUETTAMAR environment variable."""
+The unexpected-etymology list is read from Quettamin's own copy (app/graph_unexpected.json, the same file as
+quettamar's data/unexpected.json). QUETTAMAR — a clone of Ranatar/quettamar, needed only by mode/*_apply.py, which
+write the accepted entries into the list there; by default the folder next to the Quettamin clone, or set the
+QUETTAMAR environment variable."""
 import os
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]          # studies/metaphor-stages
 REPO = ROOT.parents[1]                              # the Quettamin clone
 SOURCE_XML = REPO / 'source' / 'eldamo-data-0.8.14.xml.xz'
 QUETTAMAR = Path(os.environ.get('QUETTAMAR', REPO.parent / 'quettamar'))
-UNEXPECTED = QUETTAMAR / 'data' / 'unexpected.json'    # the list itself (Quettamin copies it to app/graph_unexpected.json)
 GRAPH_UNEXPECTED = REPO / 'app' / 'graph_unexpected.json'
+UNEXPECTED = GRAPH_UNEXPECTED                       # the list (Quettamin's copy of quettamar's data/unexpected.json)
 COMMON = ROOT / 'common'
 WORDS = COMMON / 'words.pkl'                        # prepare.py (not in git)
 FRAME = COMMON / 'frame.json'                       # frame.py (not in git)

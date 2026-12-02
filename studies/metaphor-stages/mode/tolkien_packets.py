@@ -8,7 +8,8 @@ import json, re, csv
 import xml.etree.ElementTree as ET
 from pathlib import Path
 A = MODE / 'tolkien'
-XML = QUETTAMAR / 'data' / 'eldamo-data.xml'
+import lzma
+XML = SOURCE_XML
 LAB = {'p': '✶', 'mp': 'ᴹ✶', 'ep': 'ᴱ✶', 'q': 'Q.', 'mq': 'ᴹQ.', 'eq': 'ᴱQ.', 'aq': 'AQ.', 'maq': 'ᴹAQ.', 's': 'S.', 'n': 'N.', 'g': 'G.',
        'en': 'ᴱN.', 'on': 'ON.', 'os': 'OS.', 'at': 'AT.', 'ilk': 'Ilk.', 'dan': 'Dan.', 'mt': 'ᴹT.', 't': 'T.', 'et': 'ᴱT.', 'ad': 'Adû.',
        'nq': 'ᴺQ.', 'ns': 'ᴺS.', 'np': 'ᴺ✶', 'lem': 'Lem.', 'tal': 'Tal.', 'lin': 'Lin.', 'eilk': 'ᴱIlk.', 'kh': 'Kh.', 'van': 'Van.'}
@@ -30,7 +31,7 @@ def describe(w, depth=0):
     for c in w.findall('word'): out += describe(c, depth + 1)
     return out
 if __name__ == '__main__':
-    root = ET.parse(XML).getroot(); byid = {}; parent = {}
+    root = ET.parse(lzma.open(XML)).getroot(); byid = {}; parent = {}
     for w in root.iter('word'):
         byid[w.get('page-id')] = w
         for c in w.findall('word'): parent[c.get('page-id')] = w.get('page-id')
@@ -44,7 +45,7 @@ if __name__ == '__main__':
                 ids += hit[:1]
         cands.append({'src': 'сдвиг', 'ids': list(dict.fromkeys(ids)), 'note': f"разметка: балл {r['leap']}, механизм {r['mech']}, мотив: {r['motive']}"})
     items = {i['card']: i for i in json.load(open(DRIFT / 'items.json'))}
-    U = json.load(open(XML.parent / 'unexpected.json'))['entries']; inAny = {i for e in U for i in e['ids']}
+    U = json.load(open(UNEXPECTED))['entries']; inAny = {i for e in U for i in e['ids']}
     seen = {}
     for r in json.load(open(DRIFT / 'rows.json')):
         if r['cls'] != 'shift' or not (r['dist'] in '23' or r['rel'] == 'opp'): continue

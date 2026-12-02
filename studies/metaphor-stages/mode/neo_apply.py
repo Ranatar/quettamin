@@ -15,7 +15,7 @@ if __name__ == '__main__':
         ru = r['ru']
         for a, b in NAMES: ru = re.sub(a, b, ru)
         new.append({'kind': 'check' if r['decision'] == 'в проверку' else r['kind'], 'ids': r['ids'], 'ru': ru, 'en': r['en'], 'cand': r['cand']})
-    pages = {w.get('page-id') for w in ET.parse(Q / 'eldamo-data.xml').getroot().iter('word')}
+    pages = {w.get('page-id') for w in ET.parse(__import__('lzma').open(SOURCE_XML)).getroot().iter('word')}
     assert not [(e['cand'], i) for e in new for i in e['ids'] if i not in pages]
     U = json.load(open(Q / 'unexpected.json')); E = U['entries']
     assert not ({(e['kind'], tuple(e['ids'])) for e in E} & {(e['kind'], tuple(e['ids'])) for e in new})

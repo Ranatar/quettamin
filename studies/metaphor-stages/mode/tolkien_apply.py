@@ -24,7 +24,7 @@ if __name__ == '__main__':
     for pair, e in MERGE.items():
         ids = list(dict.fromkeys(i for c in pair for i in R[c]['ids']))
         new.append({'kind': e['kind'], 'ids': ids, 'ru': e['ru'], 'en': e['en'], 'cand': '+'.join(pair)})
-    pages = {w.get('page-id') for w in ET.parse(Q / 'eldamo-data.xml').getroot().iter('word')}
+    pages = {w.get('page-id') for w in ET.parse(__import__('lzma').open(SOURCE_XML)).getroot().iter('word')}
     bad = [(e['cand'], i) for e in new for i in e['ids'] if i not in pages]; assert not bad, bad
     U = json.load(open(Q / 'unexpected.json')); E = U['entries']
     have = {(e['kind'], tuple(e['ids'])) for e in E}; assert not any((e['kind'], tuple(e['ids'])) in have for e in new)
