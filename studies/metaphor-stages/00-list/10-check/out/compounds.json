@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "137864671",
+   "2803394655",
+   "981324575"
+  ],
+  "ru": "Осень — «листопад»: Dantilais = dant «падение» + lhass «лист».",
+  "en": "Autumn is the “fall of leaves”: Dantilais = dant “fall” + lhass “leaf”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "962187545",
+   "2505174595",
+   "4110665893"
+  ],
+  "ru": "Глициния — «гроздь анютиных глазок»: helilokte = helin «анютины глазки» + lokte «гроздь цветов».",
+  "en": "Wisteria is a “pansy cluster”: helilokte = helin “pansy” + lokte “cluster of flowers”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "595017667",
+   "147997511",
+   "1639365037"
+  ],
+  "ru": "Гоблины, а заодно и немцы, — «жители-дикари»: Kalimbardi = kalimbo «дикарь, варвар; чудовище» + mardo «житель».",
+  "en": "Goblins, and Germans too, are “savage dwellers”: Kalimbardi = kalimbo “savage, barbarian; monster” + mardo “dweller”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1828594143",
+   "2621876477",
+   "1248388141"
+  ],
+  "ru": "Трон — «седалище власти»: turhod = tûr «власть» + haud «сиденье».",
+  "en": "A throne is a “seat of power”: turhod = tûr “power” + haud “seat”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2704857851",
+   "4213332767",
+   "2419679735"
+  ],
+  "ru": "Малиновка — «маленькая щебетунья»: cilobinc = ciloba- «щебетать, чирикать» + inc «маленький».",
+  "en": "The robin is the “little twitterer”: cilobinc = ciloba- “to twitter, chirp” + inc “little”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2733467251",
+   "2092265797",
+   "490747007"
+  ],
+  "ru": "Логика — «закон мысли»: axanwë = axan «закон, правило» + sanwë «мысль».",
+  "en": "Logic is the “law of thought”: axanwë = axan “law, rule” + sanwë “thought”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1647746829",
+   "57686767",
+   "3776181523",
+   "2226182847"
+  ],
+  "ru": "Президент — «тот, кто сидит впереди»: epeharmo = epë «перед» + har- «сидеть» + -mo «тот, кто».",
+  "en": "A president is “one who sits before”: epeharmo = epë “before” + har- “to sit” + -mo agent suffix."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4123773643",
+   "1551212917",
+   "2401737631"
+  ],
+  "ru": "Пейзаж — «облик земли»: dorven = dôr «земля, страна» + benn «очертание, форма».",
+  "en": "A landscape is the “shape of the land”: dorven = dôr “land, country” + benn “shape, fashion”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1320168069",
+   "4270658761",
+   "1618035363"
+  ],
+  "ru": "Праотец гномов — «отец пустот»: Návatar = náva «пустота, полость» + atar «отец».",
+  "en": "The Dwarf-father is the “father of the hollow”: Návatar = náva “hollow” + atar “father”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2941356327",
+   "968583411",
+   "3959080223"
+  ],
+  "ru": "Согласный звук — «знак рта»: pávatengwë = páva «рот» + tengwë «знак».",
+  "en": "A consonant is a “mouth-sign”: pávatengwë = páva “mouth” + tengwë “sign, token”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "39575711",
+   "3969359295",
+   "2974607433",
+   "1305643053"
+  ],
+  "ru": "«Купальня Солнца» — буквально «купальня Златосияющего»: Fôs na Ngalmir = fôs «купальня» + na «(того)» + Galmir «Златосияющий».",
+  "en": "The “Sun’s Bath” is literally the “bath of the Goldgleamer”: Fôs na Ngalmir = fôs “bath” + na “of the” + Galmir “Goldgleamer”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "33764527",
+   "3411735845",
+   "2813615889"
+  ],
+  "ru": "Зоопарк — «звериный сад»: celvatarwa = celva «животное, живое и движущееся» + tarwa «сад, ограда».",
+  "en": "A zoo is an “animal garden”: celvatarwa = celva “animal, living thing that moves” + tarwa “garden, enclosure”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "292382635",
+   "1853143869",
+   "721831795",
+   "2339420969"
+  ],
+  "ru": "Турамбар — «повелитель судьбы», буквально «владыка решённого»: tura-mbar = √TUR «властвовать, покорять» + √MBAR «устанавливать, решать».",
+  "en": "Turambar, “master of fate”, is literally “master of what is fixed”: tura-mbar = √TUR “dominate, master” + √MBAR “establish, fix, decide”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "658644311",
+   "2658327839",
+   "3776181523"
+  ],
+  "ru": "Пример — «картинка, поставленная перед»: epemma = epë «перед» + emma «картина».",
+  "en": "An example is a “picture set before”: epemma = epë “before” + emma “picture”."
+ }
+]

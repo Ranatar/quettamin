@@ -1,4 +1,4 @@
-"""Accepted and to-check candidates -> quettamar data/unexpected.json, each at the end of its section.
+"""Accepted and to-check candidates -> the list, app/graph_unexpected.json, each at the end of its section.
 Two pairs are merged into one entry (the beech from 'point' in Qenya and Gnomish; the pivot that became a pale in
 the primitive form and in Quenya); K077 is dropped (K085 says it). -> mode/tolkien/added.json"""
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
@@ -6,7 +6,7 @@ from paths import *
 import json, glob
 import xml.etree.ElementTree as ET
 from pathlib import Path
-A = MODE / 'tolkien'; Q = QUETTAMAR / 'data'
+A = MODE / 'tolkien'
 MERGE = {
     ('K025', 'K041'): {'kind': 'shift', 'ru': 'Бук — от «острия»: в «Qenya Lexicon» ᴱQ. neldor «бук» стоит под ранним корнем ᴱ√NELE «остриё, точка» рядом с nele «зуб» и nelt «угол», и гномское G. deldron «бук» почти наверняка восходит к усиленной форме ndel- того же корня; быть может, по острым трёхгранным орешкам — объяснения Толкин не дал, а позже neldor стал «трёхствольным» деревом от корня «три» (QL/65; GL/30).',
                        'en': 'The beech from a “point”: in the Qenya Lexicon ᴱQ. neldor “beech” stands under the early root ᴱ√NELE “point” beside nele “tooth” and nelt “corner”, and Gnomish G. deldron “beech” almost certainly goes back to a strengthened ndel- of the same root; perhaps for its sharp three-edged nuts, though Tolkien gave no explanation, and later neldor became the “three-trunked” tree from the root for “three” (QL/65; GL/30).'},
@@ -26,7 +26,7 @@ if __name__ == '__main__':
         new.append({'kind': e['kind'], 'ids': ids, 'ru': e['ru'], 'en': e['en'], 'cand': '+'.join(pair)})
     pages = {w.get('page-id') for w in ET.parse(__import__('lzma').open(SOURCE_XML)).getroot().iter('word')}
     bad = [(e['cand'], i) for e in new for i in e['ids'] if i not in pages]; assert not bad, bad
-    U = json.load(open(Q / 'unexpected.json')); E = U['entries']
+    U = json.load(open(UNEXPECTED)); E = U['entries']
     have = {(e['kind'], tuple(e['ids'])) for e in E}; assert not any((e['kind'], tuple(e['ids'])) in have for e in new)
     order = ['shift', 'drift', 'named', 'converge', 'homophone', 'check']
     out = []
@@ -34,7 +34,7 @@ if __name__ == '__main__':
         out += [e for e in E if e['kind'] == k] + [{x: e[x] for x in ('kind', 'ids', 'ru', 'en')} for e in new if e['kind'] == k]
     assert len(out) == len(E) + len(new)
     U['entries'] = out
-    json.dump(U, open(Q / 'unexpected.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(U, open(UNEXPECTED, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(new, open(A / 'added.json', 'w'), ensure_ascii=False, indent=1)
     from collections import Counter
     print(len(E), '+', len(new), '=', len(out), Counter(e['kind'] for e in new))

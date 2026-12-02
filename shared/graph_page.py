@@ -541,7 +541,8 @@ def build(branches: dict) -> dict:
     return {
         'version': meta()['eldamo_version'],
         'rels': RELS, 'kinds': KINDS, 'warn': WARN,
-        # the unexpected etymologies picked by hand (copied from quettamar's data/unexpected.json)
+        # the unexpected etymologies picked by hand (the list itself, app/graph_unexpected.json; once a copy of
+        # quettamar's data/unexpected.json, which is no longer kept up)
         'unexpected': json.loads((APP / 'graph_unexpected.json').read_text(encoding='utf-8')),
         'ids': ids,
         'nodes': [nodes[x] for x in ids],

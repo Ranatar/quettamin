@@ -33,7 +33,8 @@
 ## Запуск
 
 Команды — от этой папки. Нужны Python 3, `openpyxl`, `scipy`; для паронимов — интерпретатор звуковых законов
-Quettamin (`shared/`), для внесения в режим — клон quettamar рядом с клоном Quettamin (или переменная `QUETTAMAR`).
+Quettamin (`shared/`). Список неожиданных этимологий — `app/graph_unexpected.json` самого Quettamin; quettamar не
+нужен.
 
 ```
 python3 common/prepare.py   # source/eldamo-data-0.8.14.xml.xz -> common/words.pkl

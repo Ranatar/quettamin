@@ -5,7 +5,7 @@ neo_roots.py and make_graph.py) and checked against its list, data/unexpected.js
 all the steps (its nodes, edges and ids are equal in every commit from a8c1e82 to ec3239d), so data/graph.json.xz
 keeps it once; data/lists.json.xz keeps the list as it was after each of the 14 commits that changed it (every
 entry once, each commit as the numbers of its entries). Nothing here needs quettamar itself."""
-import json, re, lzma, unicodedata
+import json, re, os, lzma, unicodedata
 from pathlib import Path
 
 LIST = Path(__file__).resolve().parents[1]           # 00-list
@@ -13,11 +13,20 @@ DATA = LIST / 'data'
 _graph = _lists = None
 
 
+REPO = LIST.parents[2]                                # the Quettamin clone
+
+
 def graph():
+    """The graph of the batches (data/graph.json.xz); with GRAPH=current in the environment, Quettamin's own graph
+    as it is now (the data of app/graph.html), for 10-check: the same cut on today's graph."""
     global _graph
     if _graph is None:
-        with lzma.open(DATA / 'graph.json.xz', 'rt', encoding='utf-8') as f:
-            _graph = json.load(f)
+        if os.environ.get('GRAPH') == 'current':
+            html = (REPO / 'app' / 'graph.html').read_text(encoding='utf-8')
+            _graph = json.loads(re.search(r'id="graph-data">(.*?)</script>', html, re.S).group(1).replace('<\\/', '</'))
+        else:
+            with lzma.open(DATA / 'graph.json.xz', 'rt', encoding='utf-8') as f:
+                _graph = json.load(f)
     return _graph
 
 

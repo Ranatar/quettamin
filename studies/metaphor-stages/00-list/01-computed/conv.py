@@ -52,8 +52,8 @@ for w,ids in byW.items():
             if any(E[k][2] in LOOSE and b in (E[k][0],E[k][1]) for k in inE[a]+outE[a]): continue
             common=gw(N[a]['g'])&gw(N[b]['g'])
             ra=sorted({N[r]['f'] for r in ancestors(a) if N[r]['k']=='root'})[:4]; rb=sorted({N[r]['f'] for r in ancestors(b) if N[r]['k']=='root'})[:4]
-            out.append((len(common),s,f"{N[a]['l']}. {N[a].get('sp') or N[a]['f']} «{N[a]['g'][:60]}» {ra} ~ {N[b]['l']}. {N[b].get('sp') or N[b]['f']} «{N[b]['g'][:60]}» {rb} [{','.join(sorted(common))}]"))
+            out.append((len(common),s,f"{N[a]['l']}. {N[a].get('sp') or N[a]['f']} «{N[a]['g'][:60]}» {ra} ~ {N[b]['l']}. {N[b].get('sp') or N[b]['f']} «{N[b]['g'][:60]}» {rb} [{','.join(sorted(common))}] [{G['ids'][a]}] [{G['ids'][b]}]"))   # page ids added for 10-check
 out.sort(key=lambda t:(-t[0],-t[1]))
-with open('/tmp/cand_conv.txt','w') as f:
+with open(__import__('os').environ.get('OUT','/tmp')+'/cand_conv.txt','w') as f:
     for k,(c,s,t) in enumerate(out): f.write(f"C{k} {s:.2f} {t}\n")
 print(len(out))

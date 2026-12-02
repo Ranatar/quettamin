@@ -1,0 +1,96 @@
+{
+ "shift0-cand_shift": {
+  "old": 1620,
+  "now": 1769,
+  "new": 165,
+  "gone": 16
+ },
+ "converge0-cand_conv": {
+  "old": 682,
+  "now": 517,
+  "new": 158,
+  "gone": 342
+ },
+ "notes-chunk_0": {
+  "old": 475,
+  "now": 475,
+  "new": 1,
+  "gone": 2
+ },
+ "notes-chunk_1": {
+  "old": 475,
+  "now": 475,
+  "new": 1,
+  "gone": 2
+ },
+ "notes-chunk_2": {
+  "old": 475,
+  "now": 475,
+  "new": 2,
+  "gone": 2
+ },
+ "notes-chunk_3": {
+  "old": 475,
+  "now": 475,
+  "new": 1,
+  "gone": 2
+ },
+ "notes-chunk_4": {
+  "old": 473,
+  "now": 472,
+  "new": 1,
+  "gone": 2
+ },
+ "compounds": {
+  "old": 2692,
+  "now": 2687,
+  "new": 147,
+  "gone": 160
+ },
+ "homophones": {
+  "old": 9583,
+  "now": 10278,
+  "new": 1782,
+  "gone": 1147
+ },
+ "nests": {
+  "old": 705,
+  "now": 758,
+  "new": 92,
+  "gone": 135
+ },
+ "partial-nests2": {
+  "old": 516,
+  "now": 539,
+  "new": 33,
+  "gone": 34
+ },
+ "partial-compounds2": {
+  "old": 2221,
+  "now": 2220,
+  "new": 126,
+  "gone": 134
+ },
+ "partial-homophones2": {
+  "old": 64,
+  "now": 68,
+  "new": 8,
+  "gone": 6
+ },
+ "partial-shift2": {
+  "old": 531,
+  "now": 554,
+  "new": 32,
+  "gone": 9
+ },
+ "roots": {
+  "old": 1165,
+  "now": 1166,
+  "new": 377,
+  "gone": 443
+ },
+ "list": {
+  "entries": 1222,
+  "pages missing on today's graph": []
+ }
+}

@@ -34,11 +34,12 @@ for r,n in enumerate(N):
         if yw and not (yw&(rw|bridged)):
             key=(r, N[y]['g'][:40].lower())
             rows.setdefault(key,[]).append(y)
-with open('/tmp/cand_shift.txt','w') as f:
+with open(__import__('os').environ.get('OUT','/tmp')+'/cand_shift.txt','w') as f:
     for k,(key,ys) in enumerate(rows.items()):
         r=key[0]
         forms=', '.join(f"{N[y]['l']}. {N[y].get('sp') or N[y]['f']}" for y in ys)
-        f.write(f"S{k} √{N[r]['f']}({N[r]['l']}) «{(N[r].get('g') or '')[:60]}» → {forms} «{N[ys[0]]['g'][:90]}»\n")
+        f.write(f"S{k} √{N[r]['f']}({N[r]['l']}) «{(N[r].get('g') or '')[:60]}» → {forms} «{N[ys[0]]['g'][:90]}» "
+                + ' '.join(f"[{G['ids'][x]}]" for x in [r] + ys) + "\n")   # the page ids (root, words), added for 10-check
 print(len(rows))
 # explained: (lit.)/(orig.) glosses of non-primitive words, minus causative/inchoative patterns
 CAUS=re.compile(r'\((?:lit|orig)\.\)\s*(?:to\s+)?(?:make|cause|be|become|start|let|have)\b', re.I)
@@ -48,7 +49,7 @@ for i,n in enumerate(N):
     if n['l'] in PRIM or n.get('x') in ('d','m','o') or n['k']=='root': continue
     if (re.search(r'\((?:lit|orig)\.\)|literally', g) and not CAUS.search(g)) or n.get('ex'):
         ex.append(i)
-with open('/tmp/cand_expl.txt','w') as f:
+with open(__import__('os').environ.get('OUT','/tmp')+'/cand_expl.txt','w') as f:
     for k,i in enumerate(ex):
         f.write(f"X{k} {N[i]['l']}. {N[i].get('sp') or N[i]['f']} «{(N[i].get('g') or '')[:120]}»{' [ex]' if N[i].get('ex') else ''}{' [name]' if N[i].get('x')=='n' else ''}\n")
 print(len(ex))

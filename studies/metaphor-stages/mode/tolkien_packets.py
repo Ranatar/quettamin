@@ -1,4 +1,4 @@
-"""Packets for checking the candidates before they go into 01-sample/data/unexpected.json of quettamar: every page of a
+"""Packets for checking the candidates before they go into the list (app/graph_unexpected.json): every page of a
 candidate with its Eldamo entry (form, gloss, sources with pages, derivations, elements, nested precursors, full
 notes). Shift candidates: 02-census/candidates.tsv; drift candidates: drift dist>=2 / reversals missing from the mode.
 -> mode/tolkien/packets/pNN.txt (12 candidates each), mode/tolkien/cands.json"""

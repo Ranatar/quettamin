@@ -257,7 +257,7 @@ class GraphPage(unittest.TestCase):
         self.assertFalse([k for k in links if k[2] == 'filed' and (k[0], k[1], 'merged') in links])
 
     def test_unexpected_etymologies_on_graph(self):
-        # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph whole: every page of every
+        # the hand-picked list (app/graph_unexpected.json) is on Quettamin's graph whole: every page of every
         # entry is a node (the roots Tolkien rejected, ᴹ√DAƷ, √GALAB, are roots of the graph)
         from shared.graph_page import build
         graph = build(branches())
