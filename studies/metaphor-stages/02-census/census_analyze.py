@@ -7,7 +7,9 @@ from pathlib import Path
 C = CENSUS
 R = [r for r in json.load(open(C / 'final.json')) if r['leap'] != 'e']
 for r in R: r['L'] = int(r['leap'])
-U = json.load(open(GRAPH_UNEXPECTED))['entries']
+# the list as it was before the study (00-survey/list-1077): the live list has since taken in the study's own
+# candidates (mode/) and more, so measured against it the share would count the study's finds
+U = json.load(open(ROOT / '00-survey' / 'list-1077' / 'graph_unexpected.json'))['entries']
 inU = {i for e in U for i in e['ids']}
 for r in R: r['inU'] = r['id'] in inU
 random.seed(7)

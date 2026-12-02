@@ -6,7 +6,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from pathlib import Path
 C = CENSUS
-U = json.load(open(GRAPH_UNEXPECTED))['entries']
+U = json.load(open(ROOT / '00-survey' / 'list-1077' / 'graph_unexpected.json'))['entries']   # the list before the study
 inU = {i for e in U for i in e['ids']}
 frame = {i['id']: i for i in json.load(open(FRAME))}
 F = json.load(open(C / 'final.json'))
