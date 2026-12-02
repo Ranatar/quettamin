@@ -9336,6 +9336,16 @@
    "en": "Turambar, “master of fate”, is literally “master of what is fixed”: tura-mbar = √TUR “dominate, master” + √MBAR “establish, fix, decide”."
   },
   {
+   "kind": "named",
+   "ids": [
+    "658644311",
+    "2658327839",
+    "3776181523"
+   ],
+   "ru": "Пример — «картинка, поставленная перед»: epemma = epë «перед» + emma «картина».",
+   "en": "An example is a “picture set before”: epemma = epë “before” + emma “picture”."
+  },
+  {
    "kind": "converge",
    "ids": [
     "3445738619",
@@ -10290,6 +10300,15 @@
    ],
    "ru": "Юность сошлась из разных корней: Q. vinya «молодой, новый» от √WIN и Vána «Вечно-юная, *(букв.) Красота» от √VANA.",
    "en": "Youth converged from different roots: Q. vinya “young, new” from √WIN and Vána “Ever-young, *(lit.) Beauty” from √VANA."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2459696071",
+    "3755853063"
+   ],
+   "ru": "Острота отличается одной буквой: ᴱQ. laika «острый, резкий» от ᴱ√LAIKA и ᴹQ. aika «острый» от ᴹ√AIK(W)-, хотя корни у них разные.",
+   "en": "Sharpness differs by a single letter: ᴱQ. laika “keen, sharp” from ᴱ√LAIKA and ᴹQ. aika “sharp” from ᴹ√AIK(W)-, though their roots differ."
   },
   {
    "kind": "homophone",
@@ -12164,6 +12183,60 @@
    ],
    "ru": "«Снова» и «два» почти совпадают, хотя не связаны: ᴹ√ATAT «снова, обратно» и ᴹ√ATTA «два».",
    "en": "“Again” and “two” nearly coincide, though unlinked: ᴹ√ATAT “again, back” and ᴹ√ATTA “two”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "4237551839",
+    "2758426527"
+   ],
+   "ru": "Два поля разного рода звучат похоже: ᴱQ. nermi «полевой дух, фея лугов» от ᴱ√NESE и ᴺQ. fermië «готовность; [физ.] поле» от √PHER.",
+   "en": "Two fields of different kinds sound alike: ᴱQ. nermi “field spirit, fay of the meads” from ᴱ√NESE and ᴺQ. fermië “readiness; [physics] field” from √PHER."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2000002847",
+    "1796158527"
+   ],
+   "ru": "Молот и птица перекликаются, как в английском yellowhammer: N. damma- «ковать молотом» от ᴹ√(N)DAM и ammale «жёлтая птица, „овсянка“» от ᴹ√MALA².",
+   "en": "The hammer and the bird echo each other, as in English “yellowhammer”: N. damma- “to hammer” from ᴹ√(N)DAM and ammale “yellow bird, “yellow hammer”” from ᴹ√MALA²."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3381380001",
+    "2783119085"
+   ],
+   "ru": "Сын Тьмы звучит почти как веселье: ᴱQ. Morion «Сын Тьмы» и mírien «веселье» — от разных корней.",
+   "en": "The Son of the Dark sounds almost like mirth: ᴱQ. Morion “Son of the Dark” and mírien “mirth” come from different roots."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3377371051",
+    "3610091705"
+   ],
+   "ru": "Один корень на двух английских птицах: ᴹ√LAK «быстрый» (swift — и «стриж») и ᴹ√LAK «глотать» (swallow — и «ласточка»).",
+   "en": "One form, two English birds: ᴹ√LAK “swift” and ᴹ√LAK “swallow”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1196636599",
+    "1429357253"
+   ],
+   "ru": "Судить и пытаться — один корень, как в английском try «пробовать» и «судить»: √NDAB «судить» и √NDAB «стараться, пытаться, искать случая».",
+   "en": "To judge and to try are one form, as with the English “try”: √NDAB “to judge” and √NDAB “endeavor, try, seek opportunity”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1588626493",
+    "1921292253"
+   ],
+   "ru": "Как в английском, где молоко «поворачивает» (turns), когда скисает: ᴱ√KYERE «поворачивать» и ᴱ√KYURU «створаживаться».",
+   "en": "As milk “turns” in English: ᴱ√KYERE “turn” and ᴱ√KYURU “curdle”."
   },
   {
    "kind": "check",
