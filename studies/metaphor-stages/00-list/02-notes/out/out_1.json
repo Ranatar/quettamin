@@ -1,0 +1,452 @@
+[
+ {
+  "kind": "converge",
+  "ids": [
+   "2213582603",
+   "1772134687",
+   "3583944535"
+  ],
+  "ru": "Eldo «один из Шедших» — архаичное имя эльфа от корня «идти, странствовать», полученное перестановкой его звуков; позднее оно слилось с Elda «одна из Звёздного народа» (WJ/363, 374).",
+  "en": "Eldo “one of the Marchers” is an archaic word for an Elf from the root “walk, travel”, formed by inverting its letters; it was later blended with Elda “one of the Star-folk” (WJ/363, 374).",
+  "evidence": "derived from the root √ “walk, travel” by inversion of its letters ... It fell out of use in Quenya and was replaced (blended with) Elda"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3085345131",
+   "1319998893",
+   "3583944535"
+  ],
+  "ru": "Elendil толковали двояко: люди понимали имя как «Друг эльфов», по древней связи слов Elda «эльф» и elen «звезда», но собственно в квенья это elen + -ndil, «Любящий звёзды» (WJ/410).",
+  "en": "Elendil was read two ways: Men took it as “Elf-friend” through the ancient association of Elda “Elf” with elen “star”, but in proper Quenya it is elen + -ndil, “Star-lover” (WJ/410).",
+  "evidence": "The first interpretation was common among Men, and was derived from the ancient associations between “Elf” and † “star”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2564790529",
+   "3583944535"
+  ],
+  "ru": "Прилагательное «звёздный»: древнее ✶elenā после звуковых перемен смешалось с Elda «эльф», поэтому его заменило новое elenya (WJ/360, 362).",
+  "en": "The adjective “of the stars”: ancient ✶elenā, after various sound changes, became confused with Elda “Elf” and was replaced by elenya (WJ/360, 362).",
+  "evidence": "replacing the more ancient adjective form ✶elenā which after various sound changes became confused with Q. Elda “Elf”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2587806669",
+   "1548997869"
+  ],
+  "ru": "«Сердце» от «середины»: enda от √ENED обозначает не телесный орган, а центр фэа (духа) или разума, в отличие от периферии, где тот соприкасается с телом (VT39/32).",
+  "en": "“Heart” from “middle”: enda from √ENED is not the bodily organ but the centre of the fëa (spirit) or mind, as opposed to its periphery where it touches the body (VT39/32).",
+  "evidence": "This we translate “heart”, though it has no physical reference to any organ of the hröa [body]. It means “centre”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3776181523"
+  ],
+  "ru": "epë значит «после» во времени, но «перед» во всём остальном: эльдар считали прошлое лежащим позади, а лицом были обращены к будущему, поэтому слово «впереди» стало значить «после» (NM/162).",
+  "en": "epë means “after” in time but “before” in all other relations: the Eldar regarded the past as behind them and faced the future, so a word meaning “in front” came to mean “after” (NM/162).",
+  "evidence": "The Eldar regarded all that was past as behind them, their faces being towards the future"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "875081585",
+   "1294376361"
+  ],
+  "ru": "Берег от «пены»: falassë, «берег, о который бьются волны», «линия прибоя», выведено из √PHAL «пена, плеск» (PE17/62).",
+  "en": "The shore from “foam”: falassë “(wave-beaten) shore, line of surf” is derived from √PHAL “foam” (PE17/62).",
+  "evidence": "A word for “(wave-beaten) shore” ... or “seashore, surfline” (PE17/62), derived from the root √PHAL “foam”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "65736881",
+   "1526784729"
+  ],
+  "ru": "Облако от «покрова»: основной смысл √PHAN — «покрывать, заслонять, завешивать», а квенийское fanya стало словом лишь для белых облаков, освещённых солнцем или луной (PE17/174–175).",
+  "en": "The cloud from “cover”: the basic sense of √PHAN was “cover, screen, veil”, and Quenya fanya became a word only for white clouds lit by sun or moon (PE17/174–175).",
+  "evidence": "The basic sense of this was “cover, screen, veil” ... the word for “cloud” was in Quenya supplied by the derivative fanya"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2665464999",
+   "853412453",
+   "4078228143"
+  ],
+  "ru": "Первый элемент имени Finwë, по-видимому, от корня «искусный, умелый», но после того как в общеэльдарском он принял вид phin-, его сблизили со словами для «волоса» от √SPIN, и потомки Финвэ поминали его через элемент «волос» (PE17/17, 119; PM/340).",
+  "en": "The first element of Finwë is probably from the root “clever, skillful”, but after it became phin- in Common Eldarin it was associated with “hair” words from √SPIN, and his descendants alluded to him through a “hair” element (PE17/17, 119; PM/340).",
+  "evidence": "it was sometimes affiliated with derivatives of the root √ “fine thread, filament; hair” ... after it developed in Common Eldarin into phin-"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1173773531",
+   "2079631361",
+   "2500130785"
+  ],
+  "ru": "Смерть от «выдоха»: fir- значило «испустить дух, выдохнуть». Когда Мириэль, глубоко вздохнув, затихла, стоявшие рядом сказали fírië «она испустила дух», и с тех пор этим словом эльдар называли смерть людей (MR/250).",
+  "en": "Death from “breathing forth”: fir- meant “expire, breathe forth”; when Míriel sighed a great sigh and lay still, those standing by said fírië “she hath breathed forth”, and the Eldar afterwards used it of the death of Men (MR/250).",
+  "evidence": "at the passing of Míriel she had sighed a great sigh, and then lay still; and those who stood by said fírië “she hath breathed forth”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2730489479",
+   "785480477",
+   "4054949657"
+  ],
+  "ru": "Наречие holmo «искренне, от души» из ✶khomlō, исконно аблатива «от сердца»; в начале 1930-х holmo значило буквально «из середины» (PE19/97; PE21/23).",
+  "en": "The adverb holmo “sincerely, heartily” comes from ✶khomlō, originally an ablative “from the heart”; in the early 1930s holmo literally meant “from the middle” (PE19/97; PE21/23).",
+  "evidence": "It was derived from ✶khomlō, originally an ablative form meaning “from the heart”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "735943763",
+   "2468728023",
+   "3323631173",
+   "1868394071"
+  ],
+  "ru": "Два несвязанных Eruman: в ранних текстах это пустыня к северу от Валинора (от «быть одному, лишённым»), а позднее, когда пустыню переименовали, Толкин взял имя для «Небес» в переводе молитвы: Eru «Бог» + √MAN «благой» (VT43/12, 16–17).",
+  "en": "Two unrelated Erumans: earlier it was the desert north of Valinor (from “be alone, deprived”), but once that region was renamed Tolkien reused the name for “Heaven” in his Lord’s Prayer: Eru “God” + √MAN “blessed” (VT43/12, 16–17).",
+  "evidence": "that name was changed to Q. (MR/123). This freed Tolkien to use the name Eruman for “Heaven”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1083124557",
+   "1709219635",
+   "3191380133"
+  ],
+  "ru": "Неоквенийская «жемчужина» ëarsil — буквально «морской блеск», от ëar «море» и √SIL «сиять»; она сменила ëassar «морской камень» как слишком прозаичное слово.",
+  "en": "The Neo-Quenya “pearl” ëarsil is literally “sea-sheen”, from ëar “sea” and √SIL “shine”; it replaced ëassar “sea-stone” as too prosaic.",
+  "evidence": "as a combination of ëar “sea” and √SIL “shine”, so literally “sea-sheen” ... because “sea-stone” is a bit too prosaic"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2581343637",
+   "1361193691"
+  ],
+  "ru": "Неоквенийское filihta- «препираться, браниться по мелочам» — глагол от √PHILIK «пташка», буквально «ссориться по-воробьиному».",
+  "en": "Neo-Quenya filihta- “to squabble” is a verb from √PHILIK “small bird”, literally “to sparrow-quarrel”.",
+  "evidence": "a verb formation based on √PHILIK “small bird”, so more literally “sparrow-quarrel”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2879307423",
+   "212199833",
+   "1431869793"
+  ],
+  "ru": "Неоквенийское eccahasta- «высиживать яйца» — учащательная форма √KHAD «сидеть» с приставкой √ET «вон», буквально «пересидеть их».",
+  "en": "Neo-Quenya eccahasta- “to hatch, incubate” is a frequentative of √KHAD “sit” with the prefix √ET “out”, literally “sit them out”.",
+  "evidence": "a combination of a frequentative form of √KHAD “sit” with the prefix √ET “out” ... so more literally “sit them out”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1293211441",
+   "3583944535",
+   "1949806641"
+  ],
+  "ru": "Папоротник «венерин волос» в раннем квенья — eldasilqe, «локон (морской) эльфийки», от Elda «эльф» и silqe «прядь волос» (QL/35).",
+  "en": "The maidenhair fern in Early Qenya is eldasilqe, “(sea) elf’s tress”, from Elda “elf” and silqe “tress of hair” (QL/35).",
+  "evidence": "ᴱQ. eldasilqe “maidenhair fern, (sea) elf’s tress”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2324911447",
+   "166672369"
+  ],
+  "ru": "Неоквенийское helen «лишь, только» выведено из ᴹ√SKEL и исконно значит «ободранный, оголённый»: то, с чего всё лишнее снято.",
+  "en": "Neo-Quenya helen “merely, only” is based on ᴹ√SKEL and originally means “stripped”.",
+  "evidence": "based on ᴹ√SKEL “stripped”, so originally meaning “stripped”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "4264854549",
+   "457887609",
+   "813920167",
+   "1010644447"
+  ],
+  "ru": "Вселенная из «эфира»: в 1910-х ilu было «эфиром, тонким воздухом среди звёзд», и Ilúvatar значил «Небесный Отец»; позднее ilu вывели из √IL «всё», и имя стало «Отцом Всего» (QL/42; Ety/IL; WJ/402).",
+  "en": "The universe from “ether”: in the 1910s ilu was “ether, the slender airs among the stars” and Ilúvatar meant “Heavenly Father”; later ilu came from √IL “all” and the name became “Father of All” (QL/42; Ety/IL; WJ/402).",
+  "evidence": "glossed “ether, the slender airs among the stars” ... in this document translated as “Heavenly Father” rather than “All-father”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3649744603"
+  ],
+  "ru": "У квенийской «лилии» две соперничающие этимологии: в начале 1950-х insil — заимствование из языка атани inzil, а в 1959–60 indil выведено из валаринского. Совпадение форм так велико, что Пол Стрэк предполагает обратный путь: из валаринского в квенья и уже оттуда к атани (PE19/99; WJ/399).",
+  "en": "The Quenya “lily” has two competing etymologies: in the early 1950s insil was a loan from Atani inzil, while in 1959–60 indil was derived from Valarin. The forms are so alike that Paul Strack suggests a reverse loan, Valarin > Quenya > Atani (PE19/99; WJ/399).",
+  "evidence": "This word appeared in two forms with competing etymologies ... Tolkien must have imagined a reverse loan from Valarin > Quenya > Atani"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "594671615",
+   "4243427473"
+  ],
+  "ru": "Неоквенийский «опал» inwissar — буквально «камень перемены настроения», от inwis «перемена мысли, настроения» и sar «камень».",
+  "en": "The Neo-Quenya “opal” inwissar is literally “mood-change stone”, from inwis “change of mind” and sar “stone”.",
+  "evidence": "a combination of inwis “change of mind” and sar (sarn-) “stone”, so “(lit.) mood-change stone”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "903381329",
+   "4286967083",
+   "2699620171"
+  ],
+  "ru": "Болезнь как «лежание в постели»: kaimasse, по-видимому, означает «болезнь», а исконно «лежание в постели», абстрактная или местная форма от kaima «постель» < √KAY «лежать» (Ety/KAY).",
+  "en": "Sickness as “lying in bed”: kaimasse apparently means “sickness”, originally “lying in bed”, an abstract or locative form of kaima “bed” < √KAY “lie down” (Ety/KAY).",
+  "evidence": "apparently referring to “sickness” from the original sense of “lying in bed”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1942130596",
+   "35116351"
+  ],
+  "ru": "«Чем» от «за пределами»: lá от √LAƷ «пересекать, переходить» значит «за, по ту сторону», и в сравнениях говорили A kalima lá B, буквально «A светел сверх B», то есть «светлее, чем B» (PE17/90–91).",
+  "en": "“Than” from “beyond”: lá from √LAƷ “cross, pass over, go beyond” means “beyond”, and comparisons were made as A kalima lá B, literally “A is bright beyond B”, i.e. “brighter than B” (PE17/90–91).",
+  "evidence": "it was the normal way of saying “A is brighter than B”: A (ná) kalima lá B, more literally “A is bright beyond B”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3277535253",
+   "3617888819",
+   "1915327607"
+  ],
+  "ru": "Нарцисс в раннем квенья — kankale-malina, буквально «жёлтый смех», от kankale «смех» и malina «жёлтый» (QL/44).",
+  "en": "The daffodil in Early Qenya is kankale-malina, literally “yellow laughter”, from kankale “laughter” and malina “yellow” (QL/44).",
+  "evidence": "a combination of ᴱQ. kankale “laughter” and ᴱQ. malina “yellow”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2963990143",
+   "3364420927"
+  ],
+  "ru": "Нуменорская «лига» lár (около трёх миль) исконно значила «остановка, привал»: на таком расстоянии обычно останавливались передохнуть на форсированном марше; вероятно, от √DAR «стоять, останавливаться» (UT/279, 285).",
+  "en": "The Númenórean “league” lár (about three miles) originally meant “stop, pause”: it was the distance at which forced marches usually stopped for a rest; probably from √DAR “stay, stop” (UT/279, 285).",
+  "evidence": "Its original meaning was “stop, pause” as this is the distance where forced marches usually stopped for a rest"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3832280909",
+   "75501495"
+  ],
+  "ru": "Палец от «подбирать»: leper «палец» выведено из √LEP «подбирать (пальцами)», и все квенийские слова для пальцев стояли на этом корне (VT47/10; VT48/5).",
+  "en": "The finger from “pick up”: leper “finger” is derived from √LEP “pick up”, the root behind all Quenya finger words (VT47/10; VT48/5).",
+  "evidence": "derived from the root √LEP “pick up” ... they were always based on the root √LEP"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3839826717",
+   "257433983"
+  ],
+  "ru": "Massánië «госпожа» — буквально «подательница хлеба», от massa «хлеб» и anta- «давать»: так звали знатных эльфиек, хранительниц рецепта лембаса. Кристофер Толкин видел здесь отзвук английского Lady, древнеанглийского hlæfdige (PM/404–405).",
+  "en": "Massánië “Lady” is literally “breadgiver”, from massa “bread” and anta- “give”: a title of noble Elvish women who kept the recipe for lembas. Christopher Tolkien saw in it the etymology of English “Lady”, Old English hlæfdige (PM/404–405).",
+  "evidence": "Christopher Tolkien suggested this term was probably inspired by the etymology of the English word “Lady”, derived from Old English “hlæfdige”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "608694759",
+   "2352833681"
+  ],
+  "ru": "Дарование от «пригоршни»: massë от корня «рука» исконно значило «горсть», затем «доля, мера» и, наконец, «личная мера человека, его талант» (PE19/48, 100–101).",
+  "en": "A talent from a “handful”: massë from the root “hand” originally meant “handful”, then “share, just portion, measure”, and finally “the personal measure or capacity of a man, a talent” (PE19/48, 100–101).",
+  "evidence": "originally meant “handful” but that its PQ meaning was “share; a just portion (in distribution); the personal measure or capacity of a man; a talent”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "778328645",
+   "2115803095"
+  ],
+  "ru": "Медведь в раннем квенья — matsile, «медоед», от mata- «есть» и ile «мёд», точно как раннеэльфийское magli (PE13/149).",
+  "en": "The bear in Early Qenya is matsile, “honey-eater”, from mata- “eat” and ile “honey”, just like Early Noldorin magli (PE13/149).",
+  "evidence": "It was a cognate of ᴱN. magli “bear” = “honey-eater”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1335823119",
+   "3233302831",
+   "249819983",
+   "1202836337"
+  ],
+  "ru": "Menel «небосвод», возможно, сложено из √MEN «направление» и √EL «звезда», то есть «сторона звёзд»: квенийское изобретение, как пояснил Толкин (RGEO/64–65).",
+  "en": "Menel “the heavens” is possibly √MEN + √EL, “direction of the stars”: “a Q. invention from men (direction, region) + el (the basis of many stars)”, as Tolkien explained (RGEO/64–65).",
+  "evidence": "a Q. invention from men (direction, region) + el (the basis of many stars)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "900070277"
+  ],
+  "ru": "Раннеквенийское mildi «горох» употреблялось как собирательное множественное или как единственное число. По догадке Пола Стрэка, единственное *milde могло быть обратным образованием от мнимого множественного, как английское pea от pease (QL/62).",
+  "en": "Early Qenya mildi “pease” was used as a collective plural or as a singular. Paul Strack suggests its singular *milde may be a back-formation from the apparent plural, just as English “pea” came from “pease” (QL/62).",
+  "evidence": "much how English “pea” was derived from apparently plural “pease”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1294970137",
+   "2926213191",
+   "3262325803"
+  ],
+  "ru": "Одиннадцать — minquë, от √MIN «первый» и √KEWE «новый», то есть исконно «начало (первое) нового десятка, ещё один min» (VT48/7).",
+  "en": "Eleven is minquë, from √MIN “first” and √KEWE “new, fresh”, so originally “the start (first) of a new decade, another min” (VT48/7).",
+  "evidence": "originally meaning “the start (first) of a new decade, another min”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "828529721",
+   "3229840027"
+  ],
+  "ru": "Lindar «Певцы» — так телери звали себя сами, потому что, по преданию, запели прежде, чем научились говорить словами (WJ/382).",
+  "en": "Lindar “the Singers” was the Teleri’s name for themselves, because in legend they sang before they could speak with words (WJ/382).",
+  "evidence": "They were so called because in legend, they sang before they could speak with words"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3017327801",
+   "4248841545"
+  ],
+  "ru": "Ракитник (золотой дождь) в раннем квенья — lindelokte, «поющая гроздь», от lin «певучий голос» и lokte «соцветие»; так же сперва звалось и древо, ставшее Лаурелин (QL/55; LT1/22).",
+  "en": "The laburnum in Early Qenya is lindelokte, “singing cluster”, from lin “musical voice” and lokte “flower cluster”; it was also an earlier name of the Tree later called Laurelin (QL/55; LT1/22).",
+  "evidence": "ᴱQ. lindelokte “singing-cluster, laburnum” ... also an earlier name for Q. Laurelin"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2071154627",
+   "4085198861"
+  ],
+  "ru": "«Жидкий свет» linquë от √LIK «скользить, сочиться, капать»: слово, видимо, «мифологическое», из первобытного эльфийского представления о свете как о настоящем, хоть и эфирно тонком веществе; в квенья его относили к росе и мелкому дождю на солнце (NM/285).",
+  "en": "“Liquid light” linquë from √LIK “glide, slip, drip”: probably a “mythological” word from the primitive Elvish conception of light as an actual, though ethereally fine, substance; in Quenya it was applied to dew or fine rain in sunshine (NM/285).",
+  "evidence": "It was probably in origin a “mythological” word - referring to the primitive Elvish conception of “light” as an actual substance"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2082571483",
+   "3587092229"
+  ],
+  "ru": "Раннеквенийское lintuilindórea «осенний» — буквально «когда многие ласточки собираются и поют на заре», от li(n)- «много», tuilindo «ласточка» и óre «заря» (QL/53).",
+  "en": "Early Qenya lintuilindórea “of autumn” is literally “when many swallows congregate and sing at dawn”, from li(n)- “many”, tuilindo “swallow” and óre “dawn” (QL/53).",
+  "evidence": "so more literally “when many swallows congregate and sing at dawn”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2995989279",
+   "689998709"
+  ],
+  "ru": "Остров от «прочь, от»: в «Этимологиях» lóna «остров, далёкая труднодостижимая земля» — единственное производное корня ᴹ√LONO, связанного с аблативным элементом ᴹ√LŌ, так что исконно это «отдалённая земля»; отсюда lónë в Avallónë (Ety/LONO).",
+  "en": "An island from “from”: in The Etymologies lóna “island, remote land difficult to reach” was the only derivative of ᴹ√LONO, connected to the ablative element ᴹ√LŌ, so “remote land” is the original sense; hence lónë in Avallónë (Ety/LONO).",
+  "evidence": "This root was connected to the ablative element ᴹ√LŌ “*from” (EtyAC/LŌ, LONO), so “remote land” is likely the original meaning"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3458309631",
+   "2117547607"
+  ],
+  "ru": "Maqua «пригоршня» от má «рука» + ✶kwā «полный» служило счётным словом «пятёрка» (а maquat — «десяток»), как английское dozen; в разговоре оно иногда заменяло и само слово «рука» (VT47/6–7).",
+  "en": "Maqua “hand-full” from má “hand” + ✶kwā “-full” was used as a group numeral “group of five”, with dual maquat “group of ten”, much like English “dozen”; colloquially it sometimes replaced the word for “hand” itself (VT47/6–7).",
+  "evidence": "used as group numeral ‘group of five (similar) things’ and the dual maquat for ‘a group of ten’"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2062563543",
+   "838334445",
+   "1880801873"
+  ],
+  "ru": "mahta- «обращаться, владеть»: в «Этимологиях» глагол выводился и из ᴹ√MAƷ «рука» («гладить, щупать, держать»), и из ᴹ√MAK «меч» («владеть оружием, сражаться»); Пол Стрэк предлагает для неоквенья смешение обоих корней (Ety/MAƷ, MAK).",
+  "en": "mahta- “handle, wield”: in The Etymologies it appeared both under ᴹ√MAƷ “hand” (“stroke, feel, handle”) and under ᴹ√MAK “sword” (“wield a weapon, fight”); Paul Strack treats it as a blending of the two roots for Neo-Quenya (Ety/MAƷ, MAK).",
+  "evidence": "but also “wield a weapon, fight” as a derivative of ᴹ√MAK ... as a blending of √MAH and √MAK"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1735939767",
+   "3500848371"
+  ],
+  "ru": "Клинок maica от √MAK «рубить»: некоторые знатоки преданий видели в нём древнее желательное образование, «жаждущий, готовый рубить», в духе старинных сказаний о жадных и алчущих мечах (VT39/11).",
+  "en": "The blade maica from √MAK “cut, hew”: some loremasters saw in it an ancient desiderative formation, “eager, fit, ready to cut”, recalling ancient tales of greedy and thirsty swords (VT39/11).",
+  "evidence": "Maika would thus be interpretted as “eager, fit, ready to cut”, and it might well be brought into relation with the idea often found in ancient tales that swords were greedy and thirsty"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2383710711",
+   "2117547607",
+   "2363174013"
+  ],
+  "ru": "Имя бога битвы Makar выводилось из раннего корня «убивать», но существовала и «народная этимология» — «Красная Рука», из má «рука» и karne «красный» (GL/18; PE14/13).",
+  "en": "The name of the god of battle Makar came from the early root “slay”, but there was also a “popular etymology” giving it the sense “Red Hand”, from má “hand” and karne “red” (GL/18; PE14/13).",
+  "evidence": "there was also a “popular etymology” of his name giving it the sense “Red Hand”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "274552461",
+   "1540227675",
+   "1102314791",
+   "4021687559"
+  ],
+  "ru": "malo в разные годы значило «моль» (от раннего корня «давить»), «ржавчину» (видимо, от раннего «жёлтый») и, наконец, «пыльцу, жёлтый порошок» от ᴹ√SMAL «жёлтый»; Пол Стрэк сводит пыльцу и ржавчину к общему «жёлтому порошку» (QL/63; Ety/SMAL).",
+  "en": "malo meant “moth” (from the early root “crush”), then “rust” (probably from the early root “yellow”), and finally “pollen, yellow powder” from ᴹ√SMAL “yellow”; Paul Strack reconciles pollen and rust as both a kind of “yellow powder” (QL/63; Ety/SMAL).",
+  "evidence": "I think the “pollen” and “rust” meanings for malo (malu-) can co-exist, with both originally considered a form of “yellow powder”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3598304457",
+   "1561155167"
+  ],
+  "ru": "Платан, или явор, в раннем квенья — mapalin, по-видимому, от má «рука» и корня «плоскость»: «рука-плоскость», по пятилопастным, похожим на ладонь листьям (QL/57, 71).",
+  "en": "The plane tree or sycamore in Early Qenya is mapalin, apparently má “hand” plus the root “flatness”, “hand-flat”, after its hand-like five-lobed leaves (QL/57, 71).",
+  "evidence": "probably refers to the hand-like five-lobed leaves of the European variants of these trees"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "2417653671",
+   "3171535983",
+   "1431869793"
+  ],
+  "ru": "Этимология Ekkaia «Внешнее море» неясна: Роберт Айрленд связывал его с ᴹ√KHAYA «далёкий», Хельге Фаускангер — с ✶et-gaya «вне» + «море»; Полу Стрэку вторая версия кажется правдоподобнее (S/37).",
+  "en": "The etymology of Ekkaia “Outer Sea” is unclear: Robert Ireland linked it to ᴹ√KHAYA “far, distant”, Helge Fauskanger to ✶et-gaya “out” + “sea”; Paul Strack finds the latter more plausible (S/37).",
+  "evidence": "The etymology of this name is unclear. Robert Ireland suggested ... Helge Fauskanger instead suggested that it might be derived from ✶et-gaya"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "4012715629",
+   "990188381",
+   "3747276287"
+  ],
+  "ru": "Корабль Эарендила звался Earáme «Орлиное крыло» (от раннего слова «орёл»), но позднее то же имя переосмыслили как Eärrámë «Морское крыло», от ëar «море» и ráma «крыло» (LT2/254; Ety/AY, RAM).",
+  "en": "Eärendil’s ship was Earáme “Eagle’s Pinion” (from the early word for “eagle”), but the same name was later reinterpreted as Eärrámë “Sea-wing”, from ëar “sea” and ráma “wing” (LT2/254; Ety/AY, RAM).",
+  "evidence": "The name remained Earáme “Eagle’s Pinion” ... but was sometimes changed to ᴹQ. “Sea-wing”"
+ }
+]

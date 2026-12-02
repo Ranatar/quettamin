@@ -1,0 +1,483 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "1448379769",
+   "160049701",
+   "1215477393"
+  ],
+  "ru": "Гагара по-квенийски — «певица озера»: ailindo = ailin «большое озеро» + lindo «певец, певчая птица».",
+  "en": "The loon is the ‘lake-singer’: ailindo = ailin ‘large lake’ + lindo ‘singer, singing bird’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "119626257",
+   "146778379",
+   "2033537777"
+  ],
+  "ru": "Ласка, хорёк и горностай названы «длинной крысой»: andanyarro = anda «длинный» + nyarro «крыса».",
+  "en": "The weasel, ferret or stoat is a ‘long rat’: andanyarro = anda ‘long’ + nyarro ‘rat’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2174566107",
+   "4290710469",
+   "3910325795"
+  ],
+  "ru": "Помидор — «яблоко Амана», плод Благословенного края: amanorva = Aman «Благословенное царство» + orva «яблоко».",
+  "en": "The tomato is the ‘apple of Aman’, fruit of the Blessed Realm: amanorva = Aman ‘Blessed Realm’ + orva ‘apple’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4027903239",
+   "3914937863",
+   "67209083"
+  ],
+  "ru": "Возраст человека — «счёт дней», будто зарубки на бирке: árasar = ára «день» + sár «зарубка, метка, счёт».",
+  "en": "A person’s age is a ‘day-tally’, as if notched on a stick: árasar = ára ‘day’ + sár ‘incised mark, notch, tally’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "781631749",
+   "3521740537",
+   "1388922597"
+  ],
+  "ru": "Одуванчик — «око дня»: aurehen = aurë «день, дневной свет» + hen «глаз».",
+  "en": "The dandelion is the ‘eye of day’: aurehen = aurë ‘day, daylight’ + hen ‘eye’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2187563979",
+   "3837352769",
+   "164411103"
+  ],
+  "ru": "Застёжка-молния — «клыкастая застёжка»: carcatangwa = carca «клык» + tangwa «застёжка, пряжка».",
+  "en": "The zipper is a ‘fang-clasp’: carcatangwa = carca ‘fang’ + tangwa ‘hasp, clasp’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "7590397",
+   "3431724583",
+   "586770569"
+  ],
+  "ru": "Дух, обитающий в теле, — «свет дома»: cöacalina = cöa «дом» + calina «светлый, озарённый».",
+  "en": "The indwelling spirit is the ‘light of the house’: cöacalina = cöa ‘house’ + calina ‘light, bright, illumined’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1083124557",
+   "1709219635",
+   "3191380133"
+  ],
+  "ru": "Жемчужина — «отблеск моря»: ëarsil = ëar «море» + √SIL «сиять белым или серебряным светом».",
+  "en": "The pearl is ‘sea-sheen’: ëarsil = ëar ‘sea’ + √SIL ‘shine white or silver’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1405291929",
+   "1483846143",
+   "2186439619"
+  ],
+  "ru": "Дикобраз — «копейная свинья»: ehtipolca = ehtë «копьё» + polca «свинья».",
+  "en": "The porcupine is a ‘spear-pig’: ehtipolca = ehtë ‘spear’ + polca ‘pig’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1879691667",
+   "3583944535",
+   "2161244609"
+  ],
+  "ru": "Папоротник венерин волос — «эльфийская коса»: eldafindë = Elda «эльф» + findë «волосы, коса».",
+  "en": "The maidenhair fern is an ‘elf-tress’: eldafindë = Elda ‘Elf’ + findë ‘hair, tress or plait’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2578332185",
+   "1319998893",
+   "3140790847"
+  ],
+  "ru": "Имя Элронда, Elerondo, значит «звёздный купол»: elen «звезда» + rondo «сводчатая крыша, сводчатый зал».",
+  "en": "Elrond’s name, Elerondo, means ‘star-dome’: elen ‘star’ + rondo ‘vaulted or arched roof’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3780764917",
+   "3183880157",
+   "90512793"
+  ],
+  "ru": "Волнистый попугайчик — «птичка-волна»: falmafilit = falma «гребень волны» + filit «птичка, воробей».",
+  "en": "The budgie is a ‘wave-bird’: falmafilit = falma ‘crested wave, breaker’ + filit ‘small bird, sparrow’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2123843091",
+   "785386149",
+   "4245165573"
+  ],
+  "ru": "Хелкараксэ, «Скрежещущий лёд», буквально — «ледяная ограда из зазубренных шипов»: Helcaraxë = helca «ледяной» + caraxë «зазубренная ограда из шипов».",
+  "en": "The Helcaraxë, the ‘Grinding Ice’, is literally an ‘icy hedge of jagged spikes’: helca ‘icy, ice-cold’ + caraxë ‘jagged hedge of spikes’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2995328557",
+   "4215180893",
+   "4061512729"
+  ],
+  "ru": "Серая эльфийская верёвка — «нить из тумана»: hísilanya = hísë «туман» + lanya «нить».",
+  "en": "The grey Elvish rope is a ‘mist-thread’: hísilanya = hísë ‘mist’ + lanya ‘thread’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3283463983",
+   "4054949657",
+   "2846883185"
+  ],
+  "ru": "Белладонна — «губительница сердца»: hondacil = hón «сердце» + -ndacil «победитель, убийца».",
+  "en": "Belladonna is ‘heartsbane’, the heart-slayer: hondacil = hón ‘heart’ + -ndacil ‘-victor, -slayer’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1614359929",
+   "2396408367",
+   "1447470591",
+   "1318233561"
+  ],
+  "ru": "«Облик Земли» в раннем квенья — I Vene Kemen, «ладья Земли»: vene «лодочка, сосуд, чаша» + kemen «земля».",
+  "en": "The ‘Shape of the Earth’ in early Qenya is I Vene Kemen, the ‘vessel of the Earth’: vene ‘small boat, vessel, dish’ + kemen ‘earth’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "114999551",
+   "1913521285",
+   "1132989829"
+  ],
+  "ru": "Луна — «серебряная ладья»: Ilsaluntë = ilsa «серебро» + lunte «корабль, лодка».",
+  "en": "The Moon is the ‘Silver Boat’: Ilsaluntë = ilsa ‘silver’ + lunte ‘ship, boat’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1022335245",
+   "2097938569",
+   "1337462501"
+  ],
+  "ru": "Маргаритка — «самоцвет луга»: lairemírë = lairë «луг» + mírë «самоцвет».",
+  "en": "The daisy is a ‘meadow-jewel’: lairemírë = lairë ‘meadow’ + mírë ‘jewel’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2194523427",
+   "3774770873",
+   "1704597773"
+  ],
+  "ru": "Лютня или гитара — «арфа с шеей»: langandë = lango «шея» + nandë «арфа».",
+  "en": "A lute or guitar is a ‘neck-harp’: langandë = lango ‘neck’ + nandë ‘harp’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4150253729",
+   "4266875615",
+   "3007800759"
+  ],
+  "ru": "Золотое Древо Лаурелин зовётся «песнью золота»: Laurelin = laure «золото» + linde «напев, мелодия».",
+  "en": "The golden Tree Laurelin is the ‘Song of Gold’: laure ‘gold’ + linde ‘air, tune’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4121138377",
+   "403686503",
+   "1262772319"
+  ],
+  "ru": "Золотой дождь (лабурнум) — «поющая гроздь»: lindelos = lindë «пение, песня» + lós «соцветие».",
+  "en": "The laburnum is a ‘singing cluster’: lindelos = lindë ‘singing, song’ + lós ‘inflorescence’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "534097",
+   "1954409315",
+   "2634469607"
+  ],
+  "ru": "Мак — «цветок сна»: lórelot = lórë «сон, сновидение» + lótë «цветок».",
+  "en": "The poppy is the ‘flower of dream’: lórelot = lórë ‘dream’ + lótë ‘flower’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3052649277",
+   "2503579977",
+   "3649744603"
+  ],
+  "ru": "Гладиолус — «лилия-меч»: macilindil = macil «меч» + indil «лилия».",
+  "en": "The gladiolus is a ‘sword-lily’: macilindil = macil ‘sword’ + indil ‘lily’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1973844179",
+   "1735939767",
+   "1786261383"
+  ],
+  "ru": "Перемирие — «отдых клинка»: maicahausta = maica «клинок» + khaustā «отдых».",
+  "en": "A truce is a ‘blade-resting’: maicahausta = maica ‘blade’ + khaustā ‘resting’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1071794153",
+   "93385717",
+   "4097811923"
+  ],
+  "ru": "Банан — «жёлтая дуга»: malcúnë = √MAL «золото» + cúnë «полумесяц, дуга».",
+  "en": "The banana is a ‘yellow arch’: malcúnë = √MAL ‘gold’ + cúnë ‘crescent, arch’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "800845615",
+   "2117547607",
+   "3260957013"
+  ],
+  "ru": "Платан назван «плоской ладонью» по форме листа: mapalin = má «рука» + √PAL «широкий, плоский».",
+  "en": "The plane tree is ‘hand-flat’: mapalin = má ‘hand’ + √PAL ‘wide, broad’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1151478447",
+   "752585143",
+   "2355375457"
+  ],
+  "ru": "Льстец — тот, кто «говорит мёдом»: meluquetya = melu «мёд» + quet- «говорить».",
+  "en": "A flatterer is a ‘honey-speaker’: meluquetya = melu ‘honey’ + quet- ‘to say, speak’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "382766823",
+   "1337462501",
+   "1093184423"
+  ],
+  "ru": "Стрекоза — «муха-самоцвет»: míritsettë = mírë «самоцвет» + tsettë «муха».",
+  "en": "The dragonfly is a ‘jewel-fly’: míritsettë = mírë ‘jewel’ + tsettë ‘fly’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2342452421",
+   "1869636427",
+   "1337462501"
+  ],
+  "ru": "Аметист — «винный самоцвет»: mirumírë = miru «вино» + mírë «самоцвет».",
+  "en": "The amethyst is a ‘wine-jewel’: mirumírë = miru ‘wine’ + mírë ‘jewel’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3940061521",
+   "1039187959",
+   "1267535895"
+  ],
+  "ru": "Вилка — «трёхшип»: nelecco = nel- «три-» + ecco «шип, колючка, остриё».",
+  "en": "The fork is a ‘three-thorn’: nelecco = nel- ‘tri-’ + ecco ‘spine, thorn, point’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2935725215",
+   "1563607161",
+   "2994039227"
+  ],
+  "ru": "Сириус — «лазурная пчела»: Nielluin = nier «пчела» + lúne «синий, тёмно-синий».",
+  "en": "Sirius is the ‘Blue Bee’: Nielluin = nier ‘honey-bee’ + lúne ‘blue, deep blue’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1705763297",
+   "1267609903",
+   "3417752301"
+  ],
+  "ru": "Липа — «любимица пчёл»: niermelda = nier «пчела» + melda «милый, любимый».",
+  "en": "The linden is ‘beloved of the bee’: niermelda = nier ‘honey-bee’ + melda ‘dear, beloved’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3468979017",
+   "1829806943",
+   "1831883167"
+  ],
+  "ru": "Капор от солнца — «колокольчиков капюшон»: niltelmë = nil «колокольчик» + telmë «капюшон, покров».",
+  "en": "A sunbonnet is a ‘harebell-hood’: niltelmë = nil ‘bluebell, harebell’ + telmë ‘hood, covering’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2046318187",
+   "1552102041",
+   "3404386397"
+  ],
+  "ru": "Водный зверь — «друг воды»: nendil = nén «вода» + -(n)dil «-друг, -любец».",
+  "en": "A beast that lives in the water is a ‘water-lover’: nendil = nén ‘water’ + -(n)dil ‘-friend, -lover’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1399601573",
+   "76180967",
+   "2519438269"
+  ],
+  "ru": "Чертополох — «растение-копьё»: nastalaima = nasta «наконечник копья» + laima «растение».",
+  "en": "The thistle is a ‘spear-plant’: nastalaima = nasta ‘spear-head, spear-point’ + laima ‘plant’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2938586293",
+   "3686939787",
+   "2864436961"
+  ],
+  "ru": "Безжалостный — значит «с каменным сердцем»: ondórëa = ondo «камень» + órë «сердце».",
+  "en": "Pitiless means ‘stone-hearted’: ondórëa = ondo ‘stone’ + órë ‘heart (inner mind)’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "92698913",
+   "3686939787",
+   "3694974161"
+  ],
+  "ru": "Очиток с красными цветами — «кровь камня»: ondosercë = ondo «камень» + sercë «кровь».",
+  "en": "Stonecrop with its red flowers is the ‘blood of stone’: ondosercë = ondo ‘stone’ + sercë ‘blood’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3645316595",
+   "3691149531",
+   "555010773"
+  ],
+  "ru": "Трудная, пугающая задача — «переход через гору»: orolahtalë = oro «гора» + lahta- «переходить, пересекать».",
+  "en": "A daunting challenge is a ‘mountain-crossing’: orolahtalë = oro ‘mountain’ + lahta- ‘to cross, pass over’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2483481099",
+   "3169405565",
+   "539805327"
+  ],
+  "ru": "Пальма — «дерево-ладонь»: paltalda = palta «ладонь, плоскость кисти» + alda «дерево».",
+  "en": "The palm tree is a ‘palm-of-the-hand tree’: paltalda = palta ‘flat of the hand’ + alda ‘tree’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2401729981",
+   "2353256327",
+   "446669823"
+  ],
+  "ru": "Корешок книги — её «шея»: parmaxë = parma «книга» + axë «шея, шейные позвонки».",
+  "en": "The spine of a book is its ‘neck’: parmaxë = parma ‘book’ + axë ‘neck (vertebrae)’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "510964299",
+   "276566343",
+   "2335167883"
+  ],
+  "ru": "Пастушья свирель — «овсяная дудка»: polisimpë = pole «овёс» + simpa «дудка, флейта».",
+  "en": "The shepherd’s pipe is an ‘oat-pipe’: polisimpë = pole ‘oats’ + simpa ‘pipe, flute’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1652307005",
+   "23535743",
+   "332736933"
+  ],
+  "ru": "Бархат — «перьевой шёлк»: quessamin = quessë «перо» + samin «шёлк».",
+  "en": "Velvet is ‘feather-silk’: quessamin = quessë ‘feather’ + samin ‘silk’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3888819409",
+   "106071007",
+   "2464648865"
+  ],
+  "ru": "Слава — «сияние слова»: quettalcar = quetta «слово» + alcar «слава, сияние».",
+  "en": "Renown is ‘word-glory’: quettalcar = quetta ‘word’ + alcar ‘glory, radiance’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3050729387",
+   "3209945999",
+   "2164291533"
+  ],
+  "ru": "Загадка — «изречение-силок»: renquenna = √REM «опутывать, ловить в силки» + quenna «изречение».",
+  "en": "A riddle is a ‘snare-saying’: renquenna = √REM ‘entangle, snare’ + quenna ‘saying’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "496156019",
+   "3870440295",
+   "3623768543"
+  ],
+  "ru": "Фанфик — «повесть верного спутника»: sartoquenta = satar «верный спутник, последователь» + quenta «повесть».",
+  "en": "Fan-fiction is a ‘follower-story’: sartoquenta = satar ‘trusty follower’ + quenta ‘story’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "29187097",
+   "3689681447",
+   "252063879"
+  ],
+  "ru": "Скунс — «вонючий барсук»: sauroryat = saura «зловонный» + oryat «барсук».",
+  "en": "The skunk is a ‘stink-badger’: sauroryat = saura ‘stinking, foul’ + oryat ‘badger’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "330164279",
+   "3694974161",
+   "703867269"
+  ],
+  "ru": "Рубин — «блеск крови»: serciril = sercë «кровь» + √RIL «сверкающий свет».",
+  "en": "The ruby is ‘blood-glitter’: serciril = sercë ‘blood’ + √RIL ‘brilliant light’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2614954327",
+   "2935060855",
+   "2159970759"
+  ],
+  "ru": "Африка в раннем квенья — «Травяная земля»: Salcinórë = salci «трава» + nóre «земля».",
+  "en": "Africa in early Qenya is the ‘Grass Land’: Salcinórë = salci ‘grass’ + nóre ‘land’."
+ }
+]

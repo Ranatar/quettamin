@@ -1,0 +1,263 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "1919155883",
+   "2176818521",
+   "3684490151"
+  ],
+  "ru": "Корень √AK «ответный удар» для синдаринских слов мести: Толкин объяснил его как сплав приставочного √AT «снова, вторично» и √OKO «зло», так что месть буквально — «зло, возвращённое назад»; прежнее выведение прямо из √AT он, по-видимому, отверг, потому что at-kar- значило лишь «делать снова», а не «мстить» (PE17/166–167).",
+  "en": "The root √AK “hostile return”, behind the Sindarin words for vengeance: Tolkien explained it as a blend of prefixal √AT “again, a second time” and √OKO “evil”, so revenge is literally “evil sent back”; he seems to have dropped the earlier derivation straight from √AT because at-kar- meant only “doing again”, not “revenge” (PE17/166–167).",
+  "evidence": "Tolkien explained this root as a blending of prefixal √AT “re- (a second time)” and √OKO “evil”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "404909799",
+   "2929754629"
+  ],
+  "ru": "Средний палец, Q. antil, Толкин в 1968 году вывел из √ƷAN «украшать»: это, вероятно, тот палец, на котором обычно носили кольца (VT47/26).",
+  "en": "The middle finger, Q. antil, was derived by Tolkien in 1968 from √ƷAN “adorn”: perhaps it was the finger on which rings were usually worn (VT47/26).",
+  "evidence": "The root √ƷAN reappeared in 1968 notes with the gloss “adorn” serving as the basis for Q. antil, a word for the middle finger, perhaps being the place where rings were usually worn (VT47/26)."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2315726989",
+   "101426213"
+  ],
+  "ru": "Глагол anta- «давать» по поздним заметкам 1969 года исходно значил «направить вещь или человека к цели, послать» (✶antā-), а смысл «дарить» приобрёл под влиянием созвучного √HAN «приумножать, обогащать, чтить даром»; в 1967 году Толкин видел в нём сплав ✶an-tā «направить к» и ✶am-tā «увеличить» (PE17/91; PE22/163). С этим перекликается его ирония: antanen hatal sena «я метнул в него копьё» можно понять и как «я подарил ему копьё» (VT49/14).",
+  "en": "The verb anta- “give”, in late notes of 1969, first meant “cause a thing or person to go to an object, send” (✶antā-), and took the sense “give” under the influence of the similar √HAN “enhance, enrich, honour by gift”; in 1967 Tolkien saw it as a blend of ✶an-tā “make go towards” and ✶am-tā “enlarge” (PE17/91; PE22/163). Hence his irony: antanen hatal sena “I cast a spear at him” may also mean “I gave him a spear (as a present)” (VT49/14).",
+  "evidence": "anta- was again based on ✶antā- “cause a thing/person to go to an object, send”, but develop its sense “give” due the influence of √HAN “enhance, enrich, add to”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "990782687",
+   "1191203429",
+   "687794825",
+   "2478394605"
+  ],
+  "ru": "В раннем квенья «живой» и «бодрствующий» почти совпали: koiva «живой, бойкий» (√KOẎO «иметь жизнь») и qíva «бодрствующий» (√QIVI); сам Толкин писал о путанице между этими корнями «или, быть может, исконной связи» — так же смешаны koivie «живость» и qîvie «пробуждение» (GL/29).",
+  "en": "In Early Qenya “alive” and “awake” nearly merged: koiva “lively, living” (√KOẎO “have life”) and qíva “awake” (√QIVI); Tolkien himself wrote of confusion between these roots “or perhaps original connection”, with koivie “liveliness” and qîvie “awakening” likewise confused (GL/29).",
+  "evidence": "There is confusion between QIV-, QIPI-, KOI̯-(VI) or perhaps original connection. They are more confused in Qenya."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "51952391",
+   "2242483507"
+  ],
+  "ru": "Синдаринское mâb «рука» в поздних заметках о кистях и пальцах Толкин неожиданно вывел не из √MAP «хватать», а из ✶makwā «пригоршня» — рука как полная горсть со всеми пятью пальцами (VT47/6).",
+  "en": "Sindarin mâb “hand”: in late notes on hands and fingers Tolkien surprisingly derived it not from √MAP “seize” but from ✶makwā “handful” — the hand as a full fistful with all five fingers (VT47/6).",
+  "evidence": "Tolkien made the somewhat shocking decision to abandon this root, proposing instead that S. mâb was derived from CE ✶makwā “handful” (VT47/6)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "693843001",
+   "1877883581",
+   "3489400895"
+  ],
+  "ru": "Жемчужина, ранний квенийский marilla, выведена из √MARA², который Толкин назвал диалектным вариантом √MṚÐṚ «молоть»: жемчуг — от «перемалывать», а гномское brithla «жемчуг» восходит к тому же корню помола; в гномском mar- дало и «землю, почву», и marol «песок» (QL/59; GL/24, 56).",
+  "en": "The pearl, Early Qenya marilla, comes from √MARA², which Tolkien called a dialectal byform of √MṚÐṚ “grind”: the pearl from “grinding”, and Gnomish brithla “pearl” likely from the same grinding root; in Gnomish mar- also yielded “earth, soil” and marol “sand” (QL/59; GL/24, 56).",
+  "evidence": "Tolkien indicated was a dialectical variation or byform of ᴱ√MṚŘṚ [MṚÐṚ] “grind”, with a single derivative: ᴱQ. marilla “pearl” (QL/59)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "674725533",
+   "1974092087",
+   "3057297917",
+   "1264291021"
+  ],
+  "ru": "Корень √MITH «серый, туман» Толкин задумал как сплав √MIS² «мокрый» и √KHITH «мгла, туман»; а предшественником «мокрого» корня мог быть ранний √MISI с латинским толкованием mingere «мочиться» и производным mis «моча» (EtyAC/MITH; QL/62).",
+  "en": "The root √MITH “grey, mist” was meant by Tolkien as a blend of √MIS² “wet” and √KHITH “mist, fog”; and the “wet” root may go back to early √MISI, glossed in Latin mingere “urinate”, with the derivative mis “urine” (EtyAC/MITH; QL/62).",
+  "evidence": "It was also Tolkien’s intent that this ᴹ√MIS² be the basis for ᴹ√MITH “*grey, mist” by way of blending with ᴹ√KHITH “mist, fog” (EtyAC/MITH)."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1642382925",
+   "966567391"
+  ],
+  "ru": "Наречие pella «за, по ту сторону» — от √PEL «ограда, рубеж»: буквально «за оградой»; ради этого слова Толкин, видимо, и отнял у корня прежний смысл «вращаться», объявив основным «край, предел, изгородь» (PE17/65, 80).",
+  "en": "The adverb pella “beyond” comes from √PEL “fence, boundary”: literally “beyond the fence”; this word was probably why Tolkien took the old sense “revolve” away from the root, declaring its basic sense “edge, bound, fence, limit” (PE17/65, 80).",
+  "evidence": "The most notable derivative of the new sense “boundary” for √PEL was Q. pella “beyond”, more literally “beyond the boundary” (PE17/65, 80); this word was likely Tolkien’s motivation for removing the sense “revolve” from √PEL."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "898239153",
+   "1842655979",
+   "856425373"
+  ],
+  "ru": "Сажень (морская мера) — ᴹQ. rangwe, N. rhaew — от √RAK «протягивать, дотягиваться», того же корня, что ranko «рука»: мера длины как размах протянутых рук (Ety/RAK).",
+  "en": "The fathom — ᴹQ. rangwe, N. rhaew — comes from √RAK “stretch out, reach”, the same root as ranko “arm”: a measure of length as the span of outstretched arms (Ety/RAK).",
+  "evidence": "“arm” words were derived from ᴹ√RAK “stretch out, reach”: ᴹQ. ranko/N. rhanc “arm” along with ᴹQ. rangwe/N. rhaew “fathom” (Ety/RAK)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1213611223",
+   "740999001",
+   "197607911"
+  ],
+  "ru": "Поздний корень «строить» Толкин переделал из √TAN в √TAM, но оговорил, что в синдарине он являлся по большей части как √TAN «из-за соприкосновения с √PAN „устраивать, приводить в порядок“» — так уцелело имя Círdan «Корабельщик» (PE17/107–108).",
+  "en": "Tolkien revised the late root for “construct” from √TAN to √TAM, but noted that in Sindarin it appeared mostly as √TAN “owing to contact with √PAN arrange, set in order” — which let the name Círdan “Shipwright” survive (PE17/107–108).",
+  "evidence": "in Sindarin the base appeared mostly in form √TAN owing to contact with √PAN arrange, set in order"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "4260084709",
+   "1067628213",
+   "752358459"
+  ],
+  "ru": "Гномское gwing «пена, гребень волны» Толкин связал с uin «кит», устар. «волна», через древнее uı̯u: кит назван словом, означавшим волну (GL/45).",
+  "en": "Gnomish gwing “foam, wave-crest” was connected by Tolkien to uin “whale”, archaic “wave”, via ancient uı̯u: the whale bears a word that once meant a wave (GL/45).",
+  "evidence": "G. gwing “foam”, the latter also connected to G. uin “whale” via ancient uı̯u (GL/45)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3580322039",
+   "4256211953",
+   "356309479"
+  ],
+  "ru": "Ужин, ᴹQ. ahtumat, — сложение ahto «мастер, работник» и mat «еда», то есть буквально «трапеза мастера», вероятно, еда после рабочего дня (PE21/33, 37).",
+  "en": "Supper, ᴹQ. ahtumat, combines ahto “maker, wright” and mat “meal”, literally “maker’s meal”, probably a meal taken after work (PE21/33, 37).",
+  "evidence": "a combination of ᴹQ. ahto “maker” and ᴹQ. mat “meal” (PE21/33, 37) hence more literally “maker’s meal”, likely a reference to a meal taken after working"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "77954691",
+   "1378183625"
+  ],
+  "ru": "Ambarussa, материнское имя близнецов Амрода и Амраса, значит «Верх-рыжий»: am- «вверх» и russa «рыжеволосый» — по рыжим волосам близнецов (PM/353–354).",
+  "en": "Ambarussa, the mother-name of the twins Amrod and Amras, means “Top-russet”: am- “up” and russa “red-haired”, for their red hair (PM/353–354).",
+  "evidence": "The name is a compound of “up” and “red-haired”, and refers to the red hair of the twins."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1978287305",
+   "1944887875",
+   "319149871",
+   "1174557919"
+  ],
+  "ru": "Союз ar «и» исходно тождествен предлогу ar(a) «рядом, возле»: «и» — это «бок о бок»; в 1910-х годах ar(a) даже значило «но», а позже Толкин колебался между корнями √AD(A) и √AS, оба «возле» (PE17/70–71, 145; QL/32).",
+  "en": "The conjunction ar “and” was originally identical with the preposition ar(a) “beside”: “and” as “side by side”; in the 1910s ar(a) even meant “but”, and later Tolkien wavered between the roots √AD(A) and √AS, both “beside” (PE17/70–71, 145; QL/32).",
+  "evidence": "It was related to (and originally identical with) Q. ar(a) “beside” (PE17/70)."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1051868245",
+   "670684409",
+   "1729612063"
+  ],
+  "ru": "Ранний квенийский aryúlima «равный, равноценный» (родственный гномскому argulthion) построен на yulu- «нести»: равное — то, что «можно нести рядом», «рядом-носимое» (GL/20, 38).",
+  "en": "Early Qenya aryúlima “equal, equivalent” (cognate of Gnomish argulthion) is built on yulu- “carry”: the equal is what “can be borne beside”, “beside-bear-able” (GL/20, 38).",
+  "evidence": "clearly based on ᴱQ. yulu- “carry” (GL/38) and meaning something like “*beside-bear-able”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2146461685",
+   "1467021599"
+  ],
+  "ru": "«Второй» у Толкина долго значил «идущий следом»: ранний potsina «задний, тыльный» в 1920-х получил смысл «следующий, второй», а в «Этимологиях» neuna «второй» выведено из √NDEW «следовать, идти позади» (QL/75; PE14/51, 82; Ety/NDEW).",
+  "en": "For a long time Tolkien’s “second” meant “the one following behind”: early potsina “rearward, back, rear” took on the sense “next, following, second” in the 1920s, and in The Etymologies neuna “second” came from √NDEW “follow, come behind” (QL/75; PE14/51, 82; Ety/NDEW).",
+  "evidence": "Neuna was thus semantically similar to ᴱQ. potsina where “second” = “*following”."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "4241979243",
+   "3106187687"
+  ],
+  "ru": "ᴹQ. atwa «двойной» от √AT «два, снова» в 1948 году стал союзом «либо… либо»: atwa carne atwa luine «либо красный, либо синий»; из удвоения вырос выбор из двух (PE23/107).",
+  "en": "ᴹQ. atwa “double”, from √AT “two, again”, became in 1948 the conjunction “either … or”: atwa carne atwa luine “either red or blue”; a choice of two grew out of doubling (PE23/107).",
+  "evidence": "Tolkien said it was used for “either ... or” (PE23/107) as in atwa carne atwa luine “either red or blue”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3373919903"
+  ],
+  "ru": "Ранний квенийский kama- «ложиться» с местным падежом значил «терпеть, страдать»: претерпевать — словно «лечь, склониться» под тяготой (QL/44).",
+  "en": "Early Qenya kama- “to lie down”, with the locative, meant “to endure, suffer”: enduring as “lying down, bowing” under a burden (QL/44).",
+  "evidence": "Combined with the locative, the intransitive kama- also meant “to endure, suffer”."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4262337571"
+  ],
+  "ru": "Вепрь в раннем квенья — karkapolka, буквально «клык-свинья»: karka «клык, бивень» и polka «свинья» (QL/48).",
+  "en": "The boar in Early Qenya is karkapolka, literally “tusk-pig”: karka “fang, tooth, tusk” and polka “pig” (QL/48).",
+  "evidence": "a combination of ᴱQ. karka “fang, tooth, tusk” and ᴱQ. polka “pig” (QL/48), hence literally “*tusk pig”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2218388755",
+   "660115895"
+  ],
+  "ru": "Q. canwa «лицо» (kanwarya «его лицо» в черновике «Фразы об обоеруких») Патрик Винн предложил выводить из √KAT «форма, облик», по образцу латинского faciēs, тоже исходно значившего «облик» (VT49/6, 21).",
+  "en": "Q. canwa “face” (kanwarya “his face” in a draft of the Ambidexters Sentence) was derived by Patrick Wynne from √KAT “shape”, on the pattern of Latin faciēs, which also first meant “shape” (VT49/6, 21).",
+  "evidence": "patterned after Latin “faciēs” which also originally meant “shape”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2242222121",
+   "858705297",
+   "3462616559"
+  ],
+  "ru": "В раннем квенья плач и блеяние почти слились: √NYE(NE) «блеять» (nyé «блеяние», nyéni «коза») и √NYEHE «плакать» (nie «слеза», nyére «скорбь»), и Толкин даже думал перенести все производные «блеяния» под корень «плача» (QL/68).",
+  "en": "In Early Qenya weeping and bleating nearly merged: √NYE(NE) “bleat” (nyé “bleat”, nyéni “she-goat”) and √NYEHE “weep” (nie “tear”, nyére “grief”), and Tolkien even considered moving all the bleating derivatives under the weeping root (QL/68).",
+  "evidence": "Tolkien considered moving all the derivatives of ᴱ√NYE(NE) to ᴱ√NYEHE (QL/68)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "834201835",
+   "1613887381"
+  ],
+  "ru": "Ранний корень ненависти √ÞṆKṆ (sanka «лютая ненависть», sanke «ненавистный») Толкин дал внутри статьи √SṆKṆ «рвать, раздирать», с которым тот смешался: ненависть и раздирание сошлись в одной форме (QL/85).",
+  "en": "The early hate-root √ÞṆKṆ (sanka “hate, fierce hatred”, sanke “hateful”) was given by Tolkien inside the entry for √SṆKṆ “rend, tear”, with which it was confused: hatred and rending met in one form (QL/85).",
+  "evidence": "A variant root in the Qenya Lexicon of the 1910s given under the entry for ᴱ√SṆKṆ “rend, tear” with which it was confused"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "978437417"
+  ],
+  "ru": "Воскресенье в раннем эльфийском семидневье — Poldórien; этот день был связан с мужеством и силой и, вероятно, назван от pol(d)- «сила» (PE14/21).",
+  "en": "Sunday in the early seven-day week of the Elves is Poldórien; the day was related to manhood and strength and was probably named from pol(d)- “strength” (PE14/21).",
+  "evidence": "The day was related to manhood and strength, and was probably derived from “strength”."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "941430443",
+   "1138081385"
+  ],
+  "ru": "Q. laurë — не металл, а золотой свет: в 1910-х это было «мистическое», «волшебное» имя золота в отличие от будничного kulu, в «Этимологиях» — «свет золотого древа Лаурелин», а около 1960 года Толкин уточнил, что к золоту основа прилагалась поэтически и означала прежде всего цвет, а не вещество (malta) (QL/42; Ety/LÁWAR; PE17/159).",
+  "en": "Q. laurë is not the metal but golden light: in the 1910s it was the “mystical” or “magic” name of gold as opposed to everyday kulu, in The Etymologies the “light of the golden tree Laurelin”, and around 1960 Tolkien specified that its application to gold was poetic and referred primarily to colour, not to the material (malta) (QL/42; Ety/LÁWAR; PE17/159).",
+  "evidence": "The application to gold of this stem was poetic and referred to colour primarily ... not to material (malta)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "547241797",
+   "135367449"
+  ],
+  "ru": "Имя Bëor в «Этимологиях» значило «вассал» — от √BEW «следовать, служить»; но фонетика была сомнительной, и позже Толкин объявил имя словом беорианского языка (Ety/BEW; WJ/218).",
+  "en": "The name Bëor in The Etymologies meant “vassal”, from √BEW “follow, serve”; but the phonetics were dubious, and later Tolkien said it was a word of the Bëorian language (Ety/BEW; WJ/218).",
+  "evidence": "Its most notable derivative is N. Beor, which meant “vassal” at this conceptual stage."
+ }
+]

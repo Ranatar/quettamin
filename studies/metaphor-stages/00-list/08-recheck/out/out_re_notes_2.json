@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "shift",
+  "ids": [
+   "2588182301",
+   "152462911"
+  ],
+  "ru": "Язвительное замечание — от раннего корня «кусать, хватать зубами»: ранне-квенийское nark значило одновременно «щёлканье собачьих зубов» и «злое словцо» (QL/64).",
+  "en": "A spiteful remark from the early root “bite at”: Early Qenya nark meant both “the snap of a dog” and “a spiteful remark” (QL/64).",
+  "evidence": "ᴱQ. nark “spiteful remark, snap of a dog” ... under the early root ᴱ√ŊARA “bite at” (QL/64)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2240884575",
+   "2160417309"
+  ],
+  "ru": "«Ехать верхом» по-квенийски — буквально «заставлять бежать»: norta- есть каузатив от √NOR «бежать», и всадник тем самым «пускает коня бегом» (PE17/168).",
+  "en": "To ride in Quenya is literally “to make run”: norta- is a causative of √NOR “run”, the rider being the one who sets a horse running (PE17/168).",
+  "evidence": "a causative verb based on the root √NOR “run”, thus more literally “make run, specially used of riding horses or other animals” (PE17/168)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2580106267",
+   "3365379495"
+  ],
+  "ru": "Ноготь и оникс в ранней квенья, по-видимому, родня: nyelet «ноготь» приведён в том же словаре 1920-х, что и nyelekka «оникс» (PE15/75–76).",
+  "en": "The fingernail and the onyx seem to be kin in Early Qenya: nyelet “nail (of the finger)” sits in the same 1920s dictionary as nyelekka “onyx” and is probably related to it (PE15/75–76).",
+  "evidence": "It was probably related to ᴱQ. nyelekka “onyx” from the same document (PE15/76)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2978186543",
+   "2813615889"
+  ],
+  "ru": "Растения и животные названы попарно: olvar — «растущее», с корнями в земле, а celvar — «движущееся»; так эльфы делили живое (WJ/341).",
+  "en": "Plants and animals are named as a pair: olvar are “growing things” rooted in the earth, celvar “moving things” — the Elvish division of the living (WJ/341).",
+  "evidence": "related to the roots √OLOB “branch” and √OL “grow”, hence “growing thing” as opposed to a celva = “moving thing” (WJ/341)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3261961507",
+   "23126171"
+  ],
+  "ru": "Нагой — от «очищать от кожуры»: parca «нагой (о людях)» происходит от √PAR «шелушить, снимать кожицу», то есть нагой — буквально «облупленный» (PE17/86).",
+  "en": "Naked from “peel”: parca “naked (of persons)” comes from √PAR “peel”, the naked one being, as it were, the peeled one (PE17/86).",
+  "evidence": "An adjective for “naked (of persons)” derived from √PAR “peel” appearing in notes from around 1959 (PE17/86)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2381653809",
+   "297144467"
+  ],
+  "ru": "Губа — «край»: самое раннее квенийское слово для губы, kilme, выведено из корня ᴱ√KILI «край, кромка» (QL/46).",
+  "en": "The lip as an “edge”: the earliest Qenya word for “lip”, kilme, was derived from the early root ᴱ√KILI “edge” (QL/46).",
+  "evidence": "The earliest “lip” word was ᴱQ. kilme from the Qenya Lexicon of the 1910s under the early root ᴱ√KILI “edge” (QL/46)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "774379371",
+   "2133349871"
+  ],
+  "ru": "Абзац — «большая точка»: неологизм putton (от pusta/putta «точка, знак остановки» с увеличительным -on) сперва обозначал тенгварский знак из четырёх точек в конце раздела, а потом и сам абзац — так же, как английское paragraph изначально было именем знака ¶.",
+  "en": "A paragraph as a “great stop”: the neologism putton (from pusta/putta “stop” plus the augmentative -on) first named the four-dot tengwa marking the end of a section, then the section itself — just as English “paragraph” first meant the mark ¶.",
+  "evidence": "puston technically applied to the four-dot tengwa (--) used to mark the end of a paragraph ... The English word “paragraph” has a similar origin, originally referring to the paragraph marker (¶)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "898239153",
+   "1842655979",
+   "2526260965"
+  ],
+  "ru": "Сажень и рука — от одного корня «протягивать, дотягиваться»: из ᴹ√RAK выведены и rangwe «сажень» (✶rakmē), и ranko «рука» (✶ranku) (Ety/RAK).",
+  "en": "The fathom and the arm share one root, “stretch out, reach”: ᴹ√RAK yields both rangwe “fathom” (✶rakmē) and ranko “arm” (✶ranku) (Ety/RAK).",
+  "evidence": "A noun for a “fathom” ... derived from primitive ᴹ✶rakmē under the root ᴹ√RAK “stretch out, reach” / A noun for “arm” ... derived from primitive ᴹ✶ranku under the root ᴹ√RAK"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3449841823",
+   "894324115",
+   "2489135807"
+  ],
+  "ru": "«Единственный» и «только» — родня слову «день»: rëa и rië восходят к ✶rē «отдельный предмет, взятый из (длинного) ряда», то есть день мыслится как одно звено в череде дней (PE22/158).",
+  "en": "“Single” and “only” are kin to “day”: rëa and rië go back to ✶rē “single item taken out of a (long) series”, a day being one link in a chain of days (PE22/158).",
+  "evidence": "both derived from ✶rē “single item taken out of a (long) series” and hence related to ré “day” (PE22/158)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1480207075",
+   "2165436611",
+   "1236832491",
+   "1004111837"
+  ],
+  "ru": "Два глагола ric- совпали по форме при разных корнях: ric- «пытаться, прилагать усилие» от √RIK¹ и ric- «крутить» от √RIK²; Страк считает, что они уживаются, различаясь по управлению.",
+  "en": "Two verbs ric- coincide in form but not in root: ric- “to try, strive” from √RIK¹ and ric- “to twist” from √RIK²; Strack holds they can coexist, told apart by their syntax.",
+  "evidence": "This verb also conflicts with ric-² “to twist”, but I believe the two can coexist"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3452156783",
+   "2927118699"
+  ],
+  "ru": "Очаг — от «быть сухим»: ранне-квенийское arin «очаг» выведено из корня ᴱ√ARA¹ «быть сухим» (QL/32).",
+  "en": "The hearth from “be dry”: Early Qenya arin “hearth” was derived from the early root ᴱ√ARA¹ “be dry” (QL/32).",
+  "evidence": "ᴱQ. arin “hearth” derived from the early root ᴱ√ARA¹ “be dry” (QL/32; PME/32)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1212987577",
+   "4032560345",
+   "178290009"
+  ],
+  "ru": "Корень «шить» Толкин выбирал по созвучию: из вариантов √THER и √SER он предпочёл первый, потому что тот похож на √TER «пронзать»; отсюда Þerindë/Serindë «вышивальщица», прозвание Мириэли (PE17/33).",
+  "en": "Tolkien chose the root for “sew” by its sound: of √THER and √SER he preferred the first for its likeness to √TER “pierce”; hence Þerindë/Serindë “broideress”, Míriel’s byname (PE17/33).",
+  "evidence": "The root √THER or √SER “sew” appeared in notes from 1957, with Tolkien’s preference being the first of these because of its similarity to √TER “pierce” (PE17/33)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2886895381"
+  ],
+  "ru": "Луна как «лунный котёл»: в самых ранних «Утраченных сказаниях» Луна зовётся Silindrin, что Кристофер Толкин передаёт как «Moon-cauldron» (LT1A/Silindrin).",
+  "en": "The Moon as a “Moon-cauldron”: in the earliest Lost Tales the Moon is called Silindrin, rendered by Christopher Tolkien as “Moon-cauldron” (LT1A/Silindrin).",
+  "evidence": "A Qenya name for the moon in the earliest Lost Tales (LT1/71). It was translated (or described) by Christopher Tolkien as “Moon-cauldron”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1369747173",
+   "4100331207",
+   "2821336919"
+  ],
+  "ru": "Блёкнуть — значит «седеть»: sinta- «блёкнуть, выцветать» выведено из корня ᴹ√THIN, связанного с серым, а параллельное vinda- «блёкнуть» — из ᴹ√WIN «бледно-голубой, сизый» (Ety/THIN, WIN).",
+  "en": "To fade is “to grow grey”: sinta- “fade” comes from ᴹ√THIN, the root of grey things, and the parallel vinda- “fade” from ᴹ√WIN “pale blue, blue grey” (Ety/THIN, WIN).",
+  "evidence": "A verb ... glossed “fade” derived from the root ᴹ√THIN having to do with grey things (Ety/THIN), so perhaps more literally “*become grey”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "858026787"
+  ],
+  "ru": "Паруса — крылья корабля: в «Oilima Markirya» talainen значит «на крыльях», но в глоссарии Толкин перевёл tala как «парус», так что «крылья» тут — метафора парусов (PE16/75).",
+  "en": "Sails as a ship’s wings: in the Oilima Markirya talainen is “on wings”, but Tolkien’s glossary renders tala as “sail”, so the wings are metaphorical sails (PE16/75).",
+  "evidence": "Tolkien translated tala as “sail” (PE16/75), perhaps indicating the translation “wings” was metaphorical"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1037115073"
+  ],
+  "ru": "Звезда-«знаменосец»: Tannacolli, переведённое латинским Signifer, состоит из tanna «знак» и формы colla «несомый», то есть буквально «знаконосица» (MR/385).",
+  "en": "A star as a “standard-bearer”: Tannacolli, rendered by the Latin Signifer, combines tanna “sign” and a form of colla “borne”, literally “Sign Bearer” (MR/385).",
+  "evidence": "translated as “Signifer”, a compound of “sign” and a (feminine?) form of the adjective “borne” (MR/385), perhaps literally meaning “*Sign Bearer”"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "1961849373",
+   "1356167137",
+   "2753253893"
+  ],
+  "ru": "У tára «высокий» две родословные: обычно её выводят из √TĀ/TAƷ «высокий», но иногда из √TAR «стоять» — и Толкин уточнял, что слово говорится о том, что высоко стоит, а не просто высоко расположено (PE17/186; PE15/74).",
+  "en": "Tára “lofty, tall” has two pedigrees: usually from √TĀ/TAƷ “high”, but sometimes from √TAR “stand” — and Tolkien noted it was used of things that stand tall, not merely of things placed high (PE17/186; PE15/74).",
+  "evidence": "usually derived from √TĀ/TAƷ “high” (PE17/186; Ety/TĀ), but sometimes for √TAR “stand” (PE17/186; WJ/417) ... “of objects that stand high or tall, not of those merely in lofty position”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "112595087",
+   "538660623"
+  ],
+  "ru": "Лес — от «бревна»: ранне-квенийское tauno «великий лес» выведено из корня ᴱ√TAVA «балка, бревно» (QL/90); лишь позднее лесные слова перешли к √TAW «дерево (материал)».",
+  "en": "The forest from the “beam”: Early Qenya tauno “great forest” was derived from the early root ᴱ√TAVA “beam” (QL/90); only later did the forest words pass to √TAW “wood”.",
+  "evidence": "In the Qenya Lexicon Tolkien had ᴱQ. tauno “great forest” derived from the root ᴱ√TAVA “beam” (QL/90)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "429361725",
+   "1659767421"
+  ],
+  "ru": "«Стоять, пребывать» — буквально «пере-быть»: termar- во фразе «эта клятва будет стоять» складывается из ter «сквозь» и mar- «пребывать», то есть устоять сквозь время (UT/317).",
+  "en": "To stand, endure is literally to “through-abide”: termar- in the oath “this oath shall stand” is ter “through” plus mar- “abide”, to last through time (UT/317).",
+  "evidence": "the verb termar- “stand” is more literally ter + mar- = “through-abide” (UT/317 note #43)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1383925701",
+   "1224188277"
+  ],
+  "ru": "Майа, правящий Луной, зовётся Tilion «Рогатый» (древнеангл. Hyrned) — от √TIL «острие, рог» (MR/130, 136).",
+  "en": "The Maia who guides the Moon is Tilion “Horned” (Old English Hyrned), from √TIL “point, horn” (MR/130, 136).",
+  "evidence": "This name was translated “Horned” or (Old English) “Hyrned” (MR/130, 136) and its initial element is derived from the root √ “point, horn”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3770763007",
+   "2869207697"
+  ],
+  "ru": "Весна — «распускание почек»: tuilë от √TUY «пускать ростки», а в «Лексиконе квенья» буквально значило «бутонизация», собирательно — «почки, молодые побеги, свежая зелень» (QL/96).",
+  "en": "Spring is “a budding”: tuilë from √TUY “sprout, bud”, which in the Qenya Lexicon literally meant “a budding” or collectively “buds, new shoots, fresh green” (QL/96).",
+  "evidence": "ᴱQ. tuile was glossed “spring” ... but more literally meant “a budding” or (when used collectively) “buds, new shoots, fresh green” (QL/96)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1853143869",
+   "3396547777",
+   "230718333",
+   "4171193413"
+  ],
+  "ru": "Два turya- разного происхождения: поздний turya- «укреплять» от √TUR «сила, власть» и ранне-квенийский turya- «загораться» от ᴱ√TUÐU «разжигать» (PE22/110; QL/96).",
+  "en": "Two verbs turya- of different origin: later turya- “to strengthen” from √TUR “strong, mighty” and Early Qenya turya- “to catch fire” from ᴱ√TUÐU “kindle” (PE22/110; QL/96).",
+  "evidence": "A verb for “strengthen” in the Quenya Verbal System (QVS) from 1948 / A verb in the Qenya Lexicon of the 1910s glossed “catch fire” derived from the early root ᴱ√TUŘU [TUÐU] “kindle” (QL/96)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2165436611",
+   "1973974815"
+  ],
+  "ru": "Оса — «та, что дёргается»: неоквенийское ricci выведено из √RIK² «крутить, рывок, внезапное движение» и буквально значит «она, порывистая».",
+  "en": "The wasp as “she of sudden moves”: the Neo-Quenya ricci is derived from √RIK² “twist, jerk, sudden move”.",
+  "evidence": "ricci | wasp, (lit.) she of sudden moves ... derived from √RIK² “twist, jerk, sudden move”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "227499503"
+  ],
+  "ru": "Узда — «губная верёвка»: неологизм Фаускангера pérappa складывается из pé «губа» и rappa «верёвка».",
+  "en": "A bridle as a “lip-rope”: Fauskanger’s neologism pérappa combines pé “lip” and rappa “rope”.",
+  "evidence": "a combination of pé “lip” and [ᴺQ.] rappa, hence more literally “*lip-rope”"
+ }
+]

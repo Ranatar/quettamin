@@ -1,0 +1,128 @@
+[
+ {
+  "kind": "homophone",
+  "ids": [
+   "4063999805",
+   "1649496695"
+  ],
+  "ru": "Свет и лёгкость в квэнья совпадают почти так же, как в английском «light»: Q. calma «светильник, свет» от √KAL и cólima «лёгкий, сносный (о бремени и трудах)» от √KOL.",
+  "en": "Quenya echoes the English pun on “light”: Q. calma ‘lamp, light’ from √KAL and cólima ‘bearable, light (of burdens)’ from √KOL."
+ },
+ {
+  "kind": "homophone",
+  "ids": [
+   "575080693",
+   "3298118757"
+  ],
+  "ru": "Солнце и Луна разведены здесь лишь одной гласной: G. gal- «сиять золотом, как Солнце» от ᴱ√KALA и gil- «мерцать бледным серебром, как Луна» от ᴱ√GILI.",
+  "en": "Sun and Moon are parted by a single vowel: G. gal- ‘to shine golden, as the Sun’ from ᴱ√KALA and gil- ‘to gleam pale and silver, as the moon’ from ᴱ√GILI."
+ },
+ {
+  "kind": "homophone",
+  "ids": [
+   "1272131327",
+   "1459843839"
+  ],
+  "ru": "Дать и дать жизнь звучат почти одинаково: S. anna- «давать» от √ANA и onna- «*родить» от √ONO.",
+  "en": "To give and to give birth sound almost alike: S. anna- ‘to give’ from √ANA and onna- ‘*to give birth to’ from √ONO."
+ },
+ {
+  "kind": "homophone",
+  "ids": [
+   "3110633141",
+   "2078555491"
+  ],
+  "ru": "Нападение и преданность различаются одной гласной: ᴺQ. nalanta- «нападать, (букв.) обрушиваться на» от √ANA и √DAT и nílanta- «посвятить себя, сильно привязаться» от √N(D)IL.",
+  "en": "Attack and devotion differ by one vowel: ᴺQ. nalanta- ‘to attack, (lit.) fall upon’ from √ANA and √DAT and nílanta- ‘to become devoted, strongly attached’ from √N(D)IL."
+ },
+ {
+  "kind": "homophone",
+  "ids": [
+   "3074436229",
+   "1227777285"
+  ],
+  "ru": "Удочерить и усыновить различаются лишь гласной, как дочь и сын: ᴺQ. yenta- «удочерить» от √YEN² и yonta- «усыновить» от √YON¹.",
+  "en": "To adopt a daughter and to adopt a son differ only in a vowel, like daughter and son: ᴺQ. yenta- ‘to adopt (a daughter)’ from √YEN² and yonta- ‘to adopt (a son)’ from √YON¹."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "352306137",
+   "2728708833"
+  ],
+  "ru": "Две смерти от разных корней сошлись почти в одно слово: ᴱQ. qalme «смерть, агония» от ᴱ√QALA и qelme «гибель, конец, смерть» от ᴱ√QELE.",
+  "en": "Two deaths from different roots have come to nearly one word: ᴱQ. qalme ‘death, agony’ from ᴱ√QALA and qelme ‘ruin, utter end, death’ from ᴱ√QELE."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "768038407",
+   "3694664661"
+  ],
+  "ru": "Зло дважды и почти в одном облике: Q. ulca «злой; тёмный, зловещий» от √GŪ и ulco «зло» от √UK.",
+  "en": "Evil twice over in almost the same shape: Q. ulca ‘evil; dark, sinister’ from √GŪ and ulco ‘evil’ from √UK."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1487118971",
+   "3998643683"
+  ],
+  "ru": "Жизнь пришла к одному звучанию двумя путями: ᴺQ. coina «живой» от √KOY и cuina- «жить, быть живым» от √KUY.",
+  "en": "Life reached one sound by two paths: ᴺQ. coina ‘alive’ from √KOY and cuina- ‘to live, be alive’ from √KUY."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "4291378311",
+   "2530962315"
+  ],
+  "ru": "И бодрствование раздвоилось так же: ᴺQ. coiva «бодрый, бодрствующий» от √KOY и cuiva «бодрствующий» от √KUY.",
+  "en": "Wakefulness split in the same way: ᴺQ. coiva ‘lively; awake’ from √KOY and cuiva ‘awake’ from √KUY."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2324509083",
+   "3654874761"
+  ],
+  "ru": "Пар и тьма, похожая на пар, почти неотличимы: ✶phaini «пар» от √PHAY и phuinē «глубокая тень, тёмная, подобная пару субстанция» от √PHUY.",
+  "en": "Vapour and vapour-like darkness are nearly indistinguishable: ✶phaini ‘vapour’ from √PHAY and phuinē ‘deep shadow, vapour-like darkness’ from √PHUY."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3395122701",
+   "3980329759"
+  ],
+  "ru": "Отвага и пыл сошлись в созвучии: N. Huor «сила сердца, мужество» от ᴹ√KHO(N) и hûr «готовность к действию, сила, пламенный дух» от ᴹ√KHOR.",
+  "en": "Courage and ardour have met in sound: N. Huor ‘heart-vigour, courage’ from ᴹ√KHO(N) and hûr ‘readiness for action, vigour, fiery spirit’ from ᴹ√KHOR."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2792018777",
+   "2625205439"
+  ],
+  "ru": "Вассал оказался вассалом дважды: N. beor «последователь, вассал» от ᴹ√BEW и bôr «стойкий; верный человек, преданный вассал» от ᴹ√BOR(ON).",
+  "en": "The vassal turns up twice: N. beor ‘follower, vassal’ from ᴹ√BEW and bôr ‘steadfast; trusty man, faithful vassal’ from ᴹ√BOR(ON)."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1888380063",
+   "2259602343"
+  ],
+  "ru": "Уходящее и ушедшее выглядят как одно слово, но корни у них разные: ᴱQ. avanwa «уходящий, почти ушедший» от ᴱ√AVA и vanwa «ушедший, минувший, утраченный» от ᴱ√VAHA.",
+  "en": "The going and the gone look like one word, yet their roots differ: ᴱQ. avanwa ‘going, passing, nearly gone’ from ᴱ√AVA and vanwa ‘gone, past, lost’ from ᴱ√VAHA."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1489616061",
+   "1813525743"
+  ],
+  "ru": "Солнце названо дважды почти одинаково: ᴹQ. Árien «Дева Солнца» от ᴹ√AR¹ и Úrin «Солнце, (букв.) Огненное» от ᴹ√UR¹.",
+  "en": "The Sun is named twice almost alike: ᴹQ. Árien ‘Sun-maiden’ from ᴹ√AR¹ and Úrin ‘Sun, (lit.) Fiery’ from ᴹ√UR¹."
+ }
+]

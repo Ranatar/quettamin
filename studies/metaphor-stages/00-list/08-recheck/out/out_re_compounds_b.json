@@ -1,0 +1,335 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "2331926495",
+   "2030718911",
+   "1852273361"
+  ],
+  "ru": "Сумерки — «двойное сияние»: yuyuñal = YU «оба» + Ñ(G)AL «отблеск, сияние».",
+  "en": "Twilight is a ‘both-gleam’: yuyuñal = YU ‘both’ + Ñ(G)AL ‘gleam, sheen’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "883070533",
+   "429361725",
+   "1642382925",
+   "948396235"
+  ],
+  "ru": "Искушение — это «прохождение сквозь ограду»: terpellië = ter «сквозь» + PEL «ограда, граница» + -ië.",
+  "en": "Temptation is a ‘going through the fence’: terpellië = ter ‘through’ + PEL ‘fence, border’ + -ië."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "566219347",
+   "2864436961",
+   "342660737"
+  ],
+  "ru": "Неразговорчивый, «себе на уме» — буквально «сердцем скрытный»: óricuvoitë = órë «сердце» + cuvoitë «скрытный».",
+  "en": "Uncommunicative, keeping one’s own counsel, is literally ‘heart-hiding’: óricuvoitë = órë ‘heart’ + cuvoitë ‘hiding, secretive’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "301395893",
+   "3250945375",
+   "2299840749"
+  ],
+  "ru": "Большой палец — «торчащий палец»: tolpë = TOL «торчать, выступать» + lepe «палец».",
+  "en": "The thumb is the ‘sticking-out finger’: tolpë = TOL ‘stick up or out’ + lepe ‘finger’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3155105797",
+   "1468650059",
+   "968583411"
+  ],
+  "ru": "Согласный звук — «знак языка»: lambetengwë = lambë «язык» + tengwë «знак».",
+  "en": "A consonant is a ‘tongue-sign’: lambetengwë = lambë ‘tongue’ + tengwë ‘sign’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "863142585",
+   "2356625351",
+   "1981098043"
+  ],
+  "ru": "«Красногрудый» — буквально «в розовой кольчуге»: ammogrint = ammos «кольчуга, панцирь» + crintha «розовый».",
+  "en": "‘Red-breasted’ is literally ‘rosy-hauberked’: ammogrint = ammos ‘byrne, hauberk, cuirass’ + crintha ‘rosy, pink’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3039895359",
+   "81677337",
+   "1615908159"
+  ],
+  "ru": "Половина в гномском — «пятёрочная»: elfeg = elf(in) «пять» + -og.",
+  "en": "In Gnomish a half is ‘five-ish’: elfeg = elf(in) ‘five’ + -og."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "658663641",
+   "93583903",
+   "2457451871"
+  ],
+  "ru": "Лощина — «пригоршня» земли: gobli = gob «впадина ладони» + -li.",
+  "en": "A dell is the land’s cupped palm: gobli = gob ‘hollow of hand’ + -li."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3469245121",
+   "117390885",
+   "3154512895"
+  ],
+  "ru": "Супружество — «родство ложа»: hauthwais = haus «постель» + gwais «родство».",
+  "en": "Matrimony is ‘bed-kinship’: hauthwais = haus ‘bed’ + gwais ‘kinship’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "365289281",
+   "339847519",
+   "315607917",
+   "692716267"
+  ],
+  "ru": "Свирепый и кровожадный — «с душой орка»: orcômin = orc «гоблин» + ôm «ум, сердце» + -in.",
+  "en": "Fierce and bloody-minded is ‘goblin-hearted’: orcômin = orc ‘goblin’ + ôm ‘mind, heart’ + -in."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "602232561",
+   "206298141",
+   "437273919"
+  ],
+  "ru": "Улей — «пчелиный город»: niost = nio(s) «пчела» + ost «ограда, двор; город».",
+  "en": "A hive is a ‘bee-town’: niost = nio(s) ‘bee’ + ost ‘enclosure, yard; town’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2066803871",
+   "3569231519",
+   "4253299527"
+  ],
+  "ru": "Слон — «длиннорылый»: annabon = ann «длинный» + bon(n) «рылый».",
+  "en": "The elephant is the ‘long-snouted’: annabon = ann ‘long’ + bon(n) ‘snouted’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1004472549",
+   "2938854591",
+   "3890258623"
+  ],
+  "ru": "Гончар — «кузнец земли»: cennan = cef «почва» + tân «строитель, кузнец».",
+  "en": "A potter is a ‘soil-smith’: cennan = cef ‘soil’ + tân ‘builder, smith’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1228389959",
+   "4236087203",
+   "4178136949"
+  ],
+  "ru": "Юг — «сторона левой руки»: harfen = KHYAR «левая рука» + MEN «место, направление».",
+  "en": "The south is the ‘left-hand region’: harfen = KHYAR ‘left hand’ + MEN ‘go; place’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "305369163",
+   "851450157",
+   "3287718571"
+  ],
+  "ru": "Треугольник — «трёхрог»: nelthil = nel- «три-» + till «рог».",
+  "en": "A triangle is a ‘three-horn’: nelthil = nel- ‘tri-’ + till ‘horn’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3791313621",
+   "988926729",
+   "3934281793"
+  ],
+  "ru": "Ось вращения — «гвоздь кружения»: pelthaes = PEL(ES) «вращаться вокруг неподвижной точки» + taes «гвоздь».",
+  "en": "A pivot is a ‘turning-nail’: pelthaes = PEL(ES) ‘revolve on fixed point’ + taes ‘nail’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "620208989",
+   "1632651521",
+   "1305643053",
+   "3695755923"
+  ],
+  "ru": "Святки, Йоль — «волочение бревна»: Halm na-dhuruthon = halm «волочение, тяга» + na «(того)» + duru «бревно, дерево».",
+  "en": "Yule is the ‘drawing of the log’: Halm na-dhuruthon = halm ‘draught, drawing’ + na ‘of (the)’ + duru ‘wood, log’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3909248295",
+   "3963804703",
+   "2353825653"
+  ],
+  "ru": "Радуга — «небесный мост»: eiliant = ell «небо» + iant «мост».",
+  "en": "A rainbow is a ‘sky-bridge’: eiliant = ell ‘sky’ + iant ‘bridge’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4161466883",
+   "2635606399",
+   "1507132685"
+  ],
+  "ru": "Самолёт — «летучий корабль»: gwilchair = gwil- «летать» + cair «корабль».",
+  "en": "An airplane is a ‘flying ship’: gwilchair = gwil- ‘to fly’ + cair ‘ship’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3027662971",
+   "2242483507",
+   "2587483519"
+  ],
+  "ru": "Явор — «раскрытая ладонь»: mablanthos = mâb «рука» + plant «плоский, раскрытый».",
+  "en": "The sycamore is the ‘flat open hand’: mablanthos = mâb ‘hand’ + plant ‘flat, open’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1099174029",
+   "3001223523",
+   "2523127405"
+  ],
+  "ru": "Фейерверк — «огненное ремесло»: narvaenas = naur «огонь» + maenas «ремесло, искусство».",
+  "en": "Fireworks are ‘fire-craft’: narvaenas = naur ‘fire’ + maenas ‘craft, art’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2455587265",
+   "49119991",
+   "733464781"
+  ],
+  "ru": "Пьяный — «худо-жаждущий»: rhufaug = rhu- «злой, дурной» + faug «жаждущий».",
+  "en": "Drunken is ‘evil-thirsty’: rhufaug = rhu- ‘evil-’ + faug ‘thirsty’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1285174563",
+   "1064900693",
+   "4200880481"
+  ],
+  "ru": "Полуостров — «пол-острова»: perthol = per- «полу-» + tol(l) «остров».",
+  "en": "A peninsula is a ‘half-isle’: perthol = per- ‘half’ + tol(l) ‘island’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1025243023",
+   "3159373855",
+   "2389899405"
+  ],
+  "ru": "Ад — «дом Танфы», самого нижнего, горячего воздуха глубин: Inthanfog = in- «дом» + Tanfa «нижайший из воздухов».",
+  "en": "Hell is the ‘house of Tanfa’, the lowest, hot air of the deep places: Inthanfog = in- ‘house of’ + Tanfa ‘lowest of all airs’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1753541311",
+   "3758607695",
+   "1680769997"
+  ],
+  "ru": "Вишня — «почитаемая ягода»: aibin = AYA «чтить» + pibin «ягодка».",
+  "en": "The cherry is the ‘revered berry’: aibin = AYA ‘honour, revere’ + pibin ‘small berry, haw’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "651802435",
+   "4236320083",
+   "2518000351"
+  ],
+  "ru": "Слиток — «влитое внутрь»: minol = MI «внутри» + UL «лить».",
+  "en": "An ingot is a ‘pouring-in’: minol = MI ‘in, within’ + UL ‘pour’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "559424671",
+   "1831180401",
+   "3608758121"
+  ],
+  "ru": "Чудовище — «не-прекрасный»: úvanimo = ú- «не-» + vanima «прекрасный».",
+  "en": "A monster is an ‘un-fair one’: úvanimo = ú- ‘not’ + vanima ‘beautiful one’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "87636957",
+   "1023341435",
+   "3461488485"
+  ],
+  "ru": "Курительная трубка — «стебель дымолиста»: fuglathrod = fuglas «табак, дымный лист» + rod «трубка, стебель».",
+  "en": "A pipe is a ‘smoke-leaf stem’: fuglathrod = fuglas ‘tobacco, smoke-leaf’ + rod ‘tube, stem’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1662655013",
+   "734626341",
+   "563996887"
+  ],
+  "ru": "Веретено — «кружильщица»: cwiril = cwir- «вертеть, крутить» + -(r)il (женский деятель).",
+  "en": "A spindle is ‘she who twirls’: cwiril = cwir- ‘stir round, make spin’ + -(r)il (feminine agent)."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2700407983",
+   "830737713",
+   "2687940851"
+  ],
+  "ru": "Считать — «связывать вместе»: gonod- = go- «вместе» + nod- «вязать».",
+  "en": "To count is to ‘tie together’: gonod- = go- ‘together’ + nod- ‘to tie’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2604024921",
+   "4026221849",
+   "4213332767"
+  ],
+  "ru": "Ложка — «мисочка»: salfinc = salf «миска, чаша» + inc «маленький».",
+  "en": "A spoon is a ‘little bowl’: salfinc = salf ‘bowl, basin’ + inc ‘little’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "736540081",
+   "2981298747",
+   "206948453"
+  ],
+  "ru": "Воплощённые — «духи-тела»: Fairondi = fairë «дух» + hrondo «тело».",
+  "en": "The Incarnates are ‘spirit-bodies’: Fairondi = fairë ‘spirit’ + hrondo ‘body’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2258736167",
+   "1234045477",
+   "1136805279"
+  ],
+  "ru": "Январь — «юное пламя»: Nerwinien = naur «пламя» + gwîn «юный».",
+  "en": "January is ‘young flame’: Nerwinien = naur ‘flame’ + gwîn ‘young’."
+ }
+]

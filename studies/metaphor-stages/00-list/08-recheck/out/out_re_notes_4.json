@@ -1,0 +1,293 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "3786969797",
+   "667285157",
+   "61992363"
+  ],
+  "ru": "Gwanod значит сразу «рассказ» и «число»: это «счёт вместе» — ᴹ√WO «вместе» и ᴹ√NOT «считать», существительное к gonod- «пересчитывать» (Ety/NOT).",
+  "en": "Gwanod means both “tale” and “number”: it is a “counting together”, from ᴹ√WO “together” and ᴹ√NOT “count, reckon”, a noun of gonod- “count up, sum up” (Ety/NOT).",
+  "evidence": "glossed “tale, number”, a combination of ᴹ√WO “together” and ᴹ√NOT “count, reckon”"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "2223869329",
+   "169945359",
+   "4293274623",
+   "719618883"
+  ],
+  "ru": "Суффикс земель -ion Толкин объяснял по-разному: то из iaun «широкий» < √YAN, то как смесь √YŎNO «широкий» и √YOD «огораживать» (PE17/42–43).",
+  "en": "Tolkien explained the land-suffix -ion in different ways: from iaun “wide” < √YAN, or as a blend of √YŎNO “wide, extensive” and √YOD “fence, enclose” (PE17/42–43).",
+  "evidence": "he explained -ion as a blend of √YŎNO “wide, extensive” and √YOD “fence, enclose” (PE17/43)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "1296443583"
+  ],
+  "ru": "S. hû в поздних заметках: то ли «гончая», то ли «сердце» — почерк не разобрать; праформа ✶khōgo, похожая на ᴹ√KHUG «лаять», склоняет к «гончей» (PE17/86).",
+  "en": "S. hû in late notes has a gloss that might be “hound” or “heart”; its primitive form ✶khōgo, resembling ᴹ√KHUG “bark”, favours “hound” (PE17/86).",
+  "evidence": "with a gloss that might be “hound” or might be “heart”, according to Christopher Gilson (PE17/86)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "838334445",
+   "3500848371",
+   "263337339"
+  ],
+  "ru": "Maetha- поздних заметок — «обращаться с чем-то, управляться» от √MAH «рука», а в Этимологиях то же слово значило «сражаться» от ᴹ√MAK «меч»; Пол Стрэк сливает оба значения (Ety/MAK; VT47/6).",
+  "en": "Late maetha- is “handle, wield, manage” from √MAH “hand”, but in The Etymologies the same form meant “to fight” under ᴹ√MAK “sword”; Paul Strack blends the two senses (Ety/MAK; VT47/6).",
+  "evidence": "N. maetha- was glossed “to fight” under the root ᴹ√MAK ... I would use maetha- for both “handle” and “fight” as a blending of √MAH and √MAK"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "4103241185",
+   "2807218431",
+   "1497650099"
+  ],
+  "ru": "S. mâf «груда камня или земли» записано под √MBŎNO, но почти наверняка восходит к √MAB «ком, масса» — оба корня примерялись на место √AM для слов «холм» (PE17/90, 93).",
+  "en": "S. mâf “pile or mass of rock or earth” appears under √MBŎNO but almost certainly comes from √MAB “lump, mass”; both roots were tried as a new basis for “hill” words (PE17/90, 93).",
+  "evidence": "It appeared underneath the root √MBŎNO, but was almost certainly actually derived from √MAB “lump, mass”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2922977451"
+  ],
+  "ru": "Lachend «Огнеглазые» — так синдар звали эльфов Амана за пронзительный блеск их глаз (WJ/384).",
+  "en": "Lachend “Flame-eyed” was what the Sindar called the Elves of Aman, for the piercing brightness of their eyes (WJ/384).",
+  "evidence": "A term the Sindarin used for the Elves of Aman because the piercing brightness of their eyes (WJ/384)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1153028727",
+   "2890290251"
+  ],
+  "ru": "Minlamad thent, лад эльфийского стиха: thent — «краткий», а minlamad, возможно, «перво-эхо», то есть аллитерация; Толкин сравнивал этот стих с тем, что знал Эльфвине (WJ/311).",
+  "en": "Minlamad thent, a mode of Elvish verse: thent is “short”, and minlamad may be “first-echoing”, i.e. alliteration; Tolkien likened it to the verse known to Aelfwine (WJ/311).",
+  "evidence": "It may perhaps mean “first-echoing” and refer to alliteration, as suggested by Patrick Wynne and Carl Hostetter"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "651802435"
+  ],
+  "ru": "Неосиндаринское minol «слиток» — буквально «то, что влито»: √MI(N) «в» и √UL «лить».",
+  "en": "Neo-Sindarin minol “ingot” is literally “what is poured in”: √MI(N) “in” + √UL “pour”.",
+  "evidence": "derived from ✶minuldā = √MI(N) “in” + √UL “pour”, hence originally “what is poured in”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3340401929",
+   "2869206327",
+   "2663522623"
+  ],
+  "ru": "Осень, N. lhasbelin, — «увядание листьев»: lhass «лист» и -belin от ᴹ✶kwelēnē «увядание» (Ety/LAS¹).",
+  "en": "Autumn, N. lhasbelin, is the “leaf-fading”: lhass “leaf” + -belin < ᴹ✶kwelēnē “fading” (Ety/LAS¹).",
+  "evidence": "N. *pelin < ᴹ✶kwelēnē in its mutated form -belin as an element in N. lhasbelin “autumn” (Ety/LAS¹), presumably “*leaf-fading”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3261961507",
+   "3531741789"
+  ],
+  "ru": "Нагой — от «очищать от кожуры»: S. parch «нагой (о людях)» выведено из √PAR «шелушить, очищать» (PE17/86).",
+  "en": "Naked from “peel”: S. parch “naked (of persons)” is derived from √PAR “peel” (PE17/86).",
+  "evidence": "An adjective for “naked (of persons)” derived from √PAR “peel”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "496630729",
+   "435254387",
+   "3027191883"
+  ],
+  "ru": "Озеро Митрим названо по жившим у него «серым» эльфам (mith + собирательное -rim), и это имя подсказало Q. Sindar; в Этимологиях то же имя было «озером туманов» с rhim «холодное горное озеро» (WJ/378; Ety/MITH, RINGI).",
+  "en": "Lake Mithrim was named after the “grey” Elves who lived there (mith + class plural -rim) and inspired Q. Sindar; in The Etymologies the same name was a “mist lake” with rhim “cold mountain pool” (WJ/378; Ety/MITH, RINGI).",
+  "evidence": "named after the Elves who lived there (WJ/378). This name was the inspiration for Q. Sindar"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "1276529063",
+   "1312827869"
+  ],
+  "ru": "Нурнен — «Печальные воды» в указателе Толкина, но в другом месте «Смерть/мёртвая вода» от √ÑGUR; синдаринского nûr «печальный» нет (RC/457; PE17/87).",
+  "en": "Núrnen is “Sad Water” in Tolkien’s index, but elsewhere “Death/dead water” from √ÑGUR; there is no Sindarin nûr “sad” (RC/457; PE17/87).",
+  "evidence": "there is no attested Sindarin word nûr with a meaning similar to “sad” ... Tolkien translated the name as “Death/dead water” (PE17/87)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2881148945",
+   "3951237809",
+   "2407603967"
+  ],
+  "ru": "Предлог o «от, из» исходно — «прочь-к», √AWA «прочь» + аллативное ✶-da; конечный -d он получил, по мнению некоторых, по ассоциации с et «из», а смысл «от» вообще — под влиянием √HO (WJ/366–370).",
+  "en": "The preposition o “from” began as “towards away”, √AWA “away” + allative ✶-da; some thought its final -d came by association with *et “out of”, and √HO helped make it a general “from” (WJ/366–370).",
+  "evidence": "Some have thought that it received the addition -t ... by association with *et “out, out of” ... *ho ... possibly contributed to the Sindarin preposition o"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1835947993",
+   "885700603"
+  ],
+  "ru": "Большой палец — «подбирающий»: S. naub от √NAP «подбирать, хватать пальцами»; в черновиках палец звался lebed «сборщик» (VT48/5; VT47/27).",
+  "en": "The thumb as the “picker”: S. naub is from √NAP “pick up, seize with fingers”; in drafts the thumb was lebed “thumb, picker” (VT48/5; VT47/27).",
+  "evidence": "clearly based on the root √NAP “pick up” (VT47/29) ... Tolkien used lebed for “thumb, picker”"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "3767388753",
+   "2404050475",
+   "3777901293"
+  ],
+  "ru": "S. neth «девочка; сестрёнка» Толкин выводил то из √NET «изящный, миловидный», то из √NETH, которому давал значения «сестра», «молодая женщина» и «свежий, живой, весёлый» (VT47/12–39).",
+  "en": "Tolkien derived S. neth “(little) girl; sister” now from √NET “trim, pretty, dainty”, now from √NETH, itself glossed “sister”, “(young) woman” or “fresh, lively, merry” (VT47/12–39).",
+  "evidence": "He also gave it several different derivations, from √NET “trim, pretty, dainty” (VT47/33) or the root √NETH"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "98293375"
+  ],
+  "ru": "Синдаринское имя Сэма, Perhael, — буквально «Полу-мудрый», перевод английского Samwise (PE17/102).",
+  "en": "Sam’s Sindarin name Perhael is literally “Half-wise”, rendering Samwise (PE17/102).",
+  "evidence": "Sindarin name of Samwise (SD/126), literally “Half-wise” (PE17/102)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "898239153",
+   "856425373"
+  ],
+  "ru": "Сажень — от «тянуться, дотягиваться»: N. rhaew из ᴹ✶rakmē под ᴹ√RAK, от которого и rhanc «рука» (Ety/RAK).",
+  "en": "The fathom from “stretch out, reach”: N. rhaew < ᴹ✶rakmē under ᴹ√RAK, the root of rhanc “arm” too (Ety/RAK).",
+  "evidence": "A noun for a “fathom” ... derived from primitive ᴹ✶rakmē under the root ᴹ√RAK “stretch out, reach”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1532150429",
+   "3889330007",
+   "2580716893"
+  ],
+  "ru": "Стол — от пилы: гномское G. sard «стол» Толкин сравнивал с thrad «доска», оба от корня пиления (ᴱ√SARA/ÞARA, ср. G. thar- «распиливать») (GL/67, 72–73).",
+  "en": "The table from the saw: Gnomish sard “table” was compared by Tolkien to thrad “plank”, both from the sawing root (ᴱ√SARA/ÞARA, cf. G. thar- “to saw up”) (GL/67, 72–73).",
+  "evidence": "which Tolkien compared to G. thrad “plank” ... likely based on the early root ᴱ√SARA ... having to do with sawing and sawed things like planks"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2341569863",
+   "270027845",
+   "3958649473",
+   "2191471427"
+  ],
+  "ru": "S. taer «высокий» (< ✶tagra) и N. taer «прямой» (< ᴹ✶teñrā) совпали по форме при разном происхождении; а в 1930-е «высокое» N. taur слилось с ᴹ✶taurā < ᴹ√TUR и стало значить ещё «могучий, ужасный, возвышенный» (PE17/186; Ety/TEÑ, TUR).",
+  "en": "S. taer “lofty” (< ✶tagra) and N. taer “straight” (< ᴹ✶teñrā) are alike in form but of different origin; and in the 1930s N. taur “lofty” blended with ᴹ✶taurā < ᴹ√TUR, gaining “vast, mighty, awful, sublime” (PE17/186; Ety/TEÑ, TUR).",
+  "evidence": "this produced N. taur which blended with primitive ᴹ✶taurā < ᴹ√TUR ... This usage clashes with S. taer “lofty”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1369747173",
+   "2829403853"
+  ],
+  "ru": "Блёкнуть — значит седеть: N. thinna- «увядать, блёкнуть» от ᴹ√THIN, корня всего серого, то есть буквально «становиться серым» (Ety/THIN).",
+  "en": "To fade is to go grey: N. thinna- “fade” is from ᴹ√THIN, the root of grey things, so literally “*become grey” (Ety/THIN).",
+  "evidence": "glossed “fade” ... under the root ᴹ√THIN having to do with grey things (Ety/THIN), so perhaps more literally “*become grey”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "926513155",
+   "3945687905"
+  ],
+  "ru": "Река Мортонд, «Чёрный Корень», названа так потому, что исток её — в тёмных пещерах Мёртвых (RC/766).",
+  "en": "The river Morthond, “Black Root”, was so named “because its source was in the dark caverns of the Dead Men” (RC/766).",
+  "evidence": "so named “because its source was in the dark caverns of the Dead Men” (RC/766)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "662979175",
+   "650349321"
+  ],
+  "ru": "Струп — «покрышка»: гномское G. tîl «рубец, струп, заживление раны» от ᴱ√TELE «покрывать», то есть струп как покров раны (GL/70).",
+  "en": "A scab as a “covering”: Gnomish tîl “cicatrice, scab, healing of a wound” is from ᴱ√TELE “cover in”, the scab covering the wound (GL/70).",
+  "evidence": "derived from the early root ᴱ√TELE “cover in” (GL/70), hence probably referring to the scab as the covering of a wound"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "2012277973",
+   "4078817877",
+   "344758281"
+  ],
+  "ru": "В Tyrn Gorthad «Могильники» Толкин, похоже, сам колебался, какой элемент означает курганы, а какой мёртвых: torn «курган» и gorthad «призрак, дух мёртвых», но и Thor/Taur «мёртвые», а Хэммонд и Скалл предлагали «ужасное место» (PE17/116; RC/691).",
+  "en": "In Tyrn Gorthad “Barrow-downs” Tolkien seems unsure which element meant the mounds and which the dead: torn “burial mound” and gorthad “wraith, spirit of Dead”, yet also Thor/Taur “the Dead”; Hammond and Scull proposed “dread place” (PE17/116; RC/691).",
+  "evidence": "It may be that Tolkien was uncertain which element of Tyrn Gorthad referred to the mounds, and which referred to the dead inside the mounds"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1184003883",
+   "474099761"
+  ],
+  "ru": "Тонкий — от «пронзать»: N. trîw «тонкий, очень стройный» из ᴹ✶terēwā «пронзительный, острый» под ᴹ√TER (Ety/TER).",
+  "en": "Slender from “pierce”: N. trîw “fine, very slender” < ᴹ✶terēwā “piercing, keen” under ᴹ√TER “pierce” (Ety/TER).",
+  "evidence": "derived from ᴹ✶terēwā “piercing, keen” under the root ᴹ√TER “pierce”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "340366631",
+   "1074038303",
+   "2662793321"
+  ],
+  "ru": "От корня мышц и жил ᴹ√TUG — N. tû «мышца, жила» и N. tong «тугой; звонкий (о струнах)»: звучание пришло от жильных струн (Ety/TUG).",
+  "en": "From ᴹ√TUG, the root of muscle and sinew, come N. tû “muscle, sinew” and N. tong “taut, tight; resonant (of strings)”, the sound coming from sinew strings (Ety/TUG).",
+  "evidence": "an adjective N. tong “taut, tight; resonant (of strings)”, clearly referring to the use of sinew in making stringed instruments"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2342446351"
+  ],
+  "ru": "Синдаринское ýneg «двенадцать» — из ✶yūnekē, то есть «две шестёрки» (VT47/41; VT48/6).",
+  "en": "Sindarin ýneg “twelve” is from ✶yūnekē, “twelve = two sixes” (VT47/41; VT48/6).",
+  "evidence": "derived from ✶yūnekē “twelve = two sixes” (VT47/41; VT48/6)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3832189921",
+   "2250030137"
+  ],
+  "ru": "Пожирать и губить — от «сверлить»: гномское tertha- «пожирать, разрушать», видимо, связано с terch «червь», то есть «источенное червями», и восходит к ᴱ√TEŘE «пронзать, сверлить» (GL/70).",
+  "en": "Devour and destroy from “bore”: Gnomish tertha- “devour, destroy” seems tied to terch “worm” (“*worm eaten”), from ᴱ√TEŘE “pierce, boring” (GL/70).",
+  "evidence": "perhaps related to G. terch “worm” [= “*worm eaten”] (GL/70) and thus ultimately derived from the early root ᴱ√TEŘE “pierce, boring”"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "228849503",
+   "629662701",
+   "4030762161",
+   "1971690885"
+  ],
+  "ru": "Имя Идриль Толкин долго выводил из √ID «желать» (тогда правильнее Idhril), а в 1957 г. вывел из несвязанного √IT «сверкать» через квенийское Itarillë, корень же «желания» стал √IR (PE17/112, 155–156; PM/346).",
+  "en": "Tolkien long derived Idril from √ID “desire” (which would require Idhril), but from 1957 from unrelated √IT “glitter, sparkle” via Quenya Itarillë, the “desire” root becoming √IR (PE17/112, 155–156; PM/346).",
+  "evidence": "Tolkien eventually decided the root form was √IR “desire” and Idril was derived from unrelated √IT “glitter, sparkle”"
+ }
+]

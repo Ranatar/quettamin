@@ -1,0 +1,411 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "987756921",
+   "1985661381",
+   "2413986257"
+  ],
+  "ru": "«Презирать» — буквально «смотреть сверху вниз»: по мнению издателей, nattira- сложено из √DAT «вниз» (усиленного до ✶ndat-) и √TIR «смотреть» по образцу английского и латинского despise (VT44/8).",
+  "en": "“To despise”, literally “look down on”: the editors take nattira- as √DAT “down” (strengthened to ✶ndat-) plus √TIR “look”, patterned on English and Latin “despise” (VT44/8).",
+  "evidence": "likely a combination of √DAT “down” [strengthened to *ndat-] and √TIR “look”, so more literally “look down on”, patterned after the etymology of English (and Latin) “despise” (VT44/8)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "962324493",
+   "4046258957",
+   "1481423911",
+   "4183444391"
+  ],
+  "ru": "Корень √NEL «три» в поздних текстах всё ещё связан с острыми предметами — например, √NELEK «зуб» — из-за треугольной формы; потому Страк и возводит к нему иглу nelma, которую ранний ᴱ√NELE значил просто «острие» (QL/65).",
+  "en": "The root √NEL “three” stays tied to pointed things in later writings, as in √NELEK “tooth”, because of triangular shapes; hence Strack derives nelma “needle” from it, where early ᴱ√NELE simply meant “point” (QL/65).",
+  "evidence": "the root √NEL was generally glossed “three”, but was still associated with pointed things like in √NELEK “tooth” due to triangular shapes"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "408933313",
+   "2788202755",
+   "2587896133",
+   "1886829633"
+  ],
+  "ru": "net(ë) «ещё один сверх [середины]» при счёте до пяти указывал на четвёртый палец, который в детских играх был «дочкой»; по созвучию этот палец получил (этимологически не связанное) имя nettë «девочка, дочка», а из «последнего перед десятью» вышло nertë «девять» (VT47/15–16).",
+  "en": "net(ë) “one more beyond [the middle]” marked the fourth finger, which in children’s games stood for the daughter; by association the finger got the technically unrelated name nettë “little girl, daughter”, while “the last before ten” gave nertë “nine” (VT47/15–16).",
+  "evidence": "By association this finger was given the (technically unrelated) name nette “little girl, daughter”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2825838411",
+   "2511253029",
+   "1172421061"
+  ],
+  "ru": "Подснежник nieninquë — буквально «белая слеза»: nie «слеза» + ninqe «белый» (Ety/NEI, NIK-W); слово и его толкование не менялись с 1910-х годов.",
+  "en": "The snowdrop, nieninquë, is literally a “white tear”: nie “tear” + ninqe “white” (Ety/NEI, NIK-W), an etymology unchanged since the 1910s.",
+  "evidence": "a combination of ᴹQ. nie “tear” and ᴹQ. ninqe “white”, so literally “white tear” (Ety/NEI, NIK-W)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "840869727",
+   "864239635",
+   "631518771",
+   "296052181"
+  ],
+  "ru": "Имя нолдор, «Мудрых», обычно выводится из √ÑGOL «мудрость», но в заметках 1950-х Толкин пробовал иную этимологию — от √ÑGOL «тёмный, тёмно-бурый», по цвету волос, как имя ваньяр по светлым (PE17/125); позже значение «мудрость» вернулось (PM/340).",
+  "en": "The name of the Noldor, “the Wise”, normally comes from √ÑGOL “wisdom”, but in 1950s notes Tolkien tried √ÑGOL “dark-hued, dark-brown” after their dark hair, as the Vanyar were named for fair hair (PE17/125); the wisdom sense was later restored (PM/340).",
+  "evidence": "Tolkien considered an alternate etymology of this name from the root √ “dark-hued, dark-brown” referring to their dark hair (PE17/125)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1285367433",
+   "2530143115",
+   "249819983"
+  ],
+  "ru": "Запад númen — «путь вниз»: √N(D)Ū «опускаться» + √MEN «путь», то есть «путь заходящего солнца» (Let/361), совсем как латинское occidens.",
+  "en": "The west, númen, is the “going down”: √N(D)Ū “go down” + √MEN “way”, the “way of the setting sun” (Let/361), just like the English “occident”.",
+  "evidence": "originally meaning “going down” or “way of the setting sun” (Let/361) ... Q. númen is thus similar in origin to English “occident”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3503146575",
+   "471662883",
+   "249819983"
+  ],
+  "ru": "Восток rómen — «направление восхода»: √RŌ «подниматься» + men «путь», связано с восходящим солнцем; связь востока с рассветом была у Толкина с самых ранних текстов (QL/70).",
+  "en": "The east, rómen, is the “rising direction”: √RŌ “rise” + men “way”, tied to the rising sun; the link between east and sunrise goes back to Tolkien’s earliest texts (QL/70).",
+  "evidence": "It originally meant “rising direction”, that is + , and was thus connected to the rising sun"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3368162505",
+   "1530898509",
+   "2845759749",
+   "390913323"
+  ],
+  "ru": "orme «поспешность, ярость» от ᴹ√GOR смешалось с horme «побуждение, спешка» от ᴹ√KHOR и через это получило значение «стремительный бег» (Ety/KHOR).",
+  "en": "orme “haste, violence, wrath” from ᴹ√GOR was confused with horme “urgency” from ᴹ√KHOR, and so took on the sense “rushing” (Ety/KHOR).",
+  "evidence": "Tolkien said orme was confused with ᴹQ. horme “urgency” and thus had the sense “rushing” (Ety/KHOR)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1616152177",
+   "1338367829",
+   "3458420415",
+   "550244735"
+  ],
+  "ru": "Имя Oromë — переделка валаринского Arǭmēz неясного значения: начальное A сменилось на O, вероятно, под влиянием квенийского корня √ROM «звук рогов», и эльфы стали толковать имя как «Трубящий в рог» (WJ/400).",
+  "en": "Oromë adapts Valarin Arǭmēz of unknown meaning: the initial A became O, probably by association with the Quenya root √ROM “noise of horns”, and the Elves read the name as “Horn-Blowing” (WJ/400).",
+  "evidence": "Its initial vowel changed from A to O, probably by association with the Quenya root √ “noise of horns” (WJ/400). The Elves interpreted his name as meaning “Horn-Blowing”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "293603749",
+   "76076699"
+  ],
+  "ru": "В «Этимологиях» имя майа морей Ossë выводилось из ᴹ√GOS «ужас» — видимо, из-за грозного величия моря (Ety/GOS); позднее похоже объяснялось и само слово «море» — от корня «трепет, ужас» (PM/363, WJ/400).",
+  "en": "In The Etymologies the name of Ossë, Maia of the seas, came from ᴹ√GOS “dread”, perhaps for the awe-inspiring nature of the sea (Ety/GOS); later the word for “sea” itself was similarly derived from a root of “awe, dread” (PM/363, WJ/400).",
+  "evidence": "the name ᴹQ. was derived from the primitive root ᴹ√ “dread” (Ety/GOS), perhaps referring to the awe-inspiring nature of the sea"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3793848531",
+   "2921863187",
+   "1936973431"
+  ],
+  "ru": "Барсук oryat (основа oryap-) может значить «высокий тявкун»: ᴱ√ORO «высокий» + звукоподражательный ᴱ√YAPA «огрызаться» — по высокому лаю барсука (догадка Lokyt, 2021, принятая Страком).",
+  "en": "The badger, oryat (stem oryap-), may be a “high-yapper”: ᴱ√ORO “high” + onomatopoeic ᴱ√YAPA “snarl”, for the badger’s high-pitched bark (Lokyt’s 2021 suggestion, adopted by Strack).",
+  "evidence": "perhaps originally meaning “*high-yapper” referring to the badger’s high-pitched bark, as suggested by Lokyt in a 2021 Discord chat"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "775220311",
+   "3811002519"
+  ],
+  "ru": "Маленький лист pat — от ᴱ√PAPA, корня с производными о дрожании: видимо, по трепету мелкой листвы на ветру (QL/72).",
+  "en": "pat “small leaf” comes from ᴱ√PAPA, a root whose derivatives mostly have to do with trembling, perhaps for the trembling of small leaves in the wind (QL/72).",
+  "evidence": "under the early root ᴱ√PAPA whose derivatives mostly had to do with trembling, so perhaps referring to the trembling of small leaves in the wind (QL/72)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2296702813",
+   "3811002519"
+  ],
+  "ru": "Осень paptaqelasta — буквально «умирание листьев»: pat (papt-) «лист» + имя от qele- «гибнуть, увядать» (QL/72).",
+  "en": "Autumn, paptaqelasta, is literally “leaf dying”: pat (papt-) “leaf” + a noun from qele- “perish, fade” (QL/72).",
+  "evidence": "a combination of ᴱQ. pat (papt-) “leaf” and a noun form of ᴱQ. qele- “perish, fade”, so more literally “*leaf dying” (QL/72)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2222809799",
+   "3798966607",
+   "2306974725"
+  ],
+  "ru": "Десять quëan — от ✶kwayam, корня √kwaya, который первоначально обозначал «весь» (√KWA) набор из десяти пальцев (VT42/24).",
+  "en": "“Ten”, quëan, is from ✶kwayam, the root √kwaya originally referring to the whole (√KWA) set of ten fingers (VT42/24).",
+  "evidence": "Its primitive form is ✶kwayam based on the root √kwaya originally referring to the whole (√KWA) set of ten fingers (VT42/24)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2802518627",
+   "3534955809",
+   "105862111"
+  ],
+  "ru": "Наоборот, в ранней грамматике «целый» выводится из «десяти»: kaina, kaino «целый» образованы от kai «десять» = «все пальцы» (PE14/51).",
+  "en": "Conversely, in the Early Qenya Grammar “whole” comes from “ten”: kaina, kaino “whole” are based on kai “ten” = “all fingers” (PE14/51).",
+  "evidence": "ᴱQ. kaina and ᴱQ. kaino “whole”, adjective and noun respectively, both based on ᴱQ. kai “ten” = “all fingers”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2156931509",
+   "4195813041",
+   "2463173891",
+   "3510583505"
+  ],
+  "ru": "Два raita- с разным происхождением: «улыбаться» от √RAY «улыбаться» (конец 1950-х, PE17/182) и «плести сеть, ловить сетью» от √RAY «сеть, вязать» (VT42/11–12); Толкин переосмыслил корень, а Страк сохраняет оба как омонимы с разными прошедшими формами.",
+  "en": "Two raita- of different origin: “smile” from √RAY “smile” (late 1950s, PE17/182) and “make network; catch in a net” from √RAY “net, knit” (VT42/11–12); Tolkien redefined the root, and Strack keeps both as homonyms with distinct past forms.",
+  "evidence": "the root’s gloss was changed to “net, knit” ... I would retain raita- “smile” for purpose of Neo-Quenya as a homonym of raita- “net or lace” with distinct past forms"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1583260159",
+   "381606413"
+  ],
+  "ru": "randa «цикл, эпоха (100 валинорских лет)» выводится из ᴹ√RAD «назад, возвращаться» (Ety/RAD): эпоха названа от «возвращения», круга.",
+  "en": "randa “cycle, age (100 Valian Years)” is derived from ᴹ√RAD “back, return” (Ety/RAD): an age named from “returning”, a cycle.",
+  "evidence": "derived from ᴹ✶randā under the root ᴹ√RAD “back, return” (Ety/RAD)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2605257383",
+   "3747276287",
+   "88952109"
+  ],
+  "ru": "Крыло ráma в 1910-х выводилось из ᴱ√RAHA «тянуться вперёд», а в 1920-х слово недолго значило и «руку»; в «Этимологиях» крыло перенесено к новому корню ᴹ√RAM (QL/78; PE16/137).",
+  "en": "ráma “wing” was derived in the 1910s from ᴱ√RAHA “stretch forward”, and in the 1920s briefly meant “arm” too; in The Etymologies it moved to a new root ᴹ√RAM (QL/78; PE16/137).",
+  "evidence": "ᴱQ. ráma “wing” was derived from the early root ᴱ√RAHA “stretch forward” (QL/78) ... at one point in the 1920s it was glossed both “arm, wing” (PE16/137)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "166487715",
+   "337340035"
+  ],
+  "ru": "Лев rauro — буквально «рыкающий»; обычное слово, в отличие от архаического †rá (PE19/99, 104).",
+  "en": "The lion, rauro, is literally the “roarer”, the common word as opposed to archaic †rá (PE19/99, 104).",
+  "evidence": "The common Quenya word for “lion” (more literally “roarer”)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1374611429",
+   "2489135807"
+  ],
+  "ru": "Сутки ré восходят к √ER «один, единственный»: праформа ✶rē значила «отдельный предмет, взятый из (длинного) ряда» (PE22/158).",
+  "en": "ré “day (24 hours)” goes back to √ER “one, single”: primitive ✶rē first meant a “single item taken out of a (long) series” (PE22/158).",
+  "evidence": "It is ultimately based √ER “one, single”, with primitive ✶rē originally meaning a “single item taken out of a (long) series” (PE22/158)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2946177253",
+   "3409017825"
+  ],
+  "ru": "resta «засеянное поле» от ᴹ√RED «рассеивать, сеять» Толкин, похоже, употребил как «ярмарка» в parma-resta «книжная ярмарка» (1964); Хостеттер объясняет это тем, что ярмарки обычно устраивали на полях (VT49/38–39).",
+  "en": "resta “sown field” from ᴹ√RED “scatter, sow” seems to be used by Tolkien for “fair” in parma-resta “book-fair” (1964); Hostetter suggests fields were a common place for fairs (VT49/38–39).",
+  "evidence": "Tolkien seems to have used this word to mean “*fair” as in parma-resta “*book-fair” ... Hostetter suggested it might be due the use of fields as a common location for fairs"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4260103727",
+   "3982731839"
+  ],
+  "ru": "Юг Sahóra в 1910-х — от ᴱ√SAH(Y)A «быть горячим»; праформа ✶saχ-sōđa была пояснена как «дом огня» (PE12/18).",
+  "en": "Sahóra “the South” of the 1910s is from ᴱ√SAH(Y)A “be hot”; its primitive form ✶saχ-sōđa was glossed “house of fire” (PE12/18).",
+  "evidence": "ᴱ✶saχ-sōđa was given the gloss “house of fire”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2989095755",
+   "1644048887"
+  ],
+  "ru": "Неологизм saláma «шибболет» — буквально «звук þ/s»: þa/sa + láma «звук», по приверженности сторонников Феанора к архаичному звуку þ (Delle, 2026).",
+  "en": "The neologism saláma “shibboleth” is literally the “þ/s-sound”: þa/sa + láma “sound”, after the Fëanorians’ insistence on keeping the archaic þ (Delle, 2026).",
+  "evidence": "a combination þa/sa and the word láma “sound” referring to the preference of followers of Fëanor for retaining the archaic þ sound in speech"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "1170395945",
+   "4268263147",
+   "2868629603"
+  ],
+  "ru": "Этимология имени Sauron колебалась: в «Этимологиях» — от ᴹ√THUS «вонь», в 1959 году сначала от корня с похожим смыслом, затем от √THAW «жестокий», а в 1960-х Толкин метался между «вонючий» (PE17/68) и «отвратительный» (Let/380).",
+  "en": "The etymology of Sauron wavered: in The Etymologies from ᴹ√THUS “stench”; in 1959 first from a root of similar sense, then from √THAW “cruel”; in the 1960s Tolkien vacillated between “stinking” (PE17/68) and “detestable” (Let/380).",
+  "evidence": "then said it was based on √ “cruel” (PE17/184). In the 1960s Tolkien vacillated between “stinking” (PE17/68) and “detestable” (Let/380)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "443268653",
+   "1949806641"
+  ],
+  "ru": "Серебристая берёза silqeléni — буквально «[госпожа] длинных кос»: silqe «прядь волос» + -léni «длинный» (QL/53, 83).",
+  "en": "The silver birch, silqeléni, is literally “[lady of] long tresses”: silqe “tress of hair” + -léni “long” (QL/53, 83).",
+  "evidence": "a combination of ᴱQ. silqe “tress of hair” and -léni “long”, hence more literally “[lady of] long tresses” (QL/53, 83)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "3478821551",
+   "643662627",
+   "309723169"
+  ],
+  "ru": "Суффикс -sta соединяет два противоположных смысла: «собрание» (связь с синдаринским собирательным -ath, PE21/57) и «часть», от √SAT «делить» — как в asta «месяц» = «часть года»; похоже на слияние двух источников.",
+  "en": "The suffix -sta joins two opposite senses: “collection” (tied to the Sindarin class plural -ath, PE21/57) and “part”, from √SAT “divide”, as in asta “month” = “year-part”; it looks like a merge of two sources.",
+  "evidence": "the suffix -sta sometimes means “collection” and sometimes means “division”, depending on context"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "64076683",
+   "3139850309"
+  ],
+  "ru": "súlë «дыхание» от √THŪ «дуть» стало словом для «духа» — не души, а исходящей из духа силы воли; Толкин объясняет это нарочитым символом: эльфы дышат на замёрзшую поверхность, и иней тает (PE17/124).",
+  "en": "súlë “breath”, from √THŪ “puff, blow”, became the word for “spirit”: not a soul but the power of will emitted by a spirit, by deliberate symbolism from breathing on a frosted surface that then melts (PE17/124).",
+  "evidence": "by deliberate symbolism taken e.g. from such cases as their breathing upon a cold or frosted surface, which was then melted ... thū́lē “blowing forth” was used = “spirit” in this special sense"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4014852591",
+   "3362095755",
+   "2819936511",
+   "1615728321"
+  ],
+  "ru": "«Топить, поглощать» undulav- — буквально «слизнуть вниз»: undu «вниз» + lav- «лизать».",
+  "en": "undulav- “drown, swallow, submerge” is literally “lick down”: undu “down” + lav- “lick”.",
+  "evidence": "Q. undulav- “down-lick = drown, swallow, submerge”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "933169263",
+   "711143803"
+  ],
+  "ru": "Телери — «Последние, Замыкающие» (√TELES «идти позади»): они медлили в пути и не вполне желали уйти из сумрака к свету Валинора (S/53); в 1930-х же объяснение было иным — они проснулись последними (LR/168).",
+  "en": "The Teleri are the “Last-comers, Hindmost” (√TELES “come at rear”), because they tarried on the road, not wholly willing to pass from dusk to the light of Valinor (S/53); in the 1930s it was rather because they were the last to awaken (LR/168).",
+  "evidence": "because “they tarried on the road and were not wholly of a mind to pass from the dusk to the light of Valinor” (S/53)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2717543157",
+   "3102361379",
+   "2572136645"
+  ],
+  "ru": "Серебро telpë — из √KYELEP, что должно было дать квенийское tyelpë, но форма подстроилась под телерийское telpë, потому что телери нашли в своих землях много серебра и стали главными серебряных дел мастерами (Let/426).",
+  "en": "telpë “silver” comes from √KYELEP, which should give Quenya tyelpë, but the form was influenced by Telerin telpë because the Teleri found much silver in their lands and became the chief silversmiths (Let/426).",
+  "evidence": "the Quenya form of the word was influenced by Telerin telpë “because the Teleri in their lands ... found a great wealth of silver, and became the chief silversmiths among the Eldar” (Let/426)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2968833565",
+   "4294414069"
+  ],
+  "ru": "telumë «кровля, навес» от √TELU «покрывать крышей, венчать постройку» было, по Толкину, одним из древнейших слов для небосвода — ещё до того, как знания эльфов выросли и появилось menel (WJ/411).",
+  "en": "telumë “roof, canopy”, from √TELU “roof in, put the crown on a building”, was by Tolkien’s account one of the earliest Quendian words for the heavens, before their knowledge grew and menel was coined (WJ/411).",
+  "evidence": "it “was probably one of the earliest Quendian words for the heavens, the firmament, before the increase of their knowledge, and the invention of the Eldarin word Menel” (WJ/411)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1184003883",
+   "2329424107"
+  ],
+  "ru": "«Стройный» teren (terene) выводится из ᴹ√TER «пронзать» (Ety/TER); уже в 1910-х ᴱQ. teren «гибкий, тонкий» стоял под корнем, связанным с пронзанием, хотя и с вопросительным знаком (QL/91).",
+  "en": "teren “slender” is derived from ᴹ√TER “pierce” (Ety/TER); already in the 1910s ᴱQ. teren “lissom, lithe” stood under a root having to do with piercing, though marked with “?” (QL/91).",
+  "evidence": "derived from ᴹ✶terēn(ē) under the root ᴹ√TER “pierce” (Ety/TER)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3158934985",
+   "3060558711"
+  ],
+  "ru": "tinwë собственно значит «искра», но часто прилагалось к звёздам (PE17/66, RGEO/61): звёзды для эльфов — искры; значение и происхождение слова держались с 1910-х.",
+  "en": "tinwë properly means “spark” but was often applied to stars (PE17/66, RGEO/61): stars as sparks, a word and derivation stable since the 1910s.",
+  "evidence": "A word that technically means “spark”, but was often applied to stars as well (PE17/66, RGEO/61)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2183349377",
+   "2434123209"
+  ],
+  "ru": "Tulkas — переделка валаринского Tulukhastāz «Златовласый» (WJ/399), но, когда исходный смысл забылся, имя могли понимать как производное от tulka «твёрдый, сильный, непоколебимый».",
+  "en": "Tulkas adapts Valarin Tulukhastāz “Golden-haired” (WJ/399), but once the original meaning was lost it may have been read as derived from tulka “firm, strong, immovable, steadfast”.",
+  "evidence": "it might have been interpreted as a derivative of the adjective [ᴹQ.] “firm, strong, immovable, steadfast” after the original meaning was lost"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "340366631",
+   "1176596199",
+   "1373360037"
+  ],
+  "ru": "От ᴹ√TUG «мышца, сухожилие» идёт не только tuo «мускул», но и tunga «тугой; звонкий (о струнах)» — явно потому, что из жил делали струны (Ety/TUG).",
+  "en": "ᴹ√TUG “muscle, sinew” gives not only tuo “muscle” but tunga “taut, tight; resonant (of strings)”, clearly from the use of sinew for strings (Ety/TUG).",
+  "evidence": "an adjective ᴹQ. tunga “taut, tight; resonant (of strings)”, clearly referring to the use of sinew in making stringed instruments"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "850176587",
+   "282870427",
+   "35528007"
+  ],
+  "ru": "Испанский каштан tapatenda mavoisi — «длиннопалый каштан»: tapatenda «длиннопалый» + mavoisi «каштан», вероятно по длинным узким листьям (QL/57).",
+  "en": "The Spanish chestnut, tapatenda mavoisi, is the “long-fingered chestnut”: tapatenda “long fingered” + mavoisi “chestnut”, likely for its long narrow leaves (QL/57).",
+  "evidence": "a combination of ᴱQ. tapatenda “long fingered” and ᴱQ. mavoisi “chestnut”, likely referring to the long and narrow leaves of that variant"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1458724667",
+   "1964462317",
+   "3691007911"
+  ],
+  "ru": "nasto «зверь, животное» (1948), вероятно, от ᴹ√NĀ «быть» и потому изначально значило «существо» (PE22/111, 116); на нём построен неологизм sandanasto «черепаха», буквально «существо-щит».",
+  "en": "nasto “animal, beast” (1948) is probably based on ᴹ√NĀ “be” and so first meant “being” (PE22/111, 116); the neologism sandanasto “turtle”, literally “shield-being”, builds on it.",
+  "evidence": "probably based on the root ᴹ√NĀ and thus originally meaning “*being” (PE22/111, 116)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "673619347",
+   "858705297",
+   "134732393"
+  ],
+  "ru": "Происхождение nyél «женщина» (1920-е) неясно: Уинн и Гилсон предлагали связать его с ᴱ√NYEHE «плакать» или ᴹ√NYEL «звенеть, петь», но Страку обе связи кажутся натяжками (PE16/135).",
+  "en": "The origin of nyél “woman” (1920s) is unclear: Wynne and Gilson suggested ᴱ√NYEHE “weep” or ᴹ√NYEL “ring, sing”, but Strack finds both a stretch (PE16/135).",
+  "evidence": "Patrick Wynne and Christopher Gilson suggested it might be connected to the early root ᴱ√NYEHE “weep” or later root ᴹ√NYEL “ring, sing”, but these both feel like stretches to me"
+ }
+]

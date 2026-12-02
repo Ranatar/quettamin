@@ -1,0 +1,17 @@
+[
+  {"kind": "drift", "ids": ["780748133", "2404050981"],
+   "ru": "Одно слово между рукой и стороной света: в «Этимологиях» N. fuir значит «правая (рука)», а в поздней концепции S. fuir — «север», и неосиндаринское fuir хранит оба смысла.",
+   "en": "One word between a hand and a compass point: in the Etymologies N. fuir means “right (hand)”, in the late conception S. fuir means “north”, and Neo-Sindarin fuir keeps both senses."},
+  {"kind": "drift", "ids": ["653698655", "3960029709"],
+   "ru": "Из лодки на берег: гномское G. plador значит «весло», а раннее нолдоринское plador — «прибой, край земли», и неосиндаринское plador совмещает оба значения.",
+   "en": "From the boat to the shore: Gnomish G. plador means “oar”, while early Noldorin plador means “surf, land’s edge”, and Neo-Sindarin plador combines both senses."},
+  {"kind": "drift", "ids": ["1848141095", "3385538733", "2828248629"],
+   "ru": "Один корень, два несвязанных движения: ранний ᴱ√PIRI значит «вращаться», поздний √PIR — «закрывать глаза, моргать, подмигивать», а неоэльдаринское √PIR вбирает и «цилиндр», и «вращение», и «моргание».",
+   "en": "One root, two unrelated motions: early ᴱ√PIRI means “spin”, late √PIR means “close eyes, blink, wink”, and the Neo-Eldarin √PIR gathers “cylinder”, “spin” and “blink” together."},
+  {"kind": "drift", "ids": ["906313805", "2540909803", "522597499"],
+   "ru": "От ремесла к путанице: ранние ᴱ√KANGA и ᴱ√KAŊA значат «ткать, сплетать», а неоэльдаринский √KANGA — уже «запутывать», так что ткачество обернулось клубком.",
+   "en": "From craft to muddle: early ᴱ√KANGA and ᴱ√KAŊA mean “weave, twine”, while the Neo-Eldarin √KANGA means “tangle”, so weaving turned into a snarl."},
+  {"kind": "drift", "ids": ["2401737631", "4158688021", "3305323391", "3950740861"],
+   "ru": "Земля, потерявшая жителей: гномское G. dôr значит «земля, страна (населённая), народ этой земли», раннее нолдоринское dôr — «земля, страна», N. dôr в «Этимологиях» — «земля, обиталище, край, где живёт некий народ», а поздний S. dôr — просто «земля».",
+   "en": "A land that lost its people: Gnomish G. dôr means “land, country (inhabited), people of the land”, early Noldorin dôr “land, country”, N. dôr in the Etymologies “land, dwelling-place, region where certain people live”, and late S. dôr simply “land”."}
+]

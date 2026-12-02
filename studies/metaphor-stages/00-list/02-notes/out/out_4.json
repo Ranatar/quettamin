@@ -1,0 +1,674 @@
+[
+ {
+  "kind": "check",
+  "ids": [
+   "16626271",
+   "2957890527",
+   "3613078047"
+  ],
+  "ru": "Gorthaur, синдаринское имя Саурона, в «Сильмариллионе» переведено «Жестокий», и Кристофер Толкин разложил его на gor «ужас» и thaur «мерзкий»; но в заметках 1959 года Толкин считал правильной формой Gorthu из праформы «Туман Страха», а Gorthaur — поздним вариантом (PE17/183).",
+  "en": "Gorthaur, Sauron’s Sindarin name, is glossed “the Cruel” in The Silmarillion and analysed by Christopher Tolkien as gor “horror” + thaur “abominable”; but in 1959 notes Tolkien took Gorthu as the proper form, from a primitive “Mist of Fear”, with Gorthaur a later variant (PE17/183).",
+  "evidence": "Tolkien indicated that Gorthu was the proper form, derived from primitive ✶ “Mist of Fear”, and apparently Gorthaur was a later variation (PE17/183)."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "928926629"
+  ],
+  "ru": "Гномское gulin «стойкий, терпеливый, долготерпеливый» — прилагательное от gaul «ноша», то есть буквально «нагруженный»: терпение как несомое бремя (GL/38, 43).",
+  "en": "Gnomish gulin “enduring, patient, long suffering” is an adjective from gaul “burden”, literally “burdened”: patience as a load one carries (GL/38, 43).",
+  "evidence": "an adjectival form of G. gaul “burden”, so more literally “burdened” (GL/38, 43)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "849229515",
+   "4164450285"
+  ],
+  "ru": "Нолдоринское gwanath «смерть (как умирание)» — от корня WAN «уходить, исчезать»: смерть названа уходом, быть может эвфемистически или в память об отбытии эльфийских духов в Валинор (Ety/WAN).",
+  "en": "Noldorin gwanath “death (act of dying)” comes from the root WAN “depart”: death named as departure, perhaps euphemistically or for the passing of Elvish spirits to Valinor (Ety/WAN).",
+  "evidence": "These death-words from ᴹ√WAN may originally have been euphemistic, or perhaps they refer to the departure of Elvish spirits to Valinor."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1961591089",
+   "1965130019"
+  ],
+  "ru": "Нолдоринское gwaun «гусь» выведено из праформы ✶wān под корнем WĀ «дуть» (Ety/WĀ).",
+  "en": "Noldorin gwaun “goose” is derived from primitive ✶wān under the root WĀ “blow” (Ety/WĀ).",
+  "evidence": "A noun for “goose” in The Etymologies of the 1930s derived from primitive ᴹ✶wān under the root ᴹ√WĀ “blow” (Ety/WĀ)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3634778417",
+   "1368431257",
+   "2552354853"
+  ],
+  "ru": "Гномское gweltha- «давить, выжимать» по-видимому образовано от gwel- «кипеть, пузыриться» — возможно, исходно «заставить пузыриться»; от него mirwelthin «сбор винограда», буквально «выжимание вина» (GL/44–45, 57).",
+  "en": "Gnomish gweltha- “squeeze, press” is apparently based on gwel- “boil, bubble”, perhaps originally “make bubble”; hence mirwelthin “vintage”, literally “wine-squeezing” (GL/44–45, 57).",
+  "evidence": "apparently based on G. gwel- “boil, bubble” (GL/44-45), perhaps originally meaning “*make bubble”. This verb was the basis for G. mirwelthin “vintage”, more literally “*wine-squeezing”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1982054357",
+   "2996044057",
+   "2573915497"
+  ],
+  "ru": "Бузина по-гномски gwindod — сложение gwin «женщина» и dod «ягода», буквально «женская ягода» (GL/45).",
+  "en": "The elder tree in Gnomish is gwindod, from gwin “woman” and dod “berry”, literally “woman berry” (GL/45).",
+  "evidence": "a combination of G. gwin “woman” and G. dod “berry”, hence more literally “*woman berry” (GL/45)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "752358459",
+   "1088332467",
+   "1734034009"
+  ],
+  "ru": "Кит по-гномски uimoth — «овца волн»: uin «волна» (архаичное значение) + moth «овца»; само uin в обиходе стало значить «кит» по имени великого кита Уин (GL/74).",
+  "en": "The whale in Gnomish is uimoth, “sheep of the waves”: uin “†wave” + moth “sheep”; uin itself came to mean “whale” after the name of the great whale Uin (GL/74).",
+  "evidence": "literally meaning “sheep of the waves”, a combination of G. uin “†wave” and G. moth “sheep” (GL/74)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "99449753",
+   "4120022207"
+  ],
+  "ru": "Гномская приставка hath- «близ, у, касаясь», видимо, восходит к корню AS, а начальное h появилось от смешения с глаголом hadha- «льнуть, прилепляться» (GL/33).",
+  "en": "The Gnomish prefix hath- “close to, by, touching” is possibly from the root AS; its initial h seems due to confusion with hadha- “cling, cleave to” (GL/33).",
+  "evidence": "The h in this prefix seems to be due to confusion with G. hadha- “cling, cleave to”."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1021486877",
+   "2600540025",
+   "292514129"
+  ],
+  "ru": "Haudh «погребальный курган» Толкин выводит из KHAB «насыпать» (✶khabdā «насыпь»), но смысл «могила, где хоронили оружие и сокровища» объясняет влиянием другого, «быть может, исконно родственного» корня KHAW «укрывать, прятать, откладывать в запас» с расширением KHAWAD «запас, клад» (PE19/91).",
+  "en": "Haudh “funeral mound” Tolkien derives from KHAB “heap up” (✶khabdā “pile”), but the sense of a grave holding weapons and valuables he explains by the “perhaps ultimately related” root KHAW “cover up, hide away, lay in store”, extended KHAWAD “store, hoard” (PE19/91).",
+  "evidence": "shows probably that haudh is also derived from the (perhaps ultimately related) √KHAW “cover up, hide away, lay in store”; with extension *KHAWAD “store, hoard” (PE19/91)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4080259583",
+   "2547814707",
+   "1003647567"
+  ],
+  "ru": "Зимородок по-нолдорински heledir(n) — из праформы ✶khalatirnō «рыбосмотритель», «тот, кто высматривает рыбу» (Ety/KHAL¹, SKAL², TIR).",
+  "en": "The kingfisher in Noldorin is heledir(n), from primitive ✶khalatirnō “fish watcher” (Ety/KHAL¹, SKAL², TIR).",
+  "evidence": "derived from primitive ᴹ✶khalatirnō̆ “fish watcher”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3278293509",
+   "1449481231",
+   "1183358363",
+   "3272318331"
+  ],
+  "ru": "Курица — «крикунья»: гномское uil «курица» родственно раннеквэнийскому oi «птица, курица», которое Толкин думал вывести из OHO «кричать»; позже праформа ✶kholjē «курица» стояла под корнем KHOL «кукарекать, громко кричать» (QL/69; PE21/82).",
+  "en": "The hen as the “crier”: Gnomish uil “hen” is akin to Early Qenya oi “bird, hen”, which Tolkien considered deriving from OHO “cry”; later the primitive ✶kholjē “hen” stood under the root KHOL “crow, cry aloud” (QL/69; PE21/82).",
+  "evidence": "Tolkien had the primitive word ✶kholjē “hen” derived from the root √KHOL “crow, cry aloud” (PE21/82)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "269818229",
+   "3061781529",
+   "3308890067",
+   "1075728661"
+  ],
+  "ru": "Huorn: вторая часть — orn «дерево», а в первой Толкин не был уверен: перебирал hû «дух, тень», hû неясного значения («пёс» или «сердце»), затем hôn/hûn, похожее на hûn «сердце», — так что гуорн мог быть «духом-деревом», «тенью-деревом», «псом-деревом» или «сердцем-деревом» (PE17/86).",
+  "en": "Huorn: the second element is orn “tree”, but Tolkien was unsure of the first, trying hû “spirit, shadow”, then hû of uncertain gloss (“hound” or “heart”), then hôn/hûn resembling hûn “heart”: so a spirit-, shadow-, hound- or heart-tree (PE17/86).",
+  "evidence": "Thus Tolkien may have considered the possible meanings: “spirit-tree”, “shadow-tree”, “hound-tree”, “heart-tree”."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3437058373",
+   "3395896771"
+  ],
+  "ru": "Синдаринское iaur «старый» в «Этимологиях» выведено из корня YA «там, вон там; о времени — тому назад»: старое — это «давнее, оттуда» (Ety/YA); причём слово «не означало слабости» — эльфы с годами не дряхлеют (Ety/GENG-WĀ).",
+  "en": "Sindarin iaur “old” was derived in The Etymologies from the root YA “there, over there; of time, ago”: old as “of back then” (Ety/YA); and it “did not connote weakness”, since the Elves did not weaken with age (Ety/GENG-WĀ).",
+  "evidence": "derived from the root ᴹ√YA “there, over there; of time, ago” (Ety/YA). In the entry for ᴹ√GENG-WĀ Tolkien specified that iaur “did not connote weakness”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "962816459",
+   "2233561791",
+   "893042719"
+  ],
+  "ru": "Ifant «престарелый, проживший долго» — сложение în «год» и pant «полный», буквально «полный годов»; в отличие от ingem «годами больной», оно говорит о старости без немощи (Ety/GENG-WĀ, YEN).",
+  "en": "Ifant “aged, having lived long” combines în “year” and pant “full”, literally “year-full”; unlike ingem “year-sick” it means old age without weakness (Ety/GENG-WĀ, YEN).",
+  "evidence": "a combination of în “year” and pant “full” so more literally “year-full” (Ety/GENG-WĀ, YEN; EtyAC/YEN)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1236324431",
+   "2299840749",
+   "2788202755"
+  ],
+  "ru": "Безымянный палец по-синдарински lebent: первая часть — ✶lepe «палец», вторая, по догадке Патрика Уинна, родственна квэнийскому net(ë) «ещё один [за средним]» — палец, следующий за средним (VT48/5, 14–15).",
+  "en": "The fourth finger in Sindarin is lebent: ✶lepe “finger” plus, as Patrick Wynne suggested, a cognate of Q. net(ë) “one more [beyond the middle]”: the finger after the middle one (VT48/5, 14–15).",
+  "evidence": "its second element is likely related to Q. net(ë) “one more [beyond the middle]” (VT47/15), as suggested by Patrick Wynne"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1323679033",
+   "3061781529",
+   "1000921727",
+   "723386541"
+  ],
+  "ru": "Lebethron, гондорское твёрдое дерево: в поздней заметке Толкин писал, что слово было †lebethorn с orn «дерево» и переделалось в lebethron под влиянием ron «гладкий от полировки»; само дерево названо так, «вероятно, потому что его листья (как у каштана) похожи на растопыренную ладонь» (PE17/89).",
+  "en": "Lebethron, the Gondorian hardwood: in a late note Tolkien said it was originally †lebethorn with orn “tree” but became lebethron under the influence of ron “smooth by polishing”; the tree was so called “probably because its leaves (like chestnut) [were] shaped like a fingered hand” (PE17/89).",
+  "evidence": "this word was originally †lebethorn, but became lebethron under the influence of S. ron “smooth by polishing” < *runda"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4219651295",
+   "3320454473"
+  ],
+  "ru": "Змея — «раздвоенный язык»: в ранненолдоринских списках lamthanc «змея» — сложение lam «язык» и thanc «расщеплённый, раздвоенный»; в «Этимологиях» Lhamthanc «Раздвоенный Язык» уже змеиное имя (PE13/154, 165; Ety/STAK).",
+  "en": "The snake as “forked tongue”: Early Noldorin lamthanc “snake” combines lam “tongue” and thanc “cleft, split, forked”; in The Etymologies Lhamthanc “Forked Tongue” is a serpent name (PE13/154, 165; Ety/STAK).",
+  "evidence": "it appeared as ᴱN. lamthanc “snake”, also a combination of ᴱN. lam “tongue” and ᴱN. thanc “cleft, split, forked”, hence literally “*forked tongue”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3938142681",
+   "1553114487"
+  ],
+  "ru": "Синдаринское lhûg «пресмыкающееся, змея, червь» — из праформы ✶(s)lōkō от корня LOK «изгибаться, петлять»: змея как «извивающаяся, петляющая» (PE17/160).",
+  "en": "Sindarin lhûg “reptile, snake, worm” is from primitive ✶(s)lōkō, based on the root LOK “bend, loop”: the serpent as the looping, bending one (PE17/160).",
+  "evidence": "derived from primitive ✶(s)lōkō “reptile, snake, worm” based on the root √LOK “bend, loop”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3908077195",
+   "1643555429",
+   "689415325"
+  ],
+  "ru": "Гавань как «тихая вода»: в «Этимологиях» слово для гавани, lhorn, шло от корня LUR «быть тихим, спокойным» с полным толкованием «тихая вода, якорная стоянка, гавань»; отсюда ранние Forlorn и Harlorn, позже переделанные в Forlond и Harlond (EtyAC/LUR; TI/301).",
+  "en": "The haven as “quiet water”: in The Etymologies the haven word lhorn came from the root LUR “be quiet, still, calm”, fully glossed “quiet water, anchorage, haven, harbour”; hence early Forlorn and Harlorn, later revised to Forlond and Harlond (EtyAC/LUR; TI/301).",
+  "evidence": "the word for “haven” as instead N. lhorn ... derived from the root ᴹ√LUR “be quiet, still, calm”; its full translation was “quiet water, anchorage, haven, harbour” (EtyAC/LUR)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2934163905",
+   "1714601705",
+   "2738177801"
+  ],
+  "ru": "Мак по-гномски hum(i)los — по-видимому, hûm «сон» + lôs «цветок», «цветок сна»; квэнийское fumella Толкин описывал как «красный мак, что рос толпами в садах Лориэна» (GL/49; PE15/14).",
+  "en": "The poppy in Gnomish is hum(i)los, apparently hûm “sleep” + lôs “flower”, a “sleep-flower”; its Qenya cognate fumella Tolkien described as “the red poppy that grew in hosts in Lorien’s gardens” (GL/49; PE15/14).",
+  "evidence": "apparently a combination of G. hûm “sleep” and G. lôs (GL/49)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "2552292865",
+   "1114592353",
+   "193193059",
+   "2145599691",
+   "3656812941"
+  ],
+  "ru": "Имя Lúthien почти никогда не переводилось: в «Этимологиях» оно — «Чародейка» (от lhûth «заклинание, чары»), но в списке цветочных корней около 1959–60 Толкин перевёл его «Дочь Цветов», ибо её мать Мелиан была особо связана с цветами (Ety/LUK; PE17/15, 161).",
+  "en": "Lúthien was rarely translated: in The Etymologies it is “Enchantress” (from lhûth “spell, charm”), but in a list of flower roots c. 1959–60 Tolkien rendered it “Daughter of Flowers”, her mother Melian being associated with flowers (Ety/LUK; PE17/15, 161).",
+  "evidence": "the Noldorin form of her name, N. “Enchantress”, was not ... The translation “Daughter of Flowers” given above appeared a list of flower roots written around 1959-60 (PE17/15)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2353548477",
+   "2255046817",
+   "1727798533"
+  ],
+  "ru": "Гномское mavlantos «сикомор» — по-видимому, слияние mavlant «ладонь» и blantos «сикомор»: дерево с плоскими, похожими на ладонь листьями (GL/23, 55).",
+  "en": "Gnomish mavlantos “sycamore” is apparently a blend of mavlant “palm” and blantos “sycamore”, for the tree’s flat, palm-like leaves (GL/23, 55).",
+  "evidence": "apparently a blending of G. mavlant “palm” and G. blantos “sycamore” (GL/23, 55). This word likely refers to the sycamore’s flat and palm-like leaves."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3307262269",
+   "1088332467"
+  ],
+  "ru": "Гномское moth «овца» восходит, вероятно, к раннему корню MAWA «кричать, блеять», на котором строились «овечьи» слова раннего квэнья: овца — «блеющая» (GL/58; QL/60).",
+  "en": "Gnomish moth “sheep” is likely from the early root MAWA “cry, bleat”, the basis of Early Qenya sheep words: the sheep as the bleater (GL/58; QL/60).",
+  "evidence": "likely derived from the early root ᴱ√MAWA “cry, bleat” that was the basis for “sheep” words in Early Qenya (QL/60)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3695267891",
+   "1088332467",
+   "761943535"
+  ],
+  "ru": "Тысяча — из стада: гномское moth(in) «тысяча» исходно значило «стадо» и родственно moth «овца» (GL/58).",
+  "en": "A thousand from a flock: Gnomish moth(in) “thousand” originally meant “flock” and is related to moth “sheep” (GL/58).",
+  "evidence": "The Gnomish Lexicon of the 1910s had G. moth(in) or mothwen “thousand”, originally meaning “flock” and related to G. moth “sheep” (GL/58)."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "381827095"
+  ],
+  "ru": "Гномское mam «бабушка, мать» выведено из раннего корня maƀ или mam со значением «что-то приятное» (GL/57).",
+  "en": "Gnomish mam “grandmother, mother” is derived from an early root maƀ or mam “something nice” (GL/57).",
+  "evidence": "derived from ᴱ√maƀ or mam “something nice” (GL/57)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "714095173",
+   "4055284383",
+   "2314741507"
+  ],
+  "ru": "Медведь по-нолдорински megli — «медоед»: mad- «есть» + glî «мёд», с переходом dl > gl (Ety/LIS, MAT).",
+  "en": "The bear in Noldorin is megli, the “honey-eater”: mad- “eat” + glî “honey”, with dl > gl (Ety/LIS, MAT).",
+  "evidence": "a combination of N. mad- “eat” and N. glî “honey”, hence more literally “honey-eater” (Ety/LIS, MAT; EtyAC/LIS, MAT)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3826023191",
+   "2058719325"
+  ],
+  "ru": "Нарцисс по-гномски maloglin — «жёлтая песня»: malon «жёлтый» и, вероятно, корень LIÐI «петь» (GL/56).",
+  "en": "The daffodil in Gnomish is maloglin, “yellow song”: malon “yellow” and probably the root LIÐI “sing” (GL/56).",
+  "evidence": "appearing as G. maloglin or maloglin “daffodil, [lit.] yellow song” in the Gnomish Lexicon of the 1910s (GL/56)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2850476043",
+   "1081235787"
+  ],
+  "ru": "Рассветные сумерки по-синдарински minuial — «первые сумерки» (min «один» + uial «сумерки»); в гномском, наоборот, nuimath «вторые сумерки, первые признаки зари» — сумерки, что следуют за ночью (GL/61).",
+  "en": "Dawn twilight in Sindarin is minuial, “first twilight” (min “one” + uial “twilight”); Gnomish instead had nuimath “second twilight, first signs of dawn”, the twilight that follows the night (GL/61).",
+  "evidence": "a combination of min “one” and uial “twilight”, so more literally “*first twilight”. Conceptual Development: The Gnomish Lexicon of the 1910s had G. nuimath or nuimoth “second twilight, first signs of dawn”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3413575027"
+  ],
+  "ru": "Неосиндаринское mornechui «кофе», приписываемое Роману Раушу, — буквально «чёрное пробуждение»: morn «чёрный» + echui «пробуждение».",
+  "en": "Neo-Sindarin mornechui “coffee”, attributed to Roman Rausch, is literally “black awakening”: morn “black” + echui “awakening”.",
+  "evidence": "A neologism for a “coffee, (lit.) black awakening” attributed to Roman Rausch in VinQuettaParma Wiki (VQP), a combination of morn “black” and echui “awakening”."
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "3517885517",
+   "3060223327",
+   "3027350885"
+  ],
+  "ru": "Muil «унылый» в Emyn Muil: в гномском muil значило «горное озеро», в «Этимологиях» илкоринское muil — «сумрак, тень, неясность» от MUY «тайный», в Umboth Muilin, где значения частей поменялись местами; Страк думает, что синдаринское слово — пережиток илкоринского.",
+  "en": "Muil “drear” in Emyn Muil: Gnomish muil meant “tarn”, Ilkorin muil in The Etymologies “twilight, shadow, vagueness” from MUY “secret”, in Umboth Muilin with the meanings of the elements reversed; Strack suspects the Sindarin word is a remnant of the Ilkorin one.",
+  "evidence": "It seems likely me that S. muil is a remnant of earlier Ilk. “twilight, shadow, vagueness” derived from the root ᴹ√MUY “secret”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1835947993",
+   "885700603",
+   "2953589645"
+  ],
+  "ru": "Большой палец — «хвататель»: синдаринское naub явно от корня NAP «брать, подхватывать (пальцами)», а в черновиках Толкин звал его lebed «большой палец, подбиратель» из ✶lepet(ā) (VT48/5; VT47/27).",
+  "en": "The thumb as the “picker”: Sindarin naub is clearly from the root NAP “pick up”, and in drafts Tolkien called it lebed “thumb, picker” from ✶lepet(ā) (VT48/5; VT47/27).",
+  "evidence": "clearly based on the root √NAP “pick up” (VT47/29) ... In rough drafts of these notes, Tolkien used lebed for “thumb, picker” from primitive ✶lepet(ā) (VT47/27)."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2069504945",
+   "2012070131"
+  ],
+  "ru": "Гномское nauglafel «скупой, корыстный» — буквально «гномьего нрава»: naugla «гномий» + fel «подобный»; Толкин приписал к нему греческое αἰσχροκερδής, «постыдно жадный до наживы» (GL/59).",
+  "en": "Gnomish nauglafel “mean, avaricious” is literally “dwarf-natured”: naugla “of dwarves” + fel “like”; Tolkien glossed it with Greek αἰσχροκερδής, “shameful desire of gain” (GL/59).",
+  "evidence": "more literally “dwarf-natured” as a combination of G. naugla “of dwarves” and G. fel “like” (GL/59)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "320482747",
+   "4051698857",
+   "4038806907"
+  ],
+  "ru": "Мышь — «воришка»: гномские nig, nigla «мышь» стоят над глаголами nigla- «воровать» и nig- «красть, красться», вероятно от варианта корня NAQA «красть» (GL/60).",
+  "en": "The mouse as “thief”: Gnomish nig, nigla “mouse” stand above the verbs nigla- “thieve” and nig- “steal”, probably from a variant of the root NAQA “steal” (GL/60).",
+  "evidence": "The words G. nig and nigla “a mouse” appeared in the Gnomish Lexicon of the 1910s above the verbs G. nigla- “thieve” and G. nig- “steal” (GL/60)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "1974422035",
+   "3431272261",
+   "1839576665",
+   "2725790289"
+  ],
+  "ru": "Гномское ilbrant «радуга» народная этимология связывала с brant «лук», но это неверно: вторая часть — rantha «мост», а b пришло из ilbar «небеса», так что радуга — «небесный мост» (GL/24, 50, 65); тот же образ в нолдоринском eilian(w) «радуга, буквально небесный мост».",
+  "en": "Gnomish ilbrant “rainbow” was linked by popular etymology to brant “bow”, wrongly: the second element is rantha “bridge” and the b comes from ilbar “heaven”, so “heaven-bridge” (GL/24, 50, 65); the same picture recurs in Noldorin eilian(w) “rainbow, (lit.) sky-bridge”.",
+  "evidence": "By popular etymology, this was connected to G. brant “bow”, but that was not correct (GL/24). The second element was actually G. rantha “bridge” (GL/65), and the b came from its initial element G. ilbar “heaven[s]”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1919710639",
+   "2336588789",
+   "3386767121"
+  ],
+  "ru": "Niphredil, бледный цветок Лориэна, — niphred «бледность» + -til «острие», «бледное острие»; а его ранний квэнийский предок nieninqe «подснежник» значил «белая слеза» (PE17/55; QL/66, 68).",
+  "en": "Niphredil, the pale flower of Lórien, is niphred “pallor” + -til “point”, a “pale point”; its Early Qenya forerunner nieninqe “snowdrop” meant “white tear” (PE17/55; QL/66, 68).",
+  "evidence": "It is a combination of niphred “pallor” and -til “point” (PE17/55). ... ᴱQ. nieninqe “snowdrop, (lit.) white tear”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "231255047",
+   "1497848811"
+  ],
+  "ru": "Синдаринское nivol «призрак» — буквально «кажимость», от корня NIM «казаться»: образ, не существующий в мире, но живущий в одном уме и передаваемый прямо в другой (NM/238).",
+  "en": "Sindarin nivol “phantom” is literally “a seeming”, from the root NIM “seem”: an appearance with no physical existence, held in one mind and transferred direct to another (NM/238).",
+  "evidence": "“phantom, (lit.) a seeming” ... “an appearance having no existence in the physical world, existing only as a conception/memory/picture in one mind, and more or less accurately transferred direct to another” (NM/238)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2407603967",
+   "890621249",
+   "683380969"
+  ],
+  "ru": "Синдаринский предлог o «от, из» восходит к *aud (корень AWA «прочь» с древним направительным суффиксом), а конечное -t, как думали, получил по связи с *et «вон, из»; на него повлияло ещё и *ho, так что «прочь от говорящего» стало просто «от» (WJ/366–367, 370).",
+  "en": "Sindarin o “from, of” goes back to *aud (AWA “away” with an ancient allative suffix), and was thought to have gained its final -t by association with *et “out, out of”; *ho also contributed, so “away from the speaker” became plain “from” (WJ/366–367, 370).",
+  "evidence": "Some have thought that it received the addition -t (at a period when *au had already become ǭ > o) by association with *et “out, out of”."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "4222331397",
+   "881038351"
+  ],
+  "ru": "Гномское odin «семь» исходно значило просто «много» (GL/62; PE14/16).",
+  "en": "Gnomish odin “seven” originally just meant “many” (GL/62; PE14/16).",
+  "evidence": "The Gnomish Lexicon of the 1910s had G. odin “seven”, which originally just meant “many” (GL/62; PE14/16)."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1116063649",
+   "4199263155",
+   "1910644025"
+  ],
+  "ru": "Гномское ôl значит сразу «предплечье» и «сук»: оно родственно alos «лес» и, вероятно, восходит к корню ALA «простираться» — рука и ветвь как то, что простёрто (GL/62).",
+  "en": "Gnomish ôl means both “forearm” and “bough”; it is related to alos “forest” and likely from the root ALA “spread”: arm and branch as things outspread (GL/62).",
+  "evidence": "A noun meaning both “forearm” and “bough” in the Gnomish Lexicon of the 1910s (GL/62), related to G. alos “forest” and hence likely derived from the early root ᴱ√ALA² “spread”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3990894317",
+   "4014956899",
+   "3070461551"
+  ],
+  "ru": "Дятел по-нолдорински tavor — «стукач»: из праформы ✶tamrō «стучащий» от корня TAM «стучать»; в гномском tavor было именем лесной феи (Ety/TAM; GL/69).",
+  "en": "The woodpecker in Noldorin is tavor, the “knocker”: from primitive ✶tamrō under TAM “knock”; in Gnomish tavor had been “a wood fay” (Ety/TAM; GL/69).",
+  "evidence": "derived from the primitive agental form ᴹ✶tamrō “knocker” (Ety/TAM) ... In the Gnomish Lexicon of the 1910s, G. tavor was a noun for “a wood fay” (GL/69)."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1091590891",
+   "98094257",
+   "3378949669"
+  ],
+  "ru": "Одуванчик по-гномски glonthen — «око дня»: родительный glôn от glâ «день» и hen «глаз» (GL/40).",
+  "en": "The dandelion in Gnomish is glonthen, “eye of the day”: the genitive glôn of glâ “day” and hen “eye” (GL/40).",
+  "evidence": "effectively a combination of the genitive glôn of G. glâ “day” and G. hen “eye”, and thus more literally “eye of the day” (GL/40)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2222809799",
+   "3054637519",
+   "2293326951"
+  ],
+  "ru": "Синдаринское pae «десять» восходит к ✶kwayam от kwaya, исходно обозначавшего весь (KWA «полный, целый») набор из десяти пальцев (VT42/24).",
+  "en": "Sindarin pae “ten” is from ✶kwayam, based on kwaya, originally the whole (KWA) set of ten fingers (VT42/24).",
+  "evidence": "Its primitive form is ✶kwayam based on the root √kwaya originally referring to the whole (√KWA) set of ten fingers (VT42/24)."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "4033294465",
+   "1668308317",
+   "138944825"
+  ],
+  "ru": "Dol Baran задумывался как «Бурый холм» с baran «бурый», но Толкин заметил, что прилагательное здесь должно было мутировать в varan; чтобы выйти из затруднения, он сочинил paran «голый, гладкий, бритый» от PAR «шелушить», и холм стал «Голым» (RC/433; PE17/86, 171).",
+  "en": "Dol Baran was meant as “Brown Hill” with baran “brown”, but Tolkien saw that the adjective should have mutated to varan; to resolve this he coined paran “bare, smooth, shaven” from PAR “peel”, and the hill became “Bare” (RC/433; PE17/86, 171).",
+  "evidence": "he recognized this was problematic because the adjective baran should be mutated to varan. To resolve this quandary, Tolkien coined paran from the root √PAR “peel”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2725102035",
+   "4096729693"
+  ],
+  "ru": "Белка по-квэнийски peccuvo — «прячущая орехи»; от него неосиндаринское pechof.",
+  "en": "The squirrel in Quenya is peccuvo, “nut-hider”; Neo-Sindarin pechof is based on it.",
+  "evidence": "related to the initial element of Q. peccuvo “nut-hider, squirrel”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3270536169",
+   "240567747",
+   "4056471025",
+   "840835225"
+  ],
+  "ru": "Pind «гребень, хребет» Толкин, кажется, придумал, чтобы объяснить «двойное множественное» Pinnath в Pinnath Gelin: сперва он выводил pinnath из pend «склон» от PED — странное сочетание множественного pind с суффиксом -ath, — а введя pind «хребет» от KWIN, снял затруднение (PE17/24, 158).",
+  "en": "Tolkien seems to have coined pind “crest, ridge” to explain the “double plural” Pinnath in Pinnath Gelin: he first derived pinnath from pend “slope” < PED, an odd combination of the plural pind with the class plural -ath, and by introducing pind “ridge” < KWIN resolved the quandary (PE17/24, 158).",
+  "evidence": "It is clear he originally intended pinnath to be derived from S. pend “slope” < √PED, but it was a somewhat peculiar combination of the normal plural form pind with the class plural suffix -ath (PE17/24). By introducing S. pind “ridge” < √KWIN, Tolkien resolved this quandary"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1831792235",
+   "3954757913"
+  ],
+  "ru": "Нолдоринское rhain «свободный» выведено из ✶(a)ranyā под корнем RAN «бродить, блуждать»: свободный — тот, кто волен скитаться (EtyAC/RAN).",
+  "en": "Noldorin rhain “free” is derived from ✶(a)ranyā under the root RAN “wander, stray”: the free one as he who may roam (EtyAC/RAN).",
+  "evidence": "The Etymologies of the 1930s had N. {rhein >>} rhain “free” derived from ᴹ✶(a)ranı̯ā under the root ᴹ√RAN “wander, stray”"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2376420151",
+   "3361285405"
+  ],
+  "ru": "Rant в Celebrant «Серебряная жила» Толкин толковал как lode в старом английском смысле «русло»; праформа ✶rantā означала привычные тропы и следы путников и исследователей, по которым могли пройти другие, а «особенно в синдарине» — течения рек (NM/363; RC/775).",
+  "en": "Rant in Celebrant “Silverlode” Tolkien explained as “lode” in the old English sense “course, water-channel”; primitive ✶rantā meant the habitual tracks and trails of travellers or explorers that others could follow, and “especially in Sindarin” the courses of streams (NM/363; RC/775).",
+  "evidence": "derived from primitive ✶rantā meaning “tracks and trails of travellers or explorers that had become habitual and could be followed by others ... also, especially in Sindarin, applied to streams and rivers in their courses” (NM/363)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "293576115",
+   "1602545923",
+   "1667426933"
+  ],
+  "ru": "Rath «улица» в Минас-Тирите — слияние двух корней: RATH «карабкаться руками и ногами» и ✶ratta «тропа» от RAT; в гондорском синдарине rath стало почти «улицей», потому что почти все мощёные пути города шли в гору, часто круто (NM/364).",
+  "en": "Rath “street” in Minas Tirith blends two roots: RATH “climb with hands and feet” and ✶ratta “track” from RAT; in Gondorian Sindarin rath became virtually “street” because nearly all the city’s paved ways were on an incline, often steep (NM/364).",
+  "evidence": "Thus Sindarin rath was a blending of √RATH “climb” and ✶ratta “track” < √RAT “find a way”, and in the context of Minas Tirith was generalized to “(city) street” since most of that city’s streets were sloped."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3472963367",
+   "2569384327",
+   "1831792235",
+   "88952109"
+  ],
+  "ru": "В нолдоринском совпали два глагола rhenia-: «блуждать» от RAN и «лететь, плыть под парусом» от RAM ✶ramya- — потому что древнее my дало ny (Ety/RAN, RAM).",
+  "en": "In Noldorin two verbs rhenia- collided: “stray, wander” from RAN and “fly, sail” from RAM ✶ramya-, because ancient my became ny (Ety/RAN, RAM).",
+  "evidence": "The two verbs collided because ancient my became ny in Noldorin/Sindarin."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "4229456673",
+   "773956075"
+  ],
+  "ru": "Гномское rôma «плечо» родственно ram «крыло»: плечо и крыло — от раннего корня RAHA «тянуться вперёд» (GL/64, 66).",
+  "en": "Gnomish rôma “shoulder” is related to ram “wing”, both probably from the early root RAHA “stretch forward” (GL/64, 66).",
+  "evidence": "A noun for “shoulder” in the Gnomish Lexicon of the 1910s, related to G. ram “wing” (GL/64, 66)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2051799717",
+   "2792669695",
+   "3078091137"
+  ],
+  "ru": "Rond — сводчатая кровля, увиденная непременно снизу, изнутри, или зал под такой кровлей; так эльфы образно называли и небосвод, даже узнав о звёздах гораздо больше, — отсюда Elrond «Звёздный купол» (WJ/414).",
+  "en": "Rond is a vaulted roof always viewed from below and inside, or a hall so roofed; the Elves applied it pictorially to the heavens even after they knew much more star-lore, hence Elrond “Star-dome” (WJ/414).",
+  "evidence": "its view was always from below and from the inside ... It was still often applied pictorially to the heavens after the Elves had obtained much greater knowledge of star-lore. Cf. the name Elrond “Star-dome“ (WJ/414)."
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "4145961873",
+   "193570405"
+  ],
+  "ru": "Ross — то «дождь», то «брызги, пена»: в очерке 1968 года «Проблема Ros» Толкин сперва дал значение «брызги», затем пытался счесть слово заимствованием из языка беорингов, но отказался от этого, вспомнив, что Andros «Долгая Пена» уже напечатан в приложениях как синдаринское слово (PM/367–371).",
+  "en": "Ross is now “rain”, now “spray, foam”: in the 1968 essay The Problem of Ros Tolkien first gave “spray, spindrift”, then explored it being a loan from Bëorian, but abandoned this on remembering that Andros “Long-foam” had appeared in the appendices as Sindarin (PM/367–371).",
+  "evidence": "This word and its root gave Tolkien considerable difficulty, and in a 1968 essay labeled The Problem of Ros (PM/367-371), Tolkien first gave their meaning as “spray, spindrift”, but then explored the possibility that they were instead loan words from Bëorian."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2423244975",
+   "764367253",
+   "3088056345"
+  ],
+  "ru": "Нолдоринское silif «свет Сильпиона» вытеснено формой silith «по уподоблению Ithil или под его влиянием» — свет серебряного древа сблизился с именем Луны (Ety/SIL).",
+  "en": "Noldorin silif “light of Silpion” was replaced by silith “by assimilation to or from influence of †Ithil”: the silver tree’s light drawn towards the name of the Moon (Ety/SIL).",
+  "evidence": "Tolkien said “For *silif N has silith, by assimilation to or from influence of †Ithil” (Ety/SIL)."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "4169749495",
+   "3053329037"
+  ],
+  "ru": "Гномское cith «дело, предмет, вещь» — распространение cî «здесь» от раннего корня KI «это, возле меня»; сперва cith было и «сюда» (GL/26).",
+  "en": "Gnomish cith “affair, matter, thing” is an elaboration of cî “here”, from the early root KI “this by me”; cith was at first also glossed “hither” (GL/26).",
+  "evidence": "A word appearing as G. cith “affair, matter, thing” in the Gnomish Lexicon, an elaboration of G. cî “here” (GL/26)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2893018687",
+   "839465513",
+   "1595552475"
+  ],
+  "ru": "Чай по-гномски suithlas — «питьё-лист»: suith «питьё» + lass «лист» (GL/68).",
+  "en": "Tea in Gnomish is suithlas, “drink-leaf”: suith “drink” + lass “leaf” (GL/68).",
+  "evidence": "a combination of G. suith “drink” and G. lass “leaf” (GL/68)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1997754483"
+  ],
+  "ru": "Гномское hunt «нос» — «по сути старое двойственное число»: в «Гномской грамматике» оно «нос (исходно ноздри)», с древним суффиксом двойственного -nt (GL/50).",
+  "en": "Gnomish hunt “nose” is “properly [an] old dual”: the Gnomish Grammar glosses it “the nose (originally nostrils)”, with an old dual suffix -nt (GL/50).",
+  "evidence": "where Tolkien said it was “properly [an] old dual” (GL/50). In The Gnomish Grammar Tolkien gave it the gloss “the nose (originally nostrils)”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2341569863",
+   "2805607869",
+   "3994357635",
+   "270027845",
+   "809570117"
+  ],
+  "ru": "Нолдоринское taur «могучий» (✶taurā от TUR «власть, господство») слилось с ✶tārā «высокий» и получило смыслы «высокий, возвышенный»; а taur «лес» Толкин однажды объявил употребимым «только о громадных лесах» — под влиянием taur «могучий» (Ety/TUR, TÁWAR).",
+  "en": "Noldorin taur “mighty” (✶taurā from TUR “power, mastery”) blended with ✶tārā “lofty” and gained the senses “high, sublime”; and taur “forest” Tolkien once said was “only used of huge forests” due to the influence of taur “mighty” (Ety/TUR, TÁWAR).",
+  "evidence": "It was also influenced by ᴹ✶tārā “lofty” and as such had the alternate meaning “high, sublime” ... Tolkien said it was “only used of huge forests” due to the influence of N. taur “mighty” (Ety/TÁWAR)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3336554119",
+   "3349397961",
+   "2756894593"
+  ],
+  "ru": "Синдаринское tol- «приходить» — от TUL; но в гномском tul- значило «приносить; приходить к», а исходно, по Толкину, «поддерживать»: ранний корень TULU — «нести, приносить; двигаться, приходить; (исходно) подпирать, держать» (GL/69, 71; QL/95).",
+  "en": "Sindarin tol- “to come” is from TUL; but Gnomish tul- meant “bring; come to”, and its original meaning, Tolkien said, was “to support”: the early root TULU was “fetch, bear, bring; move, come; (originally) uphold, support” (GL/69, 71; QL/95).",
+  "evidence": "there its meaning was “(1) bring; (2) come to” (GL/71), and in one place Tolkien said its original meaning was “to support” (GL/69)"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "1843726887",
+   "3034985991",
+   "2375289541"
+  ],
+  "ru": "Tol Brandir «Остров Великих Шпилей»: вторая часть неясна — в одном месте Толкин считал её распространением brand «шпиль», в другом — искажением baradnir «башня-крутизна» (PE17/22, 61; RC/333).",
+  "en": "Tol Brandir “Isle of the Great Steeples”: the second element is unclear; Tolkien once took it as an elaboration of brand “steeple”, elsewhere as a corruption of baradnir “tower-steep” (PE17/22, 61; RC/333).",
+  "evidence": "In one place, Tolkien indicated it was an elaboration of “steeple” (PE17/22, PE17/61), in another that it was a corruption of baradnir “tower-steep” (RC/333)."
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "3977111127"
+  ],
+  "ru": "Имя Turgon Толкин толковал многократно: «Каменный владыка» (отвергнуто), «Правящий владыка», «Князь победы»; в «Шибболете Феанора» 1968 года он сказал, что синдаринский Turgon — фонетическое переложение квэнийского имени, само по себе бессмысленное, хотя его можно истолковать как «Владыка-Клич» (PM/345; PE17/112–117).",
+  "en": "Tolkien explained Turgon many ways: “Lord of Stone” (rejected), “Ruling Lord”, “Victory Prince”; in The Shibboleth of Fëanor of 1968 he said Sindarin Turgon was a phonetic adaptation of the Quenya name with no real meaning, though it could be interpreted as “Master Shout” (PM/345; PE17/112–117).",
+  "evidence": "Tolkien said that his Sindarin name Turgon was a phonetic adaptation with no real meaning, but that it could be interpreted as “Master Shout” (PM/345)."
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2447472675",
+   "855727975"
+  ],
+  "ru": "Синдаринский именной суффикс -we только кажется родным квэнийскому -wë: настоящий его когнат — -u (Elu из Elwë), а S -we «иного происхождения», от WEG «жить, быть деятельным», и служил для передачи квэнийских имён, как Voronwë > Bronweg (PE17/189).",
+  "en": "The Sindarin name suffix -we only looks like Quenya -wë: the true cognate is -u (Elu from Elwë), while S -we is “of distinct origin”, from WEG “live, be active”, used to render Quenya names, as Voronwë > Bronweg (PE17/189).",
+  "evidence": "In Sindarin adoption of Quenya names (as Voronwe > Bronweg) -we was sometimes used to represent -we, which historically had become w or u (as in Elu = Elwe). But this S -we is of distinct origin, √WEG-, live, be active."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2275412007",
+   "2342446351"
+  ],
+  "ru": "Синдаринское ýneg «двенадцать» восходит к ✶yūnekē «двенадцать = две шестёрки» (VT47/41; VT48/6, 9).",
+  "en": "Sindarin ýneg “twelve” derives from ✶yūnekē “twelve = two sixes” (VT47/41; VT48/6, 9).",
+  "evidence": "derived from ✶yūnekē “twelve = two sixes” (VT47/41; VT48/6, 9)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4068001285",
+   "1863590853"
+  ],
+  "ru": "Синдарин различает тени: gwath — не тень предмета, а сумрак «от облаков или тумана, или в глубоких долинах», тогда как отброшенная светом тень зовётся morchant, буквально «тёмный облик» (VT42/9; UT/261).",
+  "en": "Sindarin distinguishes shadows: gwath is not the shadow of an object but dim light “owing to cloud or mist, or in deep valleys”, while a shadow cast by light is morchant, literally “dark shape” (VT42/9; UT/261).",
+  "evidence": "it was “not for the shadows of actual objects or persons cast by sun or moon or other lights” (VT42/9) ... A cast shadow would be morchant “(lit.) dark shape” (VT42/9)."
+ }
+]

@@ -1,0 +1,285 @@
+[
+ {
+  "kind": "named",
+  "ids": [
+   "3775912789",
+   "134839335",
+   "1912921493"
+  ],
+  "ru": "Хелкараксэ, «Скрежещущий лёд», буквально — «ледяная изгородь из шипов»: Helcaraxë = helka «ледяной» + karakse «зубчатая изгородь из шипов».",
+  "en": "The Helcaraxë, the ‘Grinding Ice’, is literally an ‘ice-cold jagged hedge of spikes’: Helcaraxë = helka ‘ice-cold’ + karakse ‘jagged hedge of spikes’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3895406691",
+   "38153919",
+   "737275107"
+  ],
+  "ru": "Кверкаринга, «Студёный залив», — буквально «холодная глотка»: Qercaringa = querca «горло» + ringa «холодный, сырой».",
+  "en": "Qercaringa, the ‘Chill Gulf’, is literally a ‘cold throat’: Qercaringa = querca ‘throat’ + ringa ‘cold, damp, chilly’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "624136835",
+   "778854117",
+   "2818816369"
+  ],
+  "ru": "Аконит, волчья отрава, — «волчий рок»: rácumbar = ráca «волк» + umbar «судьба, рок, проклятие».",
+  "en": "Aconite, wolfsbane, is ‘wolf-doom’: rácumbar = ráca ‘wolf’ + umbar ‘fate, doom, curse’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3805604057",
+   "113209695",
+   "1583596137"
+  ],
+  "ru": "Сомнение — «два ума»: attindo = atta «два» + indo «ум, мысль, настрой».",
+  "en": "Doubt is ‘two mind’: attindo = atta ‘two’ + indo ‘mind, inner thought, mood’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "454903107",
+   "240504201",
+   "1243279043"
+  ],
+  "ru": "Листопад, осень, — «разметание листьев»: lassewinta = lassë «лист» + vinta- «разбрасывать, развеивать».",
+  "en": "Leaf-fall, autumn, is ‘leaf-blowing’: lassewinta = lassë ‘leaf’ + vinta- ‘to scatter, blow about’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3653585229",
+   "4044538879",
+   "3970856095"
+  ],
+  "ru": "Октябрь, Наркуэлиэ, — «угасание огня»: Narquelië = nár «огонь (как стихия)» + quelië «угасание».",
+  "en": "October, Narquelië, is the ‘fading of fire’: Narquelië = nár ‘fire (as an element)’ + quelië ‘fading’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3783430179",
+   "106071007",
+   "2774971459"
+  ],
+  "ru": "Морфема — «словесная плашка»: quettapano = quetta «слово» + pano «кусок обтёсанного дерева».",
+  "en": "A morpheme is a ‘word-plank’: quettapano = quetta ‘word’ + pano ‘piece of shaped wood’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "18211693",
+   "1249818513",
+   "1916475835"
+  ],
+  "ru": "Колбаса — «мясо в давке»: sangapsa = sanga «толпа, давка, давление» + apsa «мясо, варёная пища».",
+  "en": "A sausage is ‘throng-meat’, meat in a crush: sangapsa = sanga ‘throng, press, pressure’ + apsa ‘meat, cooked food’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3496786131",
+   "3411400209",
+   "2639422279"
+  ],
+  "ru": "Шантеклер, петух, — «гребень-курица»: Pexiporocu = pectë «султан, петушиный гребень» + poroke «домашняя птица, курица».",
+  "en": "Chantecler the cock is a ‘comb-hen’: Pexiporocu = pectë ‘plume, cox-comb’ + poroke ‘barn fowl, hen’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3109669637",
+   "3184130133",
+   "968583411"
+  ],
+  "ru": "Ирония — «знак под личиной»: nwátengwë = √ÑGAW «искажать, обезображивать, маскировать» + tengwë «знак, примета».",
+  "en": "Irony is a ‘disguise-token’: nwátengwë = √ÑGAW ‘falsify, deform, disguise’ + tengwë ‘sign, token, indication’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2035955633",
+   "1827783683",
+   "968583411"
+  ],
+  "ru": "Фотография — «письмо светом»: calatengwë = cala «свет» + tengwë «знак; письмо».",
+  "en": "A photograph is ‘light-writing’: calatengwë = cala ‘light’ + tengwë ‘sign, token; writing’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2860820045",
+   "328296059",
+   "2010168083",
+   "3686939787"
+  ],
+  "ru": "Графит — «чёрный пишущий камень»: morteccon = morë «чёрный» + tec- «писать» + ondo «камень».",
+  "en": "Graphite is ‘black writing rock’: morteccon = morë ‘dark, black’ + tec- ‘to write’ + ondo ‘stone’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2807693165",
+   "2831151097",
+   "2010168083",
+   "3686939787"
+  ],
+  "ru": "Мел — «белый пишущий камень»: ninteccon = ninquë «белый» + tec- «писать» + ondo «камень».",
+  "en": "Chalk is ‘white writing rock’: ninteccon = ninquë ‘white’ + tec- ‘to write’ + ondo ‘stone’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2929200229",
+   "3910325795",
+   "1337462501"
+  ],
+  "ru": "Хризопраз — «яблочный самоцвет»: orvamir = orva «яблоко» + mírë «драгоценный камень».",
+  "en": "Chrysoprase is the ‘apple-jewel’: orvamir = orva ‘apple’ + mírë ‘jewel, gem’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "655276599",
+   "3183880157",
+   "1105680071"
+  ],
+  "ru": "Аквамарин — «кристалл волны»: falmaril = falma «пенный гребень волны» + maril «стекло, кристалл».",
+  "en": "Aquamarine is ‘wave-crystal’: falmaril = falma ‘crested or foaming wave’ + maril ‘glass, crystal’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2369145001",
+   "189424363",
+   "2459380105",
+   "1337462501"
+  ],
+  "ru": "Малахит — «самоцвет зелёного потока»: laicelumir = laica «зелёный» + celumë «течение, поток» + mírë «драгоценный камень».",
+  "en": "Malachite is the ‘green-flowing jewel’: laicelumir = laica ‘green’ + celumë ‘flowing, stream’ + mírë ‘jewel’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2239489459",
+   "1104202725",
+   "3093856367"
+  ],
+  "ru": "Чертополох — «игольный стебель»: nelmasirpë = nelma «игла» + sirpë «стебель, тонкая трубка».",
+  "en": "The thistle is a ‘needle-stalk’: nelmasirpë = nelma ‘needle’ + sirpë ‘stalk, slender tube’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1560238629",
+   "429609191",
+   "3546800451"
+  ],
+  "ru": "Простой — значит «однонитный»: eripsinwa = er «один, единственный» + ipsin «тонкая нить».",
+  "en": "Simple is ‘single-threaded’: eripsinwa = er ‘one, alone’ + ipsin ‘fine thread’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4133224251",
+   "2092265797",
+   "925141615"
+  ],
+  "ru": "Серьёзный — «отяжелевший от мысли»: sanwelunga = sanwë «мысль» + lunga «тяжёлый».",
+  "en": "Serious is ‘thought-heavy’: sanwelunga = sanwë ‘thought’ + lunga ‘heavy, fraught’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2200683449",
+   "1824509667",
+   "925141615"
+  ],
+  "ru": "Беременная — «отяжелевшая младенцем»: lapselunga = lapsë «младенец» + lunga «тяжёлый».",
+  "en": "Pregnant is ‘baby-heavy’: lapselunga = lapsë ‘babe’ + lunga ‘heavy, fraught’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "158476937",
+   "1828230125",
+   "230813249"
+  ],
+  "ru": "Цитата — «вырезанное прочь»: hórista = hó- «прочь, из» + rista «разрез».",
+  "en": "A quotation is ‘something cut out’: hórista = hó- ‘away, from among’ + rista ‘cut’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2525075863",
+   "1055386559",
+   "1383925701"
+  ],
+  "ru": "Мыс — «рог земли»: nortil = nór «земля» + √TIL «острие, рог».",
+  "en": "A cape is a ‘land-horn’: nortil = nór ‘land’ + √TIL ‘point, horn’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3471463737",
+   "1437195283",
+   "1166313405"
+  ],
+  "ru": "Карьера — «ступени труда»: móletyeller = mólë «труд» + tyellë «ступень лестницы».",
+  "en": "A career is ‘work-steps’: móletyeller = mólë ‘labour, work’ + tyellë ‘step in a stairway’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "2723318625",
+   "1528203599",
+   "616312871"
+  ],
+  "ru": "Сосулька — «прозрачная капелька»: liquilitl = √LIQI «течь, вода; прозрачный» + litl «крошечная капля».",
+  "en": "An icicle is a ‘clear drop’: liquilitl = √LIQI ‘flow, water; clear, transparent’ + litl ‘tiny drop’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3042564661",
+   "3389605587",
+   "67209083"
+  ],
+  "ru": "Возраст долговечной вещи — «зарубки времени»: lúmesar = lúmë «время» + sár «зарубка, бирка, счёт».",
+  "en": "The age of long-lasting objects is a ‘time-tally’: lúmesar = lúmë ‘time’ + sár ‘incised mark, notch, tally’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3443745601",
+   "1444210031",
+   "4215180893"
+  ],
+  "ru": "Туманность — «звёздная мгла»: elhísë = él «звезда» + hísë «туман».",
+  "en": "A nebula is ‘star-mist’: elhísë = él ‘star’ + hísë ‘mist’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3686695643",
+   "4093277061",
+   "3938396895"
+  ],
+  "ru": "Говорить в нос — буквально «говорить простуженно»: nanquetë = nang- «я простужен» + qet- «говорить».",
+  "en": "Speaking down the nose is literally ‘cold-speaking’: nanquetë = nang- ‘I have a cold’ + qet- ‘to speak’."
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "851068259",
+   "1040050793",
+   "2464648865"
+  ],
+  "ru": "Северное сияние — «сияние правой руки»: Foralcar = √PHOR «правая рука» + alcar «слава, блеск, сияние».",
+  "en": "The northern aurora is the ‘right-hand radiance’: Foralcar = √PHOR ‘right-hand’ + alcar ‘glory, splendour, radiance’."
+ }
+]

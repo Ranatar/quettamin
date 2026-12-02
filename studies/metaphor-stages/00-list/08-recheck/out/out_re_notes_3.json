@@ -1,0 +1,277 @@
+[
+ {
+  "kind": "shift",
+  "ids": [
+   "3385955907",
+   "2071767617",
+   "69862579",
+   "3586987375"
+  ],
+  "ru": "Q. usquë за жизнь Толкина трижды сменил смысл: в 1910-е это «туман», в «Этимологиях» 1930-х — «дым, чад» (родственно N. osp «дым», ✶us(u)k-wē от √USUK), а с 1940–50-х — «сумерки», «тусклый свет, особенно ранней зари» (QL/98; Ety/USUK; PE19/84).",
+  "en": "Q. usquë changed its sense three times in Tolkien’s life: “fog” in the 1910s, “reek” = smoke in the 1930s Etymologies (cognate of N. osp “smoke”, ✶us(u)k-wē under √USUK), and from the 1940s–50s “dusk”, “dim light, especially of early dawn” (QL/98; Ety/USUK; PE19/84).",
+  "evidence": "Tolkien used for much of his life but with shifting meanings: 1910s “fog” >> 1930s “reek” (= smoke) >> 1940s-1950s “dusk”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "256998409"
+  ],
+  "ru": "Vása — одно из нолдорских имён Солнца, в переводе «Пожирающее», «Поглотитель» (S/99; MR/130); этимология неясна, возможно, связь с корнем «жар».",
+  "en": "Vása, a Noldorin name for the Sun, translated “Consumer” (S/99; MR/130); its etymology is unclear, perhaps related to a root for “heat”.",
+  "evidence": "Another name given to the Sun by the Noldor (S/99), translated as “Consumer” (MR/130)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "1458116671",
+   "3437058373",
+   "3606301281",
+   "1843465431"
+  ],
+  "ru": "«Старый» — от «там, вон там»: Q. yára и ᴹQ. yá «некогда, тому назад» выведены из корня √YA, где пространственная даль («там, по ту сторону») переходит в даль времени («назад, тому назад») (Ety/YA).",
+  "en": "“Old” from “there, over there”: Q. yára and ᴹQ. yá “formerly, ago” come from √YA, where distance in space (“there, yonder”) turns into distance in time (“back, ago”) (Ety/YA).",
+  "evidence": "ᴹQ. yára was glossed “ancient, belonging to or descending from former times” and was derived from the root ᴹ√YA “there, over there; of time, ago”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "201249733",
+   "375573695",
+   "636947369",
+   "3781534725"
+  ],
+  "ru": "Два созвучных yulma разного корня: Q. yulma «чаша» — от √YUL «пить» (✶yulmā «то, чем пьют», PE17/63), а ᴹQ. yulma «головня» в «Этимологиях» — от ᴹ√YUL «тлеть» (Ety/YUL).",
+  "en": "Two homophones yulma of different roots: Q. yulma “cup” from √YUL “drink” (✶yulmā “a thing used in drinking”, PE17/63), and ᴹQ. yulma “brand” in The Etymologies from ᴹ√YUL “smoulder” (Ety/YUL).",
+  "evidence": "A noun for “brand” in The Etymologies of the 1930s derived from the root ᴹ√YUL “smoulder” ... It conflicts with the later word Q. yulma “cup”."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2323310591",
+   "196234783",
+   "1229903721"
+  ],
+  "ru": "От «соединять» — к «мосту»: в «Этимологиях» ᴹQ. yanta от ᴹ√YAT «соединять» значило «ярмо», а в поздних текстах то же yanta переведено «мост» (Ety/YAT; LotR/1123).",
+  "en": "From “join” to “bridge”: in The Etymologies ᴹQ. yanta from ᴹ√YAT “join” meant “yoke”, but in later writings the same yanta was translated “bridge” (Ety/YAT; LotR/1123).",
+  "evidence": "The Etymologies of the 1930s had ᴹQ. yanta “yoke” ... under the root ᴹ√YAT “join” ... However, in Tolkien’s later writings, Q. yanta was translated as “bridge” instead"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "910606383",
+   "3586249573"
+  ],
+  "ru": "S. aphad- «следовать» — из ✶ap-pata «идти позади, по следу или тропе» (WJ/387).",
+  "en": "S. aphad- “follow” is from ✶ap-pata “walk behind, on a track or path” (WJ/387).",
+  "evidence": "derived from primitive ✶ap-pata “walk behind, on a track or path” (WJ/387)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "670684409",
+   "3115408595",
+   "1860137295"
+  ],
+  "ru": "Гномское argulthion «равный, равноценный» сложено из ar- «рядом» и gultha- «выдерживать, взвешивать, стоить», так что буквально это нечто вроде «выдерживающий рядом», то есть тянущий на весах столько же (GL/20, 38).",
+  "en": "Gnomish argulthion “equal, equivalent” combines ar- “beside” and gultha- “bear up, weigh, be worth”, something like “beside-bear-able” (GL/20, 38).",
+  "evidence": "combining G. ar- “beside” and G. gultha- “bear up” (GL/20, 38), so meaning something like “*beside-bear-able”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2772556329",
+   "2315726989",
+   "1272131327",
+   "317084229"
+  ],
+  "ru": "В неосиндарине совпали два anna-: «благодарить» от √HAN «обогащать, чтить» (начальное h в синдарине отпадает) и «давать» от √ANA; различают их только переходностью: без дополнения — «благодарить», с дополнением — «давать».",
+  "en": "In Neo-Sindarin two verbs anna- coincide: “to thank” from √HAN “enrich, honour” (initial h is lost in Sindarin) and “to give” from √ANA; they are told apart only by transitivity: without an object “give thanks”, with one “give”.",
+  "evidence": "in Sindarin the initial h would be lost resulting in *anna- which could not be used since it conflicts with anna- “to give”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3136154397",
+   "2972186711"
+  ],
+  "ru": "В S. amrûn «восход, восток», букв. «восходящее», сверхдолгий гласный последнего слога необычен: он возник под влиянием второй части слова, rhûn «восток» (LotR/1116).",
+  "en": "In S. amrûn “sunrise, east”, lit. “of the uprising”, the overlong vowel of the last syllable is unusual, due to the influence of its second element rhûn “east” (LotR/1116).",
+  "evidence": "The overlong vowel in the last syllable of amrûn is unusual and due to the influence of its second element rhûn"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "3202359171",
+   "2851154021",
+   "3020346411"
+  ],
+  "ru": "Поздно Толкин связал S. beleg «великий» с праформой ✶mbelekōro «Тот, кто восстаёт в Мощи» — именем Мелькора (PE17/115; WJ/402), но засвидетельствованные мутации (Cûl Veleg, Taur-i-Melegyrn) требуют исконного b-, а не mb-.",
+  "en": "Late on, Tolkien connected S. beleg “great” with ✶mbelekōro “He who arises in Might”, the source of Melkor (PE17/115; WJ/402), but the attested mutations (Cûl Veleg, Taur-i-Melegyrn) imply an original b-, not mb-.",
+  "evidence": "Tolkien also connected this primitive form to S. beleg (PE17/115) ... However, attested mutations imply the primitive form of beleg began with b-"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1385399405",
+   "1590244863",
+   "3980972909"
+  ],
+  "ru": "S. cenedril «зеркало» Толкин переводит как «смотровое стекло», букв. «смотровой кристалл»: cened «смотрение» (от cen- «видеть») и -ril «кристалл» (PE17/37).",
+  "en": "Tolkien glossed S. cenedril “mirror” as “looking glass”, literally “looking crystal”: cened “looking” (from cen- “see”) plus -ril “crystal” (PE17/37).",
+  "evidence": "Tolkien said that this word meant “looking glass” or more literally “looking crystal” (PE17/37)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2996598929"
+  ],
+  "ru": "N. dadben «под гору, покатый» (dad «вниз» + penn «склон»); в раннем нолдоринском у ᴱN. dadvenn было и переносное значение «нетрудный, лёгкий, не тягостный» — ср. английское «дальше всё под горку» (PE13/161).",
+  "en": "N. dadben “downhill, inclined” (dad “down” + penn “slope”); in Early Noldorin, ᴱN. dadvenn also had the figurative sense “easy-going, easy, not arduous”, comparable to the English “it’s all downhill from here” (PE13/161).",
+  "evidence": "In one entry it had the figurative meaning “easy-going, easy, not arduous” (PE13/161)"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "3681659819",
+   "1438395967",
+   "2926233711"
+  ],
+  "ru": "N. dî «женщина» (от ᴹ√NĪ, ON. nī) получило начальное d- под влиянием N. dîr «мужчина» и частичного слияния с производными ✶ndisi «невеста» (Ety/NĪ¹).",
+  "en": "N. dî “woman” (from ᴹ√NĪ, ON. nī) took initial d- through the influence of N. dîr “man” and partial blending with derivatives of ✶ndisi “bride” (Ety/NĪ¹).",
+  "evidence": "It began with d- due to the influence of N. dîr and as partial blending with derivatives of ᴹ✶ndisi “bride”"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "2853268099",
+   "2887018335",
+   "1438395967"
+  ],
+  "ru": "S. dîr «трудный» (✶dērā от √DER) совпало по форме с dîr «мужчина», но различается происхождением и мутациями: «мужчина» восходит к nd-, «трудный» — к d-; i nîr dhîr — «трудный человек» (PE17/154).",
+  "en": "S. dîr “difficult” (✶dērā from √DER) clashes with dîr “man” but differs in origin and mutation: “man” goes back to nd-, “difficult” to d-; i nîr dhîr is “the difficult man” (PE17/154).",
+  "evidence": "This word clashes with dîr “man”, but can be distinguished because ... dîr “man” is from ancient nd- while dîr “difficult” is from ancient d-"
+ },
+ {
+  "kind": "converge",
+  "ids": [
+   "889654081",
+   "1930131241"
+  ],
+  "ru": "N. fileg «пташка» — «аналогическое единственное число», построенное по множественному filig: исторически конечное -k в ✶philik отпало, и закономерное *fil сочли негодным (Ety/PHILIK; PE21/72).",
+  "en": "N. fileg “small bird” is an “analogical singular” rebuilt from the plural filig: the final -k of ✶philik was lost in ancient times, and the regular result *fil was deemed unsuitable (Ety/PHILIK; PE21/72).",
+  "evidence": "Tolkien said fileg was an “analogical singular” form ... based on its plural form filig"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "693843001",
+   "3489400895",
+   "744097953"
+  ],
+  "ru": "Жемчуг — от «молоть»: гномское brithla «жемчужина» соответствует ᴱQ. marilla и выводится из раннего корня ᴱ√MṚÐṚ «молоть, растирать» (GL/24; QL/63); позднее его, видимо, сменило brith «гравий».",
+  "en": "The pearl from “grind”: Gnomish brithla “pearl” is the equivalent of ᴱQ. marilla, derived from the early root ᴱ√MṚÐṚ “grind” (GL/24; QL/63); later it seems to have been replaced by brith “gravel”.",
+  "evidence": "the equivalent of ᴱQ. marilla and hence derived from the early root ᴱ√MṚÐṚ “grind” (QL/63)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "4291003919",
+   "938109153",
+   "921500931"
+  ],
+  "ru": "Гномский «сахар» glissith — это glist «сахар» (от ᴱ√LISI «сладость») с thith «пыль», то есть «сладкая пыль» (GL/39).",
+  "en": "Gnomish glissith “sugar” is glist “sugar” (from ᴱ√LISI “sweetness”) plus thith “dust”, so “sweet dust” (GL/39).",
+  "evidence": "a longer variant G. glissith where the second element was G. thith “dust” (GL/39)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3628581097",
+   "1116063649"
+  ],
+  "ru": "Гномское goloth «лес» — из ᴱ✶ŋgua-aloþ-, по-видимому ✶ŋu̯a «вместе» и производное ᴱ√ALA² «простираться», основы «древесных» слов, то есть изначально «вместе раскинувшиеся» (GL/41).",
+  "en": "Gnomish goloth “forest” is from ᴱ✶ŋgua-aloþ-, apparently ✶ŋu̯a “together” plus an elaboration of ᴱ√ALA² “spread”, the basis of “tree” words, so originally “together spreading” (GL/41).",
+  "evidence": "likely a combination of ᴱ✶ŋu̯a “together” and some elaboration of the root ᴱ√ALA² “spread” ... so probably originally “*together spread(ing)”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "576507279"
+  ],
+  "ru": "Имя Emeldir переведено «Мужественносердая» (S/155); по догадке Патрика Уинна, оно сложено из emel «мать» и dîr «мужчина» — «мать с мужским мужеством» (VT48/17–18).",
+  "en": "Emeldir is translated “Manhearted” (S/155); Patrick Wynne suggested it combines “mother” and “man”, “mother with manly courage” (VT48/17–18).",
+  "evidence": "Patrick Wynne suggested that her name may be a combination of “mother” and “man”, so literally meaning: “manly-mother”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "3645783233",
+   "1431869793",
+   "3250945375"
+  ],
+  "ru": "S. estolad «стоянка, лагерь» (имя края, где осели беоринги) похоже на отглагольное имя от *estola- «становиться лагерем»: √ET «наружу» + √TOL «торчать вверх», то есть установка шатров; Страк оговаривает, что это догадка.",
+  "en": "S. estolad “encampment” (the region where the Bëorians settled) resembles the verbal noun of *estola- “to encamp”: √ET “out” + √TOL “stick up”, referring to the erection of tents; Strack notes this is speculative.",
+  "evidence": "√ET “out” + √TOL “stick up” referring to the erection of tents ... This is all rather speculative, however."
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "2056783583",
+   "669878991"
+  ],
+  "ru": "S. faen «пар» в заметках 1957 года выведено из √PHAY «дух»: слово для бесплотного духа и для пара — одно (NM/237).",
+  "en": "S. faen “vapour” in 1957 notes is derived from √PHAY “spirit”: the same word serves for a disembodied spirit and for vapour (NM/237).",
+  "evidence": "A word for “vapour” in some 1957 notes derived from √PHAY “spirit”, also referring to disembodied spirits"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "346717983",
+   "2160229715"
+  ],
+  "ru": "ᴱQ. ulma «фляга» Толкин прямо отделил от ᴱ√ULU «лить»: гномские производные этого корня шли с gul-, а гномский родственник «фляги» — ulm (GL/74); позже корень «лить» стал ULU, и Страк возводит ulma к *ul-mā «то, из чего льют».",
+  "en": "Tolkien explicitly said ᴱQ. ulma “flagon” was not related to ᴱ√ULU “pour”, since Gnomish derivatives of that root had gul- while the Gnomish cognate was ulm (GL/74); later the “pour” root became ULU, and Strack derives ulma from *ul-mā “a thing for pouring”.",
+  "evidence": "Tolkien said it was not related to the early root ᴱ√ULU “pour” because Gnomish derivatives of that root showed gul-"
+ },
+ {
+  "kind": "check",
+  "ids": [
+   "478285103",
+   "3295824739"
+  ],
+  "ru": "S. cund «князь» в Felagund под вопросом: в 1959 году Толкин вывел Felagund из гномьего Felakgundu «Вырубающий пещеры», а в 1969 написал, что окончание -gund «не толкуется из эльдарина» (PM/352; NM/304).",
+  "en": "S. cund “prince” in Felagund is doubtful: in 1959 Tolkien derived Felagund from Dwarvish Felakgundu “Cave Hewer”, and in 1969 he said “the ending -gund could not be interpreted from Eldarin” (PM/352; NM/304).",
+  "evidence": "Felagund was derived from Dwarvish Felakgundu “Cave Hewer” (PM/352) ... “the ending -gund could not be interpreted from Eldarin” (NM/304)"
+ },
+ {
+  "kind": "shift",
+  "ids": [
+   "3922502849",
+   "2088477201",
+   "3312293383"
+  ],
+  "ru": "«Пахать» — от «жить»: гномское bar(n)a- «обитать (в земле), возделывать» и barn «обработанный, заселённый» восходят к ᴱ√MBARA «жить, обитать»; по Страку, «заселить землю» перешло в «подготовить её к жизни», то есть возделать (GL/21).",
+  "en": "“Till” from “dwell”: Gnomish bar(n)a- “dwell in (a land), till” and barn “tilled, inhabited” come from ᴱ√MBARA “dwell, live”; Strack suggests “dwell in a land” extended to “prepare a land for dwelling”, i.e. to till it (GL/21).",
+  "evidence": "Likely the original sense was “dwell in (a land)”, and from there it gained the sense “*prepare a land for dwelling” = “till (land), *cultivate”"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "749968359",
+   "1085481785"
+  ],
+  "ru": "В «Глагольной системе квенья» 1948 года безличный глагол «идёт дождь» — ᴹQ. kelya, «(оно) посылает бегущим вниз» от √KEL «течь, сбегать вниз» (PE22/114).",
+  "en": "In the 1948 Quenya Verbal System the impersonal verb for “it rains” was ᴹQ. kelya “(it) sends running down = it rains”, from √KEL “flow, run downhill” (PE22/114).",
+  "evidence": "ᴹQ. kelya “(it) sends running down = it rains” from the root √KEL (PE22/114)"
+ },
+ {
+  "kind": "named",
+  "ids": [
+   "1117885223",
+   "549404761"
+  ],
+  "ru": "Неосиндаринское aetha- «сужаться» (от ᴹ√AK «узкий») с o(h) «вокруг» значит «осаждать»: aethasser oh Ost-in-Edhil, букв. «они сузились вокруг города» (Ellanto).",
+  "en": "Neo-Sindarin aetha- “to narrow” (from ᴹ√AK “narrow”) with o(h) “around” means “besiege”: aethasser oh Ost-in-Edhil, lit. “they became narrow around the city” (Ellanto).",
+  "evidence": "aethasser oh Ost-in-Edhil “they besieged Ost-in-Edhil, (lit.) became narrow around the city”"
+ }
+]
