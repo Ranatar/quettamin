@@ -161,7 +161,8 @@ python scripts/quettamin.py affix -ima                                # засв
   промежуточные формы к корням, с записанными промежуточными формами; для праформы без корня — кандидаты
   из корней Eldamo той же концепции (гипотеза);
 - граф происхождения (`graph.html`, адрес `#n-<страница>`): окрестность слова или корня — дерево до корней и
-  производные, разворачиваемые двойным щелчком, — и «Карта истоков»; по образцу графа neo-roots, работает без сети;
+  производные, разворачиваемые двойным щелчком, — и «Карта истоков»; граф quettamar целиком (его код в
+  `vendor/quettamar`), дополненный словами и связями Quettamin; работает без сети;
 - указатель корней (вкладка «Корни», адрес `#r=<страница>`): карточка корня — слияния, под каким корнем
   записан, из какого выводится, предупреждения Eldamo (заменён, отвергнут, ранний…), слова обеих ветвей от
   него; поиск, рекомендованные корни и рекомендованные без производных — материал для новых слов;
@@ -205,6 +206,7 @@ app/               template.html, styles.css, messages.json и i18n.js (текс
                    router.js (адрес), wordform.js (движок), word_ui.js (поиск,
                    карточка, панорама), wordform_ui.js, reconstruct_ui.js (инструменты), runtime.js (справочник),
                    corpus_template.html → index.html, corpus.html
+vendor/quettamar/  neo_roots.py, make_graph.py из quettamar без изменений — данные графа происхождения
 branches/<ветвь>/  data/{phonemes,rules,pairs,derivations,edges,chains,lexicon,junctions,
                    affixes,calibration,stages,summary}.json, catalog.md
 exports/           canonical.json (всё одним файлом), atlas.graphml (граф для Gephi/yEd)

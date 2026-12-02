@@ -218,6 +218,39 @@ class GraphPage(unittest.TestCase):
         self.assertEqual({p for _, p in roots('quenya', 'q', 'Utumno')}, {0})
         self.assertIn('TUP', {f for f, _ in roots('quenya', 'q', 'Utumno')})
 
+    def test_quettamar_graph_inside(self):
+        # the graph of origins is quettamar's graph (vendor/quettamar, run on the same XML) whole -- every node
+        # with its marks, every link with its flags -- and Quettamin's words and links beside it
+        from shared.graph_page import build, neo_roots
+        a, _ = neo_roots()
+        g = build(branches())
+        nodes = dict(zip(g['ids'], g['nodes']))
+        local = {'iv', 'nr', 'ds', 'ng', 'qm'}          # worked out over both graphs, or Quettamin's own
+        for i, n in zip(a['ids'], a['nodes']):
+            self.assertIn(i, nodes)
+            self.assertEqual({k: v for k, v in n.items() if k not in local},
+                             {k: v for k, v in nodes[i].items() if k not in local}, i)
+        def links(x):
+            return {(x['ids'][e[0]], x['ids'][e[1]], x['rels'][e[2]]): e[3] if len(e) > 3 else {} for e in x['edges']}
+        mine, theirs = links(g), links(a)
+        for k, rec in theirs.items():
+            self.assertEqual(mine.get(k), rec, k)
+        self.assertGreater(len(mine), len(theirs))
+        # a root merged by <combine> is not filed under the same root again; roots are filed as neo-roots files them
+        self.assertFalse([k for k in mine if k[2] == 'filed' and (k[0], k[1], 'merged') in mine])
+        self.assertEqual({k for k in mine if k[2] == 'filed'}, {k for k in theirs if k[2] == 'filed'})
+        # non-Elvish words on the trees (Ad. Umbar in Q. Umbardacil) and the derivations only struck
+        # references give (ᴹ√NEY -> ᴹQ. níte) are there; Quettamin's other spellings are words outside the lists
+        by = {(n['l'], n['f']): i for i, n in nodes.items()}
+        self.assertIn((by[('un', 'Umbar')], by[('q', 'Umbardacil')], 'element'), mine)
+        self.assertTrue(mine[(by[('mp', 'NEY')], by[('mq', 'níte')], 'deriv')].get('st'))
+        extra = [n for i, n in nodes.items() if i not in set(a['ids'])]
+        self.assertTrue(extra and all(n.get('x') in ('o', 'd', 'm', 'n') or n.get('cg') for n in extra))
+        # the card links to the atlas only for the pages it has
+        lexicon = {e['id'] for d in branches().values() for e in d['lexicon']}
+        self.assertTrue(all(n.get('qm') for i, n in nodes.items() if i in lexicon))
+        self.assertFalse(nodes[by[('un', 'Umbar')]].get('qm'))
+
     def test_unexpected_etymologies_on_graph(self):
         # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph whole: every page of every
         # entry is a node (the roots Tolkien rejected, ᴹ√DAƷ, √GALAB, are roots of the graph)
