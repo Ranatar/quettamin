@@ -1,13 +1,14 @@
 """app/graph.html: the graph of origins -- words, primitive forms and roots of both branches,
 linked from the origin to what comes from it.
 
-The page is neo-roots' graph (graph_template.html, graph_messages.json: an interactive d3
-page by the author of neo-roots), filled with Quettamin's data in the same form (make_graph.py):
-nodes are Eldamo pages, keyed by page id; edges go from the origin to what comes from it
-(root -> primitive form -> word) with the relation: deriv, element, combine, see, deprecated,
-cognate (the paths from each word to its roots, shared/lexicon.py) and merged, filed,
-rootderiv (the index of roots, shared/root_index.py). d3 is embedded (app/vendor/d3.min.js,
-ISC licence), so the page works without a network, as the rest of Quettamin does.
+The page is quettamar's graph of neo-roots, page and data alike: graph_template.html and
+graph_messages.json (app/), and the graph neo_roots.py and make_graph.py make (vendor/quettamar),
+all copied unchanged. Nodes are Eldamo pages, keyed by page id; edges go from the origin to what
+comes from it (root -> primitive form -> word) with the relation: deriv, element, combine, see,
+deprecated, cognate (the trees of the words) and merged, filed, rootderiv (the index of roots).
+Quettamin's own graph from its lexicon (_own) stays as a cross-check: everything in it is in
+quettamar's. d3 is embedded (app/vendor/d3.min.js, ISC licence), so the page works without a
+network, as the rest of Quettamin does.
 """
 from __future__ import annotations
 
@@ -68,8 +69,10 @@ def word_warnings(e: dict) -> list:
 
 
 def _own(branches: dict):
-    """Quettamin's own graph: every word of both branches from its lexicon, with the paths to the
-    roots it finds (nodes, edges, the nodes on some word's way to a root, the lexicon entries)."""
+    """Quettamin's own graph, a cross-check of quettamar's (tests: test_lexicon_inside_graph): every word
+    of both branches from its lexicon, with the paths to the roots it finds (nodes, edges, the nodes on
+    some word's way to a root, the lexicon entries). Until 3.32 the page was made from it; since 3.33
+    the page is quettamar's graph, which holds all of it."""
     from .lexicon import words
     W = words()
     lexicons = {b: d['lexicon'] for b, d in branches.items()}
@@ -240,9 +243,11 @@ def _vendored(name: str):
 
 @lru_cache(maxsize=1)
 def neo_roots() -> tuple:
-    """quettamar's own graph, made by its own code (vendor/quettamar: neo_roots.py and make_graph.py,
-    copied unchanged) from the same eldamo-data.xml: (graph, neo-roots.json). The two scripts work
-    with files, so they run in a temporary folder; make_graph.py is given a bare template."""
+    """quettamar's graph, made by its own code (vendor/quettamar: neo_roots.py and make_graph.py,
+    copied unchanged) from the same eldamo-data.xml and the same list of unexpected etymologies:
+    (graph, neo-roots.json). The two scripts work with files, so they run in a temporary folder laid
+    out as the repository is (data/eldamo-data.xml, data/unexpected.json, graph_messages.json); make_graph.py
+    is given a bare template."""
     import contextlib
     import io
     import tempfile
@@ -251,8 +256,10 @@ def neo_roots() -> tuple:
     nr, mg = _vendored('neo_roots'), _vendored('make_graph')
     with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
         tmp = Path(tmp)
-        (tmp / 'eldamo-data.xml').write_bytes(xml_bytes())
-        if nr.main(['neo_roots.py', str(tmp / 'eldamo-data.xml'), str(tmp / 'neo-roots.json')]):
+        (tmp / 'data').mkdir()
+        (tmp / 'data' / 'eldamo-data.xml').write_bytes(xml_bytes())
+        (tmp / 'data' / 'unexpected.json').write_bytes((APP / 'graph_unexpected.json').read_bytes())
+        if nr.main(['neo_roots.py', str(tmp / 'data' / 'eldamo-data.xml'), str(tmp / 'neo-roots.json')]):
             raise SystemExit('vendor/quettamar/neo_roots.py failed')
         (tmp / 'template.html').write_text('/*GRAPH*/\n/*MESSAGES*/', encoding='utf-8')
         (tmp / 'graph_messages.json').write_text('{}', encoding='utf-8')
@@ -263,108 +270,20 @@ def neo_roots() -> tuple:
 
 
 def build(branches: dict) -> dict:
-    """The graph of origins: quettamar's graph as it is (the same data, the same rules, the same
-    page), and beside it what only Quettamin has: the words of both branches neo-roots leaves out
-    (other spellings, words without an etymology, the words they lead to), its links of origin
-    between pages neo-roots does not link, and the roots it finds a root derives from. Where both
-    know a pair of pages, neo-roots' link stands; the roots filed under others are neo-roots' only
-    (Quettamin's lexicon files a root under the page right above it, neo-roots under the root of its
-    list, and a root merged by <combine> is not filed again)."""
-    from .lexicon import words
-    W = words()
-    g, doc = neo_roots()
-    ids = g['ids']
-    nodes = {i: dict(n) for i, n in zip(ids, g['nodes'])}
-    edges = {(ids[e[0]], ids[e[1]], g['rels'][e[2]]): dict(e[3]) if len(e) > 3 else {} for e in g['edges']}
-    own_nodes, own_edges, own_tree, entries = _own(branches)
-    for i, n in own_nodes.items():
-        if i in nodes:
-            continue
-        n = dict(n)
-        if n.get('x') in (None, 'o') and not n.get('cg'):
-            # a word of a branch on no list of neo-roots: another of its "other words outside the lists"
-            n['x'] = 'o'
-            n['k'] = 'protoform' if n['l'] in PRIMITIVE else 'form'
-        n.pop('iv', None)
-        nodes[i] = n
-    linked = {(a, b) for a, b, r in edges if r in ORIGIN | {'cognates'}}
-    linked |= {(b, a) for a, b in linked}
-    for (a, b, rel), rec in own_edges.items():
-        if rel == 'filed' or (a, b, rel) in edges:
-            continue
-        if rel in ORIGIN | {'cognates'} and (a, b) in linked:
-            continue        # neo-roots links the pair another way
-        if rel == 'instead' and (a, b, 'combine') in edges:
-            continue        # a form merged into the very word suggested instead (make_graph.py)
-        if rel == 'rootderiv' and (b, a, 'rootderiv') in edges:
-            continue
-        edges[(a, b, rel)] = dict(rec)
-    # a comparison only where no cognate gives a root (make_graph.py)
-    for (a, b, rel) in [k for k in edges if k[2] == 'cognates']:
-        if (a, b, 'cognate') in edges or (b, a, 'cognate') in edges:
-            del edges[(a, b, rel)]
-    for i in own_tree:
-        if i in nodes and nodes[i].get('x') in ('o', 'n'):
-            nodes[i]['iv'] = 1
-    for n in nodes.values():
-        if n.get('ins'):
-            n['ins'] = [x for x in n['ins'] if x in nodes]
-            if not n['ins']:
-                del n['ins']
-    # nodes that do not go back to a root along the links of origin; `ds`, how many words of the
-    # lists come from such a node (make_graph.py, over both graphs)
-    down = {}
-    for (a, b, rel), e in edges.items():
-        if rel in ORIGIN and not e.get('nm'):
-            down.setdefault(a, []).append(b)
-    reached = {i for i, n in nodes.items() if n['k'] == 'root'}
-    todo = list(reached)
-    while todo:
-        for y in down.get(todo.pop(), ()):
-            if y not in reached:
-                reached.add(y)
-                todo.append(y)
-    has_entry = {i: bool(e.get('roots')) for i, e in entries.items()}
-    has_entry.update({w['url'].split('word-')[1].split('.')[0]: bool(w['roots']) for w in doc['words']})
-    for i, n in nodes.items():
-        n.pop('nr', None)
-        n.pop('ds', None)
-        if n['k'] == 'root' or has_entry.get(i, i in reached):
-            continue
-        n['nr'] = 1
-        seen, todo = {i}, [i]
-        while todo:
-            for y in down.get(todo.pop(), ()):
-                if y not in seen:
-                    seen.add(y)
-                    todo.append(y)
-        ds = sum(1 for y in seen if y != i and nodes[y].get('grp') and not nodes[y].get('x'))
-        if ds:
-            n['ds'] = ds
-    # qm: a page the atlas has (a word of the lexicon, a root of its index): the card links to it
+    """The graph of origins: quettamar's graph as it is -- the same data, the same rules, the same page
+    (the words of both branches and the links among them are all there: _own, its cross-check, says so).
+    Quettamin only marks the pages its atlas has (qm: a word of the lexicon, a root of its index), to
+    which the card links."""
+    g, _ = neo_roots()
     known = {e['id'] for d in branches.values() for e in d['lexicon']}
     known |= set(root_index.build({b: d['lexicon'] for b, d in branches.items()}))
-    for i, n in nodes.items():
+    nodes = []
+    for i, n in zip(g['ids'], g['nodes']):
+        n = dict(n)
         if i in known:
             n['qm'] = 1
-    # Eldamo's neo gloss (@ngloss), shown instead of the gloss in the Neo-Eldarin vocabulary
-    for i, n in nodes.items():
-        n.pop('ng', None)
-        w = W.by_id.get(i)
-        ng = w.get('ngloss') if w is not None else None
-        if ng and ng != (w.get('gloss') or n.get('g')):
-            n['ng'] = ng
-    order = list(nodes)
-    index = {x: k for k, x in enumerate(order)}
-    return {
-        'version': meta()['eldamo_version'],
-        'rels': RELS, 'kinds': KINDS, 'warn': WARN,
-        # the unexpected etymologies picked by hand (quettamar data/unexpected.json, copied pristine)
-        'unexpected': json.loads((APP / 'graph_unexpected.json').read_text(encoding='utf-8')),
-        'ids': order,
-        'nodes': [nodes[x] for x in order],
-        'edges': [[index[a], index[b], RELS.index(rel)] + ([e] if e else []) for (a, b, rel), e in edges.items()],
-    }
+        nodes.append(n)
+    return dict(g, nodes=nodes)
 
 
 # Quettamin's changes to the page of neo-roots, applied at build time, so that a new version of
@@ -401,21 +320,12 @@ ADAPT = [
     ("return 'neo-roots-' + (f || 'graph');", "return 'quettamin-' + (f || 'graph');"),
     ("saveFile('neo-roots-origins-map.png'", "saveFile('quettamin-origins-map.png'"),
 ]
-# the graph is neo-roots' (its groups are the lists of Eldamo's vocabulary pages, its counts those of
-# the lists), so its own texts stand; Quettamin names the page, links back to itself, and adds to the
-# other words outside the lists those only it shows: other spellings (Eldamo's "see") and the words of
-# languages outside the lists (Ancient Quenya, Vanyarin, Old Noldorin...)
+# the graph is quettamar's (its groups are the lists of Eldamo's vocabulary pages, its counts those of
+# the lists), so its own texts stand; Quettamin names the page and links back to itself
 MESSAGES = {
     'page.title': ('Quettamin — граф происхождения', 'Quettamin — the graph of origins'),
     'page.h1': ('Quettamin: граф происхождения', 'Quettamin: the graph of origins'),
     'card.quettamin': ('открыть в Quettamin', 'open in Quettamin'),
-    'filter.other': ('прочие слова вне перечней (с ⚠️ у Eldamo — ранние, отвергнутые, вычеркнутые, без значения; '
-                     'иные написания; слова языков вне перечней)',
-                     'other words outside the lists (⚠️ in Eldamo — early, rejected, deleted, unglossed; other '
-                     'spellings; words of languages outside the lists)'),
-    'legend.n.other': ('слово вне перечней', 'word outside the lists'),
-    'ux.st.o': ('прочие вне перечней (ранние, отвергнутые, вычеркнутые, иные написания)',
-                'other outside the lists (early, rejected, struck, other spellings)'),
 }
 
 

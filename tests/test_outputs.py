@@ -218,38 +218,51 @@ class GraphPage(unittest.TestCase):
         self.assertEqual({p for _, p in roots('quenya', 'q', 'Utumno')}, {0})
         self.assertIn('TUP', {f for f, _ in roots('quenya', 'q', 'Utumno')})
 
-    def test_quettamar_graph_inside(self):
-        # the graph of origins is quettamar's graph (vendor/quettamar, run on the same XML) whole -- every node
-        # with its marks, every link with its flags -- and Quettamin's words and links beside it
+    def test_graph_is_quettamar(self):
+        # the graph of origins is quettamar's graph (vendor/quettamar, run on the same XML) as it is: Quettamin
+        # adds only qm, the pages its atlas has, to which the card links
         from shared.graph_page import build, neo_roots
         a, _ = neo_roots()
+        data = branches()
+        g = build(data)
+        self.assertEqual({k: v for k, v in g.items() if k != 'nodes'}, {k: v for k, v in a.items() if k != 'nodes'})
+        self.assertEqual([{k: v for k, v in n.items() if k != 'qm'} for n in g['nodes']], a['nodes'])
+        nodes = dict(zip(g['ids'], g['nodes']))
+        lexicon = {e['id'] for d in data.values() for e in d['lexicon']}
+        self.assertTrue(all(nodes[i].get('qm') for i in lexicon))
+        by = {(n['l'], n['f']): i for i, n in nodes.items()}
+        self.assertFalse(nodes[by[('un', 'Umbar')]].get('qm'))
+
+    def test_lexicon_inside_graph(self):
+        # Quettamin's own graph from its lexicon (_own) is a cross-check of quettamar's: every page of it is a
+        # node, every link of origin it draws links the same pair. The one exception: S. Turgon < ✶Turukondō,
+        # which Quettamin takes for a struck reference's only (its _struck_from does not leave out the
+        # derivations live references give too); quettamar has it among the roots also given (also)
+        from shared.graph_page import ORIGIN, _own, build
+        data = branches()
+        g = build(data)
+        nodes, edges, _, _ = _own(data)
+        self.assertEqual([i for i in nodes if i not in set(g['ids'])], [])
+        pairs = {(g['ids'][e[0]], g['ids'][e[1]]) for e in g['edges']}
+        pairs |= {(b, a) for a, b in pairs}
+        loose = sorted((a, b, r) for a, b, r in edges if r in ORIGIN | {'rootderiv'} and (a, b) not in pairs)
+        self.assertEqual(loose, [('2302492525', '3977111127', 'deriv')])
+
+    def test_graph_links(self):
+        # non-Elvish words on the trees (Ad. Umbar in Q. Umbardacil), derivations only struck references give
+        # beside the other paths (ᴹ√NEY -> ᴹQ. níte), a rootless element down to its primitive form (Q. -ima <
+        # ✶-imā in calima), a root from a root merged into a word (ᴹ√MIN -> ᴹ√MINIK(W)); a root merged by
+        # <combine> is not filed under the same root again
+        from shared.graph_page import build
         g = build(branches())
         nodes = dict(zip(g['ids'], g['nodes']))
-        local = {'iv', 'nr', 'ds', 'ng', 'qm'}          # worked out over both graphs, or Quettamin's own
-        for i, n in zip(a['ids'], a['nodes']):
-            self.assertIn(i, nodes)
-            self.assertEqual({k: v for k, v in n.items() if k not in local},
-                             {k: v for k, v in nodes[i].items() if k not in local}, i)
-        def links(x):
-            return {(x['ids'][e[0]], x['ids'][e[1]], x['rels'][e[2]]): e[3] if len(e) > 3 else {} for e in x['edges']}
-        mine, theirs = links(g), links(a)
-        for k, rec in theirs.items():
-            self.assertEqual(mine.get(k), rec, k)
-        self.assertGreater(len(mine), len(theirs))
-        # a root merged by <combine> is not filed under the same root again; roots are filed as neo-roots files them
-        self.assertFalse([k for k in mine if k[2] == 'filed' and (k[0], k[1], 'merged') in mine])
-        self.assertEqual({k for k in mine if k[2] == 'filed'}, {k for k in theirs if k[2] == 'filed'})
-        # non-Elvish words on the trees (Ad. Umbar in Q. Umbardacil) and the derivations only struck
-        # references give (ᴹ√NEY -> ᴹQ. níte) are there; Quettamin's other spellings are words outside the lists
+        links = {(g['ids'][e[0]], g['ids'][e[1]], g['rels'][e[2]]): e[3] if len(e) > 3 else {} for e in g['edges']}
         by = {(n['l'], n['f']): i for i, n in nodes.items()}
-        self.assertIn((by[('un', 'Umbar')], by[('q', 'Umbardacil')], 'element'), mine)
-        self.assertTrue(mine[(by[('mp', 'NEY')], by[('mq', 'níte')], 'deriv')].get('st'))
-        extra = [n for i, n in nodes.items() if i not in set(a['ids'])]
-        self.assertTrue(extra and all(n.get('x') in ('o', 'd', 'm', 'n') or n.get('cg') for n in extra))
-        # the card links to the atlas only for the pages it has
-        lexicon = {e['id'] for d in branches().values() for e in d['lexicon']}
-        self.assertTrue(all(n.get('qm') for i, n in nodes.items() if i in lexicon))
-        self.assertFalse(nodes[by[('un', 'Umbar')]].get('qm'))
+        self.assertIn((by[('un', 'Umbar')], by[('q', 'Umbardacil')], 'element'), links)
+        self.assertTrue(links[(by[('mp', 'NEY')], by[('mq', 'níte')], 'deriv')].get('st'))
+        self.assertIn((by[('p', '-imā')], by[('q', '-ima')], 'deriv'), links)
+        self.assertIn((by[('mp', 'MIN')], by[('mp', 'MINIK(W)')], 'rootderiv'), links)
+        self.assertFalse([k for k in links if k[2] == 'filed' and (k[0], k[1], 'merged') in links])
 
     def test_unexpected_etymologies_on_graph(self):
         # the hand-picked list (quettamar data/unexpected.json) is on Quettamin's graph whole: every page of every
