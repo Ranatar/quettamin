@@ -1,1 +1,0 @@
-{"id": "3855150275", "lang": "nq", "form": "narcu-", "gloss": "to snap", "speech": "vb", "listed": false, "notes": "A neologism for “to snap” coined by Arael posted on 2024-11-08 in the Vinyë Lambengolmor Discord Server (VLDS), derived from ᴹ√NARAK “tear, rend”."}

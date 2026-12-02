@@ -16,7 +16,7 @@ CUTS = [  # name, script, how it writes ('stdout' or files in OUTDIR / OUT), the
     ('converge0', '01-computed/conv.py', 'OUT', ['cand_conv.txt']),
     ('notes', '02-notes/prefilter.py', 'arg', [f'chunk_{k}.jsonl' for k in range(5)]),
     ('compounds', '03-compounds/compounds_batch.py', 'stdout', None),
-    ('homophones', '04-homophones/homophones_approx.py', 'stdout', None),
+    ('homophones', '04-homophones/homophones_batch.py', 'stdout', None),
     ('nests', '05-nests/nests_batch.py', 'stdout', None),
     ('partial', '06-partial/partial_batches.py', 'arg', ['nests2.txt', 'compounds2.txt', 'homophones2.txt', 'shift2.txt']),
     ('roots', '07-roots/roots_batch.py', 'stdout', None),
@@ -50,9 +50,16 @@ def units(line, tag):
         return {tuple(sides) if ' → ' in body else tuple(sorted(sides))}
     if 'nests' in tag or 'shift0' in tag:   # pairs: (later word, form) of a nest, (root, word) of a shift
         return {(i[0], f) for f in i[1:]}
-    return {i}
+    return {tuple(sorted(i))}   # the order of a pair or of a compound's parts is no new matter
 
 
+# app/graph.html is built (scripts/build.py) and not kept in git: a page older than the code that builds it is a
+# graph of another version, as the first run of this check found out
+REPO = L.parents[2]
+page = REPO / 'app' / 'graph.html'
+code = max(f.stat().st_mtime for f in list((REPO / 'shared').glob('*.py')) + [REPO / 'app' / 'graph_template.html'])
+if not page.exists() or page.stat().st_mtime < code:
+    sys.exit('app/graph.html is missing or older than shared/*.py: run scripts/build.py first')
 cur = json.loads((L.parents[2] / 'app' / 'graph_unexpected.json').read_text(encoding='utf-8'))['entries']
 held = {x for e in cur for x in e['ids']}
 report = {}
