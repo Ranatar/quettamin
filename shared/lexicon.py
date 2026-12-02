@@ -836,12 +836,13 @@ def _struck_from(W: Words, w) -> list:
     out = []
     if not _live(w):
         return out
+    live = set(_derived_from(W, w))      # a derivation live references give too is not a struck one (S. Turgon < ✶Turukondō)
     for ref in w.findall('ref'):
         if _live(ref) or W.ref(ref.get('source')) is None:
             continue
         for d in ref.findall('deriv'):
             hit = W.ref(d.get('source'))
-            if hit and hit[0] not in out:
+            if hit and hit[0] not in out and hit[0] not in live:
                 out.append(hit[0])
     return out
 

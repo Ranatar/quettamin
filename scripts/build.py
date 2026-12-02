@@ -51,7 +51,7 @@ def step(name, fn, *args):
 
 INPUTS = ROOT / 'reports' / 'inputs.json'
 # the pages and exports (always rebuilt) and the test vectors do not change the data or reports
-PAGE_CODE = {'app.py', 'exports.py', 'parity.py', 'graph_page.py'}
+PAGE_CODE = {'app.py', 'exports.py', 'parity.py', 'graph_page.py', 'graph_lists.py'}
 
 
 def fingerprint() -> str:

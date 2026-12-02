@@ -71,31 +71,36 @@ app/index.html  app/graph.html  app/corpus.html  exports/*   ← итог (не 
 
 ### 2.3. neo-roots: что используется и что нет
 
-Из quettamar в проект попало три вида вещей.
+Из quettamar (neo-roots) в проект попало два вида вещей. Кода quettamar в Quettamin нет, и при сборке он не
+нужен: граф строится собственным кодом Quettamin.
 
-1. **Страница графа** — `graph_template.html`, `graph_messages.json` и список неожиданных этимологий `graph_unexpected.json` (в quettamar — `data/unexpected.json`) — лежат в `app/` **без изменений**.
-   При сборке `shared/graph_page.py` вносит в копию правки Quettamin (заголовок, ключи `localStorage`,
-   ссылка «открыть в Quettamin», офлайн-d3 вместо подключения из сети и т. п. — список `ADAPT`) и
-   вставляет данные. Новую версию графа достаточно скопировать; если правку Quettamin некуда вставить,
-   сборка остановится с сообщением.
-2. **Код, строящий данные графа**, — `neo_roots.py` и `make_graph.py` — лежат в `vendor/quettamar/` **без
-   изменений** и при сборке запускаются на том же `eldamo-data.xml` и том же списке неожиданных этимологий (во
-   временной папке; `neo-roots.json` получается тот же, что в quettamar, байт в байт). Граф Quettamin — это граф
-   quettamar как есть; Quettamin лишь помечает узлы, которые есть в атласе (`qm`: на них ведёт ссылка «открыть в
-   Quettamin»). С версии quettamar `94288bb` (Quettamin 3.33) в нём есть всё, что прежде Quettamin дописывал к нему
-   сам: все слова обеих ветвей (иные написания — отсылки «см.»; слова древнеквенья, ваньярина, древнетелерина,
-   старосиндарина, старонолдорина… среди «прочих слов вне перечней»), элементы без корня до праформы, выводы корня
-   из корня. Собственный граф Quettamin по его словарю (`_own` в `shared/graph_page.py`) остался сверкой: тест
-   `test_lexicon_inside_graph` требует, чтобы каждая его страница была узлом, а каждая связь происхождения
-   связывала ту же пару (единственное исключение названо в тесте). Новую версию neo-roots переносят копированием
-   `neo_roots.py`, `make_graph.py` в `vendor/quettamar/` и `graph_template.html`, `graph_messages.json`,
-   `data/unexpected.json` (→ `graph_unexpected.json`) в `app/`.
-3. **Правила разрешения корней** из `neo_roots.py` перенесены в код Quettamin для атласа: проверки
-   связей `deprecated` по началу слова и согласным корня (`shared/root_checks.py`), указатель корней со
-   слиянием, вложением и «советуется вместо» (`shared/root_index.py`), порядок выбора корней по
-   элементам, деривации, промежуточной форме и связям (`shared/lexicon.py`), язык в скобках
-   (`alt_lang`). Атлас (карточка слова, дерево происхождения, вкладка «Корни», панорама) работает на них,
-   а не на `vendor/quettamar`.
+1. **Страница графа** — `graph_template.html`, `graph_messages.json` и список неожиданных этимологий
+   `graph_unexpected.json` (в quettamar — `data/unexpected.json`) — лежат в `app/` **без изменений**. При сборке
+   `shared/graph_page.py` вносит в копию правки Quettamin (заголовок, ключи `localStorage`, ссылка «открыть в
+   Quettamin», офлайн-d3 вместо подключения из сети и т. п. — список `ADAPT`) и вставляет данные. Если правку
+   Quettamin некуда вставить, сборка остановится с сообщением.
+2. **Правила** перенесены в код Quettamin, а не вызываются. Разрешение корней — проверки связей `deprecated`
+   по началу слова и согласным корня (`shared/root_checks.py`), указатель корней со слиянием, вложением и
+   «советуется вместо» (`shared/root_index.py`), порядок выбора корней по элементам, деривации, промежуточной
+   форме и связям (`shared/lexicon.py`), язык в скобках (`alt_lang`): на них работают и атлас, и граф. Только
+   для графа — `shared/graph_page.py` и `shared/graph_lists.py`: на графе, кроме слов обеих ветвей, есть страницы,
+   через которые идут их пути к корням (Ad. Umbar в Q. Umbardacil, Ilk. lind в N. merilin(n)), формы с языков вне
+   ветвей, слитые со словами ветвей (Ilk. dim в NS. dim); элемент без корня продолжается до праформы (Q. calima:
+   -ima < ✶-imā); деривации зачёркнутых ссылок рисуются рядом с другими путями (ᴹ√NEY → ᴹQ. níte); корни «под
+   другим корнем» — вложенные в страницу корня перечня roots-np на любой глубине; «вместо него» — по
+   `<deprecated>` слова или слова, на которое ведёт его `<see>`; записанные формы — по ссылкам и для элементов.
+   Слова на странице сгруппированы по перечням Eldamo, как у neo-roots (`graph_lists.py`: те же условия, что в
+   vocabulary-index.xq, deprecation-index.xq и root-index.xq): слова перечней ᴺQ., ᴺS., ᴺ✶ (6063 + 3224 + 1571),
+   заменённые (3366 + 3026 + 31), формы других концепций, имена и прочие слова вне перечней (с ⚠️, иные
+   написания, слова только с нео-глоссой, слова языков ветви, которых нет ни в одном перечне); корни перечня
+   roots-np (1932, рекомендованных 1034) и счёт производных — по словам перечней. Тест `test_graph_lists`
+   сверяет эти числа со страницами Eldamo.
+
+До 3.34 граф строился кодом quettamar (`vendor/quettamar`); перенос сверен с графом quettamar `abacc38`:
+совпадают все узлы, кроме двух фраз (S. Nern in Adanath, Nern in Edenedair — фразы в словарь Quettamin не
+входят), и все связи, кроме двух десятков, где правила выбора различаются: у Quettamin корень по зачёркнутой
+ссылке идёт раньше корня через когнат (ᴱQ. er¹ < ᴱ√ERE), у neo-roots — наоборот; для пары страниц, связанных
+и элементом, и деривацией (Q. Ainu ← aina), Quettamin рисует деривацию, neo-roots — элемент.
 
 ## 3. Сборка: что считается и в каком порядке
 
@@ -107,7 +112,7 @@ app/index.html  app/graph.html  app/corpus.html  exports/*   ← итог (не 
 | запись данных ветвей и каталогов | `write_branch`, `write_catalog` | секунды |
 | экспорт и обозреватель корпуса | `shared/exports.py` | ≈ 1 с |
 | атлас `app/index.html` | `shared/app.py` | ≈ 2,5 с |
-| граф `app/graph.html` (с `vendor/quettamar`) | `shared/graph_page.py` | ≈ 15 с |
+| граф `app/graph.html` | `shared/graph_page.py`, `shared/graph_lists.py` | ≈ 6 с |
 | отчёт о сборке | `shared/report.py` | < 1 с |
 | проверка секвенсора на деривациях | `write_sequencer_report` | ≈ 45 с |
 | проверка реконструкции | `write_reconstruction_report` | ≈ 6 мин (до кэша обратного поиска — 9) |
@@ -143,7 +148,7 @@ app/index.html  app/graph.html  app/corpus.html  exports/*   ← итог (не 
 - `source/eldamo-data-0.8.14.xml.xz`, `source/SOURCE.json`;
 - `shared/*.py` — код сборки и Python-движок;
 - `app/template.html`, `app/corpus_template.html`, `app/styles.css`, `app/*.js`, `app/messages.json`;
-- `app/graph_template.html`, `app/graph_messages.json`, `app/graph_unexpected.json`, `vendor/quettamar/*.py` (из quettamar), `app/vendor/d3.min.js`;
+- `app/graph_template.html`, `app/graph_messages.json`, `app/graph_unexpected.json` (из quettamar), `app/vendor/d3.min.js`;
 - `tests/`, `scripts/`, `docs/`.
 
 ### Промежуточные (пишет сборка; лежат в git, CI сверяет)
@@ -214,7 +219,7 @@ app/index.html  app/graph.html  app/corpus.html  exports/*   ← итог (не 
 8. **Фонетический справочник** (`runtime.js`) — звуки, пути, деревья, законы, цепочки, деривации из
    `atlas-data`.
 9. **Граф** — отдельная страница `graph.html` со своими данными (узлы и рёбра происхождения): граф
-   quettamar (`vendor/quettamar`, §2.3).
+   из словаря и указателя корней, слова — по перечням Eldamo (§2.3).
 
 ## 6. Как идёт реконструкция
 

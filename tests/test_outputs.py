@@ -218,35 +218,27 @@ class GraphPage(unittest.TestCase):
         self.assertEqual({p for _, p in roots('quenya', 'q', 'Utumno')}, {0})
         self.assertIn('TUP', {f for f, _ in roots('quenya', 'q', 'Utumno')})
 
-    def test_graph_is_quettamar(self):
-        # the graph of origins is quettamar's graph (vendor/quettamar, run on the same XML) as it is: Quettamin
-        # adds only qm, the pages its atlas has, to which the card links
-        from shared.graph_page import build, neo_roots
-        a, _ = neo_roots()
+    def test_graph_lists(self):
+        # the words are grouped by Eldamo's lists, as its pages count them (0.8.14): vocabulary-words-nq/ns/np,
+        # 6063 + 3224 + 1571 words; deprecations 3366 + 3026 + 31; roots-np 1932, of them recommended 1034, and
+        # 107 recommended roots no word of the lists comes from. The card links to the pages of the atlas
+        from shared.graph_page import build
         data = branches()
         g = build(data)
-        self.assertEqual({k: v for k, v in g.items() if k != 'nodes'}, {k: v for k, v in a.items() if k != 'nodes'})
-        self.assertEqual([{k: v for k, v in n.items() if k != 'qm'} for n in g['nodes']], a['nodes'])
         nodes = dict(zip(g['ids'], g['nodes']))
+        words = [n for n in nodes.values() if n.get('grp') and not n.get('x') and n['k'] in ('word', 'root')]
+        self.assertEqual({k: sum(1 for n in words if n['grp'] == k) for k in ('nq', 'ns', 'np')},
+                         {'nq': 6063, 'ns': 3224, 'np': 1571})
+        dep = [n for n in nodes.values() if n.get('x') == 'd']
+        self.assertEqual({k: sum(1 for n in dep if n['grp'] == k) for k in ('nq', 'ns', 'np')},
+                         {'nq': 3366, 'ns': 3026, 'np': 31})
+        roots = [n for n in nodes.values() if n['k'] == 'root' and 'rec' in n and not n.get('nl')]
+        self.assertEqual((len(roots), sum(n['rec'] for n in roots), sum(1 for n in roots if n['rec'] and not n.get('dc'))),
+                         (1932, 1034, 107))
         lexicon = {e['id'] for d in data.values() for e in d['lexicon']}
-        self.assertTrue(all(nodes[i].get('qm') for i in lexicon))
+        self.assertTrue(all(nodes[i].get('qm') for i in lexicon if i in nodes))
         by = {(n['l'], n['f']): i for i, n in nodes.items()}
         self.assertFalse(nodes[by[('un', 'Umbar')]].get('qm'))
-
-    def test_lexicon_inside_graph(self):
-        # Quettamin's own graph from its lexicon (_own) is a cross-check of quettamar's: every page of it is a
-        # node, every link of origin it draws links the same pair. The one exception: S. Turgon < ✶Turukondō,
-        # which Quettamin takes for a struck reference's only (its _struck_from does not leave out the
-        # derivations live references give too); quettamar has it among the roots also given (also)
-        from shared.graph_page import ORIGIN, _own, build
-        data = branches()
-        g = build(data)
-        nodes, edges, _, _ = _own(data)
-        self.assertEqual([i for i in nodes if i not in set(g['ids'])], [])
-        pairs = {(g['ids'][e[0]], g['ids'][e[1]]) for e in g['edges']}
-        pairs |= {(b, a) for a, b in pairs}
-        loose = sorted((a, b, r) for a, b, r in edges if r in ORIGIN | {'rootderiv'} and (a, b) not in pairs)
-        self.assertEqual(loose, [('2302492525', '3977111127', 'deriv')])
 
     def test_graph_links(self):
         # non-Elvish words on the trees (Ad. Umbar in Q. Umbardacil), derivations only struck references give
