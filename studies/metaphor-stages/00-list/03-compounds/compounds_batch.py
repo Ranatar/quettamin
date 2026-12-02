@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
 from graph import Graph, words
 
-g = Graph('b0f0845')
+g = Graph()
 EL = g.R.index('element')
 parts = collections.defaultdict(list)
 for e in g.E:

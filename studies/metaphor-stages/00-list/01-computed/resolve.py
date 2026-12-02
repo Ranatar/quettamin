@@ -1,8 +1,10 @@
 import json, re, sys, collections
-sys.path.insert(0, '.')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
 from unexpected_spec import E
-html = open(sys.argv[1], encoding='utf-8').read()
-G = json.loads(re.search(r'id="graph-data">(.*?)</script>', html, re.S).group(1).replace('<\\/', '</'))
+from graph import graph
+G = graph()   # python3 01-computed/resolve.py [- OUT.json]: the refs of unexpected_spec.py as page ids
 N = G['nodes']; IDS = G['ids']; R = G['rels']
 by = collections.defaultdict(list)
 for i, n in enumerate(N):
@@ -35,7 +37,7 @@ for kind, refs, ru, en in E:
                 print('NOT FROM ROOT', refs, N[i]['l'], N[i]['f']); bad += 1
     out.append({'kind': kind, 'ids': [IDS[i] for i in ids], 'ru': ru, 'en': en})
 print('entries', len(out), 'problems', bad, collections.Counter(x['kind'] for x in out))
-if len(sys.argv) > 2 and not bad:
+if len(sys.argv) > 2 and not bad:   # (the first argument, once the graph page, is kept for the call's shape)
     json.dump({'about': {'ru': 'Неожиданные этимологии, отобранные вручную по графу (Eldamo %s)' % G['version'],
                          'en': 'Unexpected etymologies, picked by hand from the graph (Eldamo %s)' % G['version']},
                'entries': out}, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

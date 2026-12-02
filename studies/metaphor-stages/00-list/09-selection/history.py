@@ -1,24 +1,21 @@
-"""How the list grew: every commit of quettamar's data/unexpected.json from the first hand-picked list (a8c1e82)
-to the list of 1077 entries (ec3239d) that 00-survey starts from -> steps.json (per commit: what was added and
+"""How the list grew: the list after every commit that changed it (data/lists.json.xz, from the first hand-picked
+list, a8c1e82, to the list of 1077 entries, ec3239d, that 00-survey starts from) -> steps.json (per commit: what was added and
 what left, by id set) and finds.tsv (every find of an agent: where from, and whether and when it entered).
 python3 09-selection/history.py"""
-import sys, json, subprocess
+import sys, json
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
-from graph import QUETTAMAR, listed, LIST
+from graph import steps as list_steps, LIST
 
-FIRST, LAST = 'a8c1e82', 'ec3239d'
-log = subprocess.run(['git', '-C', str(QUETTAMAR), 'log', '--reverse', '--format=%h\t%ad\t%s', '--date=format:%Y-%m-%d %H:%M',
-                      f'{FIRST}^..{LAST}', '--', 'data/unexpected.json'], check=True, capture_output=True, text=True).stdout
 steps, prev, entered = [], {}, {}
-for line in log.strip().splitlines():
-    commit, date, subject = line.split('\t')
-    cur = {frozenset(e['ids']): e for e in listed(commit)}
+for step in list_steps():
+    commit = step['commit']
+    cur = {frozenset(e['ids']): e for e in step['entries']}
     add = [cur[k] for k in cur if k not in prev]
     gone = [prev[k] for k in prev if k not in cur]
     for k in cur:
         entered.setdefault(k, commit)
-    steps.append({'commit': commit, 'date': date, 'subject': subject, 'entries': len(cur),
+    steps.append({'commit': commit, 'date': step['date'], 'subject': step['subject'], 'entries': len(cur),
                   'added': [{'kind': e['kind'], 'ids': e['ids'], 'ru': e['ru']} for e in add],
                   'removed': [{'kind': e['kind'], 'ids': e['ids'], 'ru': e['ru']} for e in gone]})
     prev = cur

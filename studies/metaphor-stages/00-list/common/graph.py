@@ -1,29 +1,46 @@
-"""Shared code of 00-list: the graph of quettamar as it was when a batch was made, the words of a gloss, markers.
+"""Shared code of 00-list: the graph the batches were cut from, the list at each step, the words of a gloss, markers.
 
-The batches were cut from the graph page of quettamar (index.html, the data in <script id="graph-data">) of the
-commit named in each stage's README; `graph(commit)` takes it from the quettamar clone (QUETTAMAR, as in
-common/paths.py of the study) with `git show`, and `listed(commit)` the list of that commit."""
-import json, re, os, subprocess, unicodedata
+The batches were cut from the graph page of quettamar (the data of index.html, built from Eldamo 0.8.14 by its
+neo_roots.py and make_graph.py) and checked against its list, data/unexpected.json. The graph stayed the same over
+all the steps (its nodes, edges and ids are equal in every commit from a8c1e82 to ec3239d), so data/graph.json.xz
+keeps it once; data/lists.json.xz keeps the list as it was after each of the 14 commits that changed it (every
+entry once, each commit as the numbers of its entries). Nothing here needs quettamar itself."""
+import json, re, lzma, unicodedata
 from pathlib import Path
 
-STUDY = Path(__file__).resolve().parents[2]          # studies/metaphor-stages
-REPO = STUDY.parents[1]                              # the Quettamin clone
-QUETTAMAR = Path(os.environ.get('QUETTAMAR', REPO.parent / 'quettamar'))
 LIST = Path(__file__).resolve().parents[1]           # 00-list
+DATA = LIST / 'data'
+_graph = _lists = None
 
 
-def show(commit, path):
-    return subprocess.run(['git', '-C', str(QUETTAMAR), 'show', f'{commit}:{path}'], check=True,
-                          capture_output=True).stdout.decode('utf-8')
+def graph():
+    global _graph
+    if _graph is None:
+        with lzma.open(DATA / 'graph.json.xz', 'rt', encoding='utf-8') as f:
+            _graph = json.load(f)
+    return _graph
 
 
-def graph(commit):
-    html = show(commit, 'index.html')
-    return json.loads(re.search(r'id="graph-data">(.*?)</script>', html, re.S).group(1).replace('<\\/', '</'))
+def lists():
+    global _lists
+    if _lists is None:
+        with lzma.open(DATA / 'lists.json.xz', 'rt', encoding='utf-8') as f:
+            _lists = json.load(f)
+    return _lists
+
+
+def steps():
+    """The commits of the list in order: commit, date, subject, entries."""
+    L = lists()
+    return [{**c, 'entries': [L['entries'][k] for k in c['entries']]} for c in L['commits']]
 
 
 def listed(commit):
-    return json.loads(show(commit, 'data/unexpected.json'))['entries']
+    """The entries of the list after that commit."""
+    for c in lists()['commits']:
+        if c['commit'] == commit:
+            return [lists()['entries'][k] for k in c['entries']]
+    raise KeyError(commit)
 
 
 # the words of a gloss: its English words of three letters and more, cut to five letters, without the bracketed
@@ -57,8 +74,8 @@ MK = {'eq': 'ᴱQ.', 'mq': 'ᴹQ.', 'q': 'Q.', 'nq': 'ᴺQ.', 'g': 'G.', 'en': '
 
 
 class Graph:
-    def __init__(self, commit):
-        g = graph(commit)
+    def __init__(self):
+        g = graph()
         self.N, self.E, self.R, self.IDS = g['nodes'], g['edges'], g['rels'], g['ids']
         self.idx = {x: i for i, x in enumerate(self.IDS)}
 

@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
 from graph import Graph, words, fold, listed
 
-g = Graph('1e917a0')
+g = Graph()
 usedsets = {frozenset(e['ids']) for e in listed('1e917a0')}
 LINK = {'combine', 'merged', 'filed', 'see', 'deriv', 'rootderiv', 'instead', 'cognate', 'cognates', 'deprecated'}
 link = set()

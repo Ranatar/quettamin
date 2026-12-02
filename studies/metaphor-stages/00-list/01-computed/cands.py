@@ -1,6 +1,9 @@
 import json, re, collections, unicodedata
-html=open('/home/claude/quettamar/index.html',encoding='utf-8').read()
-G=json.loads(re.search(r'id="graph-data">(.*?)</script>',html,re.S).group(1).replace('<\\/','</'))
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
+from graph import graph
+G = graph()   # the graph of quettamar the list was picked from (00-list/data/graph.json.xz)
 N=G['nodes'];E=G['edges'];R=G['rels'];IDS=G['ids'];DER=R.index('deriv')
 out=collections.defaultdict(list)
 for e in E:

@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
 from graph import Graph, words
 
-g = Graph('4655c57')
+g = Graph()
 grp = collections.defaultdict(list)
 for e in g.E:
     if g.R[e[2]] in ('combine', 'merged', 'filed'):

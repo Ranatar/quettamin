@@ -6,5 +6,6 @@ Quettamin 3.26–3.27 (quettamar до `a8c1e82`). Сначала вкладка 
 отобраны 155 записей — `unexpected_spec.py` (ссылки 'язык|форма'), `resolve.py` переводит их в id страниц
 графа. Это первый `data/unexpected.json` (`a8c1e82`).
 
-Скрипты сохранены как были, с путями той машины (`/home/claude/quettamar/index.html`; `sblizheniya.py` читал кэш
-графа Quettamin `graf.py`) — нынешний вид их входа даёт `common/graph.py`.
+`cands.py`, `conv.py` и `resolve.py` читают граф из `data/graph.json.xz`; `resolve.py - OUT.json` даёт первый список
+точно (155 записей, те же id). `sblizheniya.py` — из инструментов другого агента (diarai): он читал кэш графа самого
+Quettamin 3.24 (`shared/graph_page.build`, скрипт `graf.py` той машины) и хранится как был.

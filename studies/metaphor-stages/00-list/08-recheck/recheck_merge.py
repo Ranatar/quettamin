@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
 from graph import Graph, listed
 
-g = Graph('056d378')
+g = Graph()
 here = Path(__file__).resolve().parent
 prev = {frozenset(x) for x in json.loads((here / 'prev_finds.json').read_text())}
 def heads(kind, ids):

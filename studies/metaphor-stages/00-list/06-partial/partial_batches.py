@@ -14,7 +14,7 @@ FIRST = Path(__file__).resolve().parents[1]
 ids_of = lambda l: re.findall(r'\[(\d+)\]', l)
 
 # --- nests
-g = Graph('1d821f0')
+g = Graph()
 grp = collections.defaultdict(list)
 for e in g.E:
     if g.R[e[2]] in ('combine', 'merged', 'filed'):
@@ -103,7 +103,7 @@ for k, L in by.items():
 (out / 'homophones2.txt').write_text('\n'.join(lines) + '\n')
 
 # --- shifts: derivatives of a root whose gloss shares a word with the root's, yet mostly differs
-g = Graph('f9e8103')
+g = Graph()
 used = {x for e in listed('f9e8103') for x in e['ids']}
 DER = g.R.index('deriv')
 down = collections.defaultdict(list)
